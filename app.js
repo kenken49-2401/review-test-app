@@ -191,15 +191,21 @@ function render(content, moveFocus = false) {
   if (moveFocus) app.focus();
 }
 
-function showHome(moveFocus) {
-  const body = el('div', null, 'roomy');
-  const all = sections.flatMap(section => section.questions);
-  const total = aggregate(all);
-  const overview = panel();
-  overview.classList.add('overview');
+function progressBar(value, maximum, label) {
+  const bar = el('progress');
+  bar.max = maximum;
+  bar.value = value;
+  bar.setAttribute('aria-label', label);
+  return bar;
+}
+
+function studyOverview(questions) {
+  const total = aggregate(questions);
+  const overview = el('section', null, 'panel overview');
+  overview.setAttribute('aria-label', '学習状況');
   const metrics = el('div', null, 'metrics');
   for (const [label, value] of [
-    ['問題数', all.length + '問'],
+    ['問題数', questions.length + '問'],
     ['回答済み', total.answered + '問'],
     ['全体の正答率', rate(total)],
   ]) {
@@ -207,8 +213,13 @@ function showHome(moveFocus) {
     metric.append(el('span', label), el('strong', value));
     metrics.append(metric);
   }
-  overview.append(metrics);
+  overview.append(metrics, progressBar(total.answered, questions.length, '全問題の回答状況'));
+  return overview;
+}
 
+function showHome(moveFocus) {
+  const body = el('div', null, 'roomy');
+  const all = sections.flatMap(section => section.questions);
   const tools = el('div', null, 'stack');
   const controls = el('div', null, 'controls');
   const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sections.map(s => [s.id, s.title])], scope);
@@ -238,6 +249,16 @@ function showHome(moveFocus) {
     const title = sections.find(section => section.id === scope)?.title ?? '全セクション';
     openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
   });
+  const quickFilters = el('div', null, 'quick-filters');
+  const shortcuts = ['all', 'missed', 'unseen'].map(id => {
+    const name = filters.find(([value]) => id === value)[1];
+    const item = button(name, () => {
+      filterField.value = id;
+      update();
+    }, 'filter-chip');
+    quickFilters.append(item);
+    return [id, item];
+  });
   function update() {
     scope = sectionField.value;
     filter = filterField.value;
@@ -249,47 +270,74 @@ function showHome(moveFocus) {
     preview.hidden = filter === 'all' || !size;
     if (preview.hidden) preview.open = false;
     populatePreview();
+    for (const [id, item] of shortcuts) item.setAttribute('aria-pressed', String(id === filter));
   }
   for (const field of [sectionField, filterField, thresholdField]) field.addEventListener('change', update);
   update();
-  tools.append(panel(el('h2', '絞り込み練習'), controls, match, start, preview));
+  const actions = el('div', null, 'practice-actions');
+  actions.append(match, start);
+  tools.append(panel(el('h2', '絞り込み練習'), quickFilters, controls, actions, preview));
 
   const list = el('ul', null, 'section-list');
   for (const section of sections) {
     const item = el('li');
     const link = button(null, () => openQuiz(section.questions, section.title), 'section-link');
-    link.append(el('strong', section.title), el('span', section.questions.length + '問 · ' + rate(aggregate(section.questions)), 'muted'));
+    const stats = aggregate(section.questions);
+    const top = el('span', null, 'row section-title');
+    top.append(el('strong', section.title), el('span', rate(stats), 'section-rate'));
+    link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
+      progressBar(stats.answered, section.questions.length, section.title + ' の回答状況'));
     item.append(link);
     list.append(item);
   }
   const bySection = el('section', null, 'stack');
   bySection.append(el('h2', 'セクションから始める'), list);
-  body.append(heading('英単語 Review Test'), overview, tools, bySection);
+  const related = el('nav', null, 'related-atlases');
+  related.setAttribute('aria-label', '関連する学習アプリ');
+  for (const [title, path] of [['Study Atlas', 'study-atlas.html'], ['Anki Atlas', '']]) {
+    const link = el('a', title);
+    link.href = 'https://kenken49-2401.github.io/anki-synchronizer/' + path;
+    related.append(link);
+  }
+  body.append(heading('英単語 Review Test'), studyOverview(all), tools, bySection, related);
   render(body, moveFocus);
 }
 
 function showStats(moveFocus) {
   const body = el('div', null, 'roomy');
   body.append(heading('成績', '正答率は、これまでの正解数を回答回数で割った値です。'));
+  body.append(studyOverview(sections.flatMap(section => section.questions)));
   body.append(syncSettingsPanel());
-  for (const section of sections) {
-    const stats = aggregate(section.questions);
-    const caption = el('div', null, 'row');
-    caption.append(el('h2', section.title), el('strong', rate(stats)));
-    const details = el('details');
-    details.append(el('summary', '問題別の成績'));
-    const results = el('ul', null, 'results');
-    for (const question of section.questions) {
-      const current = count(question);
-      const row = el('li', null, 'row result-row');
-      const name = question.label || question.prompt;
-      row.append(el('span', name, 'stat-name'), el('span', current.attempts
-        ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
-      results.append(row);
+  const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sections.map(s => [s.id, s.title])], 'all');
+  const list = el('div', null, 'roomy stats-list');
+  function showSections() {
+    list.replaceChildren();
+    for (const section of sections.filter(section => range.value === 'all' || section.id === range.value)) {
+      const stats = aggregate(section.questions);
+      const caption = el('div', null, 'row');
+      caption.append(el('h2', section.title), el('strong', rate(stats)));
+      const details = el('details');
+      details.append(el('summary', '問題別の成績'));
+      details.addEventListener('toggle', () => {
+        if (!details.open || details.querySelector('ul')) return;
+        const results = el('ul', null, 'results');
+        for (const question of section.questions) {
+          const current = count(question);
+          const row = el('li', null, 'row result-row');
+          const name = question.label || question.prompt;
+          row.append(el('span', name, 'stat-name'), el('span', current.attempts
+            ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
+          results.append(row);
+        }
+        details.append(results);
+      });
+      list.append(panel(caption, el('p', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
+        progressBar(stats.answered, section.questions.length, section.title + ' の回答状況'), details));
     }
-    details.append(results);
-    body.append(panel(caption, el('p', '回答済み ' + stats.answered + '/' + section.questions.length + '問', 'muted'), details));
   }
+  range.addEventListener('change', showSections);
+  showSections();
+  body.append(rangeLabel, list);
   render(body, moveFocus);
 }
 
@@ -404,11 +452,8 @@ function showQuiz(moveFocus) {
   const question = questions[position];
   if (!question) return showSummary(moveFocus);
 
-  const body = el('div', null, 'roomy');
-  const progress = el('progress');
-  progress.max = questions.length;
-  progress.value = position;
-  progress.setAttribute('aria-label', '練習の進捗');
+  const body = el('div', null, 'roomy quiz-page');
+  const progress = progressBar(position, questions.length, '練習の進捗');
   const number = question.number ? ' · 問題 ' + question.number : '';
   const context = el('p', titlesByQuestion.get(question.id) + number + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
   const prompt = el('h2', null, 'prompt');
@@ -425,13 +470,15 @@ function showQuiz(moveFocus) {
   feedback.setAttribute('role', 'status');
   const explanation = el('section', null, 'explanation stack');
   explanation.hidden = true;
+  const actions = el('div', null, 'quiz-actions');
+  actions.hidden = true;
   const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => {
     session.position += 1;
     session.selected = null;
     showQuiz(true);
     window.scrollTo(0, 0);
   });
-  next.hidden = true;
+  actions.append(next);
   function showAnswer(index) {
     const correct = question.answer === index;
     choices.forEach((choiceButton, choiceIndex) => {
@@ -442,21 +489,33 @@ function showQuiz(moveFocus) {
     unknown.disabled = true;
     if (index === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
-    const result = correct ? '正解' : '不正解。正解は「' + question.choices[question.answer] + '」です。';
+    const note = explanations[question.id];
+    const choice = question.choices[question.answer];
+    const correctLabel = note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
+    const result = correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。';
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
-    const note = explanations[question.id];
+    feedback.hidden = false;
     if (note) {
       explanation.replaceChildren(el('h3', '解説'));
-      for (const [label, text] of [['語句の意味', note.words], ['和訳', note.translation]]) {
-        if (text) explanation.append(el('p', label, 'explanation-label'), el('p', text));
+      if (note.quality === 'image') {
+        explanation.append(el('p', 'この問題の訳や詳しい理由は、原文を判読できた範囲でのみ表示します。', 'explanation-notice'));
+      } else if (note.quality === 'auto') {
+        explanation.append(el('p', '自動生成の学習補足', 'explanation-notice'));
       }
-      const reasons = el('ul');
+      const details = el('dl', null, 'explanation-details');
+      for (const [label, text] of [['語句の意味', note.words], ['和訳', note.translation]]) {
+        if (text) details.append(el('dt', label), el('dd', text));
+      }
+      if (details.childElementCount) explanation.append(details);
+      const reasons = el('ul', null, 'reason-list');
       for (const [i, reason] of note.reasons.entries()) {
         const item = el('li', null, i === question.answer ? 'reason-correct' : '');
         const choice = note.choices?.[i] ?? question.choices[i];
         const mark = i === question.answer ? '正解' : '不正解';
-        item.append(el('strong', choice + '（' + mark + '）'), el('p', reason));
+        const caption = el('div', null, 'reason-caption');
+        caption.append(el('strong', choice), el('span', mark, 'reason-tag'));
+        item.append(caption, el('p', reason));
         reasons.append(item);
       }
       explanation.append(reasons);
@@ -465,7 +524,8 @@ function showQuiz(moveFocus) {
       explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
       explanation.hidden = false;
     }
-    next.hidden = false;
+    actions.hidden = false;
+    body.classList.add('answered');
   }
 
   function submit(index) {
@@ -481,7 +541,9 @@ function showQuiz(moveFocus) {
     if (!upcoming || titlesByQuestion.get(upcoming.id) !== titlesByQuestion.get(question.id)) {
       void requestSync();
     }
-    next.focus({ preventScroll: true });
+    feedback.tabIndex = -1;
+    feedback.focus({ preventScroll: true });
+    feedback.scrollIntoView({ block: 'nearest' });
   }
 
   const choices = question.choices.map((choice, index) => {
@@ -496,13 +558,15 @@ function showQuiz(moveFocus) {
   });
   const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   options.append(...choices);
+  feedback.hidden = true;
   if (session.selected !== null) showAnswer(session.selected);
   const card = panel(context, progress);
+  card.classList.add('quiz-card');
   if (instructions[question.kind]) card.append(el('p', instructions[question.kind], 'muted'));
   if (question.source) card.append(questionImage(question));
   else card.append(prompt);
-  card.append(options, unknown, feedback, explanation, next);
-  body.append(heading(title), card);
+  card.append(options, unknown, feedback, explanation);
+  body.append(heading(title), card, actions);
   render(body, moveFocus);
 }
 
@@ -604,7 +668,7 @@ async function initialize() {
       for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
     }
     try {
-      const response = await fetch('./explanations.json');
+      const response = await fetch('./explanations.json?v=2');
       if (response.ok) explanations = await response.json();
     } catch {}
     route(false);
