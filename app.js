@@ -464,22 +464,25 @@ function openQuiz(questions, title) {
   else location.hash = 'quiz';
 }
 
-function questionImage(question) {
+function questionImage(question, showExcerpt) {
   const { page, top, height } = question.source;
   const path = './question-pages/' + page + '.webp';
   const container = el('div', null, 'source-question');
-  const viewport = el('div', null, 'source-excerpt');
-  const image = el('img');
-  image.alt = '問題 ' + question.number + ' の掲載箇所';
-  image.addEventListener('load', () => {
-    viewport.style.setProperty('--excerpt-ratio', image.naturalWidth + ' / ' + height);
-    image.style.setProperty('--excerpt-offset', -100 * top / image.naturalHeight + '%');
-  });
-  image.src = path;
-  viewport.append(image);
+  if (showExcerpt) {
+    const viewport = el('div', null, 'source-excerpt');
+    const image = el('img');
+    image.alt = '問題 ' + question.number + ' の掲載箇所';
+    image.addEventListener('load', () => {
+      viewport.style.setProperty('--excerpt-ratio', image.naturalWidth + ' / ' + height);
+      image.style.setProperty('--excerpt-offset', -100 * top / image.naturalHeight + '%');
+    });
+    image.src = path;
+    viewport.append(image);
+    container.append(viewport);
+  }
 
   const expanded = el('details');
-  expanded.append(el('summary', '問題ページ全体を表示'));
+  expanded.append(el('summary', showExcerpt ? '問題ページ全体を表示' : '原文の写真を確認'));
   const fullPage = el('img', null, 'source-page');
   fullPage.alt = '問題 ' + question.number + ' を含む問題ページ';
   const open = el('a', '画像を開いて拡大');
@@ -490,7 +493,7 @@ function questionImage(question) {
   expanded.addEventListener('toggle', () => {
     if (expanded.open && !fullPage.hasAttribute('src')) fullPage.src = path;
   });
-  container.append(viewport, expanded);
+  container.append(expanded);
   return container;
 }
 
@@ -498,13 +501,14 @@ function showQuiz(moveFocus) {
   const { questions, position, title } = session;
   const question = questions[position];
   if (!question) return showSummary(moveFocus);
+  const imageOnly = question.kind === 'source';
 
   const body = el('div', null, 'roomy quiz-page');
   const progress = progressBar(position, questions.length, '練習の進捗');
   const number = question.number ? ' · 問題 ' + question.number : '';
   const context = el('p', titlesByQuestion.get(question.id) + number + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
   const prompt = el('h2', null, 'prompt');
-  if (question.kind !== 'body' && !question.source) prompt.lang = 'en';
+  if (!imageOnly) prompt.lang = question.language ?? (question.kind === 'body' ? 'ja' : 'en');
   if (question.kind === 'meaning') {
     const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
     prompt.append(before, el('strong', target), after || '');
@@ -538,7 +542,7 @@ function showQuiz(moveFocus) {
     progress.value = position + 1;
     const note = explanations[question.id];
     const choice = question.choices[question.answer];
-    const correctLabel = note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
+    const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const result = correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。';
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
@@ -558,11 +562,26 @@ function showQuiz(moveFocus) {
       const reasons = el('ul', null, 'reason-list');
       for (const [i, reason] of note.reasons.entries()) {
         const item = el('li', null, i === question.answer ? 'reason-correct' : '');
-        const choice = note.choices?.[i] ?? question.choices[i];
+        const choice = imageOnly ? note.choices?.[i] ?? question.choices[i] : question.choices[i];
         const mark = i === question.answer ? '正解' : '不正解';
         const caption = el('div', null, 'reason-caption');
         caption.append(el('strong', choice), el('span', mark, 'reason-tag'));
-        item.append(caption, el('p', reason));
+        item.append(caption);
+        const alternative = note.alternatives?.[i];
+        if (alternative) {
+          const example = el('blockquote', null, 'choice-example');
+          const sentence = el('p', alternative.sentence);
+          sentence.lang = 'en';
+          example.append(sentence);
+          if (alternative.translation) {
+            const translation = el('p', null, 'choice-translation');
+            if (alternative.machineTranslation) translation.append(el('span', '訳の目安', 'muted'));
+            translation.append(alternative.translation);
+            example.append(translation);
+          }
+          item.append(example);
+        }
+        item.append(el('p', alternative?.reason ?? reason));
         reasons.append(item);
       }
       explanation.append(reasons);
@@ -599,7 +618,7 @@ function showQuiz(moveFocus) {
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
-    if (!question.source || choice !== letter.textContent) pick.append(letter);
+    if (!imageOnly || choice !== letter.textContent) pick.append(letter);
     pick.append(choiceText);
     return pick;
   });
@@ -609,9 +628,10 @@ function showQuiz(moveFocus) {
   if (session.selected !== null) showAnswer(session.selected);
   const card = panel(context, progress);
   card.classList.add('quiz-card');
-  if (instructions[question.kind]) card.append(el('p', instructions[question.kind], 'muted'));
-  if (question.source) card.append(questionImage(question));
-  else card.append(prompt);
+  const instruction = question.instruction ?? instructions[question.kind];
+  if (instruction) card.append(el('p', instruction, 'muted'));
+  if (!imageOnly) card.append(prompt);
+  if (question.source) card.append(questionImage(question, imageOnly));
   card.append(options, unknown, feedback, explanation);
   body.append(heading(title), card, actions);
   render(body, moveFocus);
@@ -707,7 +727,7 @@ async function initialize() {
     storageFailed = true;
   }
   try {
-    const response = await fetch('./questions.json?v=2');
+    const response = await fetch('./questions.json?v=3');
     if (!response.ok) throw new Error('HTTP ' + response.status);
     ({ sections } = await response.json());
     if (!sections?.length) throw new Error('No questions');
@@ -715,7 +735,7 @@ async function initialize() {
       for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
     }
     try {
-      const response = await fetch('./explanations.json?v=2');
+      const response = await fetch('./explanations.json?v=3');
       if (response.ok) explanations = await response.json();
     } catch {}
     route(false);

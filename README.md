@@ -6,9 +6,9 @@
 
 GitHub Pages は `main` ブランチのルートを配信します。ローカルでは `python3 -m http.server 8000` を実行して確認できます。問題データは `questions.json` にあり、`answer` は選択肢の先頭を 0 とした番号です。成績を引き継ぐには既存の問題 ID を維持してください。
 
-画像付きの問題は `question-pages/` の加工画像を使います。`source.top` と `source.height` は、その画像中で最初に表示する範囲をピクセル単位で指定します。練習画面からページ全体を開いて拡大できます。
+全問の問題文と選択肢をテキストで表示します。写真から文字にした問題は、練習画面の「原文の写真を確認」から `question-pages/` の加工画像を開いて拡大できます。
 
-全50セクションの解説は `explanations.json` に問題IDをキーとして保存します。`words` は語句の意味、`translation` は文の和訳、`reasons` は選択肢順の理由です。画像の選択肢を文字で示す場合は `choices` を追加します。写真の文字起こしと機械翻訳を使った解説には `quality: "auto"` を設定し、練習画面で自動生成と表示します。
+全50セクションの解説は `explanations.json` に問題IDをキーとして保存します。`words` は語句の意味、`translation` は文の和訳、`reasons` は選択肢順の理由です。穴埋め問題では、各選択肢を入れた英文、和訳、文脈や文法の補足を `alternatives` に入れます。写真の文字起こしと機械翻訳を使った解説には `quality: "auto"` を設定し、練習画面で自動生成と表示します。
 
 学習状況のカードと進捗表示は、`anki-synchronizer` の Study Atlas と Anki Atlas を参考にしています。問題一覧の下部から両アプリを開けます。 [anki-synchronizer](https://github.com/kenken49-2401/anki-synchronizer)
 
