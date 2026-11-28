@@ -66,6 +66,12 @@ progress::-moz-progress-bar { background: var(--green); border-radius: 5px; }
 .choice:not(:disabled):hover { background: var(--wash); }
 .choice-letter { flex: none; color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
 .choice span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.source-question { display: grid; gap: 6px; }
+.source-excerpt { position: relative; aspect-ratio: var(--excerpt-ratio, 3 / 1); background: #fff; border: 1px solid var(--line); border-radius: 11px; overflow: hidden; }
+.source-excerpt img { display: block; position: absolute; width: 100%; height: auto; transform: translateY(var(--excerpt-offset, 0%)); }
+.source-page { display: block; width: 100%; height: auto; margin-bottom: 8px; border: 1px solid var(--line); border-radius: 11px; }
+.source-question + .choices { grid-template-columns: repeat(auto-fit, minmax(78px, 1fr)); }
+.source-question + .choices .choice { justify-content: center; }
 .prompt strong { color: var(--dark); font-weight: 800; }
 .choice.is-correct { border-color: var(--green); background: var(--wash); }
 .choice.is-wrong { border-color: var(--red); background: #fcebec; }

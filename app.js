@@ -248,6 +248,36 @@ function openQuiz(questions, title) {
   else location.hash = 'quiz';
 }
 
+function questionImage(question) {
+  const { page, top, height } = question.source;
+  const path = './question-pages/' + page + '.webp';
+  const container = el('div', null, 'source-question');
+  const viewport = el('div', null, 'source-excerpt');
+  const image = el('img');
+  image.alt = '問題 ' + question.number + ' の掲載箇所';
+  image.addEventListener('load', () => {
+    viewport.style.setProperty('--excerpt-ratio', image.naturalWidth + ' / ' + height);
+    image.style.setProperty('--excerpt-offset', -100 * top / image.naturalHeight + '%');
+  });
+  image.src = path;
+  viewport.append(image);
+
+  const expanded = el('details');
+  expanded.append(el('summary', '問題ページ全体を表示'));
+  const fullPage = el('img', null, 'source-page');
+  fullPage.alt = '問題 ' + question.number + ' を含む問題ページ';
+  const open = el('a', '画像を開いて拡大');
+  open.href = path;
+  open.target = '_blank';
+  open.rel = 'noopener';
+  expanded.append(fullPage, open);
+  expanded.addEventListener('toggle', () => {
+    if (expanded.open && !fullPage.hasAttribute('src')) fullPage.src = path;
+  });
+  container.append(viewport, expanded);
+  return container;
+}
+
 function showQuiz(moveFocus) {
   const { questions, position, title } = session;
   const question = questions[position];
@@ -258,9 +288,10 @@ function showQuiz(moveFocus) {
   progress.max = questions.length;
   progress.value = position;
   progress.setAttribute('aria-label', '練習の進捗');
-  const context = el('p', titlesByQuestion.get(question.id) + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
+  const number = question.number ? ' · 問題 ' + question.number : '';
+  const context = el('p', titlesByQuestion.get(question.id) + number + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
   const prompt = el('h2', null, 'prompt');
-  if (question.kind !== 'body') prompt.lang = 'en';
+  if (question.kind !== 'body' && !question.source) prompt.lang = 'en';
   if (question.kind === 'meaning') {
     const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
     prompt.append(before, el('strong', target), after || '');
@@ -308,14 +339,17 @@ function showQuiz(moveFocus) {
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
-    pick.append(letter, choiceText);
+    if (!question.source || choice !== letter.textContent) pick.append(letter);
+    pick.append(choiceText);
     return pick;
   });
   options.append(...choices);
   if (session.selected !== null) showAnswer(session.selected);
   const card = panel(context, progress);
   if (instructions[question.kind]) card.append(el('p', instructions[question.kind], 'muted'));
-  card.append(prompt, options, feedback, next);
+  if (question.source) card.append(questionImage(question));
+  else card.append(prompt);
+  card.append(options, feedback, next);
   body.append(heading(title), card);
   render(body, moveFocus);
 }
@@ -352,7 +386,7 @@ async function initialize() {
     storageFailed = true;
   }
   try {
-    const response = await fetch('./questions.json');
+    const response = await fetch('./questions.json?v=2');
     if (!response.ok) throw new Error('HTTP ' + response.status);
     ({ sections } = await response.json());
     if (!sections?.length) throw new Error('No questions');
