@@ -199,6 +199,20 @@ function progressBar(value, maximum, label) {
   return bar;
 }
 
+function sectionAccuracyBar(stats, title) {
+  const percent = accuracy(stats);
+  if (percent === null) {
+    const track = el('span', null, 'accuracy-bar');
+    track.setAttribute('aria-hidden', 'true');
+    return track;
+  }
+  const bar = el('meter', null, 'accuracy-bar');
+  bar.max = 100;
+  bar.value = percent;
+  bar.setAttribute('aria-label', title + ' の正答率');
+  return bar;
+}
+
 function studyOverview(questions) {
   const total = aggregate(questions);
   const overview = el('section', null, 'panel overview');
@@ -286,7 +300,7 @@ function showHome(moveFocus) {
     const top = el('span', null, 'row section-title');
     top.append(el('strong', section.title), el('span', rate(stats), 'section-rate'));
     link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-      progressBar(stats.answered, section.questions.length, section.title + ' の回答状況'));
+      sectionAccuracyBar(stats, section.title));
     item.append(link);
     list.append(item);
   }
@@ -332,7 +346,7 @@ function showStats(moveFocus) {
         details.append(results);
       });
       list.append(panel(caption, el('p', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-        progressBar(stats.answered, section.questions.length, section.title + ' の回答状況'), details));
+        sectionAccuracyBar(stats, section.title), details));
     }
   }
   range.addEventListener('change', showSections);
