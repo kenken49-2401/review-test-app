@@ -1,0 +1,343 @@
+const app = document.querySelector('#app');
+const storageKey = 'review-test-app:history:v1';
+const filters = [
+  ['all', 'すべての問題'],
+  ['missed', '前回不正解'],
+  ['ever-missed', '一度でも不正解'],
+  ['low', '正答率が低い'],
+  ['unseen', '未回答'],
+];
+let sections = [];
+const titlesByQuestion = new Map();
+let history = {};
+let storageFailed = false;
+let session = null;
+let scope = 'all';
+let filter = 'all';
+let threshold = 80;
+
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function panel(...children) {
+  const result = el('div', null, 'panel stack');
+  result.append(...children);
+  return result;
+}
+
+function heading(title, description) {
+  const titleBlock = el('div');
+  titleBlock.append(el('h1', title));
+  if (description) titleBlock.append(el('p', description, 'subtitle'));
+  return titleBlock;
+}
+
+function button(label, action, style = 'primary') {
+  const result = el('button', label, style);
+  result.type = 'button';
+  result.addEventListener('click', action);
+  return result;
+}
+
+function select(label, choices, value) {
+  const wrapper = el('label', label);
+  const field = el('select');
+  for (const [id, name] of choices) {
+    const option = el('option', name);
+    option.value = id;
+    field.append(option);
+  }
+  field.value = value;
+  wrapper.append(field);
+  return [wrapper, field];
+}
+
+function readHistory() {
+  const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+  return saved && typeof saved === 'object' ? saved : {};
+}
+
+function count(question) {
+  return history[question.id] ?? { attempts: 0, correct: 0, lastCorrect: null };
+}
+
+function accuracy({ correct, attempts }) {
+  return attempts ? Math.round(correct / attempts * 100) : null;
+}
+
+function rate(stats) {
+  const percent = accuracy(stats);
+  return percent === null ? '未回答' : percent + '%';
+}
+
+function aggregate(questions) {
+  return questions.reduce((total, question) => {
+    const stats = count(question);
+    total.attempts += stats.attempts;
+    total.correct += stats.correct;
+    total.answered += Number(stats.attempts > 0);
+    return total;
+  }, { attempts: 0, correct: 0, answered: 0 });
+}
+
+function record(question, correct) {
+  if (!storageFailed) {
+    try {
+      history = readHistory();
+    } catch {
+      storageFailed = true;
+    }
+  }
+  const previous = count(question);
+  history[question.id] = {
+    attempts: previous.attempts + 1,
+    correct: previous.correct + Number(correct),
+    lastCorrect: correct,
+  };
+  if (storageFailed) return;
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(history));
+  } catch {
+    storageFailed = true;
+  }
+}
+
+function filteredQuestions() {
+  return questionsInScope().filter(question => {
+    const stats = count(question);
+    switch (filter) {
+      case 'missed': return stats.lastCorrect === false;
+      case 'ever-missed': return stats.attempts > stats.correct;
+      case 'low': return stats.attempts > 0 && stats.correct * 100 < threshold * stats.attempts;
+      case 'unseen': return stats.attempts === 0;
+      default: return true;
+    }
+  });
+}
+
+function questionsInScope() {
+  return sections.filter(section => scope === 'all' || section.id === scope)
+    .flatMap(section => section.questions);
+}
+
+function render(content, moveFocus = false) {
+  const warning = el('p', '成績を保存できません。この画面を閉じると今回の成績は消えます。', 'warning');
+  warning.id = 'storage-warning';
+  warning.hidden = !storageFailed;
+  app.replaceChildren(warning, content);
+  if (moveFocus) app.focus();
+}
+
+function showHome(moveFocus) {
+  const body = el('div', null, 'roomy');
+  const all = sections.flatMap(section => section.questions);
+  const total = aggregate(all);
+  const overview = panel();
+  overview.classList.add('overview');
+  const metrics = el('div', null, 'metrics');
+  for (const [label, value] of [
+    ['問題数', all.length + '問'],
+    ['回答済み', total.answered + '問'],
+    ['全体の正答率', rate(total)],
+  ]) {
+    const metric = el('div', null, 'metric');
+    metric.append(el('span', label), el('strong', value));
+    metrics.append(metric);
+  }
+  overview.append(metrics);
+
+  const tools = el('div', null, 'stack');
+  const controls = el('div', null, 'controls');
+  const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sections.map(s => [s.id, s.title])], scope);
+  const [filterLabel, filterField] = select('出題条件', filters, filter);
+  const [thresholdLabel, thresholdField] = select('正答率がこの値未満', [50, 60, 70, 80, 90, 100].map(value => [value, value + '%']), String(threshold));
+  controls.append(sectionLabel, filterLabel, thresholdLabel);
+  const match = el('p', null, 'muted');
+  match.setAttribute('role', 'status');
+  const start = button('練習を始める', () => {
+    const questions = filteredQuestions();
+    if (!questions.length) return;
+    const title = sections.find(section => section.id === scope)?.title ?? '全セクション';
+    openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
+  });
+  function update() {
+    scope = sectionField.value;
+    filter = filterField.value;
+    threshold = Number(thresholdField.value);
+    thresholdLabel.hidden = filter !== 'low';
+    const size = filteredQuestions().length;
+    match.textContent = size ? size + '問が対象です' : '条件に合う問題はありません';
+    start.disabled = !size;
+  }
+  for (const field of [sectionField, filterField, thresholdField]) field.addEventListener('change', update);
+  update();
+  tools.append(panel(el('h2', '絞り込み練習'), controls, match, start));
+
+  const list = el('ul', null, 'section-list');
+  for (const section of sections) {
+    const item = el('li');
+    const link = button(null, () => openQuiz(section.questions, section.title), 'section-link');
+    link.append(el('strong', section.title), el('span', section.questions.length + '問 · ' + rate(aggregate(section.questions)), 'muted'));
+    item.append(link);
+    list.append(item);
+  }
+  const bySection = el('section', null, 'stack');
+  bySection.append(el('h2', 'セクションから始める'), list);
+  body.append(heading('英単語 Review Test'), overview, tools, bySection);
+  render(body, moveFocus);
+}
+
+function showStats(moveFocus) {
+  const body = el('div', null, 'roomy');
+  body.append(heading('成績', '正答率は、これまでの正解数を回答回数で割った値です。'));
+  for (const section of sections) {
+    const stats = aggregate(section.questions);
+    const caption = el('div', null, 'row');
+    caption.append(el('h2', section.title), el('strong', rate(stats)));
+    const details = el('details');
+    details.append(el('summary', '問題別の成績'));
+    const results = el('ul', null, 'results');
+    for (const question of section.questions) {
+      const current = count(question);
+      const row = el('li', null, 'row result-row');
+      const name = question.label || question.prompt;
+      row.append(el('span', name, 'stat-name'), el('span', current.attempts
+        ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
+      results.append(row);
+    }
+    details.append(results);
+    body.append(panel(caption, el('p', '回答済み ' + stats.answered + '/' + section.questions.length + '問', 'muted'), details));
+  }
+  render(body, moveFocus);
+}
+
+function openQuiz(questions, title) {
+  session = { questions, title, position: 0, selected: null, correct: 0, missed: [] };
+  if (location.hash === '#quiz') route(true);
+  else location.hash = 'quiz';
+}
+
+function showQuiz(moveFocus) {
+  const { questions, position, title } = session;
+  const question = questions[position];
+  if (!question) return showSummary(moveFocus);
+
+  const body = el('div', null, 'roomy');
+  const progress = el('progress');
+  progress.max = questions.length;
+  progress.value = position;
+  progress.setAttribute('aria-label', '練習の進捗');
+  const context = el('p', titlesByQuestion.get(question.id) + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
+  const prompt = el('h2', question.prompt, 'prompt');
+  const options = el('div', null, 'choices');
+  options.setAttribute('aria-label', '選択肢');
+  const feedback = el('p', '', 'feedback');
+  feedback.setAttribute('role', 'status');
+  const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => {
+    session.position += 1;
+    session.selected = null;
+    showQuiz(true);
+    window.scrollTo(0, 0);
+  });
+  next.hidden = true;
+  function showAnswer(index) {
+    const correct = question.answer === index;
+    choices.forEach((choiceButton, choiceIndex) => {
+      choiceButton.disabled = true;
+      if (choiceIndex === question.answer) choiceButton.classList.add('is-correct');
+      else if (choiceIndex === index) choiceButton.classList.add('is-wrong');
+    });
+    progress.value = position + 1;
+    const result = correct ? '正解' : '不正解。正解は「' + question.choices[question.answer] + '」です。';
+    feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
+    feedback.dataset.result = correct ? 'correct' : 'wrong';
+    next.hidden = false;
+  }
+
+  const choices = question.choices.map((choice, index) => {
+    const pick = button(null, () => {
+      if (session.selected !== null) return;
+      session.selected = index;
+      const correct = question.answer === index;
+      record(question, correct);
+      document.querySelector('#storage-warning').hidden = !storageFailed;
+      session.correct += Number(correct);
+      if (!correct) session.missed.push(question);
+      showAnswer(index);
+      next.focus({ preventScroll: true });
+    }, 'choice');
+    const letter = el('span', String.fromCharCode(65 + index), 'choice-letter');
+    letter.setAttribute('aria-hidden', 'true');
+    pick.append(letter, el('span', choice));
+    return pick;
+  });
+  options.append(...choices);
+  if (session.selected !== null) showAnswer(session.selected);
+  body.append(heading(title), panel(context, progress, prompt, options, feedback, next));
+  render(body, moveFocus);
+}
+
+function showSummary(moveFocus) {
+  const body = el('div', null, 'roomy');
+  const { correct, missed, questions, title } = session;
+  const stats = { correct, attempts: questions.length };
+  const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'));
+  if (missed.length) {
+    summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
+  }
+  summary.append(button('問題一覧に戻る', () => { location.hash = 'home'; }, 'secondary'));
+  body.append(heading('練習結果', title), summary);
+  render(body, moveFocus);
+}
+
+function route(moveFocus) {
+  const page = location.hash.slice(1);
+  for (const name of ['home', 'stats']) {
+    const nav = document.querySelector('#nav-' + name);
+    if (name === (page === 'stats' ? 'stats' : 'home')) nav.setAttribute('aria-current', 'page');
+    else nav.removeAttribute('aria-current');
+  }
+  if (page === 'stats') showStats(moveFocus);
+  else if (page === 'quiz' && session) showQuiz(moveFocus);
+  else showHome(moveFocus);
+}
+
+async function initialize() {
+  try {
+    history = readHistory();
+  } catch {
+    storageFailed = true;
+  }
+  try {
+    const response = await fetch('./questions.json');
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    ({ sections } = await response.json());
+    if (!sections?.length) throw new Error('No questions');
+    for (const section of sections) {
+      for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
+    }
+    route(false);
+    window.addEventListener('hashchange', () => {
+      route(true);
+      window.scrollTo(0, 0);
+    });
+    window.addEventListener('storage', event => {
+      if (event.key !== storageKey || storageFailed) return;
+      try {
+        history = readHistory();
+        if (location.hash !== '#quiz') route(false);
+      } catch {
+        storageFailed = true;
+        document.querySelector('#storage-warning').hidden = false;
+      }
+    });
+  } catch {
+    render(panel(heading('問題を読み込めませんでした'), button('再読み込み', () => location.reload())));
+  }
+}
+
+initialize();
