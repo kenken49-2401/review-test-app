@@ -367,6 +367,59 @@ function showSummary(moveFocus) {
   render(body, moveFocus);
 }
 
+function showPaperImport(payload, moveFocus) {
+  const title = '紙の成績を取り込む';
+  const match = /^([\w-]{1,48})\.(\d{1,2})\.([\d.,]*)$/.exec(payload);
+  const limit = Number(match?.[2]);
+  const selected = match && limit >= 1 && limit <= sections.length ? sections.slice(0, limit) : [];
+  const questions = selected.flatMap(section => section.questions);
+  const byNumber = new Map(selected.flatMap((section, index) => section.questions.map(question => [
+    (index + 1) + '.' + question.number, question.id,
+  ])));
+  const misses = match?.[3] ? match[3].split(',') : [];
+  if (!questions.length || misses.some(number => !byNumber.has(number)) || new Set(misses).size !== misses.length) {
+    render(panel(heading(title), el('p', '取り込みリンクを確認してください。')), moveFocus);
+    return;
+  }
+  const wrong = new Set(misses.map(number => byNumber.get(number)));
+  const summary = 'Section 1〜' + limit + ' · ' + questions.length + '問中 ' + wrong.size + '問不正解';
+  const status = el('p', '', 'muted');
+  status.setAttribute('role', 'status');
+  const key = match[1];
+  const start = button('このブラウザに各問1回分を保存', () => {
+    try {
+      const saved = readHistory();
+      const imported = Array.isArray(saved.__paperImports) ? saved.__paperImports : [];
+      if (!imported.includes(key)) {
+        for (const question of questions) {
+          const previous = saved[question.id];
+          const correct = !wrong.has(question.id);
+          saved[question.id] = {
+            attempts: (previous?.attempts ?? 0) + 1,
+            correct: (previous?.correct ?? 0) + Number(correct),
+            lastCorrect: previous?.attempts ? previous.lastCorrect : correct,
+          };
+        }
+        saved.__paperImports = [...imported, key];
+        localStorage.setItem(storageKey, JSON.stringify(saved));
+      }
+      history = saved;
+      storageFailed = false;
+      document.querySelector('#storage-warning').hidden = true;
+      start.disabled = true;
+      status.textContent = '保存しました。';
+    } catch {
+      status.textContent = '保存できませんでした。このブラウザの保存設定を確認してください。';
+    }
+  });
+  if (Array.isArray(history.__paperImports) && history.__paperImports.includes(key)) {
+    start.disabled = true;
+    status.textContent = 'このブラウザに取り込み済みです。';
+  }
+  render(panel(heading(title, summary), start, status,
+    button('成績を見る', () => { location.hash = 'stats'; }, 'secondary')), moveFocus);
+}
+
 function route(moveFocus) {
   const page = location.hash.slice(1);
   for (const name of ['home', 'stats']) {
@@ -374,7 +427,8 @@ function route(moveFocus) {
     if (name === (page === 'stats' ? 'stats' : 'home')) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
   }
-  if (page === 'stats') showStats(moveFocus);
+  if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
+  else if (page === 'stats') showStats(moveFocus);
   else if (page === 'quiz' && session) showQuiz(moveFocus);
   else showHome(moveFocus);
 }
