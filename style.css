@@ -65,6 +65,8 @@ progress::-moz-progress-bar { background: var(--green); border-radius: 5px; }
 .choice { display: flex; align-items: baseline; gap: 11px; min-height: 53px; width: 100%; text-align: left; border: 1px solid var(--line); border-radius: 11px; padding: 11px 13px; color: var(--ink); background: var(--white); white-space: pre-line; }
 .choice:not(:disabled):hover { background: var(--wash); }
 .choice-letter { flex: none; color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
+.choice span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.prompt strong { color: var(--dark); font-weight: 800; }
 .choice.is-correct { border-color: var(--green); background: var(--wash); }
 .choice.is-wrong { border-color: var(--red); background: #fcebec; }
 .feedback { min-height: 1.6em; overflow-wrap: anywhere; }

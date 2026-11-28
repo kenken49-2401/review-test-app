@@ -7,6 +7,15 @@ const filters = [
   ['low', '正答率が低い'],
   ['unseen', '未回答'],
 ];
+const instructions = {
+  pair: '2つの語句の意味が近いか、反対かを選んでください。',
+  boolean: '文の内容が正しければ Yes、誤っていれば No を選んでください。',
+  multiple: '空欄に最も適した語句を選んでください。',
+  meaning: '太字の語句に最も近い意味を選んでください。',
+  matching: '語句に対応する意味を選んでください。',
+  body: 'この体の部位を表す英単語を選んでください。',
+  stress: '最も強く発音する音節を選んでください。',
+};
 let sections = [];
 const titlesByQuestion = new Map();
 let history = {};
@@ -158,6 +167,21 @@ function showHome(moveFocus) {
   controls.append(sectionLabel, filterLabel, thresholdLabel);
   const match = el('p', null, 'muted');
   match.setAttribute('role', 'status');
+  const preview = el('details');
+  preview.append(el('summary', '対象の問題を見る'));
+  const previewList = el('ul', null, 'results');
+  preview.append(previewList);
+  function populatePreview() {
+    if (!preview.open) return;
+    previewList.replaceChildren();
+    for (const question of filteredQuestions()) {
+      const row = el('li', null, 'row result-row');
+      row.append(el('span', question.label || question.prompt, 'stat-name'),
+        el('span', rate(count(question)), 'muted'));
+      previewList.append(row);
+    }
+  }
+  preview.addEventListener('toggle', populatePreview);
   const start = button('練習を始める', () => {
     const questions = filteredQuestions();
     if (!questions.length) return;
@@ -172,10 +196,13 @@ function showHome(moveFocus) {
     const size = filteredQuestions().length;
     match.textContent = size ? size + '問が対象です' : '条件に合う問題はありません';
     start.disabled = !size;
+    preview.hidden = filter === 'all' || !size;
+    if (preview.hidden) preview.open = false;
+    populatePreview();
   }
   for (const field of [sectionField, filterField, thresholdField]) field.addEventListener('change', update);
   update();
-  tools.append(panel(el('h2', '絞り込み練習'), controls, match, start));
+  tools.append(panel(el('h2', '絞り込み練習'), controls, match, start, preview));
 
   const list = el('ul', null, 'section-list');
   for (const section of sections) {
@@ -232,7 +259,14 @@ function showQuiz(moveFocus) {
   progress.value = position;
   progress.setAttribute('aria-label', '練習の進捗');
   const context = el('p', titlesByQuestion.get(question.id) + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
-  const prompt = el('h2', question.prompt, 'prompt');
+  const prompt = el('h2', null, 'prompt');
+  if (question.kind !== 'body') prompt.lang = 'en';
+  if (question.kind === 'meaning') {
+    const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
+    prompt.append(before, el('strong', target), after || '');
+  } else {
+    prompt.textContent = question.prompt;
+  }
   const options = el('div', null, 'choices');
   options.setAttribute('aria-label', '選択肢');
   const feedback = el('p', '', 'feedback');
@@ -272,12 +306,17 @@ function showQuiz(moveFocus) {
     }, 'choice');
     const letter = el('span', String.fromCharCode(65 + index), 'choice-letter');
     letter.setAttribute('aria-hidden', 'true');
-    pick.append(letter, el('span', choice));
+    const choiceText = el('span', choice);
+    if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
+    pick.append(letter, choiceText);
     return pick;
   });
   options.append(...choices);
   if (session.selected !== null) showAnswer(session.selected);
-  body.append(heading(title), panel(context, progress, prompt, options, feedback, next));
+  const card = panel(context, progress);
+  if (instructions[question.kind]) card.append(el('p', instructions[question.kind], 'muted'));
+  card.append(prompt, options, feedback, next);
+  body.append(heading(title), card);
   render(body, moveFocus);
 }
 
