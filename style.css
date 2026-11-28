@@ -14,7 +14,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); }
 a { color: var(--green); }
-button, select { font: inherit; }
+button, input, select { font: inherit; }
 button, select, nav a { min-height: 44px; }
 button { cursor: pointer; }
 button:disabled { cursor: default; }
@@ -46,6 +46,7 @@ h2 { font-size: 1.125rem; }
 .controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 label { display: grid; gap: 5px; font-size: .9rem; font-weight: 650; }
 select { width: 100%; border: 1px solid var(--line); background: var(--white); color: var(--ink); border-radius: 9px; padding: 8px; }
+input[type="password"] { width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: 9px; padding: 8px; }
 .primary, .secondary { border-radius: 10px; border: 1px solid transparent; padding: 9px 15px; font-weight: 700; }
 .primary { background: var(--green); color: white; }
 .primary:enabled:hover { background: var(--dark); }
@@ -78,6 +79,13 @@ progress::-moz-progress-bar { background: var(--green); border-radius: 5px; }
 .feedback { min-height: 1.6em; overflow-wrap: anywhere; }
 .feedback[data-result="correct"] { color: var(--green); }
 .feedback[data-result="wrong"] { color: var(--red); }
+.unknown { justify-self: start; }
+.unknown.is-wrong { border-color: var(--red); background: #fcebec; }
+.explanation { border-block: 1px solid var(--line); padding-block: 14px; gap: 6px; }
+.explanation h3, .explanation ul { margin: 0; }
+.explanation ul { list-style: none; padding: 0; display: grid; gap: 10px; margin-top: 8px; }
+.explanation-label { font-weight: 700; color: var(--dark); }
+.reason-correct strong { color: var(--green); }
 .result-row { padding-block: 8px; border-bottom: 1px solid var(--line); }
 .result-row span:last-child { flex-shrink: 0; }
 details summary { cursor: pointer; padding-block: 7px; font-weight: 700; }

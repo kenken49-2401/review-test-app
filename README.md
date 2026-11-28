@@ -7,3 +7,7 @@
 GitHub Pages は `main` ブランチのルートを配信します。ローカルでは `python3 -m http.server 8000` を実行して確認できます。問題データは `questions.json` にあり、`answer` は選択肢の先頭を 0 とした番号です。成績を引き継ぐには既存の問題 ID を維持してください。
 
 画像付きの問題は `question-pages/` の加工画像を使います。`source.top` と `source.height` は、その画像中で最初に表示する範囲をピクセル単位で指定します。練習画面からページ全体を開いて拡大できます。
+
+解説は `explanations.json` に問題IDをキーとして保存します。`words` は語句の意味、`translation` は文の和訳、`reasons` は選択肢順の理由です。画像の選択肢を文字で示す場合は `choices` を追加します。
+
+成績画面の「GitHub同期」で、このリポジトリの Contents に読み書き権限を持つ fine-grained トークンと成績の復号キーを入力すると、練習がセクションの末尾に達した時点で同期します。接続時に他の端末の成績を取り込みます。接続情報はブラウザのセッションに保存します。成績は `study-history` ブランチの `history.json` に AES-GCM で暗号化して保存します。

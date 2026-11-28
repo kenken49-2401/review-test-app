@@ -1,3 +1,6 @@
+import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
+  syncHistory, syncSettings } from './github-sync.mjs';
+
 const app = document.querySelector('#app');
 const storageKey = 'review-test-app:history:v1';
 const filters = [
@@ -19,6 +22,13 @@ const instructions = {
 let sections = [];
 const titlesByQuestion = new Map();
 let history = {};
+let localHistory = {};
+let remoteHistory = null;
+let device = null;
+let syncMessage = '';
+let syncRequested = false;
+let syncing = null;
+let explanations = {};
 let storageFailed = false;
 let session = null;
 let scope = 'all';
@@ -74,6 +84,43 @@ function count(question) {
   return history[question.id] ?? { attempts: 0, correct: 0, lastCorrect: null };
 }
 
+function updateHistory(local) {
+  localHistory = local;
+  history = combinedHistory(local, remoteHistory, device);
+}
+
+function showSyncStatus(message) {
+  syncMessage = message;
+  const status = app.querySelector('#sync-status');
+  if (status) status.textContent = message;
+}
+
+function requestSync() {
+  const settings = syncSettings();
+  if (!settings || !device || storageFailed) return Promise.resolve(false);
+  syncRequested = true;
+  if (syncing) return syncing;
+  syncing = (async () => {
+    try {
+      while (syncRequested) {
+        syncRequested = false;
+        showSyncStatus('GitHubと同期中…');
+        remoteHistory = await syncHistory(settings, device, readHistory);
+        cacheHistory(remoteHistory);
+        updateHistory(readHistory());
+      }
+      showSyncStatus('GitHubに同期しました。');
+      return true;
+    } catch (error) {
+      showSyncStatus(error.message + ' この端末の成績は保存済みです。');
+      return false;
+    } finally {
+      syncing = null;
+    }
+  })();
+  return syncing;
+}
+
 function accuracy({ correct, attempts }) {
   return attempts ? Math.round(correct / attempts * 100) : null;
 }
@@ -94,22 +141,25 @@ function aggregate(questions) {
 }
 
 function record(question, correct) {
+  let local = localHistory;
   if (!storageFailed) {
     try {
-      history = readHistory();
+      local = readHistory();
     } catch {
       storageFailed = true;
     }
   }
-  const previous = count(question);
-  history[question.id] = {
-    attempts: previous.attempts + 1,
-    correct: previous.correct + Number(correct),
+  const previous = local[question.id];
+  local[question.id] = {
+    attempts: (previous?.attempts ?? 0) + 1,
+    correct: (previous?.correct ?? 0) + Number(correct),
     lastCorrect: correct,
+    lastAt: Date.now(),
   };
+  updateHistory(local);
   if (storageFailed) return;
   try {
-    localStorage.setItem(storageKey, JSON.stringify(history));
+    localStorage.setItem(storageKey, JSON.stringify(local));
   } catch {
     storageFailed = true;
   }
@@ -221,6 +271,7 @@ function showHome(moveFocus) {
 function showStats(moveFocus) {
   const body = el('div', null, 'roomy');
   body.append(heading('成績', '正答率は、これまでの正解数を回答回数で割った値です。'));
+  body.append(syncSettingsPanel());
   for (const section of sections) {
     const stats = aggregate(section.questions);
     const caption = el('div', null, 'row');
@@ -240,6 +291,76 @@ function showStats(moveFocus) {
     body.append(panel(caption, el('p', '回答済み ' + stats.answered + '/' + section.questions.length + '問', 'muted'), details));
   }
   render(body, moveFocus);
+}
+
+function syncStatus() {
+  const status = el('p', syncMessage, 'muted');
+  status.id = 'sync-status';
+  status.setAttribute('role', 'status');
+  return status;
+}
+
+function syncSettingsPanel() {
+  const form = el('form', null, 'stack');
+  const connection = syncSettings();
+  const token = el('input');
+  const key = el('input');
+  for (const [label, input, placeholder] of [
+    ['GitHubアクセストークン', token, 'GitHubで発行したトークン'],
+    ['成績の復号キー', key, '成績データ用の復号キー'],
+  ]) {
+    const field = el('label', label);
+    input.type = 'password';
+    input.required = true;
+    input.autocomplete = 'off';
+    input.placeholder = placeholder;
+    field.append(input);
+    form.append(field);
+  }
+  const link = el('a', 'GitHubでトークンを作成');
+  link.href = 'https://github.com/settings/personal-access-tokens/new';
+  link.target = '_blank';
+  link.rel = 'noopener';
+  const connect = el('button', '接続して同期', 'primary');
+  connect.type = 'submit';
+  form.append(el('p', 'review-test-app のみにアクセスできる fine-grained トークンで、Contents の Read and write を許可してください。', 'muted'), link, connect);
+  form.hidden = Boolean(connection);
+  const controls = el('div', null, 'stack');
+  controls.hidden = !connection;
+  const now = button('今すぐ同期', async () => {
+    now.disabled = true;
+    if (await requestSync() && location.hash === '#stats') showStats(false);
+    now.disabled = false;
+  }, 'secondary');
+  const disconnect = button('接続を解除', () => {
+    saveSyncSettings(null);
+    showSyncStatus('GitHub接続を解除しました。');
+    showStats(false);
+  }, 'secondary');
+  controls.append(now, disconnect);
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!token.value.trim().startsWith('github_pat_')) {
+      showSyncStatus('fine-grained トークンを入力してください。');
+      return;
+    }
+    connect.disabled = true;
+    try {
+      saveSyncSettings({ token: token.value.trim(), recoveryKey: key.value.trim() });
+      if (await requestSync()) {
+        if (location.hash === '#stats') showStats(false);
+      } else {
+        saveSyncSettings(null);
+      }
+    } catch {
+      showSyncStatus('このブラウザに同期設定を保存できません。');
+    } finally {
+      connect.disabled = false;
+    }
+  });
+  return panel(el('h2', 'GitHub同期'),
+    el('p', '接続中はセクションの最後の問題に答えるたびに、暗号化した成績を同期します。ブラウザを閉じた後は再接続してください。', 'muted'),
+    form, controls, syncStatus());
 }
 
 function openQuiz(questions, title) {
@@ -302,6 +423,8 @@ function showQuiz(moveFocus) {
   options.setAttribute('aria-label', '選択肢');
   const feedback = el('p', '', 'feedback');
   feedback.setAttribute('role', 'status');
+  const explanation = el('section', null, 'explanation stack');
+  explanation.hidden = true;
   const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => {
     session.position += 1;
     session.selected = null;
@@ -316,25 +439,53 @@ function showQuiz(moveFocus) {
       if (choiceIndex === question.answer) choiceButton.classList.add('is-correct');
       else if (choiceIndex === index) choiceButton.classList.add('is-wrong');
     });
+    unknown.disabled = true;
+    if (index === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
     const result = correct ? '正解' : '不正解。正解は「' + question.choices[question.answer] + '」です。';
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
+    const note = explanations[question.id];
+    if (note) {
+      explanation.replaceChildren(el('h3', '解説'));
+      for (const [label, text] of [['語句の意味', note.words], ['和訳', note.translation]]) {
+        if (text) explanation.append(el('p', label, 'explanation-label'), el('p', text));
+      }
+      const reasons = el('ul');
+      for (const [i, reason] of note.reasons.entries()) {
+        const item = el('li', null, i === question.answer ? 'reason-correct' : '');
+        const choice = note.choices?.[i] ?? question.choices[i];
+        const mark = i === question.answer ? '正解' : '不正解';
+        item.append(el('strong', choice + '（' + mark + '）'), el('p', reason));
+        reasons.append(item);
+      }
+      explanation.append(reasons);
+      explanation.hidden = false;
+    } else {
+      explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
+      explanation.hidden = false;
+    }
     next.hidden = false;
   }
 
+  function submit(index) {
+    if (session.selected !== null) return;
+    session.selected = index;
+    const correct = question.answer === index;
+    record(question, correct);
+    document.querySelector('#storage-warning').hidden = !storageFailed;
+    session.correct += Number(correct);
+    if (!correct) session.missed.push(question);
+    showAnswer(index);
+    const upcoming = questions[position + 1];
+    if (!upcoming || titlesByQuestion.get(upcoming.id) !== titlesByQuestion.get(question.id)) {
+      void requestSync();
+    }
+    next.focus({ preventScroll: true });
+  }
+
   const choices = question.choices.map((choice, index) => {
-    const pick = button(null, () => {
-      if (session.selected !== null) return;
-      session.selected = index;
-      const correct = question.answer === index;
-      record(question, correct);
-      document.querySelector('#storage-warning').hidden = !storageFailed;
-      session.correct += Number(correct);
-      if (!correct) session.missed.push(question);
-      showAnswer(index);
-      next.focus({ preventScroll: true });
-    }, 'choice');
+    const pick = button(null, () => submit(index), 'choice');
     const letter = el('span', String.fromCharCode(65 + index), 'choice-letter');
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
@@ -343,13 +494,14 @@ function showQuiz(moveFocus) {
     pick.append(choiceText);
     return pick;
   });
+  const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   options.append(...choices);
   if (session.selected !== null) showAnswer(session.selected);
   const card = panel(context, progress);
   if (instructions[question.kind]) card.append(el('p', instructions[question.kind], 'muted'));
   if (question.source) card.append(questionImage(question));
   else card.append(prompt);
-  card.append(options, feedback, next);
+  card.append(options, unknown, feedback, explanation, next);
   body.append(heading(title), card);
   render(body, moveFocus);
 }
@@ -359,6 +511,7 @@ function showSummary(moveFocus) {
   const { correct, missed, questions, title } = session;
   const stats = { correct, attempts: questions.length };
   const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'));
+  if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
   }
@@ -398,12 +551,13 @@ function showPaperImport(payload, moveFocus) {
             attempts: (previous?.attempts ?? 0) + 1,
             correct: (previous?.correct ?? 0) + Number(correct),
             lastCorrect: previous?.attempts ? previous.lastCorrect : correct,
+            lastAt: previous?.lastAt,
           };
         }
         saved.__paperImports = [...imported, key];
         localStorage.setItem(storageKey, JSON.stringify(saved));
       }
-      history = saved;
+      updateHistory(saved);
       storageFailed = false;
       document.querySelector('#storage-warning').hidden = true;
       start.disabled = true;
@@ -412,7 +566,7 @@ function showPaperImport(payload, moveFocus) {
       status.textContent = '保存できませんでした。このブラウザの保存設定を確認してください。';
     }
   });
-  if (Array.isArray(history.__paperImports) && history.__paperImports.includes(key)) {
+  if (remoteHistory?.paper.id === key || localHistory.__paperImports?.includes(key)) {
     start.disabled = true;
     status.textContent = 'このブラウザに取り込み済みです。';
   }
@@ -435,7 +589,9 @@ function route(moveFocus) {
 
 async function initialize() {
   try {
-    history = readHistory();
+    device = currentDevice();
+    remoteHistory = cachedHistory();
+    updateHistory(readHistory());
   } catch {
     storageFailed = true;
   }
@@ -447,7 +603,15 @@ async function initialize() {
     for (const section of sections) {
       for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
     }
+    try {
+      const response = await fetch('./explanations.json');
+      if (response.ok) explanations = await response.json();
+    } catch {}
     route(false);
+    if (syncSettings()) void requestSync().then(success => {
+      if (success && location.hash !== '#quiz') route(false);
+    });
+    window.addEventListener('online', () => { void requestSync(); });
     window.addEventListener('hashchange', () => {
       route(true);
       window.scrollTo(0, 0);
@@ -455,7 +619,7 @@ async function initialize() {
     window.addEventListener('storage', event => {
       if (event.key !== storageKey || storageFailed) return;
       try {
-        history = readHistory();
+        updateHistory(readHistory());
         if (location.hash !== '#quiz') route(false);
       } catch {
         storageFailed = true;

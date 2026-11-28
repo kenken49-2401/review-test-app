@@ -1,0 +1,1226 @@
+{
+  "s1-q1": {
+    "words": "vital＝きわめて重要な。important＝重要な。",
+    "translation": "",
+    "reasons": [
+      "共に重要性を示す。vital は重要性の程度が特に強い。",
+      "vital は important の意味を強めた語で、重要性を否定しない。"
+    ]
+  },
+  "s1-q2": {
+    "words": "consequence＝結果、成り行き。result＝結果。",
+    "translation": "",
+    "reasons": [
+      "いずれも出来事から生じた結果を指す。",
+      "consequence はときに悪い結果を含意するが、「原因」という反対側の概念を指すわけではない。"
+    ]
+  },
+  "s1-q3": {
+    "words": "ordinary＝普通の。special＝特別な。",
+    "translation": "",
+    "reasons": [
+      "ordinary は一般的なもの、special は普通と区別されるものを表す。",
+      "特別さの有無で意味が対立する。"
+    ]
+  },
+  "s1-q4": {
+    "words": "emphasize＝強調する。ignore＝無視する。",
+    "translation": "",
+    "reasons": [
+      "強調することは注意を向けさせること、無視することは注意を払わないこと。",
+      "対象への注意の向け方が反対。"
+    ]
+  },
+  "s1-q5": {
+    "words": "primary＝第一の、主要な。secondary＝第二の、副次的な。",
+    "translation": "",
+    "reasons": [
+      "primary は優先順位が第一、secondary はそれに次ぐものを表す。",
+      "主要な役割と副次的な役割を区別する語。"
+    ]
+  },
+  "s1-q6": {
+    "words": "lack＝欠いている。vital＝不可欠な。",
+    "translation": "不可欠なものがなくても済むでしょうか。",
+    "reasons": [
+      "vital は必要性が高いので、設問の場面では欠いても支障がないとはいえない。",
+      "vital なものは欠かせない。"
+    ]
+  },
+  "s1-q7": {
+    "words": "energetic＝活力のある。vitality＝活力。",
+    "translation": "活力に満ちている人は元気いっぱいですか。",
+    "reasons": [
+      "full of vitality と energetic は同じ状態を表している。",
+      "活力に満ちることと元気であることは矛盾しない。"
+    ]
+  },
+  "s1-3eadc24ec0": {
+    "words": "erase＝消す。vivid＝鮮明な。loved one＝大切な人。",
+    "translation": "大切な人の鮮明な記憶は簡単に消せます。",
+    "reasons": [
+      "vivid な記憶ははっきり残っており、文はそれが簡単に消えると言っている。",
+      "大切な人の鮮明な記憶を簡単に忘れられるという説明は合わない。"
+    ]
+  },
+  "s1-bc8c88b24a": {
+    "words": "revive＝意識を回復させる、蘇生させる。dead＝死亡した。",
+    "translation": "医者は死んだ人を生き返らせることができます。",
+    "reasons": [
+      "revive は意識や生命活動を回復させる意味で、死亡が確定した人を生き返らせられるとはいえない。",
+      "設問の dead は意識を失っただけの状態とは異なり、文は成り立たない。"
+    ]
+  },
+  "s1-q10": {
+    "words": "do without＝〜なしで済ませる。essential＝不可欠な。",
+    "translation": "不可欠なものをなしで済ませられますか。",
+    "reasons": [
+      "essential は目的を果たすのにどうしても必要なものを指す。",
+      "不可欠であれば、そのものなしで済ませることはできない。"
+    ]
+  },
+  "s1-q11": {
+    "words": "dispense with＝〜なしで済ます。indispensable＝なくてはならない。",
+    "translation": "なくてはならないものを省くことができます。",
+    "reasons": [
+      "dispense with できるのは、なくても問題なく進められるもの。",
+      "indispensable の意味と「省ける」が矛盾する。"
+    ]
+  },
+  "s1-5002c5c353": {
+    "words": "crucial＝決定的に重要な。disappoint＝がっかりさせる。",
+    "translation": "バスケットボールの試合で決定的な瞬間を見逃したら、がっかりするでしょう。",
+    "reasons": [
+      "試合を左右する重要な瞬間を見逃せば、がっかりするというのは自然。",
+      "crucial はどうでもよいという意味ではなく、見逃したときの落胆につながる。"
+    ]
+  },
+  "s1-q13": {
+    "words": "significant＝目立つほどの、大きな。appearance＝外見。",
+    "translation": "外見に大きな変化があれば、人は気づくでしょう。",
+    "reasons": [
+      "significant change は気づかれるほどの変化を指す。",
+      "外見が目立つほど変われば、気づかれないとは考えにくい。"
+    ]
+  },
+  "s1-q14": {
+    "words": "matter＝重要である。unimportant＝重要でない。",
+    "translation": "重要なことは重要ではありません。",
+    "reasons": [
+      "something that matters は「重要なこと」という意味。",
+      "matters と unimportant は重要性について反対の内容を述べている。"
+    ]
+  },
+  "s1-q15": {
+    "words": "trivial＝ささいな。detail＝細部。",
+    "translation": "理解してもらうには、ささいなことまで一つ残らず説明しなければなりません。",
+    "reasons": [
+      "trivial な細部は理解に不可欠とは限らず、every は必要性を言いすぎている。",
+      "本筋に関係のない些細な点まで必ず説明する必要はない。"
+    ]
+  },
+  "s1-q16": {
+    "words": "useless＝役に立たない。trifles＝つまらないこと、ささいなこと。",
+    "translation": "ささいなことをめぐって言い争っても無意味です。",
+    "reasons": [
+      "trifles は重要性の低い事柄なので、それを争っても実りがないという文意は自然。",
+      "trifles は重要な争点を意味しない。"
+    ]
+  },
+  "s1-q17": {
+    "words": "rare＝珍しい。come across＝偶然出会う。common＝よくある。",
+    "translation": "よくあるものに出会うことはとても珍しいですか。",
+    "reasons": [
+      "common は多く見られることを意味し、遭遇する可能性は高い。",
+      "よくあるものに出会うことを「とても珍しい」とするのは不自然。"
+    ]
+  },
+  "s1-q18": {
+    "words": "ordinary＝普通の。notice＝気づく。",
+    "translation": "普通の人は誰からも注目されます。",
+    "reasons": [
+      "普通の人に全員が注目するという根拠はなく、ordinary は目立つことを意味しない。",
+      "everybody という断定も含め、普通の人の特徴として合わない。"
+    ]
+  },
+  "s1-q19": {
+    "words": "extraordinary＝並外れた。talent＝才能。",
+    "translation": "誰もが芸術で並外れた才能を持っていますか。",
+    "reasons": [
+      "extraordinary は通常の水準を大きく超えるという意味。",
+      "誰もが並外れているという一般化は成り立たない。"
+    ]
+  },
+  "s1-09e537a72d": {
+    "words": "emphasis＝強調、重点。",
+    "translation": "何かに重点が置かれているなら、それは重要です。",
+    "reasons": [
+      "強調するのは、そこを大事な点として扱うため。",
+      "emphasis は当該の点を軽視することではない。"
+    ]
+  },
+  "s1-q21": {
+    "words": "neglect＝おろそかにする。vital＝きわめて重要な。issue＝問題。",
+    "translation": "きわめて重要な問題をおろそかにするべきです。",
+    "reasons": [
+      "vital issues は注意を払って扱うべき問題。",
+      "重要な問題を neglect すべきだとする文は意味が逆。"
+    ]
+  },
+  "s1-q22": {
+    "words": "expert＝専門家。ignorant of＝〜を知らない。",
+    "translation": "あなたは、自分が知らないことの専門家です。",
+    "reasons": [
+      "専門家には対象に関する知識や技術がある。",
+      "ignorant of が示す知識の欠如は expert の条件と両立しない。"
+    ]
+  },
+  "s1-e74062f294": {
+    "words": "eminent＝著名な、傑出した。widely＝広く。",
+    "translation": "著名な作家の名前は広く知られています。",
+    "reasons": [
+      "eminent な作家は高く評価され、よく知られている作家を指す。",
+      "eminent は無名という意味ではない。"
+    ]
+  },
+  "s1-447f315927": {
+    "words": "tiny＝ごく小さい。",
+    "translation": "ゾウはごく小さな動物です。",
+    "reasons": [
+      "tiny は非常に小さいという意味。",
+      "ゾウは大型の動物なので tiny に当てはまらない。"
+    ]
+  },
+  "s1-6c667039a1": {
+    "words": "slightly＝わずかに、軽く。injured＝けがをした。",
+    "translation": "トラックにはねられたら、軽いけがをするでしょう。",
+    "reasons": [
+      "slightly injured は軽傷で済むという意味。",
+      "トラックにはねられた場合に軽傷で済むと期待する理由はなく、重大なけがになり得る。"
+    ]
+  },
+  "s1-6ef5da3ab8": {
+    "words": "vital＝きわめて重要な。vitality＝活力。vivid＝鮮明な。",
+    "translation": "私たちがすぐに行動することが極めて重要です。",
+    "reasons": [
+      "vitality は名詞で、is の後に必要な「重要だ」という形容詞の役割を果たさない。",
+      "vivid は形容詞だが「鮮明な」であり、即時の行動の必要性を表さない。",
+      "it is vital that ... は「…することが極めて重要だ」を表す。"
+    ]
+  },
+  "s1-q27": {
+    "words": "vivid＝鮮明な、ありありとした。prevent＝防ぐ。essential＝不可欠な。",
+    "translation": "その芸術家は豊かな想像力の中で見たものを絵に描きました。",
+    "reasons": [
+      "vivid imagination でイメージが鮮やかに浮かぶ想像力を表す。",
+      "prevent は動詞で imagination を修飾する形容詞にはならない。",
+      "essential は「不可欠」で、想像の内容が鮮明に浮かぶことを表さない。"
+    ],
+    "choices": [
+      "vivid",
+      "prevent",
+      "essential"
+    ]
+  },
+  "s1-q28": {
+    "words": "revive＝元気を取り戻す。neglect＝世話を怠る。signify＝意味する、示す。",
+    "translation": "水をやると、植物は元気を取り戻しました。",
+    "reasons": [
+      "水を受けて植物の状態が回復する場面に合う。",
+      "neglected は誰かが対象の世話を怠る動作。植物が水を受けて回復する意味にはならない。",
+      "signified は何かを意味する動詞で、状態の回復を表さない。"
+    ],
+    "choices": [
+      "revived",
+      "neglected",
+      "signified"
+    ]
+  },
+  "s1-0cc06e2383": {
+    "words": "indispensable＝なくてはならない。significance＝重要性。trash＝ごみ。",
+    "translation": "5か国語を話せたので、その男性は会社に欠かせない存在でした。",
+    "reasons": [
+      "significance は名詞。人の重要さを表す補語には of significance などの形が必要。",
+      "indispensable to ... は「…にとって不可欠な」で、5か国語を話せるという理由に合う。",
+      "trash はごみなどを指し、貴重な人材を評価する文脈に合わない。"
+    ]
+  },
+  "s1-q30": {
+    "words": "of great significance＝非常に重要で。",
+    "translation": "この件は非常に重要です。",
+    "reasons": [
+      "in great significance は重要性を述べるこの位置の定型表現にならない。",
+      "of great significance は important と同じ働きをして主語を説明する。",
+      "to great significance は方向や相手を示す to の用法に当てはまらない。"
+    ],
+    "choices": [
+      "in",
+      "of",
+      "to"
+    ]
+  },
+  "s1-211c7fae25": {
+    "words": "matter＝重要である。ignore＝無視する。neglect＝おろそかにする。",
+    "translation": "私たちが勝つかどうかは重要ではありません。",
+    "reasons": [
+      "It doesn’t matter whether ... は「…かどうかは重要でない」という表現。",
+      "ignore は注意を向けない主体とその対象を必要とし、形式主語 it の文意に合わない。",
+      "neglect は何かを怠る動詞で、勝つかどうかの重要性を述べられない。"
+    ]
+  },
+  "s1-296895a5ae": {
+    "words": "count＝重要である。signifies＝意味する。important＝重要な。",
+    "translation": "大切なのは読む量ではなく、何を読むかです。",
+    "reasons": [
+      "signifies は通常「何を意味するか」を示す語を伴い、この文の「大切だ」に当たらない。",
+      "count はここでは「数える」ではなく「重要である」。",
+      "that の後にはこの節の動詞が必要。important は形容詞で、単独では動詞にならない。"
+    ]
+  },
+  "s1-q33": {
+    "words": "make a difference＝影響を与える。important＝重要な。different＝異なる。",
+    "translation": "お金はあらゆることに影響を与えます。",
+    "reasons": [
+      "make important には「何を重要にするか」を表す目的語が必要。",
+      "different は形容詞。ここで必要な影響を表す名詞句にならない。",
+      "a difference を置くと make a difference in ...「…に影響を与える」が成立する。"
+    ],
+    "choices": [
+      "important",
+      "different",
+      "a difference"
+    ]
+  },
+  "s1-q34": {
+    "words": "common＝よくある。original＝独創的な、元の。extraordinary＝並外れた。",
+    "translation": "鈴木は日本でよくある名字です。",
+    "reasons": [
+      "original は独創性や由来を示し、名字の頻度を述べられない。",
+      "common が名字の多さを表す。",
+      "extraordinary は並外れて珍しいという方向で、鈴木のように広く使われる名字の説明に合わない。"
+    ],
+    "choices": [
+      "original",
+      "common",
+      "extraordinary"
+    ]
+  },
+  "s1-q35": {
+    "words": "familiar to ...＝…にとってなじみがある。be familiar with ...＝…をよく知っている。",
+    "translation": "私は以前この地域に住んでいたので、この地域にはなじみがあります。",
+    "reasons": [
+      "with は I am familiar with this region のように知っている人を主語にした場合に使う。",
+      "主語 it は地域を指すので、地域が「私になじみがある」という familiar to me になる。",
+      "of は familiar と組み合わせてなじみのある相手を示さない。"
+    ],
+    "choices": [
+      "with",
+      "to",
+      "of"
+    ]
+  },
+  "s1-q36": {
+    "words": "emphasize＝強調する、際立たせる。neglect＝おろそかにする。ignore＝無視する。",
+    "translation": "体にぴったりしたドレスは、彼女がどれほど太っていたかを際立たせました。",
+    "reasons": [
+      "体の線が出る服が体格を強調したという文意に合う。",
+      "neglect は世話などを怠る意味で、服が体格を目立たせる場面には合わない。",
+      "ignore は意識的に無視する意味で、服の見た目の効果とは異なる。"
+    ],
+    "choices": [
+      "emphasized",
+      "neglected",
+      "ignored"
+    ]
+  },
+  "s1-q37": {
+    "words": "place stress on ...＝…を重視する。prime＝最良の、主要な。prominence＝目立つこと、名声。",
+    "translation": "その政治家は教育に重点を置きました。",
+    "reasons": [
+      "place stress on は「…を重視する」の定型表現。",
+      "prime はこの構文で「重点」を表す名詞として使わない。",
+      "prominence は目立つ位置・名声。place prominence on はここで求める慣用表現ではない。"
+    ],
+    "choices": [
+      "stress",
+      "prime",
+      "prominence"
+    ]
+  },
+  "s1-q38": {
+    "words": "ignorant of ...＝…について無知な。ignore＝無視する。ignorance＝無知。",
+    "translation": "彼は政治問題について自分がいかに無知かを隠そうとしました。",
+    "reasons": [
+      "ignore は動詞なので was の後で人の性質を表せない。",
+      "how ignorant he was of ... で「彼がどれほど…に無知だったか」を表す。",
+      "ignorance は名詞。how の後で程度を表す形容詞が必要。"
+    ],
+    "choices": [
+      "ignore",
+      "ignorant",
+      "ignorance"
+    ]
+  },
+  "s1-q39": {
+    "words": "prominent＝目立つ。urgent＝緊急の。negligible＝無視できるほど小さい。",
+    "translation": "その塔はその街で最も目立つ建物でした。",
+    "reasons": [
+      "塔の見た目や街での存在感を表す prominent が合う。",
+      "urgent はすぐ対応すべき事柄に使う語。建物の目立ち方を表さない。",
+      "negligible は影響や量が取るに足りないことを表し、塔の目立ち方には合わない。"
+    ],
+    "choices": [
+      "prominent",
+      "urgent",
+      "negligible"
+    ]
+  },
+  "s1-q40": {
+    "words": "primary＝第一の、最も重要な。primarily＝主として。prominence＝目立つこと。",
+    "translation": "彼がいちばん気にかけていたのは家族の安全でした。",
+    "reasons": [
+      "concern を修飾する形容詞で、心配事の最優先を示す。",
+      "primarily は副詞で、名詞 concern を直接修飾しない。",
+      "prominence は名詞。concern の優先順位を表す語ではない。"
+    ],
+    "choices": [
+      "primary",
+      "primarily",
+      "prominence"
+    ]
+  },
+  "s1-q41": {
+    "words": "tiny＝ごく小さい。urgent＝緊急の。prominent＝目立つ。",
+    "translation": "しみはごく小さかったのですが、少女はそのスカートをはこうとしませんでした。",
+    "reasons": [
+      "小さなしみでも着用を拒んだ、という but の対比が自然。",
+      "urgent は急を要することを表し、しみの大きさに用いない。",
+      "prominent な目立つしみなら着用を拒むのは自然で、but が作る対比が弱くなる。"
+    ],
+    "choices": [
+      "tiny",
+      "urgent",
+      "prominent"
+    ]
+  },
+  "s1-q42": {
+    "words": "slight＝軽い、わずかな。vivid＝鮮明な。eminent＝著名な。",
+    "translation": "彼女は軽い頭痛を気にせず学校へ行きました。",
+    "reasons": [
+      "vivid は記憶や色などに使い、頭痛の軽さを表さない。",
+      "eminent は著名な人物などを形容する語。",
+      "slight headache は「軽い頭痛」で、そのまま学校へ行った文脈に合う。"
+    ],
+    "choices": [
+      "vivid",
+      "eminent",
+      "slight"
+    ]
+  },
+  "s2-q1": {
+    "words": "characteristic＝特徴。trait＝特性。",
+    "translation": "",
+    "reasons": [
+      "ともに、人や物を特徴づける性質を指す。",
+      "trait は性格や生まれつきの特徴にも使うが、characteristic と対立しない。"
+    ]
+  },
+  "s2-q2": {
+    "words": "particular＝個別の、特定の。general＝一般的な、全般の。",
+    "translation": "",
+    "reasons": [
+      "特定の対象だけを指す場合と、対象全体について述べる場合は異なる。",
+      "特定のものに限るかどうかで意味が対立する。"
+    ]
+  },
+  "s2-q3": {
+    "words": "vague＝曖昧な。clear＝明確な。",
+    "translation": "",
+    "reasons": [
+      "片方は内容や輪郭を特定しにくく、片方は明確に分かることを指す。",
+      "意味の明確さを示す方向が反対。"
+    ]
+  },
+  "s2-q4": {
+    "words": "evident＝明らかな。obvious＝明白な。",
+    "translation": "",
+    "reasons": [
+      "いずれも、証拠や見た目からすぐに分かることを表す。",
+      "どちらも曖昧さや分かりにくさを表さない。"
+    ]
+  },
+  "s2-q5": {
+    "words": "accurate＝正確な。precise＝精密な、厳密な。",
+    "translation": "",
+    "reasons": [
+      "ここでは、細部まで正確であるという点で近い。計測では accurate が真値への近さ、precise がばらつきの小ささを指すこともある。",
+      "文脈による使い分けはあるが、一方が「不正確」を意味するわけではない。"
+    ]
+  },
+  "s2-e581ae2d2e": {
+    "words": "feature＝特徴、目立つ点。overlook＝見落とす。",
+    "translation": "特徴とは、簡単に見落とされるものです。",
+    "reasons": [
+      "feature は対象を特徴づける点。見落とされやすさは語の意味に含まれない。",
+      "特徴は対象を認識するときに手がかりになる点で、見落としやすいことを定義にはできない。"
+    ]
+  },
+  "s2-1e0ed26328": {
+    "words": "typical＝典型的な。usual＝普通の、いつもの。",
+    "translation": "何かが典型的なら、それは普通に見られるものです。",
+    "reasons": [
+      "typical はある種類に普通見られる特徴を備えることを表す。",
+      "この文脈では typical と usual の意味が近く、矛盾しない。"
+    ]
+  },
+  "s2-03287e8763": {
+    "words": "unique＝唯一の、独自の。funny＝おかしい。strange＝奇妙な。",
+    "translation": "unique は「おもしろくて奇妙な」という意味です。",
+    "reasons": [
+      "独自性と、おもしろさや奇妙さは別の性質。",
+      "unique の中心は「他に同じものがない」。奇妙かどうかを意味しない。"
+    ]
+  },
+  "s2-e3746db743": {
+    "words": "peculiar＝奇妙な。draw attention＝注目を集める。",
+    "translation": "奇妙な行動は人の注意を引きます。",
+    "reasons": [
+      "普通と異なる行動は目に留まりやすく、draw attention につながる。",
+      "peculiar は気づかれないほど普通という意味ではない。"
+    ]
+  },
+  "s2-q10": {
+    "words": "distinct＝はっきり異なる。stand out＝目立つ。",
+    "translation": "はっきり違うものは目立ちます。",
+    "reasons": [
+      "周囲との差がはっきりしていると区別しやすく、その結果目立つ。",
+      "distinct は他と見分けがつかないことを意味しない。"
+    ]
+  },
+  "s2-6238f27183": {
+    "words": "distinction＝区別、違い。",
+    "translation": "まったく異なる二つのものの間には、はっきりした違いがあります。",
+    "reasons": [
+      "distinction between A and B は二つを分ける違いを指す。",
+      "completely different と違いがあることは矛盾しない。"
+    ]
+  },
+  "s2-f3980d23c3": {
+    "words": "definitely＝確実に、断固として。doubt＝疑い。",
+    "translation": "何かを確信しているなら、それについて疑いがありますか。",
+    "reasons": [
+      "definitely believe は確信しているという意味なので、疑いがあるとはいえない。",
+      "設問では確信と疑いを対比している。"
+    ]
+  },
+  "s2-3d48f12830": {
+    "words": "definition＝定義。dictionary＝辞書。",
+    "translation": "辞書には単語の定義が載っています。",
+    "reasons": [
+      "辞書の役割の一つは、語の意味を定義として示すこと。",
+      "definition はこの文では、辞書に載る語義の説明を指す。"
+    ]
+  },
+  "s2-e02534cc8c": {
+    "words": "describe＝説明する。vague＝曖昧な。",
+    "translation": "曖昧なものをはっきりと説明できますか。",
+    "reasons": [
+      "元の内容が不明瞭なので、そのままでは具体的で明確な説明がしにくい。",
+      "vague は、どういうものかを明確に定められないことを表す。"
+    ]
+  },
+  "s2-q15": {
+    "words": "definite＝明確な、はっきりした。ambiguous＝曖昧な。",
+    "translation": "いつもはっきりイエスかノーで答える人は、曖昧です。",
+    "reasons": [
+      "明確な二択の返事は、何を答えたか分からない返事とは異なる。",
+      "definite な返事を ambiguous とするのは意味が合わない。"
+    ]
+  },
+  "s2-0adbdf8250": {
+    "words": "evident＝明らかな。recognize＝見分ける、認識する。",
+    "translation": "病気の明らかな兆候は簡単に見分けられます。",
+    "reasons": [
+      "evident が「見れば明らか」と示しているため、容易に認識できるといえる。",
+      "evident は見落としやすいという意味ではない。"
+    ]
+  },
+  "s2-q17": {
+    "words": "obvious＝明白な。fact＝事実。",
+    "translation": "明白な事実は見抜くのが難しいものです。",
+    "reasons": [
+      "obvious な事実は容易に分かるもの。",
+      "difficult to see は obvious が示す分かりやすさと反対。"
+    ]
+  },
+  "s2-q18": {
+    "words": "evident＝明らかな。mistake＝間違い。",
+    "translation": "明らかな間違いは誰もが気づきます。",
+    "reasons": [
+      "evident であれば人に気づかれやすい、という語義を確かめる問題。",
+      "明らかな間違いは、注意して探さないと見つからないものではない。"
+    ]
+  },
+  "s2-q19": {
+    "words": "have respect for ...＝…を尊敬する。hate＝嫌う。",
+    "translation": "自分が嫌っている人を尊敬しています。",
+    "reasons": [
+      "嫌いながら尊敬する場合はあるが、嫌いな相手を尊敬するのが一般的とはいえない。",
+      "have respect for と hate は異なる態度を表し、嫌うことから尊敬は導けない。"
+    ]
+  },
+  "s2-q20": {
+    "words": "respectful＝礼儀正しい。manners＝礼儀、作法。",
+    "translation": "礼儀正しいなら、礼儀がありません。",
+    "reasons": [
+      "respectful は相手に敬意を払い、礼儀を示すこと。",
+      "no manners が respectful と矛盾する。"
+    ]
+  },
+  "s2-q21": {
+    "words": "perfectionist＝完璧主義者。detail＝細部。",
+    "translation": "完璧主義者なら、細部まで気にかけるでしょう。",
+    "reasons": [
+      "完成度を高くしたい人は、細部の欠点も見逃さない。",
+      "細かいところを気にしないことは、ここでの perfectionist の説明に合わない。"
+    ]
+  },
+  "s2-q22": {
+    "words": "accurate＝正確な。wrong＝誤った。",
+    "translation": "正確な情報は間違っています。",
+    "reasons": [
+      "正確な情報は事実に合っている。",
+      "ここでの wrong は事実と合わないことを意味し、accurate と矛盾する。"
+    ]
+  },
+  "s2-q23": {
+    "words": "leading character＝主役。characterize＝特徴づける。",
+    "translation": "その映画でリチャード・ギアは主役を演じました。",
+    "reasons": [
+      "characteristic は特徴で、人が映画で演じる役柄を指さない。",
+      "characterize は動詞。the leading の後にはここで演じる人物を表す名詞が必要。",
+      "leading character は映画の中心人物を指す。"
+    ],
+    "choices": [
+      "characteristic",
+      "characterize",
+      "character"
+    ]
+  },
+  "s2-q24": {
+    "words": "characteristic＝特徴。compact＝小型の。",
+    "translation": "その日本車の大きな特徴の一つは、小型であることです。",
+    "reasons": [
+      "大きさがコンパクトという個別の特徴には characteristic が合う。",
+      "characterize は動詞で、One major の後の名詞の位置に置けない。",
+      "character は全体的な性質や品性を表すことがあるが、ここでは個別の特徴を数えている。"
+    ],
+    "choices": [
+      "characteristic",
+      "characterize",
+      "character"
+    ]
+  },
+  "s2-q25": {
+    "words": "feature＝目玉として掲載する。distinguish＝区別する。specify＝明記する。",
+    "translation": "その雑誌はハリウッド映画に関する記事を特集しました。",
+    "reasons": [
+      "雑誌が記事を目立つ形で載せることを feature といえる。",
+      "区別する対象の違いに触れておらず、記事を掲載したことを表せない。",
+      "明記する意味の specify は、記事を特集して掲載する意味にならない。"
+    ],
+    "choices": [
+      "featured",
+      "distinguished",
+      "specified"
+    ]
+  },
+  "s2-q26": {
+    "words": "unique to ...＝…に特有の。the gift of speech＝話す能力。",
+    "translation": "言葉を話す能力は人間に特有です。",
+    "reasons": [
+      "for は目的・受益者などを示すが、特有の対象を示す形ではない。",
+      "of は所属を表せても、unique の後で特有の範囲を示す定型表現にならない。",
+      "unique to human beings で人間に特有という形になる。"
+    ],
+    "choices": [
+      "for",
+      "of",
+      "to"
+    ]
+  },
+  "s2-q27": {
+    "words": "peculiar＝変わった。ordinary＝普通の。general＝一般的な。",
+    "translation": "彼の変わった服装が人の注意を引きました。",
+    "reasons": [
+      "普段と違う服装で注目を集めたという意味に合う。",
+      "普通の服装は、ここでは注目を引いた理由になりにくい。",
+      "general は全般的な、一般的なという意味で、服装の目立つ個性を表さない。"
+    ],
+    "choices": [
+      "peculiar",
+      "ordinary",
+      "general"
+    ]
+  },
+  "s2-780e5349ca": {
+    "words": "in general＝全般的に。in particular＝特に。",
+    "translation": "私は果物全般が好きで、特にバナナが好きです。",
+    "reasons": [
+      "particular は通常形容詞。bananas の後で「特に」と副詞的に働くには in が要る。",
+      "in particular が直前の bananas を取り上げ、in general と対比する。",
+      "peculiarity は特異性を表す名詞で「特に」という副詞句ではない。"
+    ]
+  },
+  "s2-q29": {
+    "words": "in general＝一般に。",
+    "translation": "一般に、女性は男性より長生きします。",
+    "reasons": [
+      "文全体を修飾して、一般的な傾向であることを示す。",
+      "General は形容詞など。単独で文全体に「一般に」を加えられない。",
+      "Peculiarity は特異性や変わった特徴を表す名詞。"
+    ],
+    "choices": [
+      "In general",
+      "General",
+      "Peculiarity"
+    ]
+  },
+  "s2-672c63fd94": {
+    "words": "specific＝特定の。obscure＝分かりにくい。vague＝曖昧な。",
+    "translation": "この道具は特定の目的に使うものです。",
+    "reasons": [
+      "道具が決まった用途向けに作られていることを示す。",
+      "obscure は目的が分かりにくいという意味になり、専用の用途を示さない。",
+      "vague は目的がはっきり定まらないことを表し、専用であることと合わない。"
+    ]
+  },
+  "s2-462a1934bd": {
+    "words": "distinguish between A and B＝AとBを区別する。",
+    "translation": "子どもは空想と現実を区別できません。",
+    "reasons": [
+      "specify は何を指すか明示することで、between A and B と使って両者を見分ける意味にはならない。",
+      "define は語などの定義を述べることで、二つを識別する意味ではない。",
+      "distinguish between が二つのものを見分ける定型表現。"
+    ]
+  },
+  "s2-q32": {
+    "words": "define＝定義する。refine＝改良する、精製する。confine＝制限する。",
+    "translation": "「民主主義」という言葉を定義するのは難しいです。",
+    "reasons": [
+      "言葉の意味を明確に述べるという文意に合う。",
+      "refine はすでにあるものを改善する意味で、語の定義を示すことではない。",
+      "confine は何かを範囲内に限定する動詞で、単語の意味を説明する語ではない。"
+    ],
+    "choices": [
+      "define",
+      "refine",
+      "confine"
+    ]
+  },
+  "s2-8e8570a607": {
+    "words": "vaguely＝ぼんやりと。respectively＝それぞれ。generally＝一般に。",
+    "translation": "彼は以前どこかで彼女に会ったことをぼんやり覚えていました。",
+    "reasons": [
+      "はっきり思い出せず、会った場所も somewhere と曖昧なので合う。",
+      "respectively は複数のものを順に一対一で対応させる語。この文に対応する組がない。",
+      "generally は一般的傾向を表し、今回の記憶の不鮮明さは表せない。"
+    ]
+  },
+  "s2-q34": {
+    "words": "ambiguous＝曖昧な。distinct＝明確な。particular＝特定の。",
+    "translation": "はっきり答えたくなかったので、彼の言い方は曖昧でした。",
+    "reasons": [
+      "明確な答えを避けたという理由から、言葉が曖昧だったと分かる。",
+      "distinct は明瞭で区別できることを表し、避けたはずの明確さを含む。",
+      "particular は個別性を示すが、答えが曖昧だったことを説明しない。"
+    ],
+    "choices": [
+      "ambiguous",
+      "distinct",
+      "particular"
+    ]
+  },
+  "s2-q35": {
+    "words": "evidence＝証拠。evident＝明白な。evidently＝明らかに、どうやら。",
+    "translation": "警察は犯罪現場から証拠を集めました。",
+    "reasons": [
+      "evident は形容詞で collected の目的語にならない。",
+      "evidently は副詞で、何を集めたかを表す名詞ではない。",
+      "evidence は証拠を表す不可算名詞。collect evidence が自然。"
+    ],
+    "choices": [
+      "evident",
+      "evidently",
+      "evidence"
+    ]
+  },
+  "s2-q36": {
+    "words": "respectively＝それぞれ、記載順に。respectably＝立派に。respectfully＝敬意を込めて。",
+    "translation": "ジョンとマイケルは、レースでそれぞれ1位と2位になりました。",
+    "reasons": [
+      "respectably は出来栄えを褒める語で、二人と順位の対応を示さない。",
+      "名前と順位が同じ順序で対応するので respectively が適切。",
+      "respectfully は敬意の示し方を述べる語で、順位の割り当てとは関係しない。"
+    ],
+    "choices": [
+      "respectably",
+      "respectively",
+      "respectfully"
+    ]
+  },
+  "s2-q37": {
+    "words": "respectable＝きちんとした、尊敬に値する。respective＝それぞれの。respectful＝敬意を払う。",
+    "translation": "ジョンとマイケルは高齢の人たちに敬意を払いました。",
+    "reasons": [
+      "respectable はその人自身が尊敬に値することで、相手への敬意を表せない。",
+      "respective は複数の人などにそれぞれ対応するものを述べる形容詞。",
+      "respectful toward ... は、相手への敬意ある態度を表す。"
+    ],
+    "choices": [
+      "respectable",
+      "respective",
+      "respectful"
+    ]
+  },
+  "s2-q38": {
+    "words": "respectable＝人前に出ても恥ずかしくない、きちんとした。",
+    "translation": "彼は普段着しか持っておらず、集まりに着ていけるきちんとした服がありませんでした。",
+    "reasons": [
+      "respectful は人の言動に敬意があることを表す。服装のきちんとした見た目とは異なる。",
+      "respectable が casual clothing と対比され、集まりに適した服を指す。",
+      "respective はそれぞれの、という対応を表す。この文に対応する組はない。"
+    ],
+    "choices": [
+      "respectful",
+      "respectable",
+      "respective"
+    ]
+  },
+  "s2-q39": {
+    "words": "in detail＝詳しく。aspect＝側面。precise＝正確な、厳密な。",
+    "translation": "ここで何が起きたか、詳しく説明してもらえますか。",
+    "reasons": [
+      "in detail は、内容を細部まで説明するよう求める言い方。",
+      "aspect は物事の側面。in aspect では説明の細かさを表せない。",
+      "precise は形容詞で、in の後に入れて「詳しく」とは言えない。"
+    ],
+    "choices": [
+      "detail",
+      "aspect",
+      "precise"
+    ]
+  },
+  "s2-q40": {
+    "words": "accurate＝正確な。precision＝正確さ、精密さ。obscure＝分かりにくい。",
+    "translation": "事故については正確に説明しなければなりません。",
+    "reasons": [
+      "be accurate in your account で、説明の内容が事実に合っていることを求める。",
+      "precision は名詞。この位置では説明する人の正確さを述べる形容詞が必要。",
+      "obscure は曖昧で分かりにくいことを表す。正確な報告を求める場面に合わない。"
+    ],
+    "choices": [
+      "accurate",
+      "precision",
+      "obscure"
+    ]
+  },
+  "s12-q1": {
+    "words": "in this regard＝この点で。",
+    "translation": "この点で、その件は重要です。",
+    "reasons": [
+      "this が直前の話題や観点を指す。in this regard で「この点では」。",
+      "regard に「敬意」の意味もあるが、ここでは相手への敬意に言及していない。"
+    ]
+  },
+  "s12-q2": {
+    "words": "without regard to ...＝…を顧みず。",
+    "translation": "その旅行者は費用を気にせず、いちばん良いツアーを申し込みました。",
+    "reasons": [
+      "ここでの目的語は費用であり、敬意を払う相手の話ではない。",
+      "without regard to the expenses は費用を考慮に入れないことを表す。"
+    ]
+  },
+  "s12-q3": {
+    "words": "on account of ...＝…が原因で。twisted ankle＝ひねった足首。",
+    "translation": "足首をひねったため、彼はチームの試合に出られませんでした。",
+    "reasons": [
+      "「説明する」は account for の用法。この文には説明する主語も動詞もない。",
+      "on account of は、試合に出られなかった理由を導入する。"
+    ]
+  },
+  "s12-q4": {
+    "words": "account for ...＝…の割合を占める。",
+    "translation": "60歳以上の人々が人口の30%を占めています。",
+    "reasons": [
+      "目的語が人口の割合なので、「全体のうち何割か」という意味。",
+      "数値の原因を説明する場面ではなく、人口の構成を述べている。"
+    ]
+  },
+  "s12-q5": {
+    "words": "be concerned about ...＝…を心配している。recovery＝回復。",
+    "translation": "その教師は、生徒がインフルエンザから回復するか心配していました。",
+    "reasons": [
+      "be concerned about は対象への心配を表す。",
+      "「…に関係している」には be concerned with などを用いる。ここでは回復を気にかけている。"
+    ]
+  },
+  "s12-q6": {
+    "words": "be anxious to do＝ぜひ…したい。",
+    "translation": "ボクサーは早くリングに上がりたくてたまりませんでした。",
+    "reasons": [
+      "心配の対象は普通 anxious about ... で示す。この文は to get が続く。",
+      "anxious to do は、その行動をしたいという強い願いを表せる。"
+    ]
+  },
+  "s12-q7": {
+    "words": "be anxious about ...＝…を心配している。",
+    "translation": "シンディは弟の試験結果を心配していました。",
+    "reasons": [
+      "about 以下が心配の対象である試験結果を示す。",
+      "行動への切望なら anxious to do の形。この文は結果についての不安を述べる。"
+    ]
+  },
+  "s12-q8": {
+    "words": "attend to ...＝…に注意を向ける。",
+    "translation": "みんながラジオ番組に耳を傾けました。",
+    "reasons": [
+      "「出席する」の attend は attend a meeting のように直接目的語を取る。",
+      "attend to は注意を向けること。ラジオ番組なので「注意して聞く」が合う。"
+    ]
+  },
+  "s12-q9": {
+    "words": "apply for ...＝…に応募する。",
+    "translation": "彼はウェイターの仕事に応募しました。",
+    "reasons": [
+      "「応用する」は apply A to B の形。この文では仕事が for に続く。",
+      "apply for a job は「仕事に応募する」の定型表現。"
+    ]
+  },
+  "s12-q10": {
+    "words": "apply A to B＝AをBに応用する。",
+    "translation": "学校で身につけた技能を仕事に生かしました。",
+    "reasons": [
+      "skills が使うもの、work が適用先を表す。",
+      "応募を表す apply for とは形も意味も異なり、技能は応募先にならない。"
+    ]
+  },
+  "s12-q11": {
+    "words": "reflect＝反映する。international affairs＝国際情勢。",
+    "translation": "その統計には、国際情勢への人々の関心が高まったことが表れていました。",
+    "reasons": [
+      "統計に変化が表れる、という意味で reflect が用いられている。",
+      "「熟考する」は reflect on の意味で、統計自体が考えるわけではない。"
+    ]
+  },
+  "s12-q12": {
+    "words": "reflect on ...＝…をじっくり考える。",
+    "translation": "母親は何が子どもたちにとっていちばん良いか、じっくり考えました。",
+    "reasons": [
+      "鏡やデータが何かを反映する場面ではない。",
+      "reflect on に続く間接疑問が、母親の考えた内容を示す。"
+    ]
+  },
+  "s12-q13": {
+    "words": "wait on ...＝…に給仕する。",
+    "translation": "誰も彼女の給仕をしなかったので、テーブルは片付けられませんでした。",
+    "reasons": [
+      "単に「人を待つ」なら通常 wait for someone。",
+      "テーブルを片付ける場面なので、客の世話をする wait on が適切。"
+    ]
+  },
+  "s12-q14": {
+    "words": "due to ...＝…のために。",
+    "translation": "嵐のため、列車は10分遅れて到着しました。",
+    "reasons": [
+      "締め切りの due なら due on Monday などで日付が続く。",
+      "due to the storm が遅れた理由を示す。"
+    ]
+  },
+  "s12-q15": {
+    "words": "be due on ...＝…が期限である。",
+    "translation": "宿題の提出期限は月曜日です。",
+    "reasons": [
+      "on Monday が提出すべき日を表している。",
+      "原因を述べる場合は due to の形。月曜日は原因ではなく期日。"
+    ]
+  },
+  "s12-q16": {
+    "words": "odd number＝奇数。exactly divided＝割り切れる。",
+    "translation": "奇数は2では割り切れません。",
+    "reasons": [
+      "ここで odd は数の性質を示し、奇妙かどうかを述べていない。",
+      "odd number は、2で割ると余りが出る整数を指す。"
+    ]
+  },
+  "s12-q17": {
+    "words": "odd＝奇妙な。confuse＝混乱させる。",
+    "translation": "あなたは人を混乱させるような奇妙なことを言います。",
+    "reasons": [
+      "発言が人を戸惑わせるという文脈なので「奇妙な」が合う。",
+      "奇数の odd は number のような数の語と使う。"
+    ]
+  },
+  "s12-q18": {
+    "words": "against all odds＝あらゆる不利な条件を乗り越えて。",
+    "translation": "助かりそうにない状況でしたが、彼は倒壊した建物から救出されました。",
+    "reasons": [
+      "「…と不和で」は at odds with ...。救助場面には対立する相手が出てこない。",
+      "against all odds は成功が難しいと思われたにもかかわらず実現した場合に用いる。"
+    ]
+  },
+  "s12-q19": {
+    "words": "issue＝問題、課題。",
+    "translation": "家で家族の問題を抱えています。",
+    "reasons": [
+      "family issues は家族に関する問題を指す。",
+      "雑誌の「号」は発行物について使う。家庭の悩みを述べる文には合わない。"
+    ]
+  },
+  "s12-q20": {
+    "words": "issue＝刊行物の号。latest＝最新の。",
+    "translation": "最新号をお持ちですか。",
+    "reasons": [
+      "have the latest は手元にあるかを尋ねており、問題を抱えているかという話ではない。",
+      "the latest issue は雑誌や新聞の最新号を自然に表す。"
+    ]
+  },
+  "s12-q21": {
+    "words": "be on good terms with ...＝…と仲が良い。",
+    "translation": "彼女はクラスのみんなと仲良くしています。",
+    "reasons": [
+      "専門用語の知識を述べる構文ではない。",
+      "on good terms with は相手と良好な関係にあることを表す熟語。"
+    ]
+  },
+  "s12-q22": {
+    "words": "term＝用語。paragraph＝段落。",
+    "translation": "この段落には難しい用語がたくさんあります。",
+    "reasons": [
+      "文章中の難しい語を指すので「用語」が合う。",
+      "関係を表す terms は on good terms with など、特定の形で使われる。"
+    ]
+  },
+  "s12-q23": {
+    "words": "figure＝数字。",
+    "translation": "彼女はパソコン画面の数字を見るのにうんざりしていました。",
+    "reasons": [
+      "figure に人物の姿という意味もあるが、この文は教材では画面上の数字を読む状況。",
+      "複数形 figures は一覧に並ぶ数値や計算上の数字を表せる。"
+    ]
+  },
+  "s12-q24": {
+    "words": "state＝状態。disastrous＝壊滅的な。",
+    "translation": "洪水のあと、その町は壊滅的な状態になりました。",
+    "reasons": [
+      "行政区画の「州」は洪水後の町の様子を説明しない。",
+      "in a disastrous state は「壊滅的な状態で」という補語。"
+    ]
+  },
+  "s12-q25": {
+    "words": "bear（過去形 bore）＝耐える。torture＝拷問。",
+    "translation": "スパイは苦痛を伴う拷問に耐えました。",
+    "reasons": [
+      "bear が「産む」を意味する場合は子などを目的語に取る。",
+      "目的語が苦痛を伴う拷問なので「耐える」が合う。"
+    ]
+  },
+  "s12-q26": {
+    "words": "court case＝裁判事件、訴訟。",
+    "translation": "法学の教授は学生に、ある裁判事件について説明するよう求めました。",
+    "reasons": [
+      "court が付くので法廷で扱う個別の事件を指す。",
+      "事実の正誤をいう the case とは形も場面も異なる。"
+    ]
+  },
+  "s12-q27": {
+    "words": "be the case＝事実である、そのとおりである。",
+    "translation": "いつもそうとは限りません。",
+    "reasons": [
+      "裁判などの具体的な事件は登場していない。",
+      "That’s not always the case. は前に述べたことが必ず成り立つわけではない、という表現。"
+    ]
+  },
+  "s12-q28": {
+    "words": "mean to do＝…するつもりである。",
+    "translation": "あなたを傷つけるつもりはありませんでした。",
+    "reasons": [
+      "「卑劣な」の mean は形容詞。did not の後は動詞が必要。",
+      "mean to hurt で、傷つけるという行為を意図することを表す。"
+    ]
+  },
+  "s12-q29": {
+    "words": "mean＝意地悪な、卑劣な。take pleasure in ...＝…を喜ぶ。",
+    "translation": "彼は人の苦しみを喜ぶ意地悪な子です。",
+    "reasons": [
+      "a mean child では名詞 child を修飾する形容詞。",
+      "「意図する」の mean は動詞で、a の後では child を修飾できない。"
+    ]
+  },
+  "s12-q30": {
+    "words": "means of doing＝…する手段。",
+    "translation": "愛情を表す方法はたくさんあります。",
+    "reasons": [
+      "of expressing が、何のための方法なのかを示している。",
+      "名詞で「意味」は通常 meaning。ここでは愛情を伝える方法を数えている。"
+    ]
+  },
+  "s12-q31": {
+    "words": "means＝資力、財産。lodging＝宿泊。",
+    "translation": "彼には一晩の宿代を払うだけのお金さえありませんでした。",
+    "reasons": [
+      "宿泊に必要なものは支払いに使えるお金で、文や言葉の意味ではない。",
+      "enough means for ... は、…に支払うだけの資力を表す。"
+    ]
+  },
+  "s12-q32": {
+    "words": "represent＝表す、示す。",
+    "translation": "宝の地図では、×印が宝の隠し場所を示します。",
+    "reasons": [
+      "記号が場所の情報を表す、という意味。",
+      "人や組織を代表して行動する場面ではない。"
+    ]
+  },
+  "s12-q33": {
+    "words": "represent＝代表する。CEO＝最高経営責任者。",
+    "translation": "CEOはその会議に会社を代表して出席しました。",
+    "reasons": [
+      "地図の記号のように何かを象徴する状況ではない。",
+      "会議で会社を代表する人として行動したことを述べている。"
+    ]
+  },
+  "s12-q34": {
+    "words": "assume that ...＝…だと思い込む。",
+    "translation": "彼もパーティーで私たちと合流するものと思っていました。",
+    "reasons": [
+      "that 節に続く内容を、確認せずそうだと考えたことを表す。",
+      "役割を引き受けるなら assume a position のように役割を目的語に取る。"
+    ]
+  },
+  "s12-q35": {
+    "words": "assume a position＝役職に就く、役割を引き受ける。",
+    "translation": "責任感のある生徒がリーダーの役を引き受けました。",
+    "reasons": [
+      "何かが事実だと思い込む場合の that 節がない。",
+      "the position of leader が、引き受けた役割を明示する。"
+    ]
+  },
+  "s12-q36": {
+    "words": "possess＝持つ、備える。",
+    "translation": "そのサッカー選手は並外れた技能を備えていました。",
+    "reasons": [
+      "目的語は抽象的な技能で、選手がそれを備えているという意味。",
+      "霊などが人に取り憑く状況ではない。"
+    ]
+  },
+  "s12-q37": {
+    "words": "be possessed by ...＝…に取り憑かれる。",
+    "translation": "少女は悪霊に取り憑かれていました。",
+    "reasons": [
+      "少女が何かを所有する文なら主語が能動形の possesses を取る。",
+      "受け身の by an evil spirit が、悪霊が取り憑く側であることを示す。"
+    ]
+  },
+  "s12-q38": {
+    "words": "observe＝観察する。keep a record＝記録をつける。",
+    "translation": "助手は植物の成長を観察し、記録をつけました。",
+    "reasons": [
+      "植物の成長の様子を見て記録した、という文脈。",
+      "規則に従う意味なら、規則や制限が目的語になる。"
+    ]
+  },
+  "s12-q39": {
+    "words": "observe＝守る、順守する。speed limit＝制限速度。",
+    "translation": "そのタクシー運転手は制限速度を守りました。",
+    "reasons": [
+      "制限速度はここでは観察の対象ではなく、従うべき規則。",
+      "observe a rule の用法で、制限速度に従ったことを表す。"
+    ]
+  },
+  "s12-q40": {
+    "words": "swallow＝飲み込む、話を信じ込む。",
+    "translation": "そのうわさは信じがたいです。",
+    "reasons": [
+      "the rumor が信じる対象。swallow が比喩的に「うのみにする」となる。",
+      "「ツバメ」は名詞。hard to の to の後には動詞が必要。"
+    ]
+  },
+  "s12-q41": {
+    "words": "in someone's company＝人と一緒にいるとき。feel at ease＝くつろぐ。",
+    "translation": "父と一緒にいると、どうしても落ち着きません。",
+    "reasons": [
+      "文は会社や職場を指す話ではなく、父のそばにいるときの気持ちを述べている。",
+      "in my father’s company で「父と一緒にいると」を表す。"
+    ]
+  },
+  "s12-q42": {
+    "words": "law firm＝法律事務所。as soon as ...＝…するとすぐ。",
+    "translation": "その学生は卒業するとすぐ、法律事務所に勤め始めました。",
+    "reasons": [
+      "a law firm は働く先の組織を表す名詞句。",
+      "形容詞の firm は硬さを表すが、ここでは a law の後に組織の名詞が必要。"
+    ]
+  },
+  "s12-q43": {
+    "words": "firm＝引き締まった、硬い。",
+    "translation": "そのフットボール選手は引き締まった筋肉をしていました。",
+    "reasons": [
+      "会社を意味する名詞の firm は筋肉の状態を修飾できない。",
+      "firm muscles で、硬く引き締まった筋肉を表す。"
+    ]
+  },
+  "s12-q44": {
+    "words": "with regard to ...＝…に関して。",
+    "translation": "この問題に関して、私たちは意見がまったく違うようです。",
+    "reasons": [
+      "account は on account of で原因を表す。with account to はこの形にならない。",
+      "with regard to は「…に関して」の定型表現。",
+      "terms を使うなら in terms of ... など。with terms to はこの文に合わない。"
+    ]
+  },
+  "s12-q45": {
+    "words": "account for＝割合を占める。power supply＝エネルギー供給。",
+    "translation": "原子力はその国のエネルギー供給の約10%を占めています。",
+    "reasons": [
+      "account for に割合が続くので「…を占める」が合う。",
+      "regard は例えば regard A as B と用い、比率を示す regard for の動詞用法にはならない。",
+      "apply for は申し込む・応募する。エネルギーの割合を表せない。"
+    ]
+  },
+  "s12-q46": {
+    "words": "at odds with ...＝…と意見が合わない。",
+    "translation": "私は上司と意見が食い違っています。",
+    "reasons": [
+      "odd は通常形容詞。at odd with という形で不一致を表さない。",
+      "at odds with は人や意見との不一致を表す定型表現。",
+      "issue は問題。at issue は「争点になって」で、ここで求める人との不和を表す熟語ではない。"
+    ]
+  },
+  "s12-q47": {
+    "words": "bear in mind＝心に留める。",
+    "translation": "これらの価格には税が含まれていないことを覚えておいてください。",
+    "reasons": [
+      "state は述べること。state in mind は「覚えておく」にはならない。",
+      "figure は見当をつけることを表せるが、figure in mind という定型表現ではない。",
+      "bear in mind that ... で「…を心に留めておく」を表す。"
+    ]
+  },
+  "s12-q48": {
+    "words": "by all means＝ぜひどうぞ。",
+    "translation": "「電話をお借りしてもいいですか」「ええ、もちろんどうぞ」",
+    "reasons": [
+      "by no means は「決して…ない」で、Yes に続く許可の返事と矛盾する。",
+      "by any means は「どんな手段でも」という意味になり、快諾の定型表現ではない。",
+      "by all means は頼みに対して快く許可する表現。"
+    ]
+  },
+  "s12-q49": {
+    "words": "confirm＝裏付ける。affirm＝明言する、確約する。represent＝示す、代表する。",
+    "translation": "その実験結果は彼の理論を裏付けました。",
+    "reasons": [
+      "実験結果が理論を証拠で支持する場面に confirm が合う。",
+      "affirm は主に人や機関が真実だと明言・断言する場合に使う。実験結果による裏付けには confirm が自然。",
+      "represent は結果と理論の対応や象徴を表す語。証拠で理論を裏付ける意味を示さない。"
+    ]
+  }
+}
