@@ -260,7 +260,9 @@ function showHome(moveFocus) {
   const start = button('練習を始める', () => {
     const questions = filteredQuestions();
     if (!questions.length) return;
-    const title = sections.find(section => section.id === scope)?.title ?? '全セクション';
+    const section = sections.find(section => section.id === scope);
+    if (section && filter === 'all') return openSection(section);
+    const title = section?.title ?? '全セクション';
     openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
   });
   const quickFilters = el('div', null, 'quick-filters');
@@ -295,7 +297,7 @@ function showHome(moveFocus) {
   const list = el('ul', null, 'section-list');
   for (const section of sections) {
     const item = el('li');
-    const link = button(null, () => openQuiz(section.questions, section.title), 'section-link');
+    const link = button(null, () => openSection(section), 'section-link');
     const stats = aggregate(section.questions);
     const top = el('span', null, 'row section-title');
     top.append(el('strong', section.title), el('span', rate(stats), 'section-rate'));
@@ -423,6 +425,37 @@ function syncSettingsPanel() {
   return panel(el('h2', 'GitHub同期'),
     el('p', '接続中はセクションの最後の問題に答えるたびに、暗号化した成績を同期します。ブラウザを閉じた後は再接続してください。', 'muted'),
     form, controls, syncStatus());
+}
+
+function openSection(section) {
+  const { questions, title } = section;
+  if (!questions.some(question => count(question).attempts > 0)) {
+    openQuiz(questions, title);
+    return;
+  }
+
+  const review = questions.filter(question => {
+    const { attempts, correct } = count(question);
+    return attempts === 0 || correct < attempts;
+  });
+  const dialog = el('dialog', null, 'panel stack section-start');
+  const heading = el('h2', title + ' の練習方法');
+  heading.id = 'section-start-heading';
+  dialog.setAttribute('aria-labelledby', heading.id);
+  function begin(picks, label) {
+    dialog.close();
+    openQuiz(picks, label);
+  }
+  const practice = button('誤答・未回答のみ（' + review.length + '問）',
+    () => begin(review, title + '・誤答と未回答'));
+  practice.disabled = review.length === 0;
+  const restart = button('最初から全問（' + questions.length + '問）', () => begin(questions, title), 'secondary');
+  dialog.append(heading);
+  if (!review.length) dialog.append(el('p', '誤答・未回答の問題はありません。', 'muted'));
+  dialog.append(practice, restart, button('戻る', () => dialog.close(), 'secondary'));
+  dialog.addEventListener('close', () => dialog.remove(), { once: true });
+  app.append(dialog);
+  dialog.showModal();
 }
 
 function openQuiz(questions, title) {
