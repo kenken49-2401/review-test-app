@@ -209,6 +209,7 @@ function sectionAccuracyBar(stats, title) {
   const bar = el('meter', null, 'accuracy-bar');
   bar.max = 100;
   bar.value = percent;
+  bar.dataset.band = percent >= 90 ? 'high' : percent >= 80 ? 'middle' : 'low';
   bar.setAttribute('aria-label', title + ' の正答率');
   return bar;
 }
@@ -543,7 +544,10 @@ function showQuiz(moveFocus) {
     const note = explanations[question.id];
     const choice = question.choices[question.answer];
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
-    const result = correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。';
+    const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
+    const result = hasAnswerDisagreement
+      ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
+      : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
@@ -554,8 +558,12 @@ function showQuiz(moveFocus) {
       } else if (note.quality === 'auto') {
         explanation.append(el('p', '自動生成の学習補足', 'explanation-notice'));
       }
+      if (note.review) {
+        explanation.append(el('p', '教材との照合メモ　' + note.review, 'explanation-notice'));
+      }
       const details = el('dl', null, 'explanation-details');
-      for (const [label, text] of [['語句の意味', note.words], ['和訳', note.translation]]) {
+      const translationLabel = hasAnswerDisagreement && note.alternatives ? '解説での解答を入れた和訳' : '和訳';
+      for (const [label, text] of [['語句の意味', note.words], [translationLabel, note.translation]]) {
         if (text) details.append(el('dt', label), el('dd', text));
       }
       if (details.childElementCount) explanation.append(details);
@@ -563,9 +571,12 @@ function showQuiz(moveFocus) {
       for (const [i, reason] of note.reasons.entries()) {
         const item = el('li', null, i === question.answer ? 'reason-correct' : '');
         const choice = imageOnly ? note.choices?.[i] ?? question.choices[i] : question.choices[i];
-        const mark = i === question.answer ? '正解' : '不正解';
+        const mark = hasAnswerDisagreement
+          ? (i === question.answer ? '登録済みの解答' : i === note.analysisChoice ? '解説での解答' : '')
+          : (i === question.answer ? '正解' : '不正解');
         const caption = el('div', null, 'reason-caption');
-        caption.append(el('strong', choice), el('span', mark, 'reason-tag'));
+        caption.append(el('strong', choice));
+        if (mark) caption.append(el('span', mark, 'reason-tag'));
         item.append(caption);
         const alternative = note.alternatives?.[i];
         if (alternative) {
@@ -727,7 +738,7 @@ async function initialize() {
     storageFailed = true;
   }
   try {
-    const response = await fetch('./questions.json?v=4');
+    const response = await fetch('./questions.json?v=5');
     if (!response.ok) throw new Error('HTTP ' + response.status);
     ({ sections } = await response.json());
     if (!sections?.length) throw new Error('No questions');
@@ -735,7 +746,7 @@ async function initialize() {
       for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
     }
     try {
-      const response = await fetch('./explanations.json?v=4');
+      const response = await fetch('./explanations.json?v=5');
       if (response.ok) explanations = await response.json();
     } catch {}
     route(false);
