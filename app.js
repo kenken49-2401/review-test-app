@@ -25,7 +25,7 @@ const instructions = {
 };
 let sections = [];
 const subjectBanks = [
-  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=7' },
+  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=8' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=2' },
 ];
 const sectionsBySubject = new Map();
@@ -501,7 +501,7 @@ function openSection(section) {
 }
 
 function openQuiz(questions, title) {
-  session = { questions, title, position: 0, answers: new Map(), correct: 0, missed: [] };
+  session = { questions, title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [] };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
 }
@@ -545,11 +545,60 @@ function moveQuiz(offset) {
   window.scrollTo(0, 0);
 }
 
+function normalizeAnswer(value) {
+  const normalized = value.normalize('NFKC').trim().toLowerCase().replace(/[.,]+$/, '');
+  return /^(?:x|×|ばつ|バツ)$/.test(normalized) ? '×' : normalized;
+}
+
+function examAnswerForm(fields, position, submit) {
+  const form = el('form');
+  const fieldset = el('fieldset', null, 'exam-fields');
+  const legend = el('legend', '解答欄');
+  const draft = session.drafts.get(position) ?? [];
+  const entries = el('div', null, 'controls');
+  const inputs = fields.map(({ label, symbols }, index) => {
+    if (symbols) {
+      const [wrapper, field] = select(label, [['', '記号を選ぶ'], ...symbols.map(symbol => [symbol, symbol])], draft[index] ?? '');
+      field.required = true;
+      entries.append(wrapper);
+      return field;
+    }
+    const wrapper = el('label', label);
+    const field = el('input');
+    field.type = 'text';
+    field.lang = 'en';
+    field.autocomplete = 'off';
+    field.autocapitalize = 'off';
+    field.spellcheck = false;
+    field.required = true;
+    field.value = draft[index] ?? '';
+    wrapper.append(field);
+    entries.append(wrapper);
+    return field;
+  });
+  const check = el('button', '採点する', 'primary');
+  check.type = 'submit';
+  const values = () => inputs.map(input => input.value);
+  form.addEventListener('input', () => session.drafts.set(position, values()));
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const response = values();
+    if (response.every(value => normalizeAnswer(value))) submit(response);
+  });
+  fieldset.append(legend, entries, check);
+  form.append(fieldset);
+  return { form, fieldset };
+}
+
 function showQuiz(moveFocus) {
   const { questions, position, title, answers } = session;
   const question = questions[position];
   if (!question) return showSummary(moveFocus);
   const imageOnly = question.kind === 'source';
+  const { answerFields } = question;
+  const isCorrect = response => answerFields
+    ? Array.isArray(response) && answerFields.every(({ answer }, i) => normalizeAnswer(response[i]) === normalizeAnswer(answer))
+    : question.answer === response;
 
   const body = el('div', null, 'roomy quiz-page');
   const progress = progressBar(position, questions.length, '練習の進捗');
@@ -565,6 +614,7 @@ function showQuiz(moveFocus) {
   }
   const options = el('div', null, 'choices');
   options.setAttribute('aria-label', '選択肢');
+  if (question.kind === 'exam-mark') options.classList.add('exam-symbols');
   const feedback = el('p', '', 'feedback');
   feedback.setAttribute('role', 'status');
   const explanation = el('section', null, 'explanation stack');
@@ -577,18 +627,19 @@ function showQuiz(moveFocus) {
   const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => moveQuiz(1));
   next.hidden = !answers.has(position);
   actions.append(previous, next);
-  function showAnswer(index) {
-    const correct = question.answer === index;
+  function showAnswer(response) {
+    const correct = isCorrect(response);
     choices.forEach((choiceButton, choiceIndex) => {
       choiceButton.disabled = true;
       if (choiceIndex === question.answer) choiceButton.classList.add('is-correct');
-      else if (choiceIndex === index) choiceButton.classList.add('is-wrong');
+      else if (choiceIndex === response) choiceButton.classList.add('is-wrong');
     });
+    if (written) written.fieldset.disabled = true;
     unknown.disabled = true;
-    if (index === -1) unknown.classList.add('is-wrong');
+    if (response === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
     const note = question.note ?? explanations[question.id];
-    const choice = question.choices[question.answer];
+    const choice = answerFields ? answerFields.map(field => field.answer).join(' / ') : question.choices[question.answer];
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
     const result = hasAnswerDisagreement
@@ -652,15 +703,16 @@ function showQuiz(moveFocus) {
     body.classList.add('has-quiz-actions');
   }
 
-  function submit(index) {
+  function submit(response) {
     if (answers.has(position)) return;
-    answers.set(position, index);
-    const correct = question.answer === index;
+    answers.set(position, response);
+    if (Array.isArray(response)) session.drafts.set(position, response);
+    const correct = isCorrect(response);
     record(question, correct);
     document.querySelector('#storage-warning').hidden = !storageFailed;
     session.correct += Number(correct);
     if (!correct) session.missed.push(question);
-    showAnswer(index);
+    showAnswer(response);
     const upcoming = questions[position + 1];
     if (!upcoming || titlesByQuestion.get(upcoming.id) !== titlesByQuestion.get(question.id)) {
       void requestSync();
@@ -670,16 +722,17 @@ function showQuiz(moveFocus) {
     feedback.scrollIntoView({ block: 'nearest' });
   }
 
-  const choices = question.choices.map((choice, index) => {
+  const choices = (question.choices ?? []).map((choice, index) => {
     const pick = button(null, () => submit(index), 'choice');
     const letter = el('span', String.fromCharCode(65 + index), 'choice-letter');
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
-    if (!imageOnly || choice !== letter.textContent) pick.append(letter);
+    if (question.kind !== 'exam-mark' && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
     pick.append(choiceText);
     return pick;
   });
+  const written = answerFields && examAnswerForm(answerFields, position, submit);
   const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   options.append(...choices);
   feedback.hidden = true;
@@ -697,7 +750,7 @@ function showQuiz(moveFocus) {
     reference.rel = 'noopener noreferrer';
     card.append(reference);
   }
-  card.append(options, unknown, feedback, explanation);
+  card.append(written ? written.form : options, unknown, feedback, explanation);
   body.append(heading(title), card, actions);
   render(body, moveFocus);
 }

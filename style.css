@@ -97,6 +97,12 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .choice:not(:disabled):hover { background: var(--accent-soft); }
 .choice-letter { flex: none; display: inline-grid; place-items: center; width: 26px; height: 26px; color: var(--accent-dark); background: var(--accent-soft); border-radius: 7px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .choice span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.exam-symbols { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.exam-symbols .choice { justify-content: center; padding-inline: 6px; }
+.exam-fields { display: grid; gap: 14px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.exam-fields legend { padding: 0 0 7px; font-weight: 700; }
+.exam-fields input { width: 100%; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); }
+.exam-fields button { justify-self: start; }
 .source-question { display: grid; gap: 6px; }
 .source-excerpt { position: relative; aspect-ratio: var(--excerpt-ratio, 3 / 1); background: #fff; border: 1px solid var(--line); border-radius: 11px; overflow: hidden; }
 .source-excerpt img { display: block; position: absolute; width: 100%; height: auto; transform: translateY(var(--excerpt-offset, 0%)); }
