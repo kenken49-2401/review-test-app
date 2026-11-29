@@ -131,13 +131,13 @@ function rate(stats) {
 }
 
 function aggregate(questions) {
-  return questions.reduce((total, question) => {
+  const total = questions.reduce((total, question) => {
     const stats = count(question);
-    total.attempts += stats.attempts;
-    total.correct += stats.correct;
+    total.correct += Number(stats.correct > 0);
     total.answered += Number(stats.attempts > 0);
     return total;
-  }, { attempts: 0, correct: 0, answered: 0 });
+  }, { correct: 0, answered: 0 });
+  return { ...total, percent: accuracy({ correct: total.correct, attempts: questions.length }) ?? 0 };
 }
 
 function record(question, correct) {
@@ -199,13 +199,7 @@ function progressBar(value, maximum, label) {
   return bar;
 }
 
-function sectionAccuracyBar(stats, title) {
-  const percent = accuracy(stats);
-  if (percent === null) {
-    const track = el('span', null, 'accuracy-bar');
-    track.setAttribute('aria-hidden', 'true');
-    return track;
-  }
+function sectionAccuracyBar(percent, title) {
   const bar = el('meter', null, 'accuracy-bar');
   bar.max = 100;
   bar.value = percent;
@@ -222,7 +216,7 @@ function studyOverview(questions) {
   for (const [label, value] of [
     ['問題数', questions.length + '問'],
     ['回答済み', total.answered + '問'],
-    ['全体の正答率', rate(total)],
+    ['全体の正答率', total.percent + '%'],
   ]) {
     const metric = el('div', null, 'metric');
     metric.append(el('span', label), el('strong', value));
@@ -301,9 +295,9 @@ function showHome(moveFocus) {
     const link = button(null, () => openSection(section), 'section-link');
     const stats = aggregate(section.questions);
     const top = el('span', null, 'row section-title');
-    top.append(el('strong', section.title), el('span', rate(stats), 'section-rate'));
+    top.append(el('strong', section.title), el('span', stats.percent + '%', 'section-rate'));
     link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-      sectionAccuracyBar(stats, section.title));
+      sectionAccuracyBar(stats.percent, section.title));
     item.append(link);
     list.append(item);
   }
@@ -322,7 +316,7 @@ function showHome(moveFocus) {
 
 function showStats(moveFocus) {
   const body = el('div', null, 'roomy');
-  body.append(heading('成績', '正答率は、これまでの正解数を回答回数で割った値です。'));
+  body.append(heading('成績', '全体とセクションの正答率は、全問題のうち一度でも正解した問題の割合です。'));
   body.append(studyOverview(sections.flatMap(section => section.questions)));
   body.append(syncSettingsPanel());
   const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sections.map(s => [s.id, s.title])], 'all');
@@ -332,7 +326,7 @@ function showStats(moveFocus) {
     for (const section of sections.filter(section => range.value === 'all' || section.id === range.value)) {
       const stats = aggregate(section.questions);
       const caption = el('div', null, 'row');
-      caption.append(el('h2', section.title), el('strong', rate(stats)));
+      caption.append(el('h2', section.title), el('strong', stats.percent + '%'));
       const details = el('details');
       details.append(el('summary', '問題別の成績'));
       details.addEventListener('toggle', () => {
@@ -349,7 +343,7 @@ function showStats(moveFocus) {
         details.append(results);
       });
       list.append(panel(caption, el('p', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-        sectionAccuracyBar(stats, section.title), details));
+        sectionAccuracyBar(stats.percent, section.title), details));
     }
   }
   range.addEventListener('change', showSections);
