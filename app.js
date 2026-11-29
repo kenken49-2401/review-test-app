@@ -11,6 +11,7 @@ const filters = [
   ['unseen', '未回答'],
 ];
 const instructions = {
+  'true-false': '記述が正しいか誤りかを選んでください。',
   pair: '2つの語句の意味が近いか、反対かを選んでください。',
   boolean: '文の内容が正しければ Yes、誤っていれば No を選んでください。',
   multiple: '空欄に最も適した語句を選んでください。',
@@ -20,6 +21,12 @@ const instructions = {
   stress: '最も強く発音する音節を選んでください。',
 };
 let sections = [];
+const subjectBanks = [
+  { id: 'english', title: '英語', url: './questions.json?v=6' },
+  { id: 'chemistry', title: '化学', url: './chemistry.json?v=1' },
+];
+const sectionsBySubject = new Map();
+let activeSubject = 'english';
 const titlesByQuestion = new Map();
 let history = {};
 let localHistory = {};
@@ -183,6 +190,20 @@ function questionsInScope() {
     .flatMap(section => section.questions);
 }
 
+function subjectPicker() {
+  const [label, field] = select('教科', subjectBanks.map(bank => [bank.id, bank.title]), activeSubject);
+  label.classList.add('subject-picker');
+  field.id = 'subject-select';
+  field.addEventListener('change', () => {
+    activeSubject = field.value;
+    sections = sectionsBySubject.get(activeSubject);
+    scope = 'all';
+    route(false);
+    document.querySelector('#subject-select').focus();
+  });
+  return label;
+}
+
 function render(content, moveFocus = false) {
   const warning = el('p', '成績を保存できません。この画面を閉じると今回の成績は消えます。', 'warning');
   warning.id = 'storage-warning';
@@ -310,13 +331,15 @@ function showHome(moveFocus) {
     link.href = 'https://kenken49-2401.github.io/anki-synchronizer/' + path;
     related.append(link);
   }
-  body.append(heading('英単語 Review Test'), studyOverview(all), tools, bySection, related);
+  body.append(heading('一問一答クイズ'), subjectPicker(), studyOverview(all), tools, bySection);
+  if (activeSubject === 'english') body.append(related);
   render(body, moveFocus);
 }
 
 function showStats(moveFocus) {
   const body = el('div', null, 'roomy');
   body.append(heading('成績', '全体とセクションの正答率は、全問題のうち一度でも正解した問題の割合です。'));
+  body.append(subjectPicker());
   body.append(studyOverview(sections.flatMap(section => section.questions)));
   body.append(syncSettingsPanel());
   const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sections.map(s => [s.id, s.title])], 'all');
@@ -596,7 +619,7 @@ function showQuiz(moveFocus) {
       }
       explanation.append(reasons);
       explanation.hidden = false;
-    } else {
+    } else if (!question.explanation) {
       explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
       explanation.hidden = false;
     }
@@ -643,6 +666,13 @@ function showQuiz(moveFocus) {
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
   if (question.source) card.append(questionImage(question, imageOnly));
+  if (question.reference) {
+    const reference = el('a', question.reference.label, 'muted');
+    reference.href = question.reference.url;
+    reference.target = '_blank';
+    reference.rel = 'noopener noreferrer';
+    card.append(reference);
+  }
   card.append(options, unknown, feedback, explanation);
   body.append(heading(title), card, actions);
   render(body, moveFocus);
@@ -667,7 +697,8 @@ function showPaperImport(payload, moveFocus) {
   const title = '紙の成績を取り込む';
   const match = /^([\w-]{1,48})\.(\d{1,2})\.([\d.,]*)$/.exec(payload);
   const limit = Number(match?.[2]);
-  const selected = match && limit >= 1 && limit <= sections.length ? sections.slice(0, limit) : [];
+  const english = sectionsBySubject.get('english');
+  const selected = match && limit >= 1 && limit <= english.length ? english.slice(0, limit) : [];
   const questions = selected.flatMap(section => section.questions);
   const byNumber = new Map(selected.flatMap((section, index) => section.questions.map(question => [
     (index + 1) + '.' + question.number, question.id,
@@ -739,13 +770,17 @@ async function initialize() {
     storageFailed = true;
   }
   try {
-    const response = await fetch('./questions.json?v=6');
-    if (!response.ok) throw new Error('HTTP ' + response.status);
-    ({ sections } = await response.json());
-    if (!sections?.length) throw new Error('No questions');
-    for (const section of sections) {
-      for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
-    }
+    await Promise.all(subjectBanks.map(async bank => {
+      const response = await fetch(bank.url);
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const { sections: loaded } = await response.json();
+      if (!loaded?.length) throw new Error('No questions');
+      sectionsBySubject.set(bank.id, loaded);
+      for (const section of loaded) {
+        for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
+      }
+    }));
+    sections = sectionsBySubject.get(activeSubject);
     try {
       const response = await fetch('./explanations.json?v=6');
       if (response.ok) explanations = await response.json();

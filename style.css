@@ -48,6 +48,7 @@ h2 { font-size: 1.125rem; }
 .metric strong { color: var(--accent-dark); font-size: clamp(1.12rem, 4vw, 1.72rem); font-variant-numeric: tabular-nums; }
 .muted, .metric span { color: var(--muted); font-size: .875rem; }
 .controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.subject-picker { max-width: 14rem; }
 label { display: grid; gap: 5px; font-size: .9rem; font-weight: 650; }
 select { width: 100%; border: 1px solid var(--line); background: var(--white); color: var(--ink); border-radius: 9px; padding: 8px; }
 input[type="password"] { width: 100%; min-height: 44px; border: 1px solid var(--line); border-radius: 9px; padding: 8px; }
