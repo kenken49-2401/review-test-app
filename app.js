@@ -745,7 +745,7 @@ async function initialize() {
     storageFailed = true;
   }
   try {
-    const response = await fetch('./questions.json?v=5');
+    const response = await fetch('./questions.json?v=6');
     if (!response.ok) throw new Error('HTTP ' + response.status);
     ({ sections } = await response.json());
     if (!sections?.length) throw new Error('No questions');
@@ -753,7 +753,7 @@ async function initialize() {
       for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
     }
     try {
-      const response = await fetch('./explanations.json?v=5');
+      const response = await fetch('./explanations.json?v=6');
       if (response.ok) explanations = await response.json();
     } catch {}
     route(false);
