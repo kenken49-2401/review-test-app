@@ -590,6 +590,47 @@ function examAnswerForm(fields, position, submit) {
   return { form, fieldset };
 }
 
+function examPassage(reference, heading, sourceLink) {
+  const reader = el('section', null, 'exam-passage');
+  const title = el('h3', '問題文');
+  const source = new URL(reference.url);
+  const page = new URLSearchParams(source.hash.slice(1)).get('page');
+  const frame = el('iframe');
+  frame.title = heading + 'の問題文';
+  const links = el('div', null, 'exam-passage-links');
+  links.append(sourceLink);
+  reader.append(title, frame, links);
+  if (!page) {
+    frame.src = source.href;
+    return reader;
+  }
+
+  const pdf = new URL(source);
+  pdf.hash = 'page=' + page + '&view=FitH';
+  source.hash = '';
+  const webViewer = new URL('https://docs.google.com/gview');
+  webViewer.search = new URLSearchParams({ embedded: 'true', url: source.href });
+  const pageHint = el('p', '', 'muted');
+  reader.insertBefore(pageHint, frame);
+  let web = !navigator.pdfViewerEnabled;
+  const toggle = button('', () => {
+    web = !web;
+    setViewer();
+  }, 'secondary');
+  links.append(toggle);
+
+  function setViewer() {
+    frame.src = web ? webViewer.href : pdf.href;
+    pageHint.textContent = web
+      ? 'PDFの ' + page + ' ページ目を表示してください。'
+      : 'PDFの ' + page + ' ページ目から表示します。';
+    toggle.textContent = web ? 'PDF表示に切り替える' : 'ブラウザ表示に切り替える';
+  }
+
+  setViewer();
+  return reader;
+}
+
 function showQuiz(moveFocus) {
   const { questions, position, title, answers } = session;
   const question = questions[position];
@@ -748,7 +789,8 @@ function showQuiz(moveFocus) {
     reference.href = question.reference.url;
     reference.target = '_blank';
     reference.rel = 'noopener noreferrer';
-    card.append(reference);
+    const originalExam = question.kind === 'exam-mark' || question.kind === 'exam-written';
+    card.append(originalExam ? examPassage(question.reference, question.prompt, reference) : reference);
   }
   card.append(written ? written.form : options, unknown, feedback, explanation);
   body.append(heading(title), card, actions);
