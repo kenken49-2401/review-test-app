@@ -12,6 +12,9 @@ const filters = [
 ];
 const instructions = {
   'true-false': '記述が正しいか誤りかを選んでください。',
+  'english-delete': '英文から取り除く必要がある語を選んでください。',
+  'english-error': '英文で訂正が必要な語句を選んでください。',
+  'english-order': '空欄に入る、文法と文脈に合う語順を選んでください。',
   pair: '2つの語句の意味が近いか、反対かを選んでください。',
   boolean: '文の内容が正しければ Yes、誤っていれば No を選んでください。',
   multiple: '空欄に最も適した語句を選んでください。',
@@ -22,8 +25,8 @@ const instructions = {
 };
 let sections = [];
 const subjectBanks = [
-  { id: 'english', title: '英語', url: './questions.json?v=6' },
-  { id: 'chemistry', title: '化学', url: './chemistry.json?v=1' },
+  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=7' },
+  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=2' },
 ];
 const sectionsBySubject = new Map();
 let activeSubject = 'english';
@@ -72,14 +75,35 @@ function button(label, action, style = 'primary') {
 function select(label, choices, value) {
   const wrapper = el('label', label);
   const field = el('select');
-  for (const [id, name] of choices) {
+  function option([id, name]) {
     const option = el('option', name);
     option.value = id;
-    field.append(option);
+    return option;
+  }
+  for (const choice of choices) {
+    if (Array.isArray(choice[1])) {
+      const group = el('optgroup');
+      group.label = choice[0];
+      group.append(...choice[1].map(option));
+      field.append(group);
+    } else {
+      field.append(option(choice));
+    }
   }
   field.value = value;
   wrapper.append(field);
   return [wrapper, field];
+}
+
+function sectionGroups() {
+  const fallback = subjectBanks.find(bank => bank.id === activeSubject).collection;
+  const groups = new Map();
+  for (const section of sections) {
+    const collection = section.collection ?? fallback;
+    if (!groups.has(collection)) groups.set(collection, []);
+    groups.get(collection).push([section.id, section.title]);
+  }
+  return [...groups];
 }
 
 function readHistory() {
@@ -252,7 +276,7 @@ function showHome(moveFocus) {
   const all = sections.flatMap(section => section.questions);
   const tools = el('div', null, 'stack');
   const controls = el('div', null, 'controls');
-  const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sections.map(s => [s.id, s.title])], scope);
+  const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sectionGroups()], scope);
   const [filterLabel, filterField] = select('出題条件', filters, filter);
   const [thresholdLabel, thresholdField] = select('正答率がこの値未満', [50, 60, 70, 80, 90, 100].map(value => [value, value + '%']), String(threshold));
   controls.append(sectionLabel, filterLabel, thresholdLabel);
@@ -342,7 +366,7 @@ function showStats(moveFocus) {
   body.append(subjectPicker());
   body.append(studyOverview(sections.flatMap(section => section.questions)));
   body.append(syncSettingsPanel());
-  const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sections.map(s => [s.id, s.title])], 'all');
+  const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sectionGroups()], 'all');
   const list = el('div', null, 'roomy stats-list');
   function showSections() {
     list.replaceChildren();
@@ -563,7 +587,7 @@ function showQuiz(moveFocus) {
     unknown.disabled = true;
     if (index === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
-    const note = explanations[question.id];
+    const note = question.note ?? explanations[question.id];
     const choice = question.choices[question.answer];
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
@@ -697,8 +721,8 @@ function showPaperImport(payload, moveFocus) {
   const title = '紙の成績を取り込む';
   const match = /^([\w-]{1,48})\.(\d{1,2})\.([\d.,]*)$/.exec(payload);
   const limit = Number(match?.[2]);
-  const english = sectionsBySubject.get('english');
-  const selected = match && limit >= 1 && limit <= english.length ? english.slice(0, limit) : [];
+  const workbook = sectionsBySubject.get('english').filter(section => /^s\d+$/.test(section.id));
+  const selected = match && limit >= 1 && limit <= workbook.length ? workbook.slice(0, limit) : [];
   const questions = selected.flatMap(section => section.questions);
   const byNumber = new Map(selected.flatMap((section, index) => section.questions.map(question => [
     (index + 1) + '.' + question.number, question.id,

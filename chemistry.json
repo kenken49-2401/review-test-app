@@ -4913,6 +4913,3605 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-center-chem2014",
+      "title": "2014年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2014-d1-q3-o1",
+          "number": 1,
+          "label": "イオンと結晶　イオン結晶の化学式は、イオンの個数比を表す組成式である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "イオン結晶の化学式は、イオンの個数比を表す組成式である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "例えばNaClはNa⁺とCl⁻の個数比が1対1であることを示します。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d1-q3-o2",
+          "number": 2,
+          "label": "イオンと結晶　第一イオン化エネルギーが小さい原子は、陽イオンになりやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "第一イオン化エネルギーが小さい原子は、陽イオンになりやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "電子を手放すのに必要なエネルギーが小さいためです。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d1-q3-o3",
+          "number": 3,
+          "label": "イオンと結晶　固体の塩化ナトリウムは電気をよく通す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "固体の塩化ナトリウムは電気をよく通す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "固体ではイオンが結晶中に固定されています。融解した状態や水溶液では、イオンが移動できます。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d1-q3-o4",
+          "number": 4,
+          "label": "イオンと結晶　イオン結晶に含まれる陽イオンと陰イオンの電荷をすべて足すと、ゼロになる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "イオン結晶に含まれる陽イオンと陰イオンの電荷をすべて足すと、ゼロになる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "結晶全体として電気的に中性です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d1-q3-o5",
+          "number": 5,
+          "label": "イオンと結晶　0.10 mol/Lの硫酸ナトリウム水溶液1.0 Lには、電離で生じたイオンが合計0.30 mol含まれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "0.10 mol/Lの硫酸ナトリウム水溶液1.0 Lには、電離で生じたイオンが合計0.30 mol含まれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Na₂SO₄ 1 molからNa⁺が2 mol、SO₄²⁻が1 mol生じます。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q1-o1",
+          "number": 6,
+          "label": "金属の性質と用途　アルミニウムは薄い箔に加工できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アルミニウムは薄い箔に加工できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アルミニウムには展性があり、圧延で薄くできます。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q1-o2",
+          "number": 7,
+          "label": "金属の性質と用途　自然界では、金が単体の状態で見つかることがある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "自然界では、金が単体の状態で見つかることがある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "金はイオン化傾向が小さく、反応しにくい金属です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q1-o3",
+          "number": 8,
+          "label": "金属の性質と用途　室温の単体金属のうち、銅が最も電気を通しやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "室温の単体金属のうち、銅が最も電気を通しやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "銀の電気伝導率は銅より高くなります。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q1-o4",
+          "number": 9,
+          "label": "金属の性質と用途　青銅を作る原料にはスズが含まれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "青銅を作る原料にはスズが含まれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "青銅は銅とスズを主成分とする合金です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q1-o5",
+          "number": 10,
+          "label": "金属の性質と用途　リチウムは電池の材料として使われている。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "リチウムは電池の材料として使われている。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "リチウムを含む化合物や単体が、電池の電極材料などに使われます。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q2-o1",
+          "number": 11,
+          "label": "過マンガン酸イオンと過酸化水素　過マンガン酸イオンと過酸化水素を硫酸酸性で反応させると、オゾンが発生する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸イオンと過酸化水素を硫酸酸性で反応させると、オゾンが発生する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "過酸化水素が酸化されて生じる気体はO₂です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q2-o2",
+          "number": 12,
+          "label": "過マンガン酸イオンと過酸化水素　過マンガン酸イオンMnO₄⁻のマンガンの酸化数は+6である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸イオンMnO₄⁻のマンガンの酸化数は+6である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "酸素を−2とすると、Mnの酸化数は−1−4×(−2)＝+7です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q2-o3",
+          "number": 13,
+          "label": "過マンガン酸イオンと過酸化水素　過マンガン酸イオンと過酸化水素を硫酸酸性で反応させると、マンガンの酸化数は+4になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸イオンと過酸化水素を硫酸酸性で反応させると、マンガンの酸化数は+4になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "酸性ではMnO₄⁻が還元され、酸化数+2のMn²⁺になります。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q2-o4",
+          "number": 14,
+          "label": "過マンガン酸イオンと過酸化水素　過酸化水素H₂O₂では、酸素の酸化数は−1である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過酸化水素H₂O₂では、酸素の酸化数は−1である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水素を+1とすると、分子全体が中性になるには酸素1個につき−1です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q2-o5",
+          "number": 15,
+          "label": "過マンガン酸イオンと過酸化水素　過マンガン酸イオンと過酸化水素を硫酸酸性で反応させると、硫酸中の硫黄の酸化数が変化する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸イオンと過酸化水素を硫酸酸性で反応させると、硫酸中の硫黄の酸化数が変化する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "硫酸は酸性条件を与え、硫黄の酸化数は+6のままです。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q3-o1",
+          "number": 16,
+          "label": "窒素を含む物質　工業的には、液化した空気を分留して窒素を得る。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "工業的には、液化した空気を分留して窒素を得る。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "窒素と酸素などの沸点の違いを利用します。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q3-o2",
+          "number": 17,
+          "label": "窒素を含む物質　オストワルト法では、空気中の酸素でNOを酸化してNO₂にする。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "オストワルト法では、空気中の酸素でNOを酸化してNO₂にする。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2NO＋O₂ → 2NO₂ の反応です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q3-o3",
+          "number": 18,
+          "label": "窒素を含む物質　塩化アンモニウムに強酸を加えると、アンモニアを得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化アンモニウムに強酸を加えると、アンモニアを得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "NH₄⁺からH⁺を取り除くために強塩基を加えます。強酸ではNH₄⁺のままです。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q3-o4",
+          "number": 19,
+          "label": "窒素を含む物質　窒素分子N₂には、窒素原子間の三重結合がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "窒素分子N₂には、窒素原子間の三重結合がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二つの窒素原子が三組の電子対を共有します。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d3-q3-o5",
+          "number": 20,
+          "label": "窒素を含む物質　芳香族アゾ化合物には、窒素原子どうしの二重結合がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "芳香族アゾ化合物には、窒素原子どうしの二重結合がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アゾ基は –N=N– です。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d4-q2-o1",
+          "number": 21,
+          "label": "構造異性体　ジクロロメタンには二種類の構造異性体がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ジクロロメタンには二種類の構造異性体がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "CH₂Cl₂は炭素が一つで原子の結合順序が一通りです。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d4-q2-o2",
+          "number": 22,
+          "label": "構造異性体　エタンの水素二つを塩素で置換した化合物には、二種類の構造異性体がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エタンの水素二つを塩素で置換した化合物には、二種類の構造異性体がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "塩素が同じ炭素に結合する1,1-体と、別の炭素に結合する1,2-体があります。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d4-q2-o3",
+          "number": 23,
+          "label": "構造異性体　C₄H₁₀の構造異性体は二種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₄H₁₀の構造異性体は二種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "直鎖のブタンと枝分かれした2-メチルプロパンです。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d4-q2-o4",
+          "number": 24,
+          "label": "構造異性体　エタノールとジメチルエーテルは構造異性体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エタノールとジメチルエーテルは構造異性体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ともにC₂H₆Oですが、一方はOHをもち、他方は酸素が二つの炭素をつなぎます。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
+          }
+        },
+        {
+          "id": "s-center-chem2014-d4-q2-o5",
+          "number": 25,
+          "label": "構造異性体　酢酸とギ酸メチルは構造異性体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸とギ酸メチルは構造異性体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ともにC₂H₄O₂ですが、カルボン酸とエステルで結合の仕方が異なります。",
+          "reference": {
+            "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2013",
+      "title": "2013年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2013-d1-q2-o1",
+          "number": 1,
+          "label": "周期表　2族元素の原子は、電子を二つ失って2価の陽イオンになりやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "2族元素の原子は、電子を二つ失って2価の陽イオンになりやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "最外殻の電子を二つ失うと希ガス型の電子配置になります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d1-q2-o2",
+          "number": 2,
+          "label": "周期表　17族元素の原子は価電子を7個もつ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "17族元素の原子は価電子を7個もつ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ハロゲンの最外殻電子配置はns²np⁵です。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d1-q2-o3",
+          "number": 3,
+          "label": "周期表　18族の元素は一般に化学反応を起こしにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "18族の元素は一般に化学反応を起こしにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "電子殻が閉殻になっているためです。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d1-q2-o4",
+          "number": 4,
+          "label": "周期表　典型元素はすべて非金属である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "典型元素はすべて非金属である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "ナトリウムやマグネシウムのような金属も典型元素です。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d1-q2-o5",
+          "number": 5,
+          "label": "周期表　遷移元素はすべて金属である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "遷移元素はすべて金属である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "鉄や銅のように、単体は金属の性質を示します。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q2-o1",
+          "number": 6,
+          "label": "14族元素の単体　フラーレンC₆₀は球状の分子である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フラーレンC₆₀は球状の分子である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "炭素60原子が五角形と六角形からなる閉じたかごを作ります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q2-o2",
+          "number": 7,
+          "label": "14族元素の単体　単体のケイ素とダイヤモンドは同じ型の結晶構造をもつ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "単体のケイ素とダイヤモンドは同じ型の結晶構造をもつ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "どちらも原子が四面体方向に結合した共有結合の結晶です。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q2-o3",
+          "number": 8,
+          "label": "14族元素の単体　二酸化ケイ素を還元すれば単体のケイ素が得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二酸化ケイ素を還元すれば単体のケイ素が得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "SiO₂から酸素を除くとケイ素になります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q2-o4",
+          "number": 9,
+          "label": "14族元素の単体　スズは室温の希塩酸と反応して溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "スズは室温の希塩酸と反応して溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "スズは水素よりイオン化傾向が大きく、希塩酸と反応して水素を生じます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q2-o5",
+          "number": 10,
+          "label": "14族元素の単体　鉛は室温の希塩酸に溶けやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鉛は室温の希塩酸に溶けやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "難溶性の塩化鉛(II)が表面を覆い、反応を妨げます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q4-o1",
+          "number": 11,
+          "label": "硫黄化合物　亜硫酸水素ナトリウムに希硫酸を加えると、二酸化硫黄を生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "亜硫酸水素ナトリウムに希硫酸を加えると、二酸化硫黄を生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "HSO₃⁻がH⁺を受け取ると、SO₂とH₂Oになります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q4-o2",
+          "number": 12,
+          "label": "硫黄化合物　硫化水素はヨウ素と反応すると還元される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫化水素はヨウ素と反応すると還元される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "硫化水素の硫黄は−2から0へ酸化され、ヨウ素がI⁻へ還元されます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q4-o3",
+          "number": 13,
+          "label": "硫黄化合物　硫化水素は二価の弱酸である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫化水素は二価の弱酸である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二つのHは段階的に電離でき、どちらの電離も弱いです。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q4-o4",
+          "number": 14,
+          "label": "硫黄化合物　濃硫酸を加えるとショ糖は黒くなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "濃硫酸を加えるとショ糖は黒くなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "脱水作用で水の成分が取り除かれ、炭素を含む黒い残留物ができます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q4-o5",
+          "number": 15,
+          "label": "硫黄化合物　濃硫酸を水に加えると多量の熱が発生する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "濃硫酸を水に加えると多量の熱が発生する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "希釈にともなう水和などで熱が放出されます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q5-o1",
+          "number": 16,
+          "label": "銅の反応と電解精錬　硫酸銅(II)水溶液を塩酸酸性にして硫化水素を通じても、沈殿しない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸銅(II)水溶液を塩酸酸性にして硫化水素を通じても、沈殿しない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "硫化銅(II)は溶解度が小さく、酸性でも黒色のCuSが沈殿します。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q5-o2",
+          "number": 17,
+          "label": "銅の反応と電解精錬　硫酸銅(II)水溶液にアンモニア水を少し加えると沈殿し、さらに過剰に加えるとその沈殿が溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸銅(II)水溶液にアンモニア水を少し加えると沈殿し、さらに過剰に加えるとその沈殿が溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cu(OH)₂が沈殿した後、過剰のNH₃によりテトラアンミン銅(II)イオンができます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q5-o3",
+          "number": 18,
+          "label": "銅の反応と電解精錬　硫酸銅(II)水溶液に亜鉛を入れると、銅が析出する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸銅(II)水溶液に亜鉛を入れると、銅が析出する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "亜鉛が酸化され、Cu²⁺が還元されます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q5-o4",
+          "number": 19,
+          "label": "銅の反応と電解精錬　銅の電解精錬では陰極に高純度の銅が析出する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "銅の電解精錬では陰極に高純度の銅が析出する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cu²⁺が陰極で電子を受け取って単体の銅になります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d3-q5-o5",
+          "number": 20,
+          "label": "銅の反応と電解精錬　銅の電解精錬では、銅よりイオン化傾向が小さい金属が陽極の下にたまる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "銅の電解精錬では、銅よりイオン化傾向が小さい金属が陽極の下にたまる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "銀や金などはイオンになりにくく、陽極泥として残ります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d4-q4-o1",
+          "number": 21,
+          "label": "高分子　ポリ塩化ビニルは塩化ビニルの縮合重合で得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ポリ塩化ビニルは塩化ビニルの縮合重合で得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "塩化ビニルのC=Cが開いてつながる付加重合です。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d4-q4-o2",
+          "number": 22,
+          "label": "高分子　ポリ塩化ビニルには炭素と塩素の間の結合がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ポリ塩化ビニルには炭素と塩素の間の結合がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "繰り返し単位 –CH₂–CHCl– にC–Cl結合があります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d4-q4-o3",
+          "number": 23,
+          "label": "高分子　ポリ塩化ビニルは水道管などに成形して利用される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ポリ塩化ビニルは水道管などに成形して利用される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "硬質塩化ビニル樹脂は配管材料として使われます。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d4-q4-o4",
+          "number": 24,
+          "label": "高分子　ナイロン66はアジピン酸とヘキサメチレンジアミンの縮合重合で得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナイロン66はアジピン酸とヘキサメチレンジアミンの縮合重合で得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "カルボキシ基とアミノ基が脱水縮合してアミド結合になります。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
+          }
+        },
+        {
+          "id": "s-center-chem2013-d4-q4-o5",
+          "number": 25,
+          "label": "高分子　ナイロン66は合成繊維に使われる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナイロン66は合成繊維に使われる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アミド結合をもつポリアミド繊維の一種です。",
+          "reference": {
+            "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2012",
+      "title": "2012年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2012-d1-q5-o1",
+          "number": 1,
+          "label": "イオンと電子配置　ヨウ化カリウムKIの式量は、KとIの原子量を足した値になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヨウ化カリウムKIの式量は、KとIの原子量を足した値になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "組成式に両元素が一つずつ含まれています。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d1-q5-o2",
+          "number": 2,
+          "label": "イオンと電子配置　硫化物イオンは2価の陰イオンである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫化物イオンは2価の陰イオンである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "硫黄原子が電子を二つ得たS²⁻です。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d1-q5-o3",
+          "number": 3,
+          "label": "イオンと電子配置　O²⁻とF⁻はネオン原子と同じ電子配置をもつ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "O²⁻とF⁻はネオン原子と同じ電子配置をもつ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "どれも電子を10個もちます。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d1-q5-o4",
+          "number": 4,
+          "label": "イオンと電子配置　第2周期の元素の中でネオンの第一イオン化エネルギーが最も小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "第2周期の元素の中でネオンの第一イオン化エネルギーが最も小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "閉殻のネオンから電子を取り除きにくく、第2周期で最も大きくなります。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d1-q5-o5",
+          "number": 5,
+          "label": "イオンと電子配置　フッ化物イオンは塩化物イオンより小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フッ化物イオンは塩化物イオンより小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "F⁻の電子殻は第2殻まで、Cl⁻は第3殻まで占有されています。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d2-q3-o1",
+          "number": 6,
+          "label": "酸と塩基　水に溶けて電離しOH⁻を生じる物質は、アレニウスの定義では塩基である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水に溶けて電離しOH⁻を生じる物質は、アレニウスの定義では塩基である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水中の水酸化物イオンを増やす物質を塩基と定義します。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d2-q3-o2",
+          "number": 7,
+          "label": "酸と塩基　H⁺を受け取る物質をブレンステッドの酸という。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "H⁺を受け取る物質をブレンステッドの酸という。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "H⁺を受け取るのは塩基で、酸はH⁺を与えます。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d2-q3-o3",
+          "number": 8,
+          "label": "酸と塩基　水は酸としても塩基としても反応できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水は酸としても塩基としても反応できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "相手によってH⁺を与えてOH⁻になったり、受け取ってH₃O⁺になったりします。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d2-q3-o4",
+          "number": 9,
+          "label": "酸と塩基　同じ濃度の水溶液では、酢酸の電離度は塩化水素の電離度より小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "同じ濃度の水溶液では、酢酸の電離度は塩化水素の電離度より小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酢酸は弱酸、塩化水素は強酸です。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d2-q3-o5",
+          "number": 10,
+          "label": "酸と塩基　pH 2の塩酸を純水で薄めるとpHは上がる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "pH 2の塩酸を純水で薄めるとpHは上がる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "希釈で水素イオン濃度が下がるためです。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d3-q6-o1",
+          "number": 11,
+          "label": "マグネシウムとカルシウム　マグネシウムは熱水と反応して水素を生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マグネシウムは熱水と反応して水素を生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水が還元され、水素が生じます。冷水との反応は非常に遅いです。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d3-q6-o2",
+          "number": 12,
+          "label": "マグネシウムとカルシウム　カルシウムは常温の水から水素を発生させる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "カルシウムは常温の水から水素を発生させる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "同時に水酸化カルシウムが生じます。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d3-q6-o3",
+          "number": 13,
+          "label": "マグネシウムとカルシウム　硫酸マグネシウムは水に溶けにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸マグネシウムは水に溶けにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "MgSO₄は水に溶けやすい塩です。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d3-q6-o4",
+          "number": 14,
+          "label": "マグネシウムとカルシウム　炭酸カルシウムは水に溶けにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭酸カルシウムは水に溶けにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "CaCO₃は難溶性で、石灰石や大理石の主成分です。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d3-q6-o5",
+          "number": 15,
+          "label": "マグネシウムとカルシウム　マグネシウムは通常の炎色反応で特有の色を示さない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マグネシウムは通常の炎色反応で特有の色を示さない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "単体が燃えるときの強い白色光は、炎色反応の色とは別です。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d4-q2-o1",
+          "number": 16,
+          "label": "有機化合物の異性体　フタル酸とテレフタル酸は構造異性体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フタル酸とテレフタル酸は構造異性体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ベンゼン環のカルボキシ基が前者では1,2位、後者では1,4位にあります。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d4-q2-o2",
+          "number": 17,
+          "label": "有機化合物の異性体　マレイン酸とフマル酸はシス・トランス異性体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マレイン酸とフマル酸はシス・トランス異性体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二重結合に対し、カルボキシ基はマレイン酸で同じ側、フマル酸で反対側です。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d4-q2-o3",
+          "number": 18,
+          "label": "有機化合物の異性体　2-ブテンには幾何異性体がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "2-ブテンには幾何異性体がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二重結合の両端それぞれに、Hとメチル基が結合しています。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d4-q2-o4",
+          "number": 19,
+          "label": "有機化合物の異性体　2-プロパノールには光学異性体がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "2-プロパノールには光学異性体がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "OHをもつ炭素には同じメチル基が二つ付いており、不斉炭素原子になりません。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
+          }
+        },
+        {
+          "id": "s-center-chem2012-d4-q2-o5",
+          "number": 20,
+          "label": "有機化合物の異性体　乳酸には光学異性体がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "乳酸には光学異性体がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "中央の炭素にH、OH、CH₃、COOHの四つの異なる基が結合します。",
+          "reference": {
+            "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2011",
+      "title": "2011年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2011-d3-q1-o1",
+          "number": 1,
+          "label": "希ガス　ヘリウム、ネオン、アルゴンはすべて空気より密度が小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム、ネオン、アルゴンはすべて空気より密度が小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "同温同圧では、モル質量が約40 g/molのアルゴンは約29 g/molの空気より密度が大きくなります。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q1-o2",
+          "number": 2,
+          "label": "希ガス　ヘリウム、ネオン、アルゴンはいずれも無色・無臭である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム、ネオン、アルゴンはいずれも無色・無臭である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "常温の純粋な気体の性質です。放電時には元素によって色の違う光が見えます。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q1-o3",
+          "number": 3,
+          "label": "希ガス　ヘリウム、ネオン、アルゴンは単原子の粒子として存在する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム、ネオン、アルゴンは単原子の粒子として存在する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "通常の条件では原子どうしが結合した分子を作りません。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q1-o4",
+          "number": 4,
+          "label": "希ガス　ヘリウム、ネオン、アルゴンは反応性に乏しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム、ネオン、アルゴンは反応性に乏しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "いずれも電子配置が閉殻です。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q1-o5",
+          "number": 5,
+          "label": "希ガス　ヘリウム、ネオン、アルゴンのうち、沸点が最も低いのはヘリウムである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム、ネオン、アルゴンのうち、沸点が最も低いのはヘリウムである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ヘリウムは、三つの中で分散力が最も弱くなります。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q1-o6",
+          "number": 6,
+          "label": "希ガス　ヘリウム、ネオン、アルゴンのうち、空気中に最も多いのはアルゴンである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム、ネオン、アルゴンのうち、空気中に最も多いのはアルゴンである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アルゴンは空気に体積比で約0.93%含まれます。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ⑥（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q3-o1",
+          "number": 7,
+          "label": "同素体　斜方硫黄と単斜硫黄の構成分子は、どちらも環状のS₈である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "斜方硫黄と単斜硫黄の構成分子は、どちらも環状のS₈である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "分子の種類は同じで、結晶中の配列が異なります。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q3-o2",
+          "number": 8,
+          "label": "同素体　黒鉛は電気を通すが、純粋なダイヤモンドは電気を通しにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "黒鉛は電気を通すが、純粋なダイヤモンドは電気を通しにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "黒鉛の層内には動ける電子があり、ダイヤモンドでは価電子が結合に使われています。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q3-o3",
+          "number": 9,
+          "label": "同素体　ダイヤモンドは共有結合の結晶で、C₆₀は球状の分子である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ダイヤモンドは共有結合の結晶で、C₆₀は球状の分子である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ダイヤモンドは三次元の網目構造、C₆₀は閉じたかご状の構造です。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q3-o4",
+          "number": 10,
+          "label": "同素体　黄リンと赤リンは、どちらも室温の空気中で自然発火しやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "黄リンと赤リンは、どちらも室温の空気中で自然発火しやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "自然発火しやすいのは黄リンで、赤リンは黄リンより安定です。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d3-q3-o5",
+          "number": 11,
+          "label": "同素体　酸素に適切な波長の紫外線を当てると、オゾンができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酸素に適切な波長の紫外線を当てると、オゾンができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "O₂が光で解離して生じた酸素原子が、別のO₂と結合します。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d4-q1-o1",
+          "number": 12,
+          "label": "アルコールの反応　一酸化炭素と水素を原料にメタノールを合成できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一酸化炭素と水素を原料にメタノールを合成できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "合成ガスから触媒を用いてCH₃OHを製造できます。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d4-q1-o2",
+          "number": 13,
+          "label": "アルコールの反応　エチレンに水を付加してエタノールを合成できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エチレンに水を付加してエタノールを合成できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "C=CにHとOHが加わります。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d4-q1-o3",
+          "number": 14,
+          "label": "アルコールの反応　エタノールは酸触媒による分子間脱水でジエチルエーテルになる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エタノールは酸触媒による分子間脱水でジエチルエーテルになる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "エタノール二分子が結合して水が一分子外れます。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d4-q1-o4",
+          "number": 15,
+          "label": "アルコールの反応　1-プロパノールを二クロム酸カリウムの硫酸酸性水溶液で酸化すると、アセトンが得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "1-プロパノールを二クロム酸カリウムの硫酸酸性水溶液で酸化すると、アセトンが得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "第一級アルコールなのでプロパナールを経てプロパン酸になります。アセトンになるのは2-プロパノールです。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2011-d4-q1-o5",
+          "number": 16,
+          "label": "アルコールの反応　2-プロパノールと金属ナトリウムが反応すると、水素が発生する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "2-プロパノールと金属ナトリウムが反応すると、水素が発生する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "OHの水素がナトリウムに置き換わり、アルコキシドとH₂ができます。",
+          "reference": {
+            "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2010",
+      "title": "2010年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2010-d3-q1-o1",
+          "number": 1,
+          "label": "窒素の酸化物　銅に濃硝酸を加えると、発生する窒素酸化物は主に一酸化窒素である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "銅に濃硝酸を加えると、発生する窒素酸化物は主に一酸化窒素である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "濃硝酸では主にNO₂、希硝酸では主にNOを生じます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q1-o2",
+          "number": 2,
+          "label": "窒素の酸化物　一酸化窒素は水上置換で捕集できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一酸化窒素は水上置換で捕集できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "NOは水に溶けにくく、空気に触れると酸化されます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q1-o3",
+          "number": 3,
+          "label": "窒素の酸化物　一酸化窒素と酸素が反応すると二酸化窒素ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一酸化窒素と酸素が反応すると二酸化窒素ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "反応式は2NO＋O₂ → 2NO₂です。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q1-o4",
+          "number": 4,
+          "label": "窒素の酸化物　二酸化窒素は赤褐色の気体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二酸化窒素は赤褐色の気体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "NO₂に特有の色で、二量体のN₂O₄は無色です。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q1-o5",
+          "number": 5,
+          "label": "窒素の酸化物　二酸化窒素が水と反応すると硝酸ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二酸化窒素が水と反応すると硝酸ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "例えば、3NO₂＋H₂O → 2HNO₃＋NOと表せます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q1-o6",
+          "number": 6,
+          "label": "窒素の酸化物　常温でも、二酸化窒素の一部は四酸化二窒素になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "常温でも、二酸化窒素の一部は四酸化二窒素になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2NO₂ ⇄ N₂O₄ の平衡が成立します。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ⑥（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q3a-o1",
+          "number": 7,
+          "label": "ハロゲン　フッ素が水と反応すると酸素が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フッ素が水と反応すると酸素が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "F₂が水を酸化します。全体は2F₂＋2H₂O → 4HF＋O₂と表せます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q3a-o2",
+          "number": 8,
+          "label": "ハロゲン　塩素を水に溶かすと次亜塩素酸ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩素を水に溶かすと次亜塩素酸ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cl₂が水中で不均化し、HClとHClOを生じます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q3a-o3",
+          "number": 9,
+          "label": "ハロゲン　臭素の単体は常温で赤褐色の液体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "臭素の単体は常温で赤褐色の液体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二原子分子Br₂からなり、融点と沸点の間に室温があります。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q3a-o4",
+          "number": 10,
+          "label": "ハロゲン　臭素を塩化カリウム水溶液に加えると、塩素が遊離する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "臭素を塩化カリウム水溶液に加えると、塩素が遊離する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Br₂はCl₂より酸化力が弱く、Cl⁻を酸化できません。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q3a-o5",
+          "number": 11,
+          "label": "ハロゲン　ヨウ素はヨウ化カリウム水溶液に溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヨウ素はヨウ化カリウム水溶液に溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ヨウ化物イオンI⁻と反応して、水溶性のI₃⁻ができます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d3-q3a-o6",
+          "number": 12,
+          "label": "ハロゲン　ヨウ素の単体は常温で黒紫色の固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヨウ素の単体は常温で黒紫色の固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "I₂分子からなる分子結晶で、蒸気は紫色を示します。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ⑥（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d4-q1-o1",
+          "number": 13,
+          "label": "油脂とセッケン　不飽和脂肪酸を多く含む液体の油脂は、水素を付加して融点を上げると固体にできる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "不飽和脂肪酸を多く含む液体の油脂は、水素を付加して融点を上げると固体にできる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二重結合の一部が単結合になり、脂肪酸鎖が密に並びやすくなります。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d4-q1-o2",
+          "number": 14,
+          "label": "油脂とセッケン　油脂を水酸化ナトリウムでけん化すると、グリセリンと脂肪酸ナトリウムができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "油脂を水酸化ナトリウムでけん化すると、グリセリンと脂肪酸ナトリウムができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "油脂の三つのエステル結合が塩基性条件で加水分解されます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d4-q1-o3",
+          "number": 15,
+          "label": "油脂とセッケン　脂肪酸ナトリウムを主成分とするセッケンの水溶液は弱酸性を示す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "脂肪酸ナトリウムを主成分とするセッケンの水溶液は弱酸性を示す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "脂肪酸イオンの加水分解でOH⁻が生じるため、弱い塩基性を示します。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d4-q1-o4",
+          "number": 16,
+          "label": "油脂とセッケン　食用油をセッケン水と振り混ぜると、油が乳化する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "食用油をセッケン水と振り混ぜると、油が乳化する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "セッケン粒子の親油性部分が油に向き、油滴が水の中に分散します。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2010-d4-q1-o5",
+          "number": 17,
+          "label": "油脂とセッケン　セッケン水に塩化カルシウム水溶液を混ぜると沈殿ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "セッケン水に塩化カルシウム水溶液を混ぜると沈殿ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "脂肪酸イオンとCa²⁺から水に溶けにくいカルシウム塩ができます。",
+          "reference": {
+            "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2009",
+      "title": "2009年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2009-d1-q2-o1",
+          "number": 1,
+          "label": "同位体　陽子数は同じで質量数が異なる二つの原子は、互いに同位体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "陽子数は同じで質量数が異なる二つの原子は、互いに同位体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "同じ元素に属し、中性子数が異なります。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q2-o2",
+          "number": 2,
+          "label": "同位体　陽子数が異なっていても、質量数が同じなら同位体といえる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "陽子数が異なっていても、質量数が同じなら同位体といえる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "陽子数が異なるので、そもそも異なる元素です。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q2-o3",
+          "number": 3,
+          "label": "同位体　陽子数と中性子数の和が等しいという条件だけで、同位体といえる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "陽子数と中性子数の和が等しいという条件だけで、同位体といえる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "その和は質量数です。同位体では質量数が異なります。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q2-o4",
+          "number": 4,
+          "label": "同位体　中性子数が違っても、質量数が等しければ同位体といえる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "中性子数が違っても、質量数が等しければ同位体といえる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "質量数が等しいまま中性子数だけが違えば陽子数も違うので、別の元素です。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q2-o5",
+          "number": 5,
+          "label": "同位体　中性子数が等しく質量数が違う二つの原子は同位体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "中性子数が等しく質量数が違う二つの原子は同位体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "質量数の差は陽子数の差を意味します。同位体は陽子数が同じです。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q3-o1",
+          "number": 6,
+          "label": "イオン結合　第一イオン化エネルギーは、孤立した原子から電子を一つ除いて陽イオンにするための最小エネルギーである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "第一イオン化エネルギーは、孤立した原子から電子を一つ除いて陽イオンにするための最小エネルギーである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "M → M⁺＋e⁻ に必要なエネルギーです。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q3-o2",
+          "number": 7,
+          "label": "イオン結合　イオン結晶では、陽イオンと陰イオンの個数は必ず等しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "イオン結晶では、陽イオンと陰イオンの個数は必ず等しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "必要なのは全体の電気的中性です。CaCl₂ではCa²⁺一つにCl⁻が二つ対応します。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q3-o3",
+          "number": 8,
+          "label": "イオン結合　塩素原子は電子を一つ受け取って1価の陰イオンになりやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩素原子は電子を一つ受け取って1価の陰イオンになりやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cl⁻では最外殻が閉殻になります。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q3-o4",
+          "number": 9,
+          "label": "イオン結合　Na⁺はネオン原子と同じ電子配置をとる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Na⁺はネオン原子と同じ電子配置をとる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Na⁺にもNeにも電子が10個あります。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d1-q3-o5",
+          "number": 10,
+          "label": "イオン結合　イオン結合は、正負のイオンの間に働く静電引力による。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "イオン結合は、正負のイオンの間に働く静電引力による。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "符号が異なる電荷は互いに引き合います。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d4-q1-o1",
+          "number": 11,
+          "label": "アルカン　炭素原子が一つのアルカンは、天然ガスの主成分である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭素原子が一つのアルカンは、天然ガスの主成分である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "炭素数1のアルカンはメタンCH₄です。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d4-q1-o2",
+          "number": 12,
+          "label": "アルカン　エタンの二つのメチル基は、炭素間の単結合を軸に回転できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エタンの二つのメチル基は、炭素間の単結合を軸に回転できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "C–C単結合の周りには、重なり形とねじれ形などの配座があります。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d4-q1-o3",
+          "number": 13,
+          "label": "アルカン　炭素数4のアルカンの構造異性体は三種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭素数4のアルカンの構造異性体は三種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "直鎖のブタンと枝分かれした2-メチルプロパンの二種類です。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d4-q1-o4",
+          "number": 14,
+          "label": "アルカン　同じ炭素数なら、鎖式アルカンは単環のシクロアルカンより水素原子の割合が大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "同じ炭素数なら、鎖式アルカンは単環のシクロアルカンより水素原子の割合が大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "鎖式のCₙH₂ₙ₊₂は、単環のCₙH₂ₙよりHが二つ多くなります。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-center-chem2009-d4-q1-o5",
+          "number": 15,
+          "label": "アルカン　アルカン1 molを完全燃焼させると、水は二酸化炭素より1 mol多く生成する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アルカン1 molを完全燃焼させると、水は二酸化炭素より1 mol多く生成する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "CₙH₂ₙ₊₂が1 mol燃えると、CO₂がn mol、水がn＋1 mol生成します。",
+          "reference": {
+            "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2008",
+      "title": "2008年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2008-d3-q1-o1",
+          "number": 1,
+          "label": "元素の分類と単体　同じ周期の元素は一般に化学的性質がよく似る。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "同じ周期の元素は一般に化学的性質がよく似る。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "似た性質が現れやすいのは、価電子配置の似た同じ族の元素です。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q1-o2",
+          "number": 2,
+          "label": "元素の分類と単体　常温・常圧の典型元素の単体は、すべて気体か固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "常温・常圧の典型元素の単体は、すべて気体か固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "典型元素の単体である臭素Br₂は常温で液体です。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q1-o3",
+          "number": 3,
+          "label": "元素の分類と単体　常温・常圧では、どの金属の単体も固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "常温・常圧では、どの金属の単体も固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "水銀は常温・常圧で液体の金属です。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q1-o4",
+          "number": 4,
+          "label": "元素の分類と単体　1族の元素の単体はすべて常温・常圧で固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "1族の元素の単体はすべて常温・常圧で固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "1族には常温で気体の水素も含まれます。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q1-o5",
+          "number": 5,
+          "label": "元素の分類と単体　高校化学で扱う18族元素の単体は、いずれも常温・常圧で気体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "高校化学で扱う18族元素の単体は、いずれも常温・常圧で気体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ヘリウムからラドンまでの希ガスは、この条件では気体です。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q2-o1",
+          "number": 6,
+          "label": "ハロゲンと銀塩　塩素、臭素、ヨウ素の順に単体の融点と沸点が高くなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩素、臭素、ヨウ素の順に単体の融点と沸点が高くなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "電子雲が大きく分極しやすい分子ほど、分散力が強くなります。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q2-o2",
+          "number": 7,
+          "label": "ハロゲンと銀塩　塩素、臭素、ヨウ素の順に単体の酸化力が強くなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩素、臭素、ヨウ素の順に単体の酸化力が強くなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "ハロゲン単体の酸化力はCl₂、Br₂、I₂の順に弱くなります。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q2-o3",
+          "number": 8,
+          "label": "ハロゲンと銀塩　塩化銀、臭化銀、ヨウ化銀はいずれも水に溶けにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化銀、臭化銀、ヨウ化銀はいずれも水に溶けにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "これらの銀塩は水中では難溶性の沈殿になります。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q2-o4",
+          "number": 9,
+          "label": "ハロゲンと銀塩　塩化銀、臭化銀、ヨウ化銀は光で分解し、銀を生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化銀、臭化銀、ヨウ化銀は光で分解し、銀を生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "光によって銀イオンが還元され、金属の銀が生じます。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d3-q2-o5",
+          "number": 10,
+          "label": "ハロゲンと銀塩　塩化水素、臭化水素、ヨウ化水素は水溶液中でいずれも強酸としてはたらく。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化水素、臭化水素、ヨウ化水素は水溶液中でいずれも強酸としてはたらく。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水中でほぼ完全に電離し、H₃O⁺を生じます。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d4-q1-o1",
+          "number": 11,
+          "label": "高分子の単量体　テレフタル酸はポリエチレンテレフタラートの原料である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "テレフタル酸はポリエチレンテレフタラートの原料である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "テレフタル酸とエチレングリコールを縮合重合させるとPETが得られます。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d4-q1-o2",
+          "number": 12,
+          "label": "高分子の単量体　ヘキサメチレンジアミンとアジピン酸からナイロン66を作れる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘキサメチレンジアミンとアジピン酸からナイロン66を作れる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アミノ基とカルボキシ基が縮合して、アミド結合でつながります。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d4-q1-o3",
+          "number": 13,
+          "label": "高分子の単量体　ポリエチレンはエチレングリコールの縮合重合で作る。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ポリエチレンはエチレングリコールの縮合重合で作る。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "エチレンのC=Cを開いてつなぐ付加重合で得られます。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d4-q1-o4",
+          "number": 14,
+          "label": "高分子の単量体　酢酸ビニルはアセチレンに酢酸を付加させて合成できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸ビニルはアセチレンに酢酸を付加させて合成できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "合成した酢酸ビニルを重合させるとポリ酢酸ビニルになります。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-center-chem2008-d4-q1-o5",
+          "number": 15,
+          "label": "高分子の単量体　塩化ビニルを付加重合させるとポリ塩化ビニルになる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化ビニルを付加重合させるとポリ塩化ビニルになる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二重結合が開いて –CH₂–CHCl– の繰り返し構造ができます。",
+          "reference": {
+            "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2007",
+      "title": "2007年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2007-d2-q4-o1",
+          "number": 1,
+          "label": "酸化還元反応　酸化還元反応で酸化剤は還元される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酸化還元反応で酸化剤は還元される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酸化剤は相手から電子を受け取るため、自身の酸化数が下がります。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d2-q4-o2",
+          "number": 2,
+          "label": "酸化還元反応　過酸化水素は相手によって酸化剤としても還元剤としても働く。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過酸化水素は相手によって酸化剤としても還元剤としても働く。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "H₂O₂は還元されると水に、酸化されると酸素になります。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d2-q4-o3",
+          "number": 3,
+          "label": "酸化還元反応　硫酸酸性では、過マンガン酸カリウム1 molを完全に還元するのに過酸化水素1 molがちょうど必要である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸酸性では、過マンガン酸カリウム1 molを完全に還元するのに過酸化水素1 molがちょうど必要である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "MnO₄⁻一つが電子を五つ受け取り、H₂O₂一つが電子を二つ放出するので、1 molには2.5 mol必要です。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d2-q4-o4",
+          "number": 4,
+          "label": "酸化還元反応　硫酸銅(II)水溶液に鉄を入れると、銅(II)イオンは還元される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸銅(II)水溶液に鉄を入れると、銅(II)イオンは還元される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "鉄から電子を受け取ったCu²⁺が、単体の銅になります。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d2-q4-o5",
+          "number": 5,
+          "label": "酸化還元反応　カルシウムと水の反応では、カルシウムが酸化される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "カルシウムと水の反応では、カルシウムが酸化される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Caが電子を二つ失ってCa²⁺となり、水が還元されてH₂を生じます。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d3-q5-o1",
+          "number": 6,
+          "label": "遷移元素を含む水溶液　過マンガン酸カリウム水溶液の赤紫色は、マンガン(II)イオンの色である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸カリウム水溶液の赤紫色は、マンガン(II)イオンの色である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "赤紫色を示すのはマンガンの酸化数が+7のMnO₄⁻です。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d3-q5-o2",
+          "number": 7,
+          "label": "遷移元素を含む水溶液　硫酸銅(II)水溶液に水酸化ナトリウムを加えると、青白色の水酸化銅(II)が沈殿する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸銅(II)水溶液に水酸化ナトリウムを加えると、青白色の水酸化銅(II)が沈殿する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cu²⁺とOH⁻から難溶性のCu(OH)₂ができます。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d3-q5-o3",
+          "number": 8,
+          "label": "遷移元素を含む水溶液　塩化鉄(III)水溶液にアンモニア水を加えると、赤褐色の沈殿ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化鉄(III)水溶液にアンモニア水を加えると、赤褐色の沈殿ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アンモニア水から生じるOH⁻でFe(OH)₃が沈殿します。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d3-q5-o4",
+          "number": 9,
+          "label": "遷移元素を含む水溶液　クロム酸イオンの水溶液に鉛(II)イオンを加えると、黄色の沈殿ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "クロム酸イオンの水溶液に鉛(II)イオンを加えると、黄色の沈殿ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "黄色の難溶性塩PbCrO₄が生成します。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-center-chem2007-d3-q5-o5",
+          "number": 10,
+          "label": "遷移元素を含む水溶液　硝酸銀水溶液に水酸化ナトリウムを加えると、酸化銀の沈殿が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硝酸銀水溶液に水酸化ナトリウムを加えると、酸化銀の沈殿が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "生成する水酸化銀は不安定なので、Ag₂Oと水に変わります。",
+          "reference": {
+            "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-center-chem2006",
+      "title": "2006年度 センター試験 化学Ⅰ",
+      "questions": [
+        {
+          "id": "s-center-chem2006-d1-q2-o1",
+          "number": 1,
+          "label": "日常の化学物質　アセトアニリドは日常の洗剤の成分として用いられる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アセトアニリドは日常の洗剤の成分として用いられる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "アセトアニリドは染料などの合成原料として用いられる芳香族アミドです。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q2-o2",
+          "number": 2,
+          "label": "日常の化学物質　塩化カルシウムは乾燥剤に使われる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化カルシウムは乾燥剤に使われる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "空気中の水分を取り込む吸湿性があります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q2-o3",
+          "number": 3,
+          "label": "日常の化学物質　単体のケイ素は、集積回路や太陽電池に使われる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "単体のケイ素は、集積回路や太陽電池に使われる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "シリコンは電気伝導性を調整できる半導体です。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q2-o4",
+          "number": 4,
+          "label": "日常の化学物質　エチレンを重合させた高分子は、容器や袋に利用される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エチレンを重合させた高分子は、容器や袋に利用される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "付加重合で得られるポリエチレンは、加工しやすい樹脂です。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q2-o5",
+          "number": 5,
+          "label": "日常の化学物質　炭酸水素ナトリウムは、ベーキングパウダーに使われる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭酸水素ナトリウムは、ベーキングパウダーに使われる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酸や加熱によって生じるCO₂が、生地を膨らませます。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q5-o1",
+          "number": 6,
+          "label": "元素の分類　典型元素はすべて非金属元素である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "典型元素はすべて非金属元素である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "アルミニウムやナトリウムなど、金属の典型元素もあります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q5-o2",
+          "number": 7,
+          "label": "元素の分類　アルカリ土類金属は遷移元素である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アルカリ土類金属は遷移元素である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "アルカリ土類金属は2族の典型元素に含まれます。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q5-o3",
+          "number": 8,
+          "label": "元素の分類　アルカリ金属は2価の陽イオンになりやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アルカリ金属は2価の陽イオンになりやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "最外殻電子を一つ失い、1価の陽イオンになります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q5-o4",
+          "number": 9,
+          "label": "元素の分類　17族の元素の原子は、1価の陽イオンになりやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "17族の元素の原子は、1価の陽イオンになりやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "電子を一つ受け取り、1価の陰イオンになりやすいです。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d1-q5-o5",
+          "number": 10,
+          "label": "元素の分類　遷移元素には、一つの元素が複数の酸化数をとるものが多い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "遷移元素には、一つの元素が複数の酸化数をとるものが多い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "鉄が+2と+3をとるように、異なる数の電子が結合に関わります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d3-q1-o1",
+          "number": 11,
+          "label": "金属元素の化合物　二酸化マンガンはマンガン乾電池の負極に使われる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二酸化マンガンはマンガン乾電池の負極に使われる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "負極は亜鉛で、MnO₂は正極側で還元されます。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d3-q1-o2",
+          "number": 12,
+          "label": "金属元素の化合物　塩化鉛(II)は冷水に溶けにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化鉛(II)は冷水に溶けにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "PbCl₂の溶解度は冷水中では小さく、熱水では大きくなります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d3-q1-o3",
+          "number": 13,
+          "label": "金属元素の化合物　硫酸亜鉛の塩基性溶液に硫化水素を通じると亜鉛の硫化物が沈殿する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫酸亜鉛の塩基性溶液に硫化水素を通じると亜鉛の硫化物が沈殿する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "塩基性条件で硫化物イオンが生じやすく、ZnSの白色沈殿ができます。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d3-q1-o4",
+          "number": 14,
+          "label": "金属元素の化合物　クロム酸カリウム水溶液を硫酸で酸性にすると、二クロム酸イオンが生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "クロム酸カリウム水溶液を硫酸で酸性にすると、二クロム酸イオンが生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "H⁺を加えると、クロム酸イオンから二クロム酸イオンができる側に平衡が移ります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-center-chem2006-d3-q1-o5",
+          "number": 15,
+          "label": "金属元素の化合物　ハロゲン化銀に光を当てると、銀を生じることがある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ハロゲン化銀に光を当てると、銀を生じることがある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "光を受けた結晶ではAg⁺が還元されて金属の銀になります。",
+          "reference": {
+            "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
+            "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-tokyo-chem2020",
+      "title": "2020年度 東大化学",
+      "collection": "東大化学",
+      "questions": [
+        {
+          "id": "s-tokyo-chem2020-d2-qIa-o1",
+          "number": 1,
+          "label": "希ガスの性質　ヘリウム以外の希ガス原子は、高校化学の数え方で価電子を8個もつ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヘリウム以外の希ガス原子は、高校化学の数え方で価電子を8個もつ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "希ガスの最外殻は満たされており、高校化学では価電子を0個と数えます。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰア ①（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIa-o2",
+          "number": 2,
+          "label": "希ガスの性質　希ガスを用いた放電管では、封入した元素の種類によって発光色が異なる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "希ガスを用いた放電管では、封入した元素の種類によって発光色が異なる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "励起された原子が低いエネルギー状態に戻るとき、元素に固有の波長の光を出します。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰア ②（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIa-o3",
+          "number": 3,
+          "label": "希ガスの性質　第一イオン化エネルギーが最大の原子はヘリウムである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "第一イオン化エネルギーが最大の原子はヘリウムである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "小さい第一電子殻の電子が原子核に強く引き付けられています。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰア ③（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIa-o4",
+          "number": 4,
+          "label": "希ガスの性質　クリプトン原子とヨウ化物イオンI⁻は電子数が等しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "クリプトン原子とヨウ化物イオンI⁻は電子数が等しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Krは36個、I⁻は53＋1＝54個です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰア ④（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIa-o5",
+          "number": 5,
+          "label": "希ガスの性質　アルゴンのモル質量は塩化水素より大きいので、アルゴンの沸点は塩化水素より高い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アルゴンのモル質量は塩化水素より大きいので、アルゴンの沸点は塩化水素より高い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "極性分子HClには双極子間の引力が働きます。無極性の原子Arの沸点はHClより低くなります。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰア ⑤（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIb-o1",
+          "number": 6,
+          "label": "空気中の成分の分離　空気中の窒素・酸素・アルゴン・水蒸気・二酸化炭素のうち、水酸化ナトリウム水溶液によって除かれる成分は二酸化炭素である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "空気中の窒素・酸素・アルゴン・水蒸気・二酸化炭素のうち、水酸化ナトリウム水溶液によって除かれる成分は二酸化炭素である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酸性酸化物のCO₂はNaOHと反応して炭酸塩などになります。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰイ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIb-o2",
+          "number": 7,
+          "label": "空気中の成分の分離　窒素・酸素・アルゴンを含む混合気体を赤熱した銅に通すと、酸素が除かれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "窒素・酸素・アルゴンを含む混合気体を赤熱した銅に通すと、酸素が除かれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "銅が酸素と反応して酸化銅になり、気相中の酸素が消費されます。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰイ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIb-o3",
+          "number": 8,
+          "label": "空気中の成分の分離　窒素・アルゴン・水蒸気の混合気体を濃硫酸に通すと、アルゴンが除去される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "窒素・アルゴン・水蒸気の混合気体を濃硫酸に通すと、アルゴンが除去される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "濃硫酸の吸湿性で除かれるのは水蒸気です。アルゴンはそのまま通過します。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰイ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIe-o1",
+          "number": 9,
+          "label": "亜硝酸アンモニウムと酸化数　NH₄NO₂が分解してN₂と水になるとき、二種類の窒素の酸化数は−3と+3から、それぞれ0になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "NH₄NO₂が分解してN₂と水になるとき、二種類の窒素の酸化数は−3と+3から、それぞれ0になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "NH₄⁺のNは−3、NO₂⁻のNは+3です。単体N₂のNの酸化数は0です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅰオ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIIh-o1",
+          "number": 10,
+          "label": "分子やイオンの立体構造　シアン化水素HCNの三つの原子は一直線上に並ぶ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "シアン化水素HCNの三つの原子は一直線上に並ぶ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "中央のCの周囲にはHとの単結合とNとの三重結合の二方向に電子対領域があり、直線形になります。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅱク（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIIh-o2",
+          "number": 11,
+          "label": "分子やイオンの立体構造　ニトロニウムイオンNO₂⁺は直線形である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ニトロニウムイオンNO₂⁺は直線形である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "中央Nには孤立電子対がなく、二つの結合領域が反対方向に並びます。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅱク（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIIh-o3",
+          "number": 12,
+          "label": "分子やイオンの立体構造　亜硝酸イオンNO₂⁻の立体構造は直線形である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "亜硝酸イオンNO₂⁻の立体構造は直線形である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "中央Nには孤立電子対が一組あり、二つの結合と合わせて三つの電子対領域になるため折れ線形です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅱク（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIIh-o4",
+          "number": 13,
+          "label": "分子やイオンの立体構造　オゾンO₃では三つの酸素原子が一直線上に並ぶ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "オゾンO₃では三つの酸素原子が一直線上に並ぶ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "中央のOに孤立電子対があり、分子は折れ線形です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅱク（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d2-qIIh-o5",
+          "number": 14,
+          "label": "分子やイオンの立体構造　アジ化物イオンN₃⁻は直線形である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アジ化物イオンN₃⁻は直線形である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "中央Nの結合領域が左右の二方向にあり、中央に孤立電子対がない構造です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第2問 Ⅱク（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d3-qIb-o1",
+          "number": 15,
+          "label": "炭酸の電離平衡　炭酸の第二段階の電離定数は [H⁺][CO₃²⁻] / [H₂CO₃] である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭酸の第二段階の電離定数は [H⁺][CO₃²⁻] / [H₂CO₃] である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "第二段階はHCO₃⁻ ⇄ H⁺＋CO₃²⁻なので、分母は[HCO₃⁻]です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第3問 Ⅰイ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=17"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d3-qIb-o2",
+          "number": 16,
+          "label": "炭酸の電離平衡　炭酸水素ナトリウムだけを溶かした水溶液で、炭素を含む溶存種がH₂CO₃、HCO₃⁻、CO₃²⁻だけなら、それらの濃度の和は[Na⁺]と等しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭酸水素ナトリウムだけを溶かした水溶液で、炭素を含む溶存種がH₂CO₃、HCO₃⁻、CO₃²⁻だけなら、それらの濃度の和は[Na⁺]と等しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "外部とのCO₂の出入りがない条件では、NaHCO₃由来の炭素1原子につきNa⁺が一つあります。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第3問 Ⅰイ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=17"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2020-d3-qIb-o3",
+          "number": 17,
+          "label": "炭酸の電離平衡　炭酸水素ナトリウム水溶液の電荷収支では、CO₃²⁻の濃度に掛ける係数は1である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭酸水素ナトリウム水溶液の電荷収支では、CO₃²⁻の濃度に掛ける係数は1である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "CO₃²⁻は負電荷を二つもつので、[Na⁺]＋[H⁺]＝[OH⁻]＋[HCO₃⁻]＋2[CO₃²⁻]です。",
+          "reference": {
+            "label": "出典 · 2020年度 東大化学 第3問 Ⅰイ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2021/08/b2d2bd10103e3bd88258ef78cbd2cc45.pdf#page=17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-tokyo-chem2019",
+      "title": "2019年度 東大化学",
+      "collection": "東大化学",
+      "questions": [
+        {
+          "id": "s-tokyo-chem2019-d2-qIc-o1",
+          "number": 1,
+          "label": "水素・酸素燃料電池　リン酸を電解質とする水素・酸素燃料電池では、水素を供給する電極が負極になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "リン酸を電解質とする水素・酸素燃料電池では、水素を供給する電極が負極になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水素が酸化され、H₂ → 2H⁺＋2e⁻ で外部回路へ電子を送り出します。",
+          "reference": {
+            "label": "出典 · 2019年度 東大化学 第2問 Ⅰウ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2020/01/6202aff8d52cd9bd0083d4b34ec3ebb4.pdf#page=9"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2019-d2-qIc-o2",
+          "number": 2,
+          "label": "水素・酸素燃料電池　酸性の水素・酸素燃料電池では、酸素が正極で酸化されて水になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酸性の水素・酸素燃料電池では、酸素が正極で酸化されて水になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "酸素は電子を受け取るので還元です。半反応はO₂＋4H⁺＋4e⁻ → 2H₂Oです。",
+          "reference": {
+            "label": "出典 · 2019年度 東大化学 第2問 Ⅰウ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2020/01/6202aff8d52cd9bd0083d4b34ec3ebb4.pdf#page=9"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2019-d2-qIe-o1",
+          "number": 3,
+          "label": "燃料電池の発電効率　水素1 molが反応し、電圧0.50 Vの燃料電池から電子2 mol分の電荷が流れるとき、燃焼熱286 kJ/molに対する発電効率は約34%である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水素1 molが反応し、電圧0.50 Vの燃料電池から電子2 mol分の電荷が流れるとき、燃焼熱286 kJ/molに対する発電効率は約34%である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "電荷は2×96485 C、電力量は0.50×2×96485 J＝約96.5 kJです。96.5÷286×100≒34%になります。",
+          "reference": {
+            "label": "出典 · 2019年度 東大化学 第2問 Ⅰオ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2020/01/6202aff8d52cd9bd0083d4b34ec3ebb4.pdf#page=9"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2019-d3-qIa-o1",
+          "number": 4,
+          "label": "ヨウ素滴定　ヨウ素1 molと過不足なく反応するチオ硫酸イオンは2 molである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヨウ素1 molと過不足なく反応するチオ硫酸イオンは2 molである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "I₂＋2S₂O₃²⁻ → 2I⁻＋S₄O₆²⁻ と表されます。",
+          "reference": {
+            "label": "出典 · 2019年度 東大化学 第3問 Ⅰア（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2020/01/6202aff8d52cd9bd0083d4b34ec3ebb4.pdf#page=15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-tokyo-chem2018",
+      "title": "2018年度 東大化学",
+      "collection": "東大化学",
+      "questions": [
+        {
+          "id": "s-tokyo-chem2018-d3-qIIg-o1",
+          "number": 1,
+          "label": "メタンの水蒸気改質　メタンと水蒸気からCOとH₂を生じる主反応では、メタン1 molに対して水素が2 mol生成する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "メタンと水蒸気からCOとH₂を生じる主反応では、メタン1 molに対して水素が2 mol生成する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "生成物COに酸素原子が一つ必要なので、反応物はCH₄＋H₂Oです。H原子は計六つあり、H₂は3 molです。",
+          "reference": {
+            "label": "出典 · 2018年度 東大化学 第3問 Ⅱキ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/11/ffacb36294ef0c084265ec3f6d33586c.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2018-d3-qIIh-o1",
+          "number": 2,
+          "label": "メタノール合成の平衡　気相の反応 CO＋2H₂ ⇄ CH₃OH では、温度を一定にして圧縮するとメタノールの生成側が有利になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "気相の反応 CO＋2H₂ ⇄ CH₃OH では、温度を一定にして圧縮するとメタノールの生成側が有利になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "気体3 molから1 molになる向きが、圧力上昇に対して有利になります。",
+          "reference": {
+            "label": "出典 · 2018年度 東大化学 第3問 Ⅱク（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/11/ffacb36294ef0c084265ec3f6d33586c.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2018-d3-qIIi-o1",
+          "number": 3,
+          "label": "平衡時の物質量　CO 1.56 molとH₂ 2.72 molから気相でCH₃OHを合成し、平衡時にH₂が0.24 mol残ったなら、できたCH₃OHは1.24 molである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "CO 1.56 molとH₂ 2.72 molから気相でCH₃OHを合成し、平衡時にH₂が0.24 mol残ったなら、できたCH₃OHは1.24 molである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "消費したH₂は2.48 molです。CH₃OH 1 molを作るのにH₂を2 mol使います。",
+          "reference": {
+            "label": "出典 · 2018年度 東大化学 第3問 Ⅱケ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/11/ffacb36294ef0c084265ec3f6d33586c.pdf#page=15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-tokyo-chem2017",
+      "title": "2017年度 東大化学",
+      "collection": "東大化学",
+      "questions": [
+        {
+          "id": "s-tokyo-chem2017-d2-qIIf-o1",
+          "number": 1,
+          "label": "窒素の酸化数　硝酸のNの酸化数は+5、アンモニアのNの酸化数は−3である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硝酸のNの酸化数は+5、アンモニアのNの酸化数は−3である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "HNO₃ではHを+1、Oを−2とし、NH₃ではHを+1とすると、それぞれ中性を満たすNの値になります。",
+          "reference": {
+            "label": "出典 · 2017年度 東大化学 第2問 Ⅱカ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/11/85f072ca952d950eccc0a0df7666e423.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2017-d2-qIIj-o1",
+          "number": 2,
+          "label": "二酸化窒素の二量化　2NO₂からN₂O₄ができる二量化は吸熱反応である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "2NO₂からN₂O₄ができる二量化は吸熱反応である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "NO₂の不対電子どうしでN–N結合ができる際に熱が放出されます。",
+          "reference": {
+            "label": "出典 · 2017年度 東大化学 第2問 Ⅱコ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/11/85f072ca952d950eccc0a0df7666e423.pdf#page=8"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2017-d3-qIIe-o1",
+          "number": 3,
+          "label": "アンモニア合成と触媒　N₂＋3H₂ ⇄ 2NH₃ の条件を同じにして触媒だけを加えると、早く平衡に達するが平衡時の生成率は変わらない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "N₂＋3H₂ ⇄ 2NH₃ の条件を同じにして触媒だけを加えると、早く平衡に達するが平衡時の生成率は変わらない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "触媒は正・逆両方向の反応を速めます。一定温度の平衡定数は変えません。",
+          "reference": {
+            "label": "出典 · 2017年度 東大化学 第3問 Ⅱオ（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/11/85f072ca952d950eccc0a0df7666e423.pdf#page=13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-tokyo-chem2016",
+      "title": "2016年度 東大化学",
+      "collection": "東大化学",
+      "questions": [
+        {
+          "id": "s-tokyo-chem2016-d2-qIe-o1",
+          "number": 1,
+          "label": "スズと酸化還元　塩酸酸性で塩化スズ(II)を還元剤としてニトロベンゼンに作用させると、アニリン塩酸塩が得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩酸酸性で塩化スズ(II)を還元剤としてニトロベンゼンに作用させると、アニリン塩酸塩が得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ニトロ基がアミノ基へ還元され、生成したアニリンは酸性溶液中でプロトンを受け取ります。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第2問 Ⅰオ ①（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d2-qIe-o2",
+          "number": 2,
+          "label": "スズと酸化還元　過マンガン酸カリウムの酸性水溶液に塩化スズ(II)水溶液を加えると、黒色のマンガン酸化物が沈殿する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸カリウムの酸性水溶液に塩化スズ(II)水溶液を加えると、黒色のマンガン酸化物が沈殿する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "十分に酸性なら過マンガン酸イオンはMn²⁺まで還元され、水溶液中に残ります。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第2問 Ⅰオ ②（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d2-qIe-o3",
+          "number": 3,
+          "label": "スズと酸化還元　塩化スズ(II)水溶液に亜鉛板を浸すと、亜鉛板にスズが析出する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化スズ(II)水溶液に亜鉛板を浸すと、亜鉛板にスズが析出する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "亜鉛はスズよりもイオン化傾向が大きく、自身が酸化されてSn²⁺を還元します。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第2問 Ⅰオ ③（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d2-qIe-o4",
+          "number": 4,
+          "label": "スズと酸化還元　スズめっきした鉄板が傷ついて鉄が露出すると、湿った空気中で鉄がさびる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "スズめっきした鉄板が傷ついて鉄が露出すると、湿った空気中で鉄がさびる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "鉄はスズより酸化されやすく、露出部の鉄が電子を手放します。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第2問 Ⅰオ ④（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d2-qIe-o5",
+          "number": 5,
+          "label": "スズと酸化還元　酢酸酸性の酢酸銀水溶液に塩化スズ(II)を滴下すると、銀の析出にともなって塩素が発生する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸酸性の酢酸銀水溶液に塩化スズ(II)を滴下すると、銀の析出にともなって塩素が発生する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Sn²⁺がSn⁴⁺へ酸化され、Ag⁺が還元されます。塩化物イオンが酸化されてCl₂が出る反応ではありません。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第2問 Ⅰオ ⑤（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=12"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d3-qIe-o1",
+          "number": 6,
+          "label": "実験の記録　薬品の飛散に備えて保護具を着用したことは、実験方法に記録できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "薬品の飛散に備えて保護具を着用したことは、実験方法に記録できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "手袋や保護眼鏡などの安全対策も、実際に行った実験操作の一部です。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第3問 Ⅰオ ①（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=20"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d3-qIe-o2",
+          "number": 7,
+          "label": "実験の記録　参考書と観察結果が違う場合、実験レポートの結果欄には参考書どおりの現象を書けばよい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "参考書と観察結果が違う場合、実験レポートの結果欄には参考書どおりの現象を書けばよい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "結果は実際の観察を記録します。参考書と異なった理由は考察で検討します。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第3問 Ⅰオ ②（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=20"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d3-qIe-o3",
+          "number": 8,
+          "label": "実験の記録　指示された温度と異なる温度で測定した場合、レポートには実際に測定した温度を書く。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "指示された温度と異なる温度で測定した場合、レポートには実際に測定した温度を書く。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "温度は測定結果の解釈と再現性に関わる条件です。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第3問 Ⅰオ ③（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=20"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d3-qIe-o4",
+          "number": 9,
+          "label": "実験の記録　3回のうち1回だけ異なる結果が出たら、その測定は失敗と決め、残り2回だけをレポートに書けばよい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "3回のうち1回だけ異なる結果が出たら、その測定は失敗と決め、残り2回だけをレポートに書けばよい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "異なる値も報告し、測定を除外するなら根拠と手続きを示します。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第3問 Ⅰオ ④（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=20"
+          }
+        },
+        {
+          "id": "s-tokyo-chem2016-d3-qIe-o5",
+          "number": 10,
+          "label": "実験の記録　別の実験で見つけた性質と参考書の記述を比べることは、考察に含めてよい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "別の実験で見つけた性質と参考書の記述を比べることは、考察に含めてよい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "観察した事実と既知の説明を照らし合わせて、解釈を検討できます。",
+          "reference": {
+            "label": "出典 · 2016年度 東大化学 第3問 Ⅰオ ⑤（問題冊子）",
+            "url": "https://toudainyuushi.com/wp-content/uploads/2018/08/q2016kagaku-1.pdf#page=20"
+          }
+        }
+      ]
     }
   ]
 }
