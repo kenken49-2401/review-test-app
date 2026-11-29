@@ -87,7 +87,7 @@ progress::-webkit-progress-value { background: var(--accent); border-radius: 5px
 progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .quiz-page { max-width: 680px; margin-inline: auto; }
 .quiz-card { gap: 16px; }
-.quiz-actions { display: flex; justify-content: end; padding-bottom: env(safe-area-inset-bottom); }
+.quiz-actions { display: flex; justify-content: end; gap: 10px; padding-bottom: env(safe-area-inset-bottom); }
 .quiz-actions button { min-width: 155px; }
 .prompt { font-size: clamp(1.35rem, 4.6vw, 2rem); white-space: pre-line; overflow-wrap: anywhere; }
 .choices { display: grid; gap: 9px; }
@@ -142,7 +142,7 @@ details[open] summary { margin-bottom: 7px; }
   main { padding-top: 24px; }
   .roomy { gap: 18px; }
   .section-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .quiz-page.answered { padding-bottom: 72px; }
+  .quiz-page.has-quiz-actions { padding-bottom: 72px; }
   .quiz-actions {
     position: fixed;
     z-index: 2;
@@ -151,5 +151,5 @@ details[open] summary { margin-bottom: 7px; }
     background: var(--white);
     border-top: 1px solid var(--line);
   }
-  .quiz-actions button { width: 100%; }
+  .quiz-actions button { flex: 1; min-width: 0; }
 }

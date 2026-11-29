@@ -460,7 +460,7 @@ function openSection(section) {
 }
 
 function openQuiz(questions, title) {
-  session = { questions, title, position: 0, selected: null, correct: 0, missed: [] };
+  session = { questions, title, position: 0, answers: new Map(), correct: 0, missed: [] };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
 }
@@ -498,8 +498,14 @@ function questionImage(question, showExcerpt) {
   return container;
 }
 
+function moveQuiz(offset) {
+  session.position += offset;
+  showQuiz(true);
+  window.scrollTo(0, 0);
+}
+
 function showQuiz(moveFocus) {
-  const { questions, position, title } = session;
+  const { questions, position, title, answers } = session;
   const question = questions[position];
   if (!question) return showSummary(moveFocus);
   const imageOnly = question.kind === 'source';
@@ -523,14 +529,13 @@ function showQuiz(moveFocus) {
   const explanation = el('section', null, 'explanation stack');
   explanation.hidden = true;
   const actions = el('div', null, 'quiz-actions');
-  actions.hidden = true;
-  const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => {
-    session.position += 1;
-    session.selected = null;
-    showQuiz(true);
-    window.scrollTo(0, 0);
-  });
-  actions.append(next);
+  actions.hidden = position === 0 && !answers.has(position);
+  body.classList.toggle('has-quiz-actions', !actions.hidden);
+  const previous = button('前の問題', () => moveQuiz(-1), 'secondary');
+  previous.hidden = position === 0;
+  const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => moveQuiz(1));
+  next.hidden = !answers.has(position);
+  actions.append(previous, next);
   function showAnswer(index) {
     const correct = question.answer === index;
     choices.forEach((choiceButton, choiceIndex) => {
@@ -602,12 +607,13 @@ function showQuiz(moveFocus) {
       explanation.hidden = false;
     }
     actions.hidden = false;
-    body.classList.add('answered');
+    next.hidden = false;
+    body.classList.add('has-quiz-actions');
   }
 
   function submit(index) {
-    if (session.selected !== null) return;
-    session.selected = index;
+    if (answers.has(position)) return;
+    answers.set(position, index);
     const correct = question.answer === index;
     record(question, correct);
     document.querySelector('#storage-warning').hidden = !storageFailed;
@@ -636,7 +642,7 @@ function showQuiz(moveFocus) {
   const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   options.append(...choices);
   feedback.hidden = true;
-  if (session.selected !== null) showAnswer(session.selected);
+  if (answers.has(position)) showAnswer(answers.get(position));
   const card = panel(context, progress);
   card.classList.add('quiz-card');
   const instruction = question.instruction ?? instructions[question.kind];
@@ -657,6 +663,7 @@ function showSummary(moveFocus) {
   if (missed.length) {
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
   }
+  summary.append(button('前の問題', () => moveQuiz(-1), 'secondary'));
   summary.append(button('問題一覧に戻る', () => { location.hash = 'home'; }, 'secondary'));
   body.append(heading('練習結果', title), summary);
   render(body, moveFocus);
