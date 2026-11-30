@@ -25,7 +25,7 @@ const instructions = {
 };
 let sections = [];
 const subjectBanks = [
-  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=8' },
+  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=3' },
 ];
 const sectionsBySubject = new Map();
@@ -631,10 +631,181 @@ function examPassage(reference, heading, sourceLink) {
   return reader;
 }
 
+function showQuestionExplanation(explanation, question, note) {
+  const imageOnly = question.kind === 'source';
+  const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
+  if (note) {
+    explanation.replaceChildren(el('h3', '解説'));
+    if (note.quality === 'image') {
+      explanation.append(el('p', 'この問題の訳や詳しい理由は、原文を判読できた範囲でのみ表示します。', 'explanation-notice'));
+    } else if (note.quality === 'auto') {
+      explanation.append(el('p', '自動生成の学習補足', 'explanation-notice'));
+    }
+    if (note.review) {
+      explanation.append(el('p', '教材との照合メモ　' + note.review, 'explanation-notice'));
+    }
+    const details = el('dl', null, 'explanation-details');
+    const translationLabel = hasAnswerDisagreement && note.alternatives ? '解説での解答を入れた和訳' : '和訳';
+    for (const [label, text] of [['語句の意味', note.words], [translationLabel, note.translation]]) {
+      if (text) details.append(el('dt', label), el('dd', text));
+    }
+    if (details.childElementCount) explanation.append(details);
+    const reasons = el('ul', null, 'reason-list');
+    for (const [i, reason] of note.reasons.entries()) {
+      const item = el('li', null, i === question.answer ? 'reason-correct' : '');
+      const choice = imageOnly ? note.choices?.[i] ?? question.choices[i] : question.choices[i];
+      const mark = hasAnswerDisagreement
+        ? (i === question.answer ? '登録済みの解答' : i === note.analysisChoice ? '解説での解答' : '')
+        : (i === question.answer ? '正解' : '不正解');
+      const caption = el('div', null, 'reason-caption');
+      caption.append(el('strong', choice));
+      if (mark) caption.append(el('span', mark, 'reason-tag'));
+      item.append(caption);
+      const alternative = note.alternatives?.[i];
+      if (alternative) {
+        const example = el('blockquote', null, 'choice-example');
+        const sentence = el('p', alternative.sentence);
+        sentence.lang = 'en';
+        example.append(sentence);
+        if (alternative.translation) {
+          const translation = el('p', null, 'choice-translation');
+          if (alternative.machineTranslation) translation.append(el('span', '訳の目安', 'muted'));
+          translation.append(alternative.translation);
+          example.append(translation);
+        }
+        item.append(example);
+      }
+      item.append(el('p', alternative?.reason ?? reason));
+      reasons.append(item);
+    }
+    explanation.append(reasons);
+    explanation.hidden = false;
+  } else if (!question.explanation) {
+    explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
+    explanation.hidden = false;
+  }
+}
+
+const diagrams = {
+  globe: { instruction: 'Fill in the blanks.', alt: '地球儀の図。引き出し線と空欄 (11)〜(17) がある。' },
+  body: { instruction: 'Match each part with its name.', alt: '全身の図。体の各部に番号 (1)〜(12) が付いている。' },
+  face: { instruction: 'Match each part with its name.', alt: '顔の図。顔の各部に番号 (13)〜(20) が付いている。' },
+};
+
+function recordQuizAnswer(question, position, response, correct) {
+  session.answers.set(position, response);
+  record(question, correct);
+  session.correct += Number(correct);
+  if (!correct) session.missed.push(question);
+}
+
+function showDiagramQuiz(question, moveFocus) {
+  const { questions, position, title, answers, drafts } = session;
+  const { instruction, alt } = diagrams[question.diagram];
+  let first = position;
+  let end = position + 1;
+  while (questions[first - 1]?.diagram === question.diagram) first -= 1;
+  while (questions[end]?.diagram === question.diagram) end += 1;
+  const group = questions.slice(first, end);
+  const graded = group.every((_, index) => answers.has(first + index));
+
+  const body = el('div', null, 'roomy quiz-page');
+  const startNumber = group[0].number;
+  const endNumber = group.at(-1).number;
+  const range = group.length > 1 && group.length === endNumber - startNumber + 1
+    ? startNumber + '〜' + endNumber : group.map(item => item.number).join('・');
+  const context = el('p', titlesByQuestion.get(question.id) + ' · 問題 ' + range, 'muted');
+  const prompt = el('h2', instruction, 'prompt');
+  prompt.lang = 'en';
+  const progress = progressBar(graded ? end : first, questions.length, '練習の進捗');
+  const figure = el('img', null, 'matching-diagram');
+  figure.src = './question-diagrams/' + question.diagram + '.svg';
+  figure.alt = alt;
+
+  const terms = el('ol', null, 'diagram-terms');
+  terms.type = 'a';
+  terms.lang = 'en';
+  terms.setAttribute('aria-label', '選択肢');
+  terms.append(...question.choices.map(choice => el('li', choice)));
+
+  const form = el('form', null, 'stack');
+  const worksheet = el('div', null, 'diagram-worksheet');
+  const sheet = el('fieldset', null, 'diagram-sheet');
+  sheet.append(el('legend', '解答欄'));
+  const rows = el('div', null, 'diagram-rows');
+  const symbols = question.choices.map((_, index) => String.fromCharCode(97 + index));
+  const choices = [['', '―'], ...symbols.map((symbol, index) => [String(index), symbol]), ['-1', '分からない']];
+  const fields = group.map((item, index) => {
+    const key = first + index;
+    const [label, field] = select(String(item.number), choices, String(answers.get(key) ?? drafts.get(key) ?? ''));
+    field.setAttribute('aria-label', '問題 ' + item.number + ' の解答');
+    field.required = true;
+    field.disabled = graded;
+    field.addEventListener('change', () => drafts.set(key, field.value));
+    if (graded) label.dataset.result = answers.get(key) === item.answer ? 'correct' : 'wrong';
+    rows.append(label);
+    return field;
+  });
+  sheet.append(rows);
+  worksheet.append(figure, terms, sheet);
+  form.append(worksheet);
+  const results = el('div', null, 'stack diagram-results');
+  if (graded) {
+    const correct = group.filter((item, index) => answers.get(first + index) === item.answer).length;
+    const result = el('p', correct + ' / ' + group.length + '問正解', 'feedback');
+    result.setAttribute('role', 'status');
+    results.append(result);
+    for (const [index, item] of group.entries()) {
+      const detail = el('details');
+      const mark = answers.get(first + index) === item.answer ? '正解' : '不正解';
+      detail.append(el('summary', item.number + '　' + mark + ' · ' + symbols[item.answer] + '. ' + item.choices[item.answer]));
+      const explanation = el('section', null, 'explanation stack');
+      showQuestionExplanation(explanation, item, item.note ?? explanations[item.id]);
+      detail.append(explanation);
+      results.append(detail);
+    }
+  } else {
+    const grade = el('button', '答え合わせ', 'primary');
+    grade.type = 'submit';
+    form.append(grade);
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      group.forEach((item, index) => {
+        const key = first + index;
+        const response = Number(fields[index].value);
+        recordQuizAnswer(item, key, response, item.answer === response);
+        drafts.delete(key);
+      });
+      if (!questions[end] || titlesByQuestion.get(questions[end].id) !== titlesByQuestion.get(question.id)) {
+        void requestSync();
+      }
+      showQuiz(false);
+      const result = app.querySelector('.diagram-results [role="status"]');
+      result.tabIndex = -1;
+      result.focus();
+    });
+  }
+
+  const card = panel(context, progress, prompt, form, results);
+  card.classList.add('quiz-card');
+  if (question.source) card.append(questionImage(question, false));
+  const actions = el('div', null, 'quiz-actions');
+  if (first > 0) actions.append(button('前の問題', () => moveQuiz(first - position - 1), 'secondary'));
+  if (graded) {
+    const next = end === questions.length ? '結果を見る' : '次の問題';
+    actions.append(button(next, () => moveQuiz(end - position)));
+  }
+  actions.hidden = !actions.childElementCount;
+  body.classList.toggle('has-quiz-actions', !actions.hidden);
+  body.append(heading(title), card, actions);
+  render(body, moveFocus);
+}
+
 function showQuiz(moveFocus) {
   const { questions, position, title, answers } = session;
   const question = questions[position];
   if (!question) return showSummary(moveFocus);
+  if (question.diagram) return showDiagramQuiz(question, moveFocus);
   const imageOnly = question.kind === 'source';
   const { answerFields } = question;
   const isCorrect = response => answerFields
@@ -689,56 +860,7 @@ function showQuiz(moveFocus) {
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
-    if (note) {
-      explanation.replaceChildren(el('h3', '解説'));
-      if (note.quality === 'image') {
-        explanation.append(el('p', 'この問題の訳や詳しい理由は、原文を判読できた範囲でのみ表示します。', 'explanation-notice'));
-      } else if (note.quality === 'auto') {
-        explanation.append(el('p', '自動生成の学習補足', 'explanation-notice'));
-      }
-      if (note.review) {
-        explanation.append(el('p', '教材との照合メモ　' + note.review, 'explanation-notice'));
-      }
-      const details = el('dl', null, 'explanation-details');
-      const translationLabel = hasAnswerDisagreement && note.alternatives ? '解説での解答を入れた和訳' : '和訳';
-      for (const [label, text] of [['語句の意味', note.words], [translationLabel, note.translation]]) {
-        if (text) details.append(el('dt', label), el('dd', text));
-      }
-      if (details.childElementCount) explanation.append(details);
-      const reasons = el('ul', null, 'reason-list');
-      for (const [i, reason] of note.reasons.entries()) {
-        const item = el('li', null, i === question.answer ? 'reason-correct' : '');
-        const choice = imageOnly ? note.choices?.[i] ?? question.choices[i] : question.choices[i];
-        const mark = hasAnswerDisagreement
-          ? (i === question.answer ? '登録済みの解答' : i === note.analysisChoice ? '解説での解答' : '')
-          : (i === question.answer ? '正解' : '不正解');
-        const caption = el('div', null, 'reason-caption');
-        caption.append(el('strong', choice));
-        if (mark) caption.append(el('span', mark, 'reason-tag'));
-        item.append(caption);
-        const alternative = note.alternatives?.[i];
-        if (alternative) {
-          const example = el('blockquote', null, 'choice-example');
-          const sentence = el('p', alternative.sentence);
-          sentence.lang = 'en';
-          example.append(sentence);
-          if (alternative.translation) {
-            const translation = el('p', null, 'choice-translation');
-            if (alternative.machineTranslation) translation.append(el('span', '訳の目安', 'muted'));
-            translation.append(alternative.translation);
-            example.append(translation);
-          }
-          item.append(example);
-        }
-        item.append(el('p', alternative?.reason ?? reason));
-        reasons.append(item);
-      }
-      explanation.append(reasons);
-      explanation.hidden = false;
-    } else if (!question.explanation) {
-      explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
-      explanation.hidden = false;
-    }
+    showQuestionExplanation(explanation, question, note);
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -746,13 +868,9 @@ function showQuiz(moveFocus) {
 
   function submit(response) {
     if (answers.has(position)) return;
-    answers.set(position, response);
+    recordQuizAnswer(question, position, response, isCorrect(response));
     if (Array.isArray(response)) session.drafts.set(position, response);
-    const correct = isCorrect(response);
-    record(question, correct);
     document.querySelector('#storage-warning').hidden = !storageFailed;
-    session.correct += Number(correct);
-    if (!correct) session.missed.push(question);
     showAnswer(response);
     const upcoming = questions[position + 1];
     if (!upcoming || titlesByQuestion.get(upcoming.id) !== titlesByQuestion.get(question.id)) {

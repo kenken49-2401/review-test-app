@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 273">
+  <defs>
+    <clipPath id="globe"><circle cx="117" cy="135" r="92"/></clipPath>
+  </defs>
+  <circle cx="117" cy="135" r="92" fill="#f2f9fc"/>
+  <g clip-path="url(#globe)" fill="#d4e2e9" stroke="#8396a2" stroke-width="1.1" stroke-linejoin="round">
+    <path d="M27 99 39 85 54 78 61 69 78 71 91 65 101 55 111 61 123 55 141 58 150 62 162 62 178 72 184 83 178 89 168 86 163 99 152 103 145 113 134 118 132 128 126 125 119 114 113 114 106 109 103 118 98 131 91 128 86 114 77 114 75 109 64 107 60 117 54 112 52 102 45 102 43 111 33 114 28 121Z"/>
+    <path d="M31 120 38 119 47 125 51 137 59 143 53 149 48 161 44 176 37 186 32 177 34 160 26 148 24 132Z"/>
+    <path d="m138 120 7 9 1 10 7 2 4 7-5 3-6-7-8-11-3-9Zm15 32 9-4 10 4 5 6-5 5-12-4-8 1Zm24-32 6-5 2-9 5-7 1 8-4 8-6 9Z"/>
+    <path d="M140 181 149 174 156 174 160 167 167 172 174 169 181 177 188 179 194 189 190 200 179 205 170 202 164 194 154 196 144 200 139 193Z" fill="#879eab" stroke="#59717f"/>
+    <path d="m190 211 6-4 2 4-5 7-4-2Zm-18-1 6 1-2 5-4-1Z"/>
+    <path d="M64 220 76 216 92 219 103 216 118 219 132 216 147 220 167 223 152 230 96 232Z"/>
+  </g>
+  <g fill="none" stroke="#516978" stroke-width="1.15">
+    <circle cx="117" cy="135" r="92" stroke="#263f4d" stroke-width="1.8"/>
+    <ellipse cx="117" cy="135" rx="67" ry="92"/>
+    <ellipse cx="117" cy="135" rx="30" ry="92"/>
+    <path d="M117 43v184M57 66h120M39 91h156M39 179h156M57 204h120"/>
+  </g>
+  <g fill="none" stroke="#1e3442" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 135h47m88 0h64M39 91h185M170 111q7-25 47-58M172 189q15 20 38 17M134 211q20 17 66 19"/>
+  </g>
+  <g fill="#1e3442">
+    <circle cx="117" cy="43" r="4"/><circle cx="170" cy="111" r="4"/><circle cx="224" cy="91" r="4"/>
+    <circle cx="224" cy="135" r="4"/><circle cx="172" cy="189" r="4"/><circle cx="134" cy="211" r="4"/><circle cx="117" cy="227" r="4"/>
+  </g>
+  <g fill="#172c39" font-family="Arial, sans-serif" font-size="17">
+    <text x="117" y="29" text-anchor="middle">the (11)</text>
+    <text x="260" y="33" text-anchor="middle">the Northern<tspan x="260" dy="21">(12)</tspan></text>
+    <text x="237" y="97">(13)</text>
+    <text x="237" y="141">the (14)</text>
+    <text x="266" y="188" text-anchor="middle">the Australian<tspan x="266" dy="21">(15)</tspan></text>
+    <text x="208" y="235">(16)</text>
+    <text x="117" y="256" text-anchor="middle">the (17)</text>
+  </g>
+  <rect x="78" y="123" width="78" height="24" rx="3" fill="#f2f9fc"/>
+  <text x="117" y="141" text-anchor="middle" fill="#172c39" font-family="Arial, sans-serif" font-size="17" font-weight="700">GLOBE</text>
+</svg>
