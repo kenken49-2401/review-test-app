@@ -26,7 +26,7 @@ const instructions = {
 let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=8' },
-  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=2' },
+  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=3' },
 ];
 const sectionsBySubject = new Map();
 let activeSubject = 'english';

@@ -8512,6 +8512,4177 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-titech-chem2026",
+      "title": "2026年度 東京科学大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2026-q1-o1",
+          "number": 1,
+          "label": "金属とオキソ酸　ナトリウムもカリウムも、自然界では通常、単体の金属として産出しない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナトリウムもカリウムも、自然界では通常、単体の金属として産出しない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "いずれも反応性の高いアルカリ金属で、天然では塩などの化合物に含まれます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題1 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q1-o2",
+          "number": 2,
+          "label": "金属とオキソ酸　マグネシウムとカルシウムは、どちらも常温の水に入れてもほぼ反応しない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マグネシウムとカルシウムは、どちらも常温の水に入れてもほぼ反応しない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "カルシウムは室温の水と反応して水素を放出します。マグネシウムの冷水との反応は遅いです。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題1 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q1-o3",
+          "number": 3,
+          "label": "金属とオキソ酸　Mg・Ca・Baの炭酸塩と硫酸塩は、いずれも水に溶けにくい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Mg・Ca・Baの炭酸塩と硫酸塩は、いずれも水に溶けにくい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "炭酸塩は難溶ですが、硫酸マグネシウムは水に溶けます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題1 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q1-o4",
+          "number": 4,
+          "label": "金属とオキソ酸　濃硝酸に入れると、亜鉛とアルミニウムは両方とも表面が不動態になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "濃硝酸に入れると、亜鉛とアルミニウムは両方とも表面が不動態になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "アルミニウムは緻密な酸化被膜に保護されます。高校化学で亜鉛は濃硝酸による不動態を作る金属に含めません。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題1 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q1-o5",
+          "number": 5,
+          "label": "金属とオキソ酸　単体のスズが反応するのは酸の水溶液だけで、強塩基の水溶液とは反応しない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "単体のスズが反応するのは酸の水溶液だけで、強塩基の水溶液とは反応しない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "スズは両性金属です。強塩基の水溶液にも溶けます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題1 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q1-o6",
+          "number": 6,
+          "label": "金属とオキソ酸　硫黄・塩素・窒素の各オキソ酸では、中心原子の酸化数が低いものほど強い酸になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫黄・塩素・窒素の各オキソ酸では、中心原子の酸化数が低いものほど強い酸になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "同じ元素のオキソ酸では、一般に中心原子の酸化数が高いほど共役塩基が安定になり、酸性が強まります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題1 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=3"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q2-o1",
+          "number": 7,
+          "label": "金属イオンの系統分析　Pb²⁺を含む混合溶液に希塩酸を加えて生じる沈殿の主成分に含まれる金属は、単体なら希硫酸によく溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Pb²⁺を含む混合溶液に希塩酸を加えて生じる沈殿の主成分に含まれる金属は、単体なら希硫酸によく溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "沈殿はPbCl₂です。単体のPbは表面に難溶性のPbSO₄ができるため、希硫酸に溶けにくいです。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q2-o2",
+          "number": 8,
+          "label": "金属イオンの系統分析　酸性で沈殿した硫化銅を希硝酸で加熱して溶かし、過剰のアンモニア水を加えると、液は深青色になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酸性で沈殿した硫化銅を希硝酸で加熱して溶かし、過剰のアンモニア水を加えると、液は深青色になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cu²⁺にNH₃が配位し、深青色のテトラアンミン銅(II)イオンを生じます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q2-o3",
+          "number": 9,
+          "label": "金属イオンの系統分析　Fe(OH)₃に含まれる金属である鉄の単体12 gを過剰の希硫酸に完全に溶かすと、0.20 molより多くの水素が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Fe(OH)₃に含まれる金属である鉄の単体12 gを過剰の希硫酸に完全に溶かすと、0.20 molより多くの水素が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Fe 1 molからH₂が1 mol生じます。12÷55.8≒0.215 molです。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q2-o4",
+          "number": 10,
+          "label": "金属イオンの系統分析　亜鉛イオンの系統分析で沈殿するZnSでは、代表的な結晶構造で亜鉛の配位数は4である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "亜鉛イオンの系統分析で沈殿するZnSでは、代表的な結晶構造で亜鉛の配位数は4である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "閃亜鉛鉱型・ウルツ鉱型のいずれでも、亜鉛の周囲には4個の硫化物イオンが配置されます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q2-o5",
+          "number": 11,
+          "label": "金属イオンの系統分析　炭酸カルシウム0.20 gを過剰の希塩酸で完全に分解すると、2.7×10⁻³ molを超えるCO₂が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭酸カルシウム0.20 gを過剰の希塩酸で完全に分解すると、2.7×10⁻³ molを超えるCO₂が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "CaCO₃とCO₂は物質量比1:1です。0.20÷100＝2.0×10⁻³ molになります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q2-o6",
+          "number": 12,
+          "label": "金属イオンの系統分析　系統分離後にろ液に残ったK⁺からできる塩化カリウムでは、K⁺の方がCl⁻より小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "系統分離後にろ液に残ったK⁺からできる塩化カリウムでは、K⁺の方がCl⁻より小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "両イオンは等電子ですが、陽子数が多いK⁺の方が電子を強く引き付けます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q5-o1",
+          "number": 13,
+          "label": "立方格子と最近接原子　原子半径が等しい単純立方・体心立方・面心立方の間で、単位格子の辺の長さが最も近いのは単純立方と体心立方で、後者と前者の長さの比は2:√3である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "原子半径が等しい単純立方・体心立方・面心立方の間で、単位格子の辺の長さが最も近いのは単純立方と体心立方で、後者と前者の長さの比は2:√3である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "それぞれの辺は2r、4r/√3、2√2rです。最初の2つの差が最小となります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題5 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q5-o2",
+          "number": 14,
+          "label": "立方格子と最近接原子　単純立方格子と面心立方格子には、単位格子当たりの原子が1:4の比で含まれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "単純立方格子と面心立方格子には、単位格子当たりの原子が1:4の比で含まれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "頂点の寄与は8×1/8＝1個で、面心立方ではさらに6×1/2＝3個が加わります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題5 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q5-o3",
+          "number": 15,
+          "label": "立方格子と最近接原子　原子の質量と半径が等しい単純立方・体心立方・面心立方の結晶を同じ質量ずつ取ると、最大の体積は最小の体積の√2倍になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "原子の質量と半径が等しい単純立方・体心立方・面心立方の結晶を同じ質量ずつ取ると、最大の体積は最小の体積の√2倍になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "最大は単純立方、最小は面心立方です。原子1個当たりの体積の比は(2r)³ : (2√2r)³/4＝√2:1です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題5 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q5-o4",
+          "number": 16,
+          "label": "立方格子と最近接原子　体心立方と面心立方の最近接原子の個数の比は2:3である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "体心立方と面心立方の最近接原子の個数の比は2:3である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "体心立方は8個、面心立方は12個が最近接原子です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題5 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q5-o5",
+          "number": 17,
+          "label": "立方格子と最近接原子　単純立方・体心立方・面心立方で第2近接原子を数えると、最も多い結晶でも6個になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "単純立方・体心立方・面心立方で第2近接原子を数えると、最も多い結晶でも6個になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "単純立方では面の対角線方向に第2近接原子が12個あります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題5 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q5-o6",
+          "number": 18,
+          "label": "立方格子と最近接原子　単純立方・体心立方・面心立方のうち、充填率が50%を下回る格子がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "単純立方・体心立方・面心立方のうち、充填率が50%を下回る格子がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "最小の単純立方の充填率でもπ/6≒52.4%です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題5 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=11"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o1",
+          "number": 19,
+          "label": "物質の性質と粒子　天然のダイヤモンドには炭素13が含まれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "天然のダイヤモンドには炭素13が含まれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "炭素には天然に存在する安定同位体¹²Cと¹³Cがあり、天然の炭素結晶にも両方が含まれます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o2",
+          "number": 20,
+          "label": "物質の性質と粒子　大気圧でF₂、Cl₂、Br₂、I₂を比べると、この順で融点と沸点は上がる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "大気圧でF₂、Cl₂、Br₂、I₂を比べると、この順で融点と沸点は上がる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "原子・分子が大きくなるにつれ分散力が強まります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o3",
+          "number": 21,
+          "label": "物質の性質と粒子　大気圧でHClの沸点は、HFとHBrのどちらよりも低い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "大気圧でHClの沸点は、HFとHBrのどちらよりも低い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "HFは水素結合を作ります。HBrはHClより分散力が強く働きます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o4",
+          "number": 22,
+          "label": "物質の性質と粒子　温度が同じ理想気体としてのHeとNeを比べると、原子の平均速度の大きさはNeの方が大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "温度が同じ理想気体としてのHeとNeを比べると、原子の平均速度の大きさはNeの方が大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "同じ温度では平均運動エネルギーが等しく、軽いHeの方が平均の速さは大きくなります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o5",
+          "number": 23,
+          "label": "物質の性質と粒子　MgCl₂の溶解度が水100 gに対して70 gのとき、MgCl₂·6H₂Oを水に加え続けても飽和には達しない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "MgCl₂の溶解度が水100 gに対して70 gのとき、MgCl₂·6H₂Oを水に加え続けても飽和には達しない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "六水和物の無水塩と結晶水は95:108で、水100 g換算で約88 gの無水塩を供給する比です。溶解度70 gを上回るので飽和できます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o6",
+          "number": 24,
+          "label": "物質の性質と粒子　墨汁に含まれるにかわは、炭素の微粒子が凝集しにくくなるように働く。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "墨汁に含まれるにかわは、炭素の微粒子が凝集しにくくなるように働く。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "にかわは保護コロイドとして粒子を覆い、分散を安定させます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q6-o7",
+          "number": 25,
+          "label": "物質の性質と粒子　水分子では、酸素の周りに共有電子対と非共有電子対がそれぞれ2組ある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水分子では、酸素の周りに共有電子対と非共有電子対がそれぞれ2組ある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2本のO–H結合が共有電子対に当たり、酸素にはほかに孤立電子対が2組あります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題6 ⑦（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=13"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q7-o1",
+          "number": 26,
+          "label": "反応エンタルピー　化学反応が自発的に進むときは、どの場合も生成物のエンタルピーが反応物より低い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "化学反応が自発的に進むときは、どの場合も生成物のエンタルピーが反応物より低い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "反応の自発性にはエントロピー変化も関わります。吸熱でも自発的に進む反応があります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題7 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q7-o2",
+          "number": 27,
+          "label": "反応エンタルピー　黒鉛・水素・メタンの燃焼エンタルピーとH–H結合エネルギーだけで、メタンのC–H結合エネルギーが求まる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "黒鉛・水素・メタンの燃焼エンタルピーとH–H結合エネルギーだけで、メタンのC–H結合エネルギーが求まる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "得られるのは黒鉛などからの生成エンタルピーです。黒鉛を気体の炭素原子にするエンタルピーも必要です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題7 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q7-o3",
+          "number": 28,
+          "label": "反応エンタルピー　燃焼エンタルピーがメタン−891 kJ/mol、エタノール−1368 kJ/molなら、同じ熱量を得る際にエタノールの方がCO₂を少なく出す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "燃焼エンタルピーがメタン−891 kJ/mol、エタノール−1368 kJ/molなら、同じ熱量を得る際にエタノールの方がCO₂を少なく出す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "放出熱量当たりのCO₂量はメタンが1/891、エタノールが2/1368 mol/kJで、後者の方が多くなります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題7 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q7-o4",
+          "number": 29,
+          "label": "反応エンタルピー　水の凝固のエンタルピー変化は正で、水の蒸発のエンタルピー変化は負である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水の凝固のエンタルピー変化は正で、水の蒸発のエンタルピー変化は負である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "凝固では熱を放出するので負、蒸発には熱が必要なので正です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題7 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q7-o5",
+          "number": 30,
+          "label": "反応エンタルピー　標準状態での黒鉛の燃焼エンタルピーは、気体CO₂の標準生成エンタルピーと等しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "標準状態での黒鉛の燃焼エンタルピーは、気体CO₂の標準生成エンタルピーと等しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "どちらも C(黒鉛)＋O₂(気体) → CO₂(気体) のエンタルピー変化です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題7 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q7-o6",
+          "number": 31,
+          "label": "反応エンタルピー　同じ反応物と生成物の間の反応エンタルピーは、触媒を入れると変化する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "同じ反応物と生成物の間の反応エンタルピーは、触媒を入れると変化する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "始状態と終状態が同じなら反応エンタルピーは変わりません。触媒は反応経路と活性化エネルギーを変えます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題7 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=15"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q12-o1",
+          "number": 32,
+          "label": "アルケンの構造決定　鎖式アルケンにBr₂を1分子付加すると分子量が約2.90倍になり、還元的なオゾン分解でヨードホルム反応を示さない異なる2種を生じる。鏡像異性体を区別しないと、このアルケンの候補は5種である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鎖式アルケンにBr₂を1分子付加すると分子量が約2.90倍になり、還元的なオゾン分解でヨードホルム反応を示さない異なる2種を生じる。鏡像異性体を区別しないと、このアルケンの候補は5種である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "分子量は160÷1.90≒84でC₆H₁₂です。末端型CH₂=CH–C₄H₉が4種、CH₂=C(C₂H₅)₂が1種で、合計5種です。大学の「出題意図」には4種とありますが、ここではこの数え上げと代々木ゼミナールの解答例に従っています。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q12-o2",
+          "number": 33,
+          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンが、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、二重結合の片端はCH₂である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₆H₁₂の鎖式アルケンが、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、二重結合の片端はCH₂である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "内部アルケンは片端にメチル基を持ちヨードホルム反応を示す生成物を生じるか、3-ヘキセンのように両端から同じ生成物を生じます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q12-o3",
+          "number": 34,
+          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、水素を付加すると同じアルカンになる組がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、水素を付加すると同じアルカンになる組がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "3-メチル-1-ペンテンと2-エチル-1-ブテンは、どちらも3-メチルペンタンになります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q12-o4",
+          "number": 35,
+          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、不斉炭素を持つものがある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、不斉炭素を持つものがある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "3-メチル-1-ペンテンの3位はH、メチル、エチル、ビニルの4種類と結合しています。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q12-o5",
+          "number": 36,
+          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの臭素付加物には、不斉炭素のないものもある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの臭素付加物には、不斉炭素のないものもある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "CH₂=C(C₂H₅)₂の付加生成物では、Brが結合した片方の炭素にエチル基が2つ、もう片方にHが2つあります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q12-o6",
+          "number": 37,
+          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンが還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、生成物はどちらも銀鏡反応を示す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₆H₁₂の鎖式アルケンが還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、生成物はどちらも銀鏡反応を示す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "CH₂=C(C₂H₅)₂の分解では、ホルムアルデヒドのほかにケトンの3-ペンタノンが生じ、後者は銀鏡反応を示しません。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q13-o1",
+          "number": 38,
+          "label": "芳香族化合物の反応　クメン、フェノール、ナトリウムフェノキシド、トルエン、スチレン、安息香酸、ニトロベンゼン、アニリンのうち、金属を含まず酸性にすると水層に移りやすいものはアニリンだけである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "クメン、フェノール、ナトリウムフェノキシド、トルエン、スチレン、安息香酸、ニトロベンゼン、アニリンのうち、金属を含まず酸性にすると水層に移りやすいものはアニリンだけである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "アニリンは酸を加えるとアンモニウム塩となります。安息香酸やフェノールは塩基で塩になりやすくなります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q13-o2",
+          "number": 39,
+          "label": "芳香族化合物の反応　クメン、トルエン、スチレンのうち、全原子が同一平面に位置できる化合物はスチレンだけである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "クメン、トルエン、スチレンのうち、全原子が同一平面に位置できる化合物はスチレンだけである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "クメンとトルエンにはsp³炭素があります。スチレンは環とビニル基を共平面に配置できます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q13-o3",
+          "number": 40,
+          "label": "芳香族化合物の反応　フェノールを塩基触媒下でホルムアルデヒドと反応させると、熱可塑性樹脂ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フェノールを塩基触媒下でホルムアルデヒドと反応させると、熱可塑性樹脂ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "網目状に架橋するフェノール樹脂は熱硬化性です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q13-o4",
+          "number": 41,
+          "label": "芳香族化合物の反応　ナトリウムフェノキシド水溶液に二酸化炭素を十分に通じると、フェノールが生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナトリウムフェノキシド水溶液に二酸化炭素を十分に通じると、フェノールが生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水中で生じる炭酸はフェノールより強い酸で、フェノキシドにH⁺を渡します。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q13-o5",
+          "number": 42,
+          "label": "芳香族化合物の反応　スチレンC₆H₅CH=CH₂の水素を1個だけ塩素で置き換えると、構造異性体が5種できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "スチレンC₆H₅CH=CH₂の水素を1個だけ塩素で置き換えると、構造異性体が5種できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "環の置換位置がオルト・メタ・パラの3通り、側鎖の置換位置は2通りです。立体異性体は数えません。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q13-o6",
+          "number": 43,
+          "label": "芳香族化合物の反応　アニリンをジアゾ化し、ナトリウムフェノキシドとカップリングさせるとメチルオレンジになる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アニリンをジアゾ化し、ナトリウムフェノキシドとカップリングさせるとメチルオレンジになる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "この組合せではヒドロキシアゾベンゼンが生じます。メチルオレンジにはジメチルアミノ基とスルホン酸基が必要です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q14-o1",
+          "number": 44,
+          "label": "天然高分子　セルロースの加水分解で得る単糖とガラクトースを組み合わせた二糖がスクロースである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "セルロースの加水分解で得る単糖とガラクトースを組み合わせた二糖がスクロースである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "セルロースから得られるのはグルコースです。スクロースはグルコースとフルクトースからなり、ガラクトースとの二糖はラクトースです。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題14 ①（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=29"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q14-o2",
+          "number": 45,
+          "label": "天然高分子　高校化学で用いる一般的な糖の検出試験では、セルロースが還元性を示す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "高校化学で用いる一般的な糖の検出試験では、セルロースが還元性を示す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "セルロースは不溶性の高分子で、鎖1本に対して還元末端が1つしかなく、通常の試験で還元性は検出されません。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題14 ②（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=29"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q14-o3",
+          "number": 46,
+          "label": "天然高分子　アミラーゼがデンプンを加水分解して生じる二糖は、フェーリング液を還元できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アミラーゼがデンプンを加水分解して生じる二糖は、フェーリング液を還元できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "生成するマルトースには開環できる還元末端があります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題14 ③（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=29"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q14-o4",
+          "number": 47,
+          "label": "天然高分子　核酸を構成する基本単位はヌクレオチドである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "核酸を構成する基本単位はヌクレオチドである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "塩基・糖・リン酸からなるヌクレオチドが、糖とリン酸を介してつながります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題14 ④（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=29"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q14-o5",
+          "number": 48,
+          "label": "天然高分子　タンパク質を濃硝酸で処理してから塩基を加えるキサントプロテイン反応で、アラニン残基を検出できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "タンパク質を濃硝酸で処理してから塩基を加えるキサントプロテイン反応で、アラニン残基を検出できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "この呈色反応は芳香環を持つ残基が対象です。アラニンの側鎖はメチル基です。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題14 ⑤（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=29"
+          }
+        },
+        {
+          "id": "s-titech-chem2026-q14-o6",
+          "number": 49,
+          "label": "天然高分子　システインを含むタンパク質を強塩基で加熱し、酢酸鉛(II)を加えると白色の沈殿ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "システインを含むタンパク質を強塩基で加熱し、酢酸鉛(II)を加えると白色の沈殿ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "硫黄を含む残基から生じる硫化物イオンはPb²⁺と反応し、黒色のPbSになります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題14 ⑥（問題冊子）",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=29"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
+    },
+    {
+      "id": "s-titech-chem2025",
+      "title": "2025年度 東京科学大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2025-q1-o2",
+          "number": 1,
+          "label": "鉄・マンガンと遷移金属　Fe²⁺を含む水溶液を希硝酸を加えて煮沸し、冷まして十分なアンモニア水を加えると、赤褐色の沈殿が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Fe²⁺を含む水溶液を希硝酸を加えて煮沸し、冷まして十分なアンモニア水を加えると、赤褐色の沈殿が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "硝酸でFe²⁺がFe³⁺に酸化され、アンモニア水が供給するOH⁻によってFe(OH)₃が沈殿します。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題1 ②（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q1-o3",
+          "number": 2,
+          "label": "鉄・マンガンと遷移金属　鉄の原子番号はマンガンよりも大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鉄の原子番号はマンガンよりも大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "鉄は26、マンガンは25です。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題1 ③（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q1-o4",
+          "number": 3,
+          "label": "鉄・マンガンと遷移金属　Mn²⁺とCu²⁺を含む水溶液を適切に塩基性にして硫化水素を通じると、両金属の硫化物が沈殿する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Mn²⁺とCu²⁺を含む水溶液を適切に塩基性にして硫化水素を通じると、両金属の硫化物が沈殿する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "塩基性では硫化水素の電離が進み、S²⁻の濃度が高くなるため、MnSとCuSのどちらも生じます。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題1 ④（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q1-o6",
+          "number": 4,
+          "label": "鉄・マンガンと遷移金属　Al、Fe、Mn、Cu、Agのうち、常温で電気伝導率が最も大きい金属はCuである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Al、Fe、Mn、Cu、Agのうち、常温で電気伝導率が最も大きい金属はCuである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "この中で最大なのはAgです。Cuは電気伝導率が高く、入手性などもあって導線に広く使われます。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題1 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q6-o2",
+          "number": 5,
+          "label": "状態図と化学結合　水の三重点の圧力は1気圧未満で、二酸化炭素の三重点の圧力は1気圧を超える。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水の三重点の圧力は1気圧未満で、二酸化炭素の三重点の圧力は1気圧を超える。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水は約0.006気圧、CO₂は約5気圧です。したがって1気圧でドライアイスを加熱しても液体にはなりません。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題6 ②（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q6-o3",
+          "number": 6,
+          "label": "状態図と化学結合　圧力を上げると、水と二酸化炭素はいずれも融点と沸点が上昇する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "圧力を上げると、水と二酸化炭素はいずれも融点と沸点が上昇する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "水では氷より液体の方が密度が大きく、圧力を上げると液体が安定になるため、通常の範囲で融点が下がります。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題6 ③（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q6-o4",
+          "number": 7,
+          "label": "状態図と化学結合　金属の単体はすべて、25 ℃・1気圧で固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "金属の単体はすべて、25 ℃・1気圧で固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "水銀の融点は約−39 ℃なので、25 ℃では液体です。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題6 ④（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q6-o5",
+          "number": 8,
+          "label": "状態図と化学結合　固体のケイ素の原子間には金属結合が働いている。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "固体のケイ素の原子間には金属結合が働いている。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "ケイ素結晶では各Si原子が周囲の4原子と共有結合し、三次元の網目をつくります。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題6 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q6-o6",
+          "number": 9,
+          "label": "状態図と化学結合　アンモニウムイオンの四つのN–H結合は等価である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アンモニウムイオンの四つのN–H結合は等価である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "NH₃がH⁺と配位結合して生じますが、できたNH₄⁺は正四面体形で、四つの結合に差はありません。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題6 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q6-o7",
+          "number": 10,
+          "label": "状態図と化学結合　塩化ナトリウムは固体でも融解した状態でも電気を通す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化ナトリウムは固体でも融解した状態でも電気を通す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "固体ではNa⁺とCl⁻が結晶格子の位置に拘束されます。融解するとイオンが移動して電荷を運べます。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題6 ⑦（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q7-o1",
+          "number": 11,
+          "label": "希薄溶液の沸点と凝固点　一定圧力で、同じ質量モル濃度の希薄な硝酸カリウム水溶液とスクロース水溶液を比べると、硝酸カリウム水溶液の方が沸点が高い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一定圧力で、同じ質量モル濃度の希薄な硝酸カリウム水溶液とスクロース水溶液を比べると、硝酸カリウム水溶液の方が沸点が高い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "硝酸カリウムはK⁺とNO₃⁻に分かれ、溶質粒子の濃度がスクロースより大きくなるため、沸点上昇も大きくなります。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題7 ①（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q7-o3",
+          "number": 12,
+          "label": "希薄溶液の沸点と凝固点　水を主体とするエタノール水溶液を一定圧力で加熱して沸騰させると、沸騰開始後もしばらく液温は上昇し得る。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水を主体とするエタノール水溶液を一定圧力で加熱して沸騰させると、沸騰開始後もしばらく液温は上昇し得る。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "この組成では蒸気にエタノールが多く移り、残った液の水の割合が増えます。液の組成変化に伴って沸点が上がります。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題7 ③（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q7-o5",
+          "number": 13,
+          "label": "希薄溶液の沸点と凝固点　同じ質量モル濃度の希薄なKNO₃水溶液とNaCl水溶液を混ぜると、完全電離を仮定しても一定圧力でNaCl水溶液単独より沸点が高くなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "同じ質量モル濃度の希薄なKNO₃水溶液とNaCl水溶液を混ぜると、完全電離を仮定しても一定圧力でNaCl水溶液単独より沸点が高くなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "いずれも1式量からイオン2個を生じます。同じ質量モル濃度なら、混合しても溶媒1 kgあたりの溶質粒子数は変わりません。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題7 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q7-o6",
+          "number": 14,
+          "label": "希薄溶液の沸点と凝固点　溶媒の水の質量も溶質の物質量も等しいNaCl水溶液とスクロース水溶液がある。NaClが完全電離し、NaCl水溶液の凝固点が−0.04 ℃なら、全量を混ぜた凝固点は約−0.03 ℃である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "溶媒の水の質量も溶質の物質量も等しいNaCl水溶液とスクロース水溶液がある。NaClが完全電離し、NaCl水溶液の凝固点が−0.04 ℃なら、全量を混ぜた凝固点は約−0.03 ℃である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "スクロースは電離しないので、単独での凝固点降下はNaClの半分の0.02 ℃です。水の量が等しく、混合後の降下度は(0.04+0.02)/2 = 0.03 ℃です。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題7 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q11-o2",
+          "number": 15,
+          "label": "芳香族化合物と樹脂　スチレンの付加重合で得るポリスチレンは、熱可塑性樹脂である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "スチレンの付加重合で得るポリスチレンは、熱可塑性樹脂である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "分子鎖の間をつなぐ網目構造がなく、加熱によって軟化します。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題11 ②（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q11-o6",
+          "number": 16,
+          "label": "芳香族化合物と樹脂　ナフタレンの水素2個を臭素に置き換えると、置換位置の異なる構造異性体は10種類できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナフタレンの水素2個を臭素に置き換えると、置換位置の異なる構造異性体は10種類できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二つの位置の組を環の対称性で整理すると、1,2・1,3・1,4・1,5・1,6・1,7・1,8・2,3・2,6・2,7の10通りです。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題11 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q12-o4",
+          "number": 17,
+          "label": "アルケンの結合と構造　CH₂=C(CH₂CH₃)–C(CH₃)₃ の分子には、水素原子が直接結合していない炭素原子が二つある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "CH₂=C(CH₂CH₃)–C(CH₃)₃ の分子には、水素原子が直接結合していない炭素原子が二つある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "二重結合をつくる置換側の炭素と、三つのメチル基をもつ第四級炭素の2個です。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題12 ④（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q12-o5",
+          "number": 18,
+          "label": "アルケンの結合と構造　CH₂=C(CH₂CH₃)–C(CH₃)₃ の二重結合をつくる炭素原子の一方には、エチル基が直接結合している。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "CH₂=C(CH₂CH₃)–C(CH₃)₃ の二重結合をつくる炭素原子の一方には、エチル基が直接結合している。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "括弧内の–CH₂CH₃がエチル基で、二重結合の置換側の炭素に直接ついています。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題12 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q13-o4",
+          "number": 19,
+          "label": "デンプンとセルロース　デンプンのヨウ素呈色は加熱すると弱まり、冷やすと元の色が現れる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "デンプンのヨウ素呈色は加熱すると弱まり、冷やすと元の色が現れる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "加熱によってアミロースのらせんが崩れ、取り込まれていたヨウ素が外れます。冷却するとらせんが再形成され、呈色が戻ります。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題13 ④（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q13-o5",
+          "number": 20,
+          "label": "デンプンとセルロース　加水分解していないデンプン溶液をフェーリング液と加熱すると、通常の糖類の還元性試験で赤色沈殿が得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "加水分解していないデンプン溶液をフェーリング液と加熱すると、通常の糖類の還元性試験で赤色沈殿が得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "デンプンは還元末端の割合が非常に小さく、通常の試験では還元性を示さないと扱います。加水分解によってできるグルコースはCu₂Oの赤色沈殿を生じます。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題13 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        },
+        {
+          "id": "s-titech-chem2025-q13-o6",
+          "number": 21,
+          "label": "デンプンとセルロース　セルロースをシュバイツァー試薬に溶かし、細い穴から希硫酸中に押し出すと、再生繊維のキュプラができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "セルロースをシュバイツァー試薬に溶かし、細い穴から希硫酸中に押し出すと、再生繊維のキュプラができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "銅(II)アンミン錯体によりセルロースを溶解できます。酸性にすると錯体が分解し、セルロースが繊維状に再生します。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題13 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
+    },
+    {
+      "id": "s-titech-chem2024",
+      "title": "2024年度 東工大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2024-q1-o1",
+          "number": 1,
+          "label": "非金属元素と化合物　フッ化銀(I)は水に溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フッ化銀(I)は水に溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "AgFは水に溶けます。難溶性のAgCl、AgBr、AgIとの違いが問われています。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q1-o2",
+          "number": 2,
+          "label": "非金属元素と化合物　フッ化水素の水溶液は強酸である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フッ化水素の水溶液は強酸である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "HFは水中で一部しか電離しない弱酸です。HCl、HBr、HIの水溶液は強酸です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q1-o3",
+          "number": 3,
+          "label": "非金属元素と化合物　一酸化窒素は無色の気体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一酸化窒素は無色の気体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "NO自体には色がありません。空気中の酸素で酸化されると赤褐色のNO₂が生じます。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q1-o4",
+          "number": 4,
+          "label": "非金属元素と化合物　一酸化炭素は金属酸化物を還元できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一酸化炭素は金属酸化物を還元できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "例えば Fe₂O₃ + 3CO → 2Fe + 3CO₂ では、COが酸素を受け取ってCO₂に酸化されます。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q1-o5",
+          "number": 5,
+          "label": "非金属元素と化合物　ハロゲン単体の酸化力は、フッ素の方が塩素よりも強い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ハロゲン単体の酸化力は、フッ素の方が塩素よりも強い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "F₂がF⁻になる傾向はCl₂がCl⁻になる傾向より強く、標準電極電位もF₂/F⁻の方が大きくなります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q1-o6",
+          "number": 6,
+          "label": "非金属元素と化合物　硫化水素を塩素で酸化すると硫黄が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "硫化水素を塩素で酸化すると硫黄が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "H₂S + Cl₂ → S + 2HCl では、硫黄の酸化数が−2から0になります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o1",
+          "number": 7,
+          "label": "鉛・鉄・銀・亜鉛　鉛は常温の水に触れると激しく反応する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鉛は常温の水に触れると激しく反応する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "鉛は常温の水と激しく反応する金属ではありません。ナトリウムやカリウムは常温の水と激しく反応します。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o2",
+          "number": 8,
+          "label": "鉛・鉄・銀・亜鉛　鉛と銀はいずれも遷移元素である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鉛と銀はいずれも遷移元素である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Agは11族の遷移元素、Pbは14族の典型元素です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o3",
+          "number": 9,
+          "label": "鉛・鉄・銀・亜鉛　Pb、Fe、Ag、Znの中で熱伝導率が最も大きいのはZnである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Pb、Fe、Ag、Znの中で熱伝導率が最も大きいのはZnである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "この4種ではAgの熱伝導率が最も大きく、Znのおよそ4倍です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o4",
+          "number": 10,
+          "label": "鉛・鉄・銀・亜鉛　イオン化傾向はFe、Zn、Pb、Agの順に小さくなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "イオン化傾向はFe、Zn、Pb、Agの順に小さくなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "正しい順はZn > Fe > Pb > Agです。例えばZnはFe²⁺を還元してFeを析出させます。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o5",
+          "number": 11,
+          "label": "鉛・鉄・銀・亜鉛　原子番号はFe、Zn、Ag、Pbの順に大きくなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "原子番号はFe、Zn、Ag、Pbの順に大きくなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "この順に26、30、47、82です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o6",
+          "number": 12,
+          "label": "鉛・鉄・銀・亜鉛　銀は常温の濃硝酸に溶けない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "銀は常温の濃硝酸に溶けない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "濃硝酸は酸化剤として働き、AgをAg⁺に酸化します。このときNO₂が発生します。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q2-o7",
+          "number": 13,
+          "label": "鉛・鉄・銀・亜鉛　Zn²⁺水溶液に過剰のアンモニア水を加え、硫化水素を通じると白色沈殿が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Zn²⁺水溶液に過剰のアンモニア水を加え、硫化水素を通じると白色沈殿が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "塩基性では硫化水素の電離が進み、難溶性の硫化亜鉛ZnSが白く沈殿します。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q6-o1",
+          "number": 14,
+          "label": "沸点・蒸気圧・溶解度積　常圧では、ネオンよりもアルゴンの沸点が高い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "常圧では、ネオンよりもアルゴンの沸点が高い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Ar原子の電子雲の方が大きく分極しやすいため、原子間の分散力が強くなります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題6 ①（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q6-o5",
+          "number": 15,
+          "label": "沸点・蒸気圧・溶解度積　液体の水と飽和水蒸気が共存する密閉容器を等温で圧縮して全圧を2倍にすると、共存する空気の分圧は2倍を超える。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "液体の水と飽和水蒸気が共存する密閉容器を等温で圧縮して全圧を2倍にすると、共存する空気の分圧は2倍を超える。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水蒸気の分圧pₛは飽和蒸気圧に保たれます。初めの空気の分圧をpₐとすると、圧縮後の空気の分圧は2(pₐ+pₛ)−pₛ = 2pₐ+pₛです。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題6 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q6-o7",
+          "number": 16,
+          "label": "沸点・蒸気圧・溶解度積　FeSとCuSを比べると、FeSの方が溶解度積が小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "FeSとCuSを比べると、FeSの方が溶解度積が小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "FeSの方が溶解度積が大きいので、硫化物イオンの濃度が低い酸性条件では、CuSが沈殿してもFeSは沈殿しにくくなります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題6 ⑦（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q7-o1",
+          "number": 17,
+          "label": "マルトースの分解と酵素　マルトースの初濃度を0.020から0.030 mol/Lに変えると初速度が0.0042から0.0063 mol/(L·s)になった。この2組の測定値は、初速度が濃度に比例する式と整合する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マルトースの初濃度を0.020から0.030 mol/Lに変えると初速度が0.0042から0.0063 mol/(L·s)になった。この2組の測定値は、初速度が濃度に比例する式と整合する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "濃度も速度も1.5倍です。どちらも速度を濃度で割ると0.21 s⁻¹になります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題7 ①（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q7-o2",
+          "number": 18,
+          "label": "マルトースの分解と酵素　マルトースの分解速度が0.021 mol/(L·s)なら、同じ反応でグルコースができる速度も0.021 mol/(L·s)である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マルトースの分解速度が0.021 mol/(L·s)なら、同じ反応でグルコースができる速度も0.021 mol/(L·s)である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "マルトース1分子の加水分解でグルコースは2分子できます。したがって生成速度は0.042 mol/(L·s)です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題7 ②（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q7-o5",
+          "number": 19,
+          "label": "マルトースの分解と酵素　マルトースの加水分解を酵素で速めても、同じ初状態と終状態の間の反応エンタルピーは変わらない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マルトースの加水分解を酵素で速めても、同じ初状態と終状態の間の反応エンタルピーは変わらない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酵素は活性化エネルギーを下げます。反応エンタルピーは初状態と終状態の差なので、途中の経路に依存しません。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題7 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q7-o6",
+          "number": 20,
+          "label": "マルトースの分解と酵素　酵素には、他の条件をそろえたときに活性が最大になる温度がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酵素には、他の条件をそろえたときに活性が最大になる温度がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "低温では反応はゆっくり進み、高温ではタンパク質である酵素の立体構造が崩れて活性が下がることがあります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題7 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q11-o1",
+          "number": 21,
+          "label": "アルコールとエーテルの異性体　鎖式飽和のC₅H₁₂Oの構造異性体のうち、不斉炭素が1個あるものは4種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鎖式飽和のC₅H₁₂Oの構造異性体のうち、不斉炭素が1個あるものは4種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2-ペンタノール、2-メチル-1-ブタノール、3-メチル-2-ブタノール、2-メトキシブタンの4種類です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題11 ①（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q11-o2",
+          "number": 22,
+          "label": "アルコールとエーテルの異性体　鎖式飽和のC₅H₁₂Oの構造異性体には、不斉炭素が2個あるものが存在する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鎖式飽和のC₅H₁₂Oの構造異性体には、不斉炭素が2個あるものが存在する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "アルコール8種類とエーテル6種類を骨格ごとに整理すると、不斉炭素は多くても1個です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題11 ②（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q11-o3",
+          "number": 23,
+          "label": "アルコールとエーテルの異性体　鎖式飽和のC₅H₁₂Oのアルコールのうち、第二級アルコールは3種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鎖式飽和のC₅H₁₂Oのアルコールのうち、第二級アルコールは3種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "OHが結合する炭素に炭素基が二つつくのは、2-ペンタノール、3-ペンタノール、3-メチル-2-ブタノールです。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題11 ③（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q11-o4",
+          "number": 24,
+          "label": "アルコールとエーテルの異性体　鎖式飽和のC₅H₁₂Oのアルコールはすべて、OHの付いた炭素とその隣の炭素の間で脱水してアルケンになれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鎖式飽和のC₅H₁₂Oのアルコールはすべて、OHの付いた炭素とその隣の炭素の間で脱水してアルケンになれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "2,2-ジメチル-1-プロパノールではOHの付いた炭素の隣に水素がありません。その位置で通常のβ脱離はできません。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題11 ④（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q11-o5",
+          "number": 25,
+          "label": "アルコールとエーテルの異性体　分子式C₅H₁₂Oで鎖式飽和のアルコールは、構造異性体を8種類もつ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "分子式C₅H₁₂Oで鎖式飽和のアルコールは、構造異性体を8種類もつ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ペンタン骨格から3種類、2-メチルブタン骨格から4種類、2,2-ジメチルプロパン骨格から1種類得られます。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題11 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q12-o3",
+          "number": 26,
+          "label": "サリチル酸と芳香族異性体　分子式C₈H₁₀Oで、メチル基とヒドロキシメチル基、またはメチル基とメトキシ基がベンゼン環に結合する構造は合計5種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "分子式C₈H₁₀Oで、メチル基とヒドロキシメチル基、またはメチル基とメトキシ基がベンゼン環に結合する構造は合計5種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "二つの置換基の組合せが2通りあり、それぞれオルト・メタ・パラの3種類があるため、合計6種類です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題12 ③（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q12-o5",
+          "number": 27,
+          "label": "サリチル酸と芳香族異性体　サリチル酸のフェノール性ヒドロキシ基を無水酢酸でアセチル化するとアセチルサリチル酸ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "サリチル酸のフェノール性ヒドロキシ基を無水酢酸でアセチル化するとアセチルサリチル酸ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "フェノール性の–OHが–OCOCH₃に変わります。カルボキシ基は生成物にも残ります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題12 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q14-o1",
+          "number": 28,
+          "label": "タンパク質と酵素　タンパク質には、アミノ酸残基からなる部分と非タンパク質部分が組み合わさったものがある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "タンパク質には、アミノ酸残基からなる部分と非タンパク質部分が組み合わさったものがある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "例えばヘモグロビンはポリペプチド鎖とヘムからなる複合タンパク質です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題14 ①（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q14-o2",
+          "number": 29,
+          "label": "タンパク質と酵素　タンパク質のペプチド結合を検出するためにビウレット反応を利用できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "タンパク質のペプチド結合を検出するためにビウレット反応を利用できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "塩基性で複数のペプチド結合がCu²⁺と錯体をつくり、紫色を示します。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題14 ②（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q14-o4",
+          "number": 30,
+          "label": "タンパク質と酵素　二つのシステイン残基の–SHがジスルフィド結合を形成する過程は還元である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二つのシステイン残基の–SHがジスルフィド結合を形成する過程は還元である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "二つの–SHから水素が二つ失われ、–S–S–で結ばれる過程は酸化です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題14 ④（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q14-o5",
+          "number": 31,
+          "label": "タンパク質と酵素　酸性の環境でよく働く酵素が存在する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酸性の環境でよく働く酵素が存在する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "胃で働くペプシンは酸性で活性が高い消化酵素です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題14 ⑤（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        },
+        {
+          "id": "s-titech-chem2024-q14-o6",
+          "number": 32,
+          "label": "タンパク質と酵素　カタラーゼによる過酸化水素の分解では二酸化炭素が発生する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "カタラーゼによる過酸化水素の分解では二酸化炭素が発生する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "カタラーゼは 2H₂O₂ → 2H₂O + O₂ を触媒します。発生する気体は酸素です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題14 ⑥（解説をもとに再構成）",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
+    },
+    {
+      "id": "s-titech-chem2023",
+      "title": "2023年度 東工大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2023-q1-o1",
+          "number": 1,
+          "label": "周期表と単体　臭素の単体は常温・常圧で固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "臭素の単体は常温・常圧で固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Br₂の融点は約−7 ℃、沸点は約59 ℃なので、常温・常圧では赤褐色の液体です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q1-o2",
+          "number": 2,
+          "label": "周期表と単体　Ca²⁺では、最外殻のM殻に収容できる電子の数が埋まっている。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ca²⁺では、最外殻のM殻に収容できる電子の数が埋まっている。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Ca²⁺は[Ar]と同じ電子配置で、M殻の電子は3s²3p⁶の8個です。M殻には3d軌道もあり、上限は18個です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q1-o3",
+          "number": 3,
+          "label": "周期表と単体　Li、Na、Kのうちリチウムは密度も融点も最も低い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Li、Na、Kのうちリチウムは密度も融点も最も低い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "リチウムの密度は最小ですが、融点はLiが約181 ℃、Naが約98 ℃、Kが約63 ℃です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q1-o4",
+          "number": 4,
+          "label": "周期表と単体　S²⁻、K⁺、Ca²⁺、Cl⁻を比べると、S²⁻のイオン半径が最大である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "S²⁻、K⁺、Ca²⁺、Cl⁻を比べると、S²⁻のイオン半径が最大である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "すべて電子18個のイオンです。陽子数が最も少ないS²⁻では電子が核に最も弱く引き付けられます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q1-o5",
+          "number": 5,
+          "label": "周期表と単体　赤リンは空気中で自然に発火しやすいので、ふつう水中で保存する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "赤リンは空気中で自然に発火しやすいので、ふつう水中で保存する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "常温の空気中で自然発火しやすく、水中で保存するのは黄リンです。赤リンは黄リンより安定です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q1-o6",
+          "number": 6,
+          "label": "周期表と単体　黒鉛の結晶では、一つの炭素原子が四つの炭素原子と共有結合している。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "黒鉛の結晶では、一つの炭素原子が四つの炭素原子と共有結合している。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "黒鉛では各炭素原子が同じ層の3原子と共有結合します。四つの原子と結合するのはダイヤモンドです。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q1-o7",
+          "number": 7,
+          "label": "周期表と単体　鉄と銅は、どちらも希塩酸と反応して水素を発生する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "鉄と銅は、どちらも希塩酸と反応して水素を発生する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "鉄は水素よりイオン化傾向が大きく、Fe²⁺になってH₂を発生します。銅は水素よりイオン化傾向が小さいため、希塩酸ではこの反応が起こりません。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題1 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o1",
+          "number": 8,
+          "label": "無機化学の反応　塩化鉄(III)水溶液にチオシアン酸カリウムを加えると赤色を示す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩化鉄(III)水溶液にチオシアン酸カリウムを加えると赤色を示す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Fe³⁺とSCN⁻が結合し、[FeSCN]²⁺などの赤色の錯体ができます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o2",
+          "number": 9,
+          "label": "無機化学の反応　塩素酸カリウムから酸素をつくるとき、二酸化マンガンを触媒にできる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "塩素酸カリウムから酸素をつくるとき、二酸化マンガンを触媒にできる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2KClO₃ → 2KCl + 3O₂ の熱分解は、MnO₂があるとより低い温度で進みます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o3",
+          "number": 10,
+          "label": "無機化学の反応　Zn²⁺、Cu²⁺、Ag⁺をそれぞれ含む水溶液に少量のNaOH水溶液を加えると、いずれも水酸化物が沈殿する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Zn²⁺、Cu²⁺、Ag⁺をそれぞれ含む水溶液に少量のNaOH水溶液を加えると、いずれも水酸化物が沈殿する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "亜鉛と銅はそれぞれZn(OH)₂、Cu(OH)₂を生じます。銀では不安定な水酸化物から酸化銀(I) Ag₂Oが生じます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o4",
+          "number": 11,
+          "label": "無機化学の反応　Cu、Ti、Ni、Pd、Agはいずれも、周期表で遷移元素に分類される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Cu、Ti、Ni、Pd、Agはいずれも、周期表で遷移元素に分類される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "いずれも周期表のdブロックに属し、高校化学で扱う分類では遷移元素です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o5",
+          "number": 12,
+          "label": "無機化学の反応　過マンガン酸イオンは、硫酸酸性の水溶液中で酸化剤として働く。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過マンガン酸イオンは、硫酸酸性の水溶液中で酸化剤として働く。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O のように電子を受け取ります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o6",
+          "number": 13,
+          "label": "無機化学の反応　Fe₂O₃を1 mol、Feまで完全に還元するために必要なCOは2 molである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Fe₂O₃を1 mol、Feまで完全に還元するために必要なCOは2 molである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂ なので、酸化鉄(III)1 molにつきCOは3 mol必要です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q2-o7",
+          "number": 14,
+          "label": "無機化学の反応　Zn、Sn、Al、Pbはいずれも高校化学で両性金属に分類される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Zn、Sn、Al、Pbはいずれも高校化学で両性金属に分類される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "これらの金属の酸化物や水酸化物は酸にも強塩基にも反応し、塩や錯イオンをつくります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題2 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798367533.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q6-o1",
+          "number": 15,
+          "label": "状態図と相変化　純物質は三重点の温度より低くても昇華できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "純物質は三重点の温度より低くても昇華できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "三重点より低い温度では、固体と気体の共存曲線を通るように圧力を下げると固体から気体への相変化が起こります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題6 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q6-o2",
+          "number": 16,
+          "label": "状態図と相変化　状態図で固体と液体の共存線上の点は、その圧力での融点を表す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "状態図で固体と液体の共存線上の点は、その圧力での融点を表す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "同じ圧力・温度で固相と液相が共存します。固体を加熱する場合は融点、液体を冷却する場合は凝固点です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題6 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q6-o3",
+          "number": 17,
+          "label": "状態図と相変化　純物質の三重点と臨界点を結ぶ気液共存線は、蒸気圧曲線に当たる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "純物質の三重点と臨界点を結ぶ気液共存線は、蒸気圧曲線に当たる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "曲線上の圧力が、各温度で液体と気体が共存する飽和蒸気圧です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題6 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q6-o4",
+          "number": 18,
+          "label": "状態図と相変化　状態図で温度も圧力も臨界点より高い状態を、通常の気体の領域に含める。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "状態図で温度も圧力も臨界点より高い状態を、通常の気体の領域に含める。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "臨界温度と臨界圧力をともに超えているため、超臨界流体の領域です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題6 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q6-o5",
+          "number": 19,
+          "label": "状態図と相変化　融解曲線が負の傾きをもつ物質では、温度を固定して加圧することで固体を融解できる場合がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "融解曲線が負の傾きをもつ物質では、温度を固定して加圧することで固体を融解できる場合がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "この状態図では加圧に伴って融点が低下します。固体の領域から融解曲線を越えると液体になります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題6 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q6-o6",
+          "number": 20,
+          "label": "状態図と相変化　一定圧力で純物質の固体を融点まで温めて融解し、液体をさらに温めるとき、必要な熱は固体と液体それぞれの比熱で計算した温度上昇分だけである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一定圧力で純物質の固体を融点まで温めて融解し、液体をさらに温めるとき、必要な熱は固体と液体それぞれの比熱で計算した温度上昇分だけである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "温度を上げるための熱に加えて、融点で固体を液体に変える融解熱が必要です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題6 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q8-o1",
+          "number": 21,
+          "label": "実在気体と分圧　実在気体の分子自身が占める体積だけを考慮すると、圧縮係数 pV/(nRT) は1より小さくなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "実在気体の分子自身が占める体積だけを考慮すると、圧縮係数 pV/(nRT) は1より小さくなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "分子間引力を無視すると、分子が自由に動ける体積は容器の体積より小さくなります。その分、同じ温度と体積での圧力は理想気体より大きく、圧縮係数は1を超えます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題8 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q8-o2",
+          "number": 22,
+          "label": "実在気体と分圧　水素の圧縮係数は、300 K・10⁷ Paより400 K・10⁵ Paの方が1に近い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水素の圧縮係数は、300 K・10⁷ Paより400 K・10⁵ Paの方が1に近い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "高温では分子の運動エネルギーに対する引力の影響が小さくなり、低圧では分子同士の間隔が広がるので、理想気体に近づきます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題8 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q8-o3",
+          "number": 23,
+          "label": "実在気体と分圧　標準状態では、アンモニアの圧縮係数 pV/(nRT) はメタンより小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "標準状態では、アンモニアの圧縮係数 pV/(nRT) はメタンより小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "NH₃同士には比較的強い分子間引力が働きます。低圧での引力の寄与により、係数はメタンより1を下回ります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題8 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q8-o4",
+          "number": 24,
+          "label": "実在気体と分圧　水上置換で気体を集めると、同じ全圧では水温が高いほど捕集気体中の水蒸気の割合が大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水上置換で気体を集めると、同じ全圧では水温が高いほど捕集気体中の水蒸気の割合が大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水温が上がるほど水の飽和蒸気圧が高くなり、全圧に占める水蒸気の分圧の割合が増えます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題8 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q8-o5",
+          "number": 25,
+          "label": "実在気体と分圧　温度Tで、圧力p・体積Vの理想気体と、圧力2p・体積V/2の別の理想気体を混ぜる。反応せず、混合後が温度2T・体積2Vなら全圧は2pになる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "温度Tで、圧力p・体積Vの理想気体と、圧力2p・体積V/2の別の理想気体を混ぜる。反応せず、混合後が温度2T・体積2Vなら全圧は2pになる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "どちらも物質量がpV/(RT)です。混合気体の圧力は、全物質量2pV/(RT)にR(2T)/(2V)を掛けた2pです。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題8 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q8-o6",
+          "number": 26,
+          "label": "実在気体と分圧　水の飽和蒸気圧がpの温度で、水蒸気の分圧がp/2、全圧が4pの水蒸気・アルゴン混合気体を全圧6pまで等温圧縮すると、アルゴンの分圧は5pになる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水の飽和蒸気圧がpの温度で、水蒸気の分圧がp/2、全圧が4pの水蒸気・アルゴン混合気体を全圧6pまで等温圧縮すると、アルゴンの分圧は5pになる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "凝縮がなければ、全圧が1.5倍になると各分圧も1.5倍です。水蒸気の分圧は0.75pで飽和に達しないため、本当に凝縮せず、アルゴンの分圧は5.25pです。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題8 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798479993.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q11-o1",
+          "number": 27,
+          "label": "芳香族の構造異性体　分子式C₁₀H₁₄の芳香族炭化水素で、不斉炭素をもつ構造は1種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "分子式C₁₀H₁₄の芳香族炭化水素で、不斉炭素をもつ構造は1種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ベンゼン環につく炭素は合計4個です。sec-ブチルベンゼンでは環に接した炭素にH・フェニル・メチル・エチルの四つが結合します。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q11-o2",
+          "number": 28,
+          "label": "芳香族の構造異性体　C₁₀H₁₄の芳香族炭化水素で、四つの炭素原子に直接結合した炭素をもつものは1種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₁₀H₁₄の芳香族炭化水素で、四つの炭素原子に直接結合した炭素をもつものは1種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "tert-ブチルベンゼンに、フェニル基と三つのメチル基が直接結合した第四級炭素があります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q11-o3",
+          "number": 29,
+          "label": "芳香族の構造異性体　C₁₀H₁₄の芳香族炭化水素で、CH₃CH₂CH₂–の部分構造を含むものは4種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₁₀H₁₄の芳香族炭化水素で、CH₃CH₂CH₂–の部分構造を含むものは4種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "n-ブチルベンゼン1種類と、n-プロピル基とメチル基がオルト・メタ・パラに並んだ3種類です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q11-o4",
+          "number": 30,
+          "label": "芳香族の構造異性体　C₁₀H₁₄の芳香族炭化水素で、ベンゼン環に水素が三つ残る構造は6種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₁₀H₁₄の芳香族炭化水素で、ベンゼン環に水素が三つ残る構造は6種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "置換基はエチル基1個とメチル基2個です。エチル基を1位に固定し、対称な配置をまとめると、メチル基は2,3・2,4・2,5・2,6・3,4・3,5の6通りです。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q11-o5",
+          "number": 31,
+          "label": "芳香族の構造異性体　C₁₀H₁₄の芳香族炭化水素で、側鎖を十分に酸化するとテレフタル酸になるものは2種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₁₀H₁₄の芳香族炭化水素で、側鎖を十分に酸化するとテレフタル酸になるものは2種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "テレフタル酸はパラ位にカルボキシ基を二つもちます。出発物質のパラ配置の側鎖は、エチル基二つ、メチル基とn-プロピル基、メチル基とイソプロピル基の3通りです。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q11-o6",
+          "number": 32,
+          "label": "芳香族の構造異性体　C₁₀H₁₄の芳香族炭化水素で、すべての炭素原子が常に同一平面にあるものは3種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "C₁₀H₁₄の芳香族炭化水素で、すべての炭素原子が常に同一平面にあるものは3種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "側鎖がメチル基だけなら側鎖の炭素も環の平面にあります。テトラメチルベンゼンは1,2,3,4型、1,2,3,5型、1,2,4,5型の3種類です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o1",
+          "number": 33,
+          "label": "カルボン酸の性質　エタノールから微生物を利用して酢酸をつくることができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "エタノールから微生物を利用して酢酸をつくることができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酢酸菌がエタノールを酸化して酢酸を生じます。この過程は酢酸発酵と呼ばれます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o2",
+          "number": 34,
+          "label": "カルボン酸の性質　水中での酸の強さは、ギ酸の方が酢酸より大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水中での酸の強さは、ギ酸の方が酢酸より大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "酢酸のメチル基は電子を供与するため、電離で生じる酢酸イオンがギ酸イオンに比べて相対的に不安定です。pKₐはギ酸が約3.75、酢酸が約4.76です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o3",
+          "number": 35,
+          "label": "カルボン酸の性質　シュウ酸1 molを、過剰な硫酸酸性の過マンガン酸カリウムで酸化すると、二酸化炭素が2 mol生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "シュウ酸1 molを、過剰な硫酸酸性の過マンガン酸カリウムで酸化すると、二酸化炭素が2 mol生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "シュウ酸には炭素原子が二つあり、どちらもCO₂になります。半反応式は H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻ です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o4",
+          "number": 36,
+          "label": "カルボン酸の性質　水への溶解度は、フマル酸の方がマレイン酸よりも大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水への溶解度は、フマル酸の方がマレイン酸よりも大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "実際にはシス型のマレイン酸の方が水によく溶けます。トランス型のフマル酸は結晶中で分子間の水素結合をつくりやすく、結晶が安定です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o5",
+          "number": 37,
+          "label": "カルボン酸の性質　炭素数が等しい天然の脂肪酸を比べると、シス二重結合を多くもつ脂肪酸で構成された油脂の方が、一般に融点は低い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "炭素数が等しい天然の脂肪酸を比べると、シス二重結合を多くもつ脂肪酸で構成された油脂の方が、一般に融点は低い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "シス二重結合で炭化水素鎖が折れ曲がり、分子が密に並びにくくなるためです。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o6",
+          "number": 38,
+          "label": "カルボン酸の性質　酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、ヨードホルム反応を示すのは乳酸だけである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、ヨードホルム反応を示すのは乳酸だけである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "乳酸CH₃CH(OH)COOHにはCH₃CH(OH)–の構造があり、反応中の酸化によってCH₃CO–の構造を生じます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q12-o7",
+          "number": 39,
+          "label": "カルボン酸の性質　酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、同じ分子だけで脱水縮合を繰り返してポリエステルをつくれるものは3種類ある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、同じ分子だけで脱水縮合を繰り返してポリエステルをつくれるものは3種類ある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "1分子にカルボキシ基とアルコール性OHの両方をもつのは乳酸だけです。乳酸の自己縮合でポリ乳酸ができます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o1",
+          "number": 40,
+          "label": "ポリ酢酸ビニルからビニロンへ　酢酸ビニルを付加重合したポリ酢酸ビニルは、熱可塑性樹脂である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸ビニルを付加重合したポリ酢酸ビニルは、熱可塑性樹脂である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "加熱すると軟らかくなる高分子で、接着剤などに使われます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o2",
+          "number": 41,
+          "label": "ポリ酢酸ビニルからビニロンへ　アクリロニトリルは、酢酸ビニルと同様に付加重合できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アクリロニトリルは、酢酸ビニルと同様に付加重合できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "どちらの単量体でも炭素間二重結合が開いて鎖が伸びます。アクリロニトリルからはポリアクリロニトリルができます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o3",
+          "number": 42,
+          "label": "ポリ酢酸ビニルからビニロンへ　水酸化ナトリウム水溶液によるポリ酢酸ビニルのけん化は、逆反応も同じ条件で進みやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水酸化ナトリウム水溶液によるポリ酢酸ビニルのけん化は、逆反応も同じ条件で進みやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "加水分解で酢酸が酢酸イオンとして捕捉されるため、塩基性のままエステルへ戻る反応は起こりにくくなります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o4",
+          "number": 43,
+          "label": "ポリ酢酸ビニルからビニロンへ　ポリビニルアルコールのコロイド溶液を飽和硫酸ナトリウム水溶液中に細い穴から押し出すと、繊維を得られる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ポリビニルアルコールのコロイド溶液を飽和硫酸ナトリウム水溶液中に細い穴から押し出すと、繊維を得られる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "濃い塩溶液で塩析が起こり、溶液から高分子が分離して繊維状に固まります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o5",
+          "number": 44,
+          "label": "ポリ酢酸ビニルからビニロンへ　ビニロンの吸湿性には、処理後も高分子に残るヒドロキシ基が関わる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ビニロンの吸湿性には、処理後も高分子に残るヒドロキシ基が関わる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "残ったOHは水と水素結合できます。ホルムアルデヒドで一部をアセタール化することで耐水性も上がります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o6",
+          "number": 45,
+          "label": "ポリ酢酸ビニルからビニロンへ　ポリビニルアルコール88 gの一部をホルムアルデヒドでアセタール化してビニロン92 gを得たとすると、元のOHの約67%が残っている。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ポリビニルアルコール88 gの一部をホルムアルデヒドでアセタール化してビニロン92 gを得たとすると、元のOHの約67%が残っている。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "繰り返し単位44 g/molより、OHは初め2 molです。アセタール化1 molにつき水1 molが取れて質量は12 g増加し、OHを2 mol消費します。4 g増加したので、OHは2/3 mol減って元の2/3が残ります。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2023-q14-o7",
+          "number": 46,
+          "label": "ポリ酢酸ビニルからビニロンへ　ビニロンは漁網やロープの材料になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ビニロンは漁網やロープの材料になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水に溶けにくく、繊維として強度のあるビニロンはロープなどに利用されます。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題14 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
+    },
+    {
+      "id": "s-titech-chem2022",
+      "title": "2022年度 東工大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2022-q1-o1",
+          "number": 1,
+          "label": "金属とその化合物　白色の無水硫酸銅(II)に水が加わると、青色になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "白色の無水硫酸銅(II)に水が加わると、青色になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水和して青色の硫酸銅(II)五水和物になります。無水硫酸銅(II)は水の検出に利用できます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q1-o2",
+          "number": 2,
+          "label": "金属とその化合物　遷移元素では、原子番号が一つ増すごとに最外殻電子も一つずつ増える。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "遷移元素では、原子番号が一つ増すごとに最外殻電子も一つずつ増える。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "遷移系列では主に最外殻より一つ内側のd軌道に電子が入ります。最外殻電子数はこうした一律の増え方をしません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q1-o3",
+          "number": 3,
+          "label": "金属とその化合物　銅は希硝酸に溶ける一方、塩酸や希硫酸には通常溶けない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "銅は希硝酸に溶ける一方、塩酸や希硫酸には通常溶けない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "銅は水素よりイオン化傾向が小さく、酸のH⁺を還元して水素を発生させる反応は起こりません。硝酸では硝酸イオンが酸化剤として働きます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q1-o4",
+          "number": 4,
+          "label": "金属とその化合物　ステンレス鋼にはクロムが含まれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ステンレス鋼にはクロムが含まれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "クロムが表面に薄い酸化皮膜をつくり、内部の鉄の酸化を抑えます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q1-o5",
+          "number": 5,
+          "label": "金属とその化合物　マンガンの単体を空気中に置くと、表面が酸化される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マンガンの単体を空気中に置くと、表面が酸化される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "金属マンガンは空気中の酸素と反応し、表面に酸化物の層をつくります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q1-o6",
+          "number": 6,
+          "label": "金属とその化合物　スズも鉛も、単体では酸化数0で、化合物では+2や+4をとる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "スズも鉛も、単体では酸化数0で、化合物では+2や+4をとる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "SnOとPbOでは+2、SnO₂とPbO₂では+4です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q1-o7",
+          "number": 7,
+          "label": "金属とその化合物　製鉄では、溶鉱炉で得た銑鉄から炭素を除いて鋼をつくる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "製鉄では、溶鉱炉で得た銑鉄から炭素を除いて鋼をつくる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "銑鉄は炭素を多く含みます。転炉で酸素を吹き込み、炭素を酸化して鋼の炭素含有量に調整します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題1 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o1",
+          "number": 8,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　Na、Mg、Al、Zn、Hgのうち、最もイオン化傾向が小さいのはHgである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Na、Mg、Al、Zn、Hgのうち、最もイオン化傾向が小さいのはHgである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Na、Mg、Al、Znはどれも水素よりイオン化傾向が大きく、Hgは水素より小さい金属です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o2",
+          "number": 9,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　Na、Mg、Al、Zn、Hgの単体はすべて常温で固体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Na、Mg、Al、Zn、Hgの単体はすべて常温で固体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "Hgの融点は約−39 ℃なので、常温では液体です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o3",
+          "number": 10,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　ナトリウムの単体は常温の水と激しく反応する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナトリウムの単体は常温の水と激しく反応する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2Na + 2H₂O → 2NaOH + H₂ の反応で水素と熱を生じます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o4",
+          "number": 11,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　ナトリウムと同じ1族には、非金属の元素も含まれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ナトリウムと同じ1族には、非金属の元素も含まれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "周期表でNaの上にある水素が非金属です。アルカリ金属という区分には水素を含めません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o5",
+          "number": 12,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　マグネシウムに特徴的な炎色反応は見られない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "マグネシウムに特徴的な炎色反応は見られない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Mgの燃焼に伴う白い光と、Naの黄色など炎色反応の特有の色は区別します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o6",
+          "number": 13,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　アルミニウムは濃硝酸によく溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アルミニウムは濃硝酸によく溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "濃硝酸に触れると緻密な酸化皮膜ができ、不動態となって内部の溶解が抑えられます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q2-o7",
+          "number": 14,
+          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　Zn²⁺水溶液にアンモニア水を少量加えると沈殿が生じ、過剰に加えると沈殿が溶ける。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Zn²⁺水溶液にアンモニア水を少量加えると沈殿が生じ、過剰に加えると沈殿が溶ける。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "初めに白色のZn(OH)₂が沈殿し、過剰のNH₃で水溶性の[Zn(NH₃)₄]²⁺ができます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o1",
+          "number": 15,
+          "label": "原子の性質と物質の状態　元素の中で電子親和力が最も大きいのはナトリウムである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "元素の中で電子親和力が最も大きいのはナトリウムである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "電子親和力が最も大きいのは塩素です。Naは電子を一つ失ってNa⁺になる性質が強い元素です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o2",
+          "number": 16,
+          "label": "原子の性質と物質の状態　O²⁻はAl³⁺よりもイオン半径が小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "O²⁻はAl³⁺よりもイオン半径が小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "両イオンとも電子は10個です。陽子が13個あるAl³⁺の方が、陽子が8個のO²⁻よりも電子を強く引き付けます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o3",
+          "number": 17,
+          "label": "原子の性質と物質の状態　放射性同位体の¹⁴Cは自然界にも存在する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "放射性同位体の¹⁴Cは自然界にも存在する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "大気中で生じた中性子が¹⁴Nと反応して¹⁴Cができます。¹⁴Cの壊変は年代測定に利用されます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o4",
+          "number": 18,
+          "label": "原子の性質と物質の状態　ケイ素の単体の融点は、塩化ナトリウムやヨウ素の単体の融点より高い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ケイ素の単体の融点は、塩化ナトリウムやヨウ素の単体の融点より高い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ケイ素は共有結合の結晶で、融点は約1414 ℃です。NaClは約801 ℃、I₂は約114 ℃です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o5",
+          "number": 19,
+          "label": "原子の性質と物質の状態　非晶質の固体には、結晶に見られる長距離にわたる周期的な配列がない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "非晶質の固体には、結晶に見られる長距離にわたる周期的な配列がない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "近くの原子間に規則性があっても、結晶のような長距離の周期構造はありません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o6",
+          "number": 20,
+          "label": "原子の性質と物質の状態　液体の飽和蒸気圧が外圧に等しくなると、その液体は沸騰する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "液体の飽和蒸気圧が外圧に等しくなると、その液体は沸騰する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "蒸気の泡が液体内部でも成長でき、蒸発が液面だけでなく内部でも起こります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q6-o7",
+          "number": 21,
+          "label": "原子の性質と物質の状態　一定圧力で純物質の融解が進む間、固体と液体が共存している間の温度は一定に保たれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一定圧力で純物質の融解が進む間、固体と液体が共存している間の温度は一定に保たれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "この間に吸収される熱は融解熱で、温度上昇ではなく相変化に使われます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題6 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o1",
+          "number": 22,
+          "label": "反応速度と化学平衡　同じ条件で比べると、過酸化水素水の濃度が高いほど過酸化水素の分解は速い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "同じ条件で比べると、過酸化水素水の濃度が高いほど過酸化水素の分解は速い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "反応物の粒子が単位体積あたりに多くなり、通常の分解条件では分解速度が上がります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o2",
+          "number": 23,
+          "label": "反応速度と化学平衡　液体の水を常温付近で加熱すると、水のイオン積は大きくなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "液体の水を常温付近で加熱すると、水のイオン積は大きくなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "水の電離は吸熱過程です。温度を上げると電離が促され、Kᴡ = [H⁺][OH⁻] が増加します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o3",
+          "number": 24,
+          "label": "反応速度と化学平衡　酢酸イオンを含む水溶液に塩酸を加えると、酢酸イオンの濃度が下がる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "酢酸イオンを含む水溶液に塩酸を加えると、酢酸イオンの濃度が下がる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "加えたH⁺がCH₃COO⁻と結合し、電離度の小さい酢酸CH₃COOHができます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o4",
+          "number": 25,
+          "label": "反応速度と化学平衡　温度や反応条件が一定なら、反応物の濃度を変えても反応速度定数は変わらない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "温度や反応条件が一定なら、反応物の濃度を変えても反応速度定数は変わらない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "例えば v = k[A] のとき、濃度変化で変わるのは v です。k は温度や触媒などに依存します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o5",
+          "number": 26,
+          "label": "反応速度と化学平衡　H₂ + I₂ → 2HIで、H₂の濃度が3分で0.80から0.50 mol/Lに減ったとき、HIの平均生成速度は0.20 mol/(L·分)である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "H₂ + I₂ → 2HIで、H₂の濃度が3分で0.80から0.50 mol/Lに減ったとき、HIの平均生成速度は0.20 mol/(L·分)である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "H₂の平均消費速度は0.30 ÷ 3 = 0.10 mol/(L·分)です。係数比よりHIの生成速度はその2倍です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o6",
+          "number": 27,
+          "label": "反応速度と化学平衡　ヨウ化水素の分解反応の速度定数は絶対温度に比例する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ヨウ化水素の分解反応の速度定数は絶対温度に比例する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "一般に速度定数はアレニウス式 k = A exp(−Eₐ/RT) に従い、絶対温度への単純な比例ではありません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q7-o7",
+          "number": 28,
+          "label": "反応速度と化学平衡　A + B ⇄ 2C の平衡時に、5.0 L中にAとBが各0.50 mol、Cが2.0 molなら、濃度平衡定数は16である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "A + B ⇄ 2C の平衡時に、5.0 L中にAとBが各0.50 mol、Cが2.0 molなら、濃度平衡定数は16である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "K = [C]² / ([A][B]) = 0.40² / (0.10 × 0.10) = 16です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題7 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o1",
+          "number": 29,
+          "label": "溶液とコロイド　電解質はどれも、水の温度を上げれば溶解度が増す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "電解質はどれも、水の温度を上げれば溶解度が増す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "溶解度の温度変化は物質によって異なります。例えば水酸化カルシウムの溶解度は温度が上がると下がります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o2",
+          "number": 30,
+          "label": "溶液とコロイド　一定圧力では、水に溶ける気体の量は絶対温度に反比例する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一定圧力では、水に溶ける気体の量は絶対温度に反比例する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "気体の溶解度は温度で変わりますが、温度の逆数に比例する一般則はありません。一定温度で成立するヘンリーの法則は分圧との関係です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o3",
+          "number": 31,
+          "label": "溶液とコロイド　非揮発性の物質を水に溶かすと、同じ外圧における沸点が上がる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "非揮発性の物質を水に溶かすと、同じ外圧における沸点が上がる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "溶質によって水の蒸気圧が下がるため、蒸気圧が外圧に達するまでさらに加熱する必要があります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o4",
+          "number": 32,
+          "label": "溶液とコロイド　濃度が同じ希薄溶液では、温度を上げると浸透圧が下がる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "濃度が同じ希薄溶液では、温度を上げると浸透圧が下がる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "希薄溶液では浸透圧ΠはΠ = cRTで表され、濃度 c を固定すると絶対温度 T に比例します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o5",
+          "number": 33,
+          "label": "溶液とコロイド　モル濃度は、溶媒1 Lあたりに溶けている溶質の物質量である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "モル濃度は、溶媒1 Lあたりに溶けている溶質の物質量である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "モル濃度の分母は溶液全体の体積です。溶媒を基準にする質量モル濃度の分母は、溶媒の質量（kg）です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o6",
+          "number": 34,
+          "label": "溶液とコロイド　コロイド粒子の不規則な運動をチンダル現象という。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "コロイド粒子の不規則な運動をチンダル現象という。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "粒子が溶媒分子と衝突して不規則に動くのはブラウン運動です。チンダル現象ではコロイド粒子が光を散乱します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q8-o7",
+          "number": 35,
+          "label": "溶液とコロイド　コロイド粒子と同じ符号の電荷をもつイオンは、価数が大きいほど凝析を起こしやすい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "コロイド粒子と同じ符号の電荷をもつイオンは、価数が大きいほど凝析を起こしやすい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "粒子と反対符号のイオンが粒子の電荷を打ち消し、粒子同士の反発を弱めます。一般にそのイオンの価数が大きいほど少量で凝析します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題8 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817798941.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q11-o1",
+          "number": 36,
+          "label": "芳香族化合物　フェノール1 molを過剰なナトリウムと反応させると、水素が2 g生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "フェノール1 molを過剰なナトリウムと反応させると、水素が2 g生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "2C₆H₅OH + 2Na → 2C₆H₅ONa + H₂ なので、H₂は0.50 mol、質量は約1 gです。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題11 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q11-o2",
+          "number": 37,
+          "label": "芳香族化合物　クメンの水素を一つ塩素に置換すると、構造異性体は4種類できる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "クメンの水素を一つ塩素に置換すると、構造異性体は4種類できる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "環上のオルト・メタ・パラの3種類と、側鎖のメチン部・メチル部の2種類で計5種類です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題11 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q11-o3",
+          "number": 38,
+          "label": "芳香族化合物　ニトロベンゼン1 molをアニリンに還元するのに必要な水素は4 gである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ニトロベンゼン1 molをアニリンに還元するのに必要な水素は4 gである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "C₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O です。必要なH₂は3 mol、約6 gです。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題11 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q11-o4",
+          "number": 39,
+          "label": "芳香族化合物　ベンゼン環を完全に水素化したp-キシレンには、2個の不斉炭素原子がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ベンゼン環を完全に水素化したp-キシレンには、2個の不斉炭素原子がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "生成する1,4-ジメチルシクロヘキサンでは、置換炭素から環の左右に進む経路が等価です。置換炭素は不斉炭素原子に当たりません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題11 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q11-o5",
+          "number": 40,
+          "label": "芳香族化合物　トルエン1分子とフェノール1分子に含まれる電子の総数は等しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "トルエン1分子とフェノール1分子に含まれる電子の総数は等しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "C₇H₈は7 × 6 + 8 = 50個、C₆H₆Oは6 × 6 + 6 + 8 = 50個です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題11 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q11-o6",
+          "number": 41,
+          "label": "芳香族化合物　アセチルサリチル酸に塩化鉄(III)水溶液を加えると、フェノール性ヒドロキシ基による呈色が起こる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アセチルサリチル酸に塩化鉄(III)水溶液を加えると、フェノール性ヒドロキシ基による呈色が起こる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "アセチルサリチル酸ではもとのフェノール性OHがアセチル化され、遊離のフェノール性OHがありません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題11 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q12-o1",
+          "number": 42,
+          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのいずれにも不斉炭素原子はない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのいずれにも不斉炭素原子はない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "カルボニル炭素はいずれも平面構造です。3-メチル-2-ブタノンの3位の炭素には等価なメチル基が2個付いており、他の飽和炭素にも同じ置換基が重複しています。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q12-o2",
+          "number": 43,
+          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンには、いずれも末端のエチル基 CH₃CH₂– がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンには、いずれも末端のエチル基 CH₃CH₂– がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "3-メチル-2-ブタノンの構造はCH₃–CO–CH(CH₃)₂で、CH₂がありません。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q12-o3",
+          "number": 44,
+          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、2種がヨードホルム反応を示す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、2種がヨードホルム反応を示す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2-ペンタノンと3-メチル-2-ブタノンに、メチルケトンの構造 CH₃–CO– が含まれます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q12-o4",
+          "number": 45,
+          "label": "カルボニル化合物　3-メチル-2-ブタノンを還元し、得られたアルコールを脱水して生じる位置異性体には、シス・トランス異性体がない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "3-メチル-2-ブタノンを還元し、得られたアルコールを脱水して生じる位置異性体には、シス・トランス異性体がない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "3-メチル-1-ブテンでは末端炭素に水素が二つ付いています。2-メチル-2-ブテンでは二重結合の片方の炭素にメチル基が二つ付いています。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q12-o5",
+          "number": 46,
+          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、フェーリング液を還元するのは1種である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、フェーリング液を還元するのは1種である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "唯一の脂肪族アルデヒドであるペンタナールがフェーリング液を還元し、Cu₂Oの赤色沈殿を生じます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q12-o6",
+          "number": 47,
+          "label": "カルボニル化合物　ペンタナールと2-ペンタノンをそれぞれ還元してから脱水しても、共通して生じるアルケンはない。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ペンタナールと2-ペンタノンをそれぞれ還元してから脱水しても、共通して生じるアルケンはない。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "還元でそれぞれ1-ペンタノールと2-ペンタノールになります。どちらも1位と2位の間に二重結合をつくり、1-ペンテンを生じ得ます。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o1",
+          "number": 48,
+          "label": "核酸　DNAの主鎖は、ヌクレオチドのリン酸同士が縮合してできる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "DNAの主鎖は、ヌクレオチドのリン酸同士が縮合してできる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "一つのヌクレオチドのリン酸が、隣のヌクレオチドの糖のOHとホスホジエステル結合をつくります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o2",
+          "number": 49,
+          "label": "核酸　二本鎖DNAのアデニンとチミンの塩基対は、3本の水素結合で結ばれる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二本鎖DNAのアデニンとチミンの塩基対は、3本の水素結合で結ばれる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "A–T間の水素結合は2本です。3本で結ばれる塩基対はG–Cです。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o3",
+          "number": 50,
+          "label": "核酸　RNAが相補的な塩基対をつくるとき、ウラシルの標準的な相手はグアニンである。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "RNAが相補的な塩基対をつくるとき、ウラシルの標準的な相手はグアニンである。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "ワトソン・クリック型ではRNAのUはAと対をつくり、Gの相手はCです。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ③（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o4",
+          "number": 51,
+          "label": "核酸　リボースは、2-デオキシリボースより立体中心が一つ多い。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "リボースは、2-デオキシリボースより立体中心が一つ多い。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "2-デオキシリボースの2′位には水素が二つ付いています。リボースの同じ位置ではその一つがOHに置き換わり、立体中心になります。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o5",
+          "number": 52,
+          "label": "核酸　二本鎖DNAでシトシンが全塩基の23%を占めるなら、アデニンは27%である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二本鎖DNAでシトシンが全塩基の23%を占めるなら、アデニンは27%である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "CとGが各23%で計46%です。残り54%をAとTが等しく占めるので、Aは27%です。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o6",
+          "number": 53,
+          "label": "核酸　核酸をアルカリ性にして硫酸銅(II)を加えると、ビウレット反応を示す。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "核酸をアルカリ性にして硫酸銅(II)を加えると、ビウレット反応を示す。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "ビウレット反応には複数のペプチド結合が必要です。核酸の主鎖は糖とリン酸からできています。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2022-q13-o7",
+          "number": 54,
+          "label": "核酸　核酸を電気泳動すると、通常は陰極側へ移動する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "核酸を電気泳動すると、通常は陰極側へ移動する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "リン酸基のため、通常の電気泳動の条件では核酸全体が負に帯電し、陽極側へ移動します。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題13 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
+    },
+    {
+      "id": "s-titech-chem2021",
+      "title": "2021年度 東工大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2021-q1-o1",
+          "number": 1,
+          "label": "金属イオンの反応　Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺のうち、炎色反応を示すのは2種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺のうち、炎色反応を示すのは2種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "高校化学で代表的な炎色に数えると、Baは黄緑、Caは橙赤、Cuは青緑で、計3種類です。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q1-o2",
+          "number": 2,
+          "label": "金属イオンの反応　Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺のうち、水溶液で特徴的な色を示すのはCu²⁺とFe²⁺である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺のうち、水溶液で特徴的な色を示すのはCu²⁺とFe²⁺である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Cu²⁺の水溶液は青色、Fe²⁺の水溶液は淡緑色です。他の四つのイオンの水溶液は通常無色です。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q1-o3",
+          "number": 3,
+          "label": "金属イオンの反応　Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺のうち、酸性条件でも硫化物が沈殿するものは3種類である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺のうち、酸性条件でも硫化物が沈殿するものは3種類である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Ag₂S、CuS、PbSは溶解度が小さく、硫化物イオンの濃度が低い酸性条件でも沈殿します。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q1-o4",
+          "number": 4,
+          "label": "金属イオンの反応　Ba²⁺、Ca²⁺、Pb²⁺は、いずれも硫酸イオンと難溶性の硫酸塩をつくる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ba²⁺、Ca²⁺、Pb²⁺は、いずれも硫酸イオンと難溶性の硫酸塩をつくる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "BaSO₄、CaSO₄、PbSO₄はいずれも水に溶けにくい塩です。沈殿にはイオン積が溶解度積を超える濃度が必要です。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q1-o5",
+          "number": 5,
+          "label": "金属イオンの反応　Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺を別々の水溶液でアンモニア水と反応させ、さらに過剰のアンモニア水を加えると、鉄と鉛の沈殿が残る。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ag⁺、Ba²⁺、Ca²⁺、Cu²⁺、Fe²⁺、Pb²⁺を別々の水溶液でアンモニア水と反応させ、さらに過剰のアンモニア水を加えると、鉄と鉛の沈殿が残る。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "銀や銅の沈殿はアンミン錯イオンをつくって溶けます。Fe(OH)₂やPb(OH)₂は過剰のアンモニア水には溶けません。Ba²⁺とCa²⁺には通常アンモニア水で沈殿を生じません。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q1-o6",
+          "number": 6,
+          "label": "金属イオンの反応　Ag⁺、Cu²⁺、Fe²⁺、Pb²⁺に水酸化ナトリウム水溶液を加えて生じた沈殿のうち、過剰の水酸化ナトリウム水溶液で溶けるのは鉛の沈殿である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Ag⁺、Cu²⁺、Fe²⁺、Pb²⁺に水酸化ナトリウム水溶液を加えて生じた沈殿のうち、過剰の水酸化ナトリウム水溶液で溶けるのは鉛の沈殿である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Pb(OH)₂は両性の水酸化物です。過剰のOH⁻と反応し、ヒドロキソ錯イオンをつくって溶けます。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q1-o7",
+          "number": 7,
+          "label": "金属イオンの反応　銀イオン・バリウムイオン・鉛(II)イオンをそれぞれ含む水溶液は、クロム酸イオンと難溶性の塩をつくる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "銀イオン・バリウムイオン・鉛(II)イオンをそれぞれ含む水溶液は、クロム酸イオンと難溶性の塩をつくる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Ag₂CrO₄は赤褐色、BaCrO₄とPbCrO₄は黄色の沈殿です。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題1（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q2-o1",
+          "number": 8,
+          "label": "気体の製法と性質　SO₂、H₂、He、N₂、O₂、NH₃、HClはいずれも常温で無色の気体である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "SO₂、H₂、He、N₂、O₂、NH₃、HClはいずれも常温で無色の気体である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "挙げた7種類はいずれも無色です。例えば有色の気体には赤褐色のNO₂や黄緑色のCl₂があります。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題2 ①（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY&t=391s"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q2-o2",
+          "number": 9,
+          "label": "気体の製法と性質　モル質量が大きい順にSO₂、HCl、O₂、N₂、NH₃、He、H₂と並ぶ。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "モル質量が大きい順にSO₂、HCl、O₂、N₂、NH₃、He、H₂と並ぶ。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "近似値は順に64、36.5、32、28、17、4、2 g/molです。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題2 ②（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY&t=391s"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q2-o3",
+          "number": 10,
+          "label": "気体の製法と性質　二酸化硫黄と硫化水素が反応して硫黄ができるとき、二酸化硫黄は酸化剤として働く。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二酸化硫黄と硫化水素が反応して硫黄ができるとき、二酸化硫黄は酸化剤として働く。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "SO₂ + 2H₂S → 3S + 2H₂O です。SO₂中のSは+4から0になって還元され、H₂S中のSを−2から0へ酸化します。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題2 ③（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY&t=391s"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q2-o4",
+          "number": 11,
+          "label": "気体の製法と性質　二酸化硫黄を水に溶かすと、強酸の水溶液になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "二酸化硫黄を水に溶かすと、強酸の水溶液になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "水に溶けたSO₂は亜硫酸として弱酸性を示します。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題2 ④（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY&t=391s"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q2-o6",
+          "number": 12,
+          "label": "気体の製法と性質　アンモニアと塩化水素からできる塩化アンモニウムは、組成による分類では酸性塩である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "アンモニアと塩化水素からできる塩化アンモニウムは、組成による分類では酸性塩である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "NH₄Clは正塩です。水溶液がNH₄⁺の加水分解で酸性になることと、組成上の酸性塩であることは別です。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題2 ⑥（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=l-PFgi3TGgY&t=391s"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q7-o5",
+          "number": 13,
+          "label": "蒸気圧と状態図　一定温度で液体と蒸気が平衡にある密閉容器では、液体を増やすと飽和蒸気圧が上がる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一定温度で液体と蒸気が平衡にある密閉容器では、液体を増やすと飽和蒸気圧が上がる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "純物質の飽和蒸気圧は温度によって決まります。液体と気体が共存している限り、それぞれの物質量には依存しません。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題7 ⑤（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=q-KNOHwA9ng"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q7-o6",
+          "number": 14,
+          "label": "蒸気圧と状態図　水は通常の融解曲線付近では、温度を一定にして圧力を高くすると固体から液体になる場合がある。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水は通常の融解曲線付近では、温度を一定にして圧力を高くすると固体から液体になる場合がある。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "氷は液体の水より密度が小さく、圧力を高くすると体積の小さい液体が安定になります。水の融解曲線が負の傾きを示すことからも読み取れます。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題7 ⑥（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=q-KNOHwA9ng"
+          }
+        },
+        {
+          "id": "s-titech-chem2021-q7-o7",
+          "number": 15,
+          "label": "蒸気圧と状態図　物質の温度と圧力がそれぞれ臨界温度と臨界圧力を超えると、液体と気体の区別のない超臨界流体になる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "物質の温度と圧力がそれぞれ臨界温度と臨界圧力を超えると、液体と気体の区別のない超臨界流体になる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "臨界点では液相と気相を分ける共存曲線が終わります。これより高温・高圧の領域では、液体と気体を分ける境界がありません。",
+          "reference": {
+            "label": "出典 · 2021年度 東工大 化学 問題7 ⑦（解説をもとに再構成）",
+            "url": "https://www.youtube.com/watch?v=q-KNOHwA9ng"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
+    },
+    {
+      "id": "s-titech-chem2020",
+      "title": "2020年度 東工大 化学",
+      "questions": [
+        {
+          "id": "s-titech-chem2020-q1-o1",
+          "number": 1,
+          "label": "原子とイオン　天然の水素の原子量は、原子番号1よりも大きい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "天然の水素の原子量は、原子番号1よりも大きい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "天然の水素には¹Hのほかに重水素などが含まれ、同位体を存在比で加重平均した原子量は約1.008です。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題1 ①（原題掲載ページ）",
+            "url": "https://ameblo.jp/kagaku-nen/entry-12583932124.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q1-o2",
+          "number": 2,
+          "label": "原子とイオン　水素の放射性同位体は自然界にも存在する。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水素の放射性同位体は自然界にも存在する。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "三重水素 ³H（トリチウム）は放射性同位体です。宇宙線と大気中の原子核との反応などによって自然にも生じます。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題1 ②（原題掲載ページ）",
+            "url": "https://ameblo.jp/kagaku-nen/entry-12583932124.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q1-o4",
+          "number": 3,
+          "label": "原子とイオン　希ガスでは、同じ族を下に進むほど第1イオン化エネルギーが大きくなる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "希ガスでは、同じ族を下に進むほど第1イオン化エネルギーが大きくなる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "下の周期ほど最外殻電子は原子核から遠ざかり、内側の電子による遮蔽も増えます。希ガスの第1イオン化エネルギーは下ほど小さくなります。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題1 ④（原題掲載ページ）",
+            "url": "https://ameblo.jp/kagaku-nen/entry-12583932124.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q1-o5",
+          "number": 4,
+          "label": "原子とイオン　気体の1価陰イオンから電子を1個外して中性原子にするためのエネルギーは、その原子の電子親和力に等しい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "気体の1価陰イオンから電子を1個外して中性原子にするためのエネルギーは、その原子の電子親和力に等しい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "中性原子が電子を受け取るときに放出するエネルギーと、その逆過程で必要なエネルギーが等しくなります。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題1 ⑤（原題掲載ページ）",
+            "url": "https://ameblo.jp/kagaku-nen/entry-12583932124.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q1-o6",
+          "number": 5,
+          "label": "原子とイオン　K⁺のイオン半径はCl⁻のイオン半径より小さい。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "K⁺のイオン半径はCl⁻のイオン半径より小さい。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "どちらも電子は18個です。核の陽子数はK⁺の方が多いため、電子を強く引き付けます。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題1 ⑥（原題掲載ページ）",
+            "url": "https://ameblo.jp/kagaku-nen/entry-12583932124.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q1-o7",
+          "number": 6,
+          "label": "原子とイオン　自然界に存在する遷移元素の単体は、いずれも金属として分類される。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "自然界に存在する遷移元素の単体は、いずれも金属として分類される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "天然の遷移元素には鉄やニッケルなどがあり、単体は金属です。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題1 ⑦（原題掲載ページ）",
+            "url": "https://ameblo.jp/kagaku-nen/entry-12583932124.html"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q2-o2",
+          "number": 7,
+          "label": "気体の法則　一定量の理想気体では、圧力と体積の積を絶対温度で割った値は一定である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "一定量の理想気体では、圧力と体積の積を絶対温度で割った値は一定である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ボイル・シャルルの法則は pV/T = 一定です。理想気体の状態方程式 pV = nRT からも導けます。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題2 ②（解説をもとに再構成）",
+            "url": "https://mugijpn.stars.ne.jp/blog/archives/6199"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q2-o5",
+          "number": 8,
+          "label": "気体の法則　反応しない理想気体の混合物で、成分の分圧は全圧にその成分のモル分率を掛けた値である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "反応しない理想気体の混合物で、成分の分圧は全圧にその成分のモル分率を掛けた値である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "同じ体積V・温度Tでは、成分iの分圧をpᵢ=nᵢRT/V、全圧をp=n全RT/Vと書けます。比pᵢ/pはnᵢ/n全です。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題2 ⑤（解説をもとに再構成）",
+            "url": "https://mugijpn.stars.ne.jp/blog/archives/6199"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q6-o5",
+          "number": 9,
+          "label": "無機イオンの反応　Fe³⁺を含む水溶液にヘキサシアニド鉄(II)酸カリウムを加えると濃青色の沈殿が生じる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "Fe³⁺を含む水溶液にヘキサシアニド鉄(II)酸カリウムを加えると濃青色の沈殿が生じる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "Fe³⁺と[Fe(CN)₆]⁴⁻がベルリン青と呼ばれる難溶性の化合物をつくります。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題6 ⑤（解説をもとに再構成）",
+            "url": "https://mugijpn.stars.ne.jp/blog/archives/6199"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q6-o6",
+          "number": 10,
+          "label": "無機イオンの反応　水酸化銅(II)を熱すると酸化銅(II)ができる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "水酸化銅(II)を熱すると酸化銅(II)ができる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "青色のCu(OH)₂が分解し、水を放出して黒色のCuOになります。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題6 ⑥（解説をもとに再構成）",
+            "url": "https://mugijpn.stars.ne.jp/blog/archives/6199"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q7-o3",
+          "number": 11,
+          "label": "触媒と酸素の発生　過酸化水素水の分解と塩素酸カリウムの熱分解のどちらでも、二酸化マンガンを触媒にして酸素を発生させられる。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "過酸化水素水の分解と塩素酸カリウムの熱分解のどちらでも、二酸化マンガンを触媒にして酸素を発生させられる。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "MnO₂は両方の分解を促進します。触媒なので、酸素発生反応の反応式では反応物として消費されません。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題7 ③（解説をもとに再構成）",
+            "url": "https://mugijpn.stars.ne.jp/blog/archives/6199"
+          }
+        },
+        {
+          "id": "s-titech-chem2020-q8-o6",
+          "number": 12,
+          "label": "電気分解と電気量　ファラデー定数は、電気素量とアボガドロ定数の積である。",
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "ファラデー定数は、電気素量とアボガドロ定数の積である。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "ファラデー定数は電子1 molが運ぶ電気量の大きさです。電子1個の電荷の大きさeに1 molあたりの個数Nₐを掛けます。",
+          "reference": {
+            "label": "出典 · 2020年度 東工大 化学 問題8 ⑥（解説をもとに再構成）",
+            "url": "https://mugijpn.stars.ne.jp/blog/archives/6199"
+          }
+        }
+      ],
+      "collection": "東工大・東京科学大 化学"
     }
   ]
 }
