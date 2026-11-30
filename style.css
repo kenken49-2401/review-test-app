@@ -113,6 +113,9 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .exam-fields { display: grid; gap: 14px; min-width: 0; margin: 0; padding: 0; border: 0; }
 .exam-fields legend { padding: 0 0 7px; font-weight: 700; }
 .exam-fields input { width: 100%; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); }
+.exam-fields .set-choice { align-items: center; cursor: pointer; }
+.exam-fields .set-choice input { flex: none; width: 1.2rem; min-height: 0; height: 1.2rem; margin: 0; accent-color: var(--accent); }
+.review-toggle[aria-pressed="true"] { color: var(--white); background: var(--accent); border-color: var(--accent); }
 .exam-fields button { justify-self: start; }
 .diagram-worksheet { display: grid; grid-template-columns: minmax(0, 2fr) minmax(max-content, 1fr); align-items: start; gap: 12px; }
 .matching-diagram { display: block; width: 100%; max-height: 340px; border: 1px solid var(--line); border-radius: 9px; }

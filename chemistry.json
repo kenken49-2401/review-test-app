@@ -8626,112 +8626,233 @@
           }
         },
         {
+          "id": "s-titech-chem2026-q2-identify",
+          "label": "問題2 · 沈殿A〜ろ液Fに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題2 · 物質の特定",
+          "prompt": "沈殿A〜ろ液Fに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "Ca²⁺、Cu²⁺、Fe³⁺、K⁺、Pb²⁺、Zn²⁺を含む水溶液から、沈殿を順に分離する。まず希塩酸で沈殿A、次に酸性のろ液で硫化水素により沈殿Bを得た。",
+            "ろ液から硫化水素を除き、希硝酸で加熱した後、塩化アンモニウム水溶液と過剰のアンモニア水を加えて沈殿Cを得た。続いて硫化水素で沈殿D、炭酸アンモニウムで沈殿Eを得た。ろ液Fには主にどの金属イオンが残るか。"
+          ],
+          "explanation": "希塩酸ではPbCl₂、酸性で硫化水素を通じるとCuSが沈殿します。アンモニア水でFe(OH)₃が沈殿し、Zn²⁺は過剰アンモニア中で錯体となります。塩基性で硫化水素を通じるとZnSが沈殿し、次にCaCO₃が沈殿します。K⁺は残ります。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題2",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
+          },
+          "answerFields": [
+            {
+              "label": "沈殿A",
+              "answer": "PbCl₂",
+              "symbols": [
+                "PbCl₂",
+                "CuS",
+                "Fe(OH)₃",
+                "ZnS",
+                "CaCO₃",
+                "K⁺",
+                "PbS",
+                "CaSO₄",
+                "Zn(OH)₂",
+                "Cu(OH)₂"
+              ]
+            },
+            {
+              "label": "沈殿B",
+              "answer": "CuS",
+              "symbols": [
+                "PbCl₂",
+                "CuS",
+                "Fe(OH)₃",
+                "ZnS",
+                "CaCO₃",
+                "K⁺",
+                "PbS",
+                "CaSO₄",
+                "Zn(OH)₂",
+                "Cu(OH)₂"
+              ]
+            },
+            {
+              "label": "沈殿C",
+              "answer": "Fe(OH)₃",
+              "symbols": [
+                "PbCl₂",
+                "CuS",
+                "Fe(OH)₃",
+                "ZnS",
+                "CaCO₃",
+                "K⁺",
+                "PbS",
+                "CaSO₄",
+                "Zn(OH)₂",
+                "Cu(OH)₂"
+              ]
+            },
+            {
+              "label": "沈殿D",
+              "answer": "ZnS",
+              "symbols": [
+                "PbCl₂",
+                "CuS",
+                "Fe(OH)₃",
+                "ZnS",
+                "CaCO₃",
+                "K⁺",
+                "PbS",
+                "CaSO₄",
+                "Zn(OH)₂",
+                "Cu(OH)₂"
+              ]
+            },
+            {
+              "label": "沈殿E",
+              "answer": "CaCO₃",
+              "symbols": [
+                "PbCl₂",
+                "CuS",
+                "Fe(OH)₃",
+                "ZnS",
+                "CaCO₃",
+                "K⁺",
+                "PbS",
+                "CaSO₄",
+                "Zn(OH)₂",
+                "Cu(OH)₂"
+              ]
+            },
+            {
+              "label": "ろ液F",
+              "answer": "K⁺",
+              "symbols": [
+                "PbCl₂",
+                "CuS",
+                "Fe(OH)₃",
+                "ZnS",
+                "CaCO₃",
+                "K⁺",
+                "PbS",
+                "CaSO₄",
+                "Zn(OH)₂",
+                "Cu(OH)₂"
+              ]
+            }
+          ]
+        },
+        {
           "id": "s-titech-chem2026-q2-o1",
           "number": 7,
-          "label": "金属イオンの系統分析　Pb²⁺を含む混合溶液に希塩酸を加えて生じる沈殿の主成分に含まれる金属は、単体なら希硫酸によく溶ける。",
+          "label": "問題2 · 沈殿Aに含まれる金属の単体は、希硫酸によく溶ける。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Pb²⁺を含む混合溶液に希塩酸を加えて生じる沈殿の主成分に含まれる金属は、単体なら希硫酸によく溶ける。",
+          "prompt": "沈殿Aに含まれる金属の単体は、希硫酸によく溶ける。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "沈殿はPbCl₂です。単体のPbは表面に難溶性のPbSO₄ができるため、希硫酸に溶けにくいです。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題2 ①（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
-          }
+          },
+          "premise": "沈殿A＝PbCl₂、沈殿B＝CuS、沈殿C＝Fe(OH)₃、沈殿D＝ZnS、沈殿E＝CaCO₃、ろ液F＝K⁺。"
         },
         {
           "id": "s-titech-chem2026-q2-o2",
           "number": 8,
-          "label": "金属イオンの系統分析　酸性で沈殿した硫化銅を希硝酸で加熱して溶かし、過剰のアンモニア水を加えると、液は深青色になる。",
+          "label": "問題2 · 沈殿Bを希硝酸で加熱して溶かし、過剰のアンモニア水を加えると、液は深青色になる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "酸性で沈殿した硫化銅を希硝酸で加熱して溶かし、過剰のアンモニア水を加えると、液は深青色になる。",
+          "prompt": "沈殿Bを希硝酸で加熱して溶かし、過剰のアンモニア水を加えると、液は深青色になる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "Cu²⁺にNH₃が配位し、深青色のテトラアンミン銅(II)イオンを生じます。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題2 ②（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
-          }
+          },
+          "premise": "沈殿A＝PbCl₂、沈殿B＝CuS、沈殿C＝Fe(OH)₃、沈殿D＝ZnS、沈殿E＝CaCO₃、ろ液F＝K⁺。"
         },
         {
           "id": "s-titech-chem2026-q2-o3",
           "number": 9,
-          "label": "金属イオンの系統分析　Fe(OH)₃に含まれる金属である鉄の単体12 gを過剰の希硫酸に完全に溶かすと、0.20 molより多くの水素が生じる。",
+          "label": "問題2 · 沈殿Cに含まれる金属の単体12 gを過剰の希硫酸に完全に溶かすと、0.20 molより多くの水素が生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Fe(OH)₃に含まれる金属である鉄の単体12 gを過剰の希硫酸に完全に溶かすと、0.20 molより多くの水素が生じる。",
+          "prompt": "沈殿Cに含まれる金属の単体12 gを過剰の希硫酸に完全に溶かすと、0.20 molより多くの水素が生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "Fe 1 molからH₂が1 mol生じます。12÷55.8≒0.215 molです。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題2 ③（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
-          }
+          },
+          "premise": "沈殿A＝PbCl₂、沈殿B＝CuS、沈殿C＝Fe(OH)₃、沈殿D＝ZnS、沈殿E＝CaCO₃、ろ液F＝K⁺。"
         },
         {
           "id": "s-titech-chem2026-q2-o4",
           "number": 10,
-          "label": "金属イオンの系統分析　亜鉛イオンの系統分析で沈殿するZnSでは、代表的な結晶構造で亜鉛の配位数は4である。",
+          "label": "問題2 · 沈殿Dの主成分の代表的な結晶構造では、金属イオンの配位数は4である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "亜鉛イオンの系統分析で沈殿するZnSでは、代表的な結晶構造で亜鉛の配位数は4である。",
+          "prompt": "沈殿Dの主成分の代表的な結晶構造では、金属イオンの配位数は4である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "閃亜鉛鉱型・ウルツ鉱型のいずれでも、亜鉛の周囲には4個の硫化物イオンが配置されます。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題2 ④（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
-          }
+          },
+          "premise": "沈殿A＝PbCl₂、沈殿B＝CuS、沈殿C＝Fe(OH)₃、沈殿D＝ZnS、沈殿E＝CaCO₃、ろ液F＝K⁺。"
         },
         {
           "id": "s-titech-chem2026-q2-o5",
           "number": 11,
-          "label": "金属イオンの系統分析　炭酸カルシウム0.20 gを過剰の希塩酸で完全に分解すると、2.7×10⁻³ molを超えるCO₂が生じる。",
+          "label": "問題2 · 沈殿Eの主成分0.20 gを過剰の希塩酸で完全に分解すると、2.7×10⁻³ molを超えるCO₂が生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "炭酸カルシウム0.20 gを過剰の希塩酸で完全に分解すると、2.7×10⁻³ molを超えるCO₂が生じる。",
+          "prompt": "沈殿Eの主成分0.20 gを過剰の希塩酸で完全に分解すると、2.7×10⁻³ molを超えるCO₂が生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "CaCO₃とCO₂は物質量比1:1です。0.20÷100＝2.0×10⁻³ molになります。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題2 ⑤（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
-          }
+          },
+          "premise": "沈殿A＝PbCl₂、沈殿B＝CuS、沈殿C＝Fe(OH)₃、沈殿D＝ZnS、沈殿E＝CaCO₃、ろ液F＝K⁺。"
         },
         {
           "id": "s-titech-chem2026-q2-o6",
           "number": 12,
-          "label": "金属イオンの系統分析　系統分離後にろ液に残ったK⁺からできる塩化カリウムでは、K⁺の方がCl⁻より小さい。",
+          "label": "問題2 · ろ液Fに残る金属の塩化物では、金属イオンの方がCl⁻より小さい。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "系統分離後にろ液に残ったK⁺からできる塩化カリウムでは、K⁺の方がCl⁻より小さい。",
+          "prompt": "ろ液Fに残る金属の塩化物では、金属イオンの方がCl⁻より小さい。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "両イオンは等電子ですが、陽子数が多いK⁺の方が電子を強く引き付けます。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題2 ⑥（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=5"
-          }
+          },
+          "premise": "沈殿A＝PbCl₂、沈殿B＝CuS、沈殿C＝Fe(OH)₃、沈殿D＝ZnS、沈殿E＝CaCO₃、ろ液F＝K⁺。"
         },
         {
           "id": "s-titech-chem2026-q5-o1",
@@ -9076,220 +9197,415 @@
           }
         },
         {
+          "id": "s-titech-chem2026-q12-identify",
+          "label": "問題12 · 化合物Aとして考えられる構造をすべて選んでください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題12 · 物質の特定",
+          "prompt": "化合物Aとして考えられる構造をすべて選んでください。",
+          "conditions": [
+            "Aは環をもたず、C=Cを一つだけもつ。Br₂を1分子付加した生成物の分子量はAの約2.90倍になる。",
+            "Aの還元的オゾン分解で得られる二つの化合物は互いに異なり、いずれもヨードホルム反応を示さない。鏡像異性体は区別しない。"
+          ],
+          "explanation": "160÷(2.90−1)≒84より、AはC₆H₁₂です。片端がCH₂でない場合、炭素数の制約からメチル基がつくか、両端から同じプロパナールを生じます。末端型CH₂=CH–RではRが4種類のブチル基、CH₂=C(R)(R′)では両方エチル基の場合だけ条件を満たします。元の正誤問題と同じく、代々木ゼミナールの解答例に従って5種類を正解としています。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題12",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
+          },
+          "choiceSet": {
+            "options": [
+              "CH₂=CH–CH₂CH₂CH₂CH₃",
+              "CH₃CH=CH–CH₂CH₂CH₃",
+              "CH₂=CH–CH(CH₃)CH₂CH₃",
+              "CH₂=C(CH₃)–CH₂CH₂CH₃",
+              "CH₂=CH–CH₂CH(CH₃)₂",
+              "CH₃CH₂CH=CHCH₂CH₃",
+              "CH₂=CH–C(CH₃)₃",
+              "CH₂=C(CH₂CH₃)₂"
+            ],
+            "answers": [
+              "CH₂=CH–CH₂CH₂CH₂CH₃",
+              "CH₂=CH–CH(CH₃)CH₂CH₃",
+              "CH₂=CH–CH₂CH(CH₃)₂",
+              "CH₂=CH–C(CH₃)₃",
+              "CH₂=C(CH₂CH₃)₂"
+            ]
+          }
+        },
+        {
           "id": "s-titech-chem2026-q12-o1",
           "number": 32,
-          "label": "アルケンの構造決定　鎖式アルケンにBr₂を1分子付加すると分子量が約2.90倍になり、還元的なオゾン分解でヨードホルム反応を示さない異なる2種を生じる。鏡像異性体を区別しないと、このアルケンの候補は5種である。",
+          "label": "問題12 · Aの構造は、鏡像異性体を区別しないと5種類である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "鎖式アルケンにBr₂を1分子付加すると分子量が約2.90倍になり、還元的なオゾン分解でヨードホルム反応を示さない異なる2種を生じる。鏡像異性体を区別しないと、このアルケンの候補は5種である。",
+          "prompt": "Aの構造は、鏡像異性体を区別しないと5種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "分子量は160÷1.90≒84でC₆H₁₂です。末端型CH₂=CH–C₄H₉が4種、CH₂=C(C₂H₅)₂が1種で、合計5種です。大学の「出題意図」には4種とありますが、ここではこの数え上げと代々木ゼミナールの解答例に従っています。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題12 ①（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
-          }
+          },
+          "premise": "Aの候補は CH₂=CH–CH₂CH₂CH₂CH₃、CH₂=CH–CH(CH₃)CH₂CH₃、CH₂=CH–CH₂CH(CH₃)₂、CH₂=CH–C(CH₃)₃、CH₂=C(CH₂CH₃)₂ の5種類です。"
         },
         {
           "id": "s-titech-chem2026-q12-o2",
           "number": 33,
-          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンが、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、二重結合の片端はCH₂である。",
+          "label": "問題12 · Aの候補はすべて、二重結合の片端がCH₂である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "C₆H₁₂の鎖式アルケンが、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、二重結合の片端はCH₂である。",
+          "prompt": "Aの候補はすべて、二重結合の片端がCH₂である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "内部アルケンは片端にメチル基を持ちヨードホルム反応を示す生成物を生じるか、3-ヘキセンのように両端から同じ生成物を生じます。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題12 ②（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
-          }
+          },
+          "premise": "Aの候補は CH₂=CH–CH₂CH₂CH₂CH₃、CH₂=CH–CH(CH₃)CH₂CH₃、CH₂=CH–CH₂CH(CH₃)₂、CH₂=CH–C(CH₃)₃、CH₂=C(CH₂CH₃)₂ の5種類です。"
         },
         {
           "id": "s-titech-chem2026-q12-o3",
           "number": 34,
-          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、水素を付加すると同じアルカンになる組がある。",
+          "label": "問題12 · Aの候補には、水素を付加すると同じアルカンを生じる組がある。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、水素を付加すると同じアルカンになる組がある。",
+          "prompt": "Aの候補には、水素を付加すると同じアルカンを生じる組がある。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "3-メチル-1-ペンテンと2-エチル-1-ブテンは、どちらも3-メチルペンタンになります。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題12 ③（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
-          }
+          },
+          "premise": "Aの候補は CH₂=CH–CH₂CH₂CH₂CH₃、CH₂=CH–CH(CH₃)CH₂CH₃、CH₂=CH–CH₂CH(CH₃)₂、CH₂=CH–C(CH₃)₃、CH₂=C(CH₂CH₃)₂ の5種類です。"
         },
         {
           "id": "s-titech-chem2026-q12-o4",
           "number": 35,
-          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、不斉炭素を持つものがある。",
+          "label": "問題12 · Aの候補には、不斉炭素をもつものがある。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの中に、不斉炭素を持つものがある。",
+          "prompt": "Aの候補には、不斉炭素をもつものがある。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "3-メチル-1-ペンテンの3位はH、メチル、エチル、ビニルの4種類と結合しています。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題12 ④（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
-          }
+          },
+          "premise": "Aの候補は CH₂=CH–CH₂CH₂CH₂CH₃、CH₂=CH–CH(CH₃)CH₂CH₃、CH₂=CH–CH₂CH(CH₃)₂、CH₂=CH–C(CH₃)₃、CH₂=C(CH₂CH₃)₂ の5種類です。"
         },
         {
           "id": "s-titech-chem2026-q12-o5",
           "number": 36,
-          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの臭素付加物には、不斉炭素のないものもある。",
+          "label": "問題12 · Aの候補から得られる臭素付加物のうち、不斉炭素をもたないものがある。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "C₆H₁₂の鎖式アルケンで、還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるものの臭素付加物には、不斉炭素のないものもある。",
+          "prompt": "Aの候補から得られる臭素付加物のうち、不斉炭素をもたないものがある。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "CH₂=C(C₂H₅)₂の付加生成物では、Brが結合した片方の炭素にエチル基が2つ、もう片方にHが2つあります。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題12 ⑤（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
-          }
+          },
+          "premise": "Aの候補は CH₂=CH–CH₂CH₂CH₂CH₃、CH₂=CH–CH(CH₃)CH₂CH₃、CH₂=CH–CH₂CH(CH₃)₂、CH₂=CH–C(CH₃)₃、CH₂=C(CH₂CH₃)₂ の5種類です。"
         },
         {
           "id": "s-titech-chem2026-q12-o6",
           "number": 37,
-          "label": "アルケンの構造決定　C₆H₁₂の鎖式アルケンが還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、生成物はどちらも銀鏡反応を示す。",
+          "label": "問題12 · Aの候補を還元的にオゾン分解して生じる二つの生成物は、どの候補でも両方とも銀鏡反応を示す。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "C₆H₁₂の鎖式アルケンが還元的オゾン分解でヨードホルム反応を示さない異なる2種を生じるなら、生成物はどちらも銀鏡反応を示す。",
+          "prompt": "Aの候補を還元的にオゾン分解して生じる二つの生成物は、どの候補でも両方とも銀鏡反応を示す。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "CH₂=C(C₂H₅)₂の分解では、ホルムアルデヒドのほかにケトンの3-ペンタノンが生じ、後者は銀鏡反応を示しません。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題12 ⑥（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=25"
-          }
+          },
+          "premise": "Aの候補は CH₂=CH–CH₂CH₂CH₂CH₃、CH₂=CH–CH(CH₃)CH₂CH₃、CH₂=CH–CH₂CH(CH₃)₂、CH₂=CH–C(CH₃)₃、CH₂=C(CH₂CH₃)₂ の5種類です。"
+        },
+        {
+          "id": "s-titech-chem2026-q13-identify",
+          "label": "問題13 · A〜Hに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題13 · 物質の特定",
+          "prompt": "A〜Hに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "ベンゼンとプロペンからAを得る。Aの酸化生成物を分解するとBとアセトンが生じる。クロロベンゼンを高温・高圧で水酸化ナトリウム水溶液と反応させるとCが得られる。",
+            "Dは炭素数7の芳香族炭化水素で、Eは炭素数8で付加重合して発泡樹脂の原料になる。DとEは側鎖を酸化するとともにFを与える。ベンゼンのニトロ化でGが得られ、Gを還元して塩基性にするとHが得られる。"
+          ],
+          "explanation": "クメン法からAとBが定まり、クロロベンゼンを強塩基で処理すると、ナトリウムフェノキシドが得られます。炭素数と重合性からDはトルエン、Eはスチレンで、どちらも側鎖の酸化で安息香酸になります。ニトロベンゼンを還元するとアニリンが得られます。",
+          "reference": {
+            "label": "出典 · 2026年度 東京科学大 化学 問題13",
+            "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
+          },
+          "answerFields": [
+            {
+              "label": "A",
+              "answer": "クメン",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "B",
+              "answer": "フェノール",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "C",
+              "answer": "ナトリウムフェノキシド",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "D",
+              "answer": "トルエン",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "E",
+              "answer": "スチレン",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "F",
+              "answer": "安息香酸",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "G",
+              "answer": "ニトロベンゼン",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            },
+            {
+              "label": "H",
+              "answer": "アニリン",
+              "symbols": [
+                "クメン",
+                "フェノール",
+                "ナトリウムフェノキシド",
+                "トルエン",
+                "スチレン",
+                "安息香酸",
+                "ニトロベンゼン",
+                "アニリン",
+                "ベンズアルデヒド",
+                "クロロベンゼン"
+              ]
+            }
+          ]
         },
         {
           "id": "s-titech-chem2026-q13-o1",
           "number": 38,
-          "label": "芳香族化合物の反応　クメン、フェノール、ナトリウムフェノキシド、トルエン、スチレン、安息香酸、ニトロベンゼン、アニリンのうち、金属を含まず酸性にすると水層に移りやすいものはアニリンだけである。",
+          "label": "問題13 · A〜Hのうち、金属を含まず酸性にすると水層に移りやすいものは1種類だけである。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "クメン、フェノール、ナトリウムフェノキシド、トルエン、スチレン、安息香酸、ニトロベンゼン、アニリンのうち、金属を含まず酸性にすると水層に移りやすいものはアニリンだけである。",
+          "prompt": "A〜Hのうち、金属を含まず酸性にすると水層に移りやすいものは1種類だけである。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "アニリンは酸を加えるとアンモニウム塩となります。安息香酸やフェノールは塩基で塩になりやすくなります。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題13 ①（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
-          }
+          },
+          "premise": "A＝クメン、B＝フェノール、C＝ナトリウムフェノキシド、D＝トルエン、E＝スチレン、F＝安息香酸、G＝ニトロベンゼン、H＝アニリン。"
         },
         {
           "id": "s-titech-chem2026-q13-o2",
           "number": 39,
-          "label": "芳香族化合物の反応　クメン、トルエン、スチレンのうち、全原子が同一平面に位置できる化合物はスチレンだけである。",
+          "label": "問題13 · A、D、Eのうち、全原子が同一平面に位置できる化合物はEだけである。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "クメン、トルエン、スチレンのうち、全原子が同一平面に位置できる化合物はスチレンだけである。",
+          "prompt": "A、D、Eのうち、全原子が同一平面に位置できる化合物はEだけである。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "クメンとトルエンにはsp³炭素があります。スチレンは環とビニル基を共平面に配置できます。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題13 ②（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
-          }
+          },
+          "premise": "A＝クメン、B＝フェノール、C＝ナトリウムフェノキシド、D＝トルエン、E＝スチレン、F＝安息香酸、G＝ニトロベンゼン、H＝アニリン。"
         },
         {
           "id": "s-titech-chem2026-q13-o3",
           "number": 40,
-          "label": "芳香族化合物の反応　フェノールを塩基触媒下でホルムアルデヒドと反応させると、熱可塑性樹脂ができる。",
+          "label": "問題13 · Bを塩基触媒下でホルムアルデヒドと反応させると熱可塑性樹脂ができる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "フェノールを塩基触媒下でホルムアルデヒドと反応させると、熱可塑性樹脂ができる。",
+          "prompt": "Bを塩基触媒下でホルムアルデヒドと反応させると熱可塑性樹脂ができる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "網目状に架橋するフェノール樹脂は熱硬化性です。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題13 ③（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
-          }
+          },
+          "premise": "A＝クメン、B＝フェノール、C＝ナトリウムフェノキシド、D＝トルエン、E＝スチレン、F＝安息香酸、G＝ニトロベンゼン、H＝アニリン。"
         },
         {
           "id": "s-titech-chem2026-q13-o4",
           "number": 41,
-          "label": "芳香族化合物の反応　ナトリウムフェノキシド水溶液に二酸化炭素を十分に通じると、フェノールが生じる。",
+          "label": "問題13 · Cの水溶液に二酸化炭素を十分に通じるとBが生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ナトリウムフェノキシド水溶液に二酸化炭素を十分に通じると、フェノールが生じる。",
+          "prompt": "Cの水溶液に二酸化炭素を十分に通じるとBが生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "水中で生じる炭酸はフェノールより強い酸で、フェノキシドにH⁺を渡します。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題13 ④（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
-          }
+          },
+          "premise": "A＝クメン、B＝フェノール、C＝ナトリウムフェノキシド、D＝トルエン、E＝スチレン、F＝安息香酸、G＝ニトロベンゼン、H＝アニリン。"
         },
         {
           "id": "s-titech-chem2026-q13-o5",
           "number": 42,
-          "label": "芳香族化合物の反応　スチレンC₆H₅CH=CH₂の水素を1個だけ塩素で置き換えると、構造異性体が5種できる。",
+          "label": "問題13 · Eの水素を1個だけ塩素で置換すると構造異性体が5種類できる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "スチレンC₆H₅CH=CH₂の水素を1個だけ塩素で置き換えると、構造異性体が5種できる。",
+          "prompt": "Eの水素を1個だけ塩素で置換すると構造異性体が5種類できる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "環の置換位置がオルト・メタ・パラの3通り、側鎖の置換位置は2通りです。立体異性体は数えません。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題13 ⑤（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
-          }
+          },
+          "premise": "A＝クメン、B＝フェノール、C＝ナトリウムフェノキシド、D＝トルエン、E＝スチレン、F＝安息香酸、G＝ニトロベンゼン、H＝アニリン。"
         },
         {
           "id": "s-titech-chem2026-q13-o6",
           "number": 43,
-          "label": "芳香族化合物の反応　アニリンをジアゾ化し、ナトリウムフェノキシドとカップリングさせるとメチルオレンジになる。",
+          "label": "問題13 · Hをジアゾ化してCとカップリングさせるとメチルオレンジになる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "アニリンをジアゾ化し、ナトリウムフェノキシドとカップリングさせるとメチルオレンジになる。",
+          "prompt": "Hをジアゾ化してCとカップリングさせるとメチルオレンジになる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "この組合せではヒドロキシアゾベンゼンが生じます。メチルオレンジにはジメチルアミノ基とスルホン酸基が必要です。",
           "reference": {
             "label": "出典 · 2026年度 東京科学大 化学 問題13 ⑥（問題冊子）",
             "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3119&key=cb56164e8e858156b34eba7d005f3b00.pdf#page=27"
-          }
+          },
+          "premise": "A＝クメン、B＝フェノール、C＝ナトリウムフェノキシド、D＝トルエン、E＝スチレン、F＝安息香酸、G＝ニトロベンゼン、H＝アニリン。"
         },
         {
           "id": "s-titech-chem2026-q14-o1",
@@ -9407,76 +9723,159 @@
       "title": "2025年度 東京科学大 化学",
       "questions": [
         {
+          "id": "s-titech-chem2025-q1-identify",
+          "label": "問題1 · A〜Eに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題1 · 物質の特定",
+          "prompt": "A〜Eに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "候補は Ag、Al、Cu、Fe、Mn、Pb。B〜Eは遷移金属である。AとBの単体は濃硝酸で不動態になり、Aは強塩基水溶液と反応して [A(OH)₄]⁻ と水素を生じる。",
+            "Cの二価イオンを含む水溶液は淡桃色で、Dの単体からは赤色の酸化物が得られる。"
+          ],
+          "explanation": "Aは3価のアルミニウム、Bは濃硝酸で不動態をつくる鉄です。淡桃色のMn²⁺からCはマンガン、赤色のCu₂OからDは銅で、残る遷移元素の銀がEです。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題1",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          },
+          "answerFields": [
+            {
+              "label": "A",
+              "answer": "Al",
+              "symbols": [
+                "Ag",
+                "Al",
+                "Cu",
+                "Fe",
+                "Mn",
+                "Pb"
+              ]
+            },
+            {
+              "label": "B",
+              "answer": "Fe",
+              "symbols": [
+                "Ag",
+                "Al",
+                "Cu",
+                "Fe",
+                "Mn",
+                "Pb"
+              ]
+            },
+            {
+              "label": "C",
+              "answer": "Mn",
+              "symbols": [
+                "Ag",
+                "Al",
+                "Cu",
+                "Fe",
+                "Mn",
+                "Pb"
+              ]
+            },
+            {
+              "label": "D",
+              "answer": "Cu",
+              "symbols": [
+                "Ag",
+                "Al",
+                "Cu",
+                "Fe",
+                "Mn",
+                "Pb"
+              ]
+            },
+            {
+              "label": "E",
+              "answer": "Ag",
+              "symbols": [
+                "Ag",
+                "Al",
+                "Cu",
+                "Fe",
+                "Mn",
+                "Pb"
+              ]
+            }
+          ]
+        },
+        {
           "id": "s-titech-chem2025-q1-o2",
           "number": 1,
-          "label": "鉄・マンガンと遷移金属　Fe²⁺を含む水溶液を希硝酸を加えて煮沸し、冷まして十分なアンモニア水を加えると、赤褐色の沈殿が生じる。",
+          "label": "問題1 · Bの二価イオンを含む水溶液を希硝酸で煮沸し、冷まして過剰のアンモニア水を加えると、赤褐色の沈殿が生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Fe²⁺を含む水溶液を希硝酸を加えて煮沸し、冷まして十分なアンモニア水を加えると、赤褐色の沈殿が生じる。",
+          "prompt": "Bの二価イオンを含む水溶液を希硝酸で煮沸し、冷まして過剰のアンモニア水を加えると、赤褐色の沈殿が生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "硝酸でFe²⁺がFe³⁺に酸化され、アンモニア水が供給するOH⁻によってFe(OH)₃が沈殿します。",
           "reference": {
             "label": "出典 · 2025年度 東京科学大 化学 問題1 ②（解説をもとに再構成）",
             "url": "https://note.com/yuto67386898/n/n46004af100f2"
-          }
+          },
+          "premise": "A＝Al、B＝Fe、C＝Mn、D＝Cu、E＝Ag。"
         },
         {
           "id": "s-titech-chem2025-q1-o3",
           "number": 2,
-          "label": "鉄・マンガンと遷移金属　鉄の原子番号はマンガンよりも大きい。",
+          "label": "問題1 · Bの原子番号はCよりも大きい。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "鉄の原子番号はマンガンよりも大きい。",
+          "prompt": "Bの原子番号はCよりも大きい。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "鉄は26、マンガンは25です。",
           "reference": {
             "label": "出典 · 2025年度 東京科学大 化学 問題1 ③（解説をもとに再構成）",
             "url": "https://note.com/yuto67386898/n/n46004af100f2"
-          }
+          },
+          "premise": "A＝Al、B＝Fe、C＝Mn、D＝Cu、E＝Ag。"
         },
         {
           "id": "s-titech-chem2025-q1-o4",
           "number": 3,
-          "label": "鉄・マンガンと遷移金属　Mn²⁺とCu²⁺を含む水溶液を適切に塩基性にして硫化水素を通じると、両金属の硫化物が沈殿する。",
+          "label": "問題1 · CとDの二価イオンは、それぞれ適切に塩基性にして硫化水素を通じると、いずれも硫化物として沈殿する。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Mn²⁺とCu²⁺を含む水溶液を適切に塩基性にして硫化水素を通じると、両金属の硫化物が沈殿する。",
+          "prompt": "CとDの二価イオンは、それぞれ適切に塩基性にして硫化水素を通じると、いずれも硫化物として沈殿する。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "塩基性では硫化水素の電離が進み、S²⁻の濃度が高くなるため、MnSとCuSのどちらも生じます。",
           "reference": {
             "label": "出典 · 2025年度 東京科学大 化学 問題1 ④（解説をもとに再構成）",
             "url": "https://note.com/yuto67386898/n/n46004af100f2"
-          }
+          },
+          "premise": "A＝Al、B＝Fe、C＝Mn、D＝Cu、E＝Ag。"
         },
         {
           "id": "s-titech-chem2025-q1-o6",
           "number": 4,
-          "label": "鉄・マンガンと遷移金属　Al、Fe、Mn、Cu、Agのうち、常温で電気伝導率が最も大きい金属はCuである。",
+          "label": "問題1 · A〜Eの単体で常温の電気伝導率が最も大きいのはDである。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Al、Fe、Mn、Cu、Agのうち、常温で電気伝導率が最も大きい金属はCuである。",
+          "prompt": "A〜Eの単体で常温の電気伝導率が最も大きいのはDである。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "この中で最大なのはAgです。Cuは電気伝導率が高く、入手性などもあって導線に広く使われます。",
           "reference": {
             "label": "出典 · 2025年度 東京科学大 化学 問題1 ⑥（解説をもとに再構成）",
             "url": "https://note.com/yuto67386898/n/n46004af100f2"
-          }
+          },
+          "premise": "A＝Al、B＝Fe、C＝Mn、D＝Cu、E＝Ag。"
         },
         {
           "id": "s-titech-chem2025-q6-o2",
@@ -9695,40 +10094,71 @@
           }
         },
         {
+          "id": "s-titech-chem2025-q12-identify",
+          "label": "問題12 · 化合物Cの構造を特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題12 · 物質の特定",
+          "prompt": "化合物Cの構造を特定してください。",
+          "conditions": [
+            "Cは炭素数8の鎖式アルケンで、二重結合の片端はCH₂である。置換側の炭素には二つのアルキル基が結合する。片方はエチル基で、もう片方は炭素数4のアルキル基である。",
+            "二つのアルキル基には、いずれも水素をちょうど1個持つ炭素原子（–CH–）が含まれない。"
+          ],
+          "explanation": "炭素数4のアルキル基のうち、どの炭素も水素をちょうど1個持たないという条件を満たすのは、結合点が第四級炭素になるtert-ブチル基です。エチル基も二重結合の同じ炭素に結合します。",
+          "reference": {
+            "label": "出典 · 2025年度 東京科学大 化学 問題12",
+            "url": "https://note.com/yuto67386898/n/n46004af100f2"
+          },
+          "answerFields": [
+            {
+              "label": "C",
+              "answer": "CH₂=C(CH₂CH₃)–C(CH₃)₃",
+              "symbols": [
+                "CH₂=C(CH₂CH₃)–C(CH₃)₃",
+                "CH₂=C(CH₃)–C(CH₃)₂CH₂CH₃",
+                "CH₃CH=C(CH₂CH₃)–CH(CH₃)₂",
+                "CH₂=C(CH₃)–CH₂C(CH₃)₃"
+              ]
+            }
+          ]
+        },
+        {
           "id": "s-titech-chem2025-q12-o4",
           "number": 17,
-          "label": "アルケンの結合と構造　CH₂=C(CH₂CH₃)–C(CH₃)₃ の分子には、水素原子が直接結合していない炭素原子が二つある。",
+          "label": "問題12 · Cには、水素原子が直接結合していない炭素原子が二つある。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "CH₂=C(CH₂CH₃)–C(CH₃)₃ の分子には、水素原子が直接結合していない炭素原子が二つある。",
+          "prompt": "Cには、水素原子が直接結合していない炭素原子が二つある。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "二重結合をつくる置換側の炭素と、三つのメチル基をもつ第四級炭素の2個です。",
           "reference": {
             "label": "出典 · 2025年度 東京科学大 化学 問題12 ④（解説をもとに再構成）",
             "url": "https://note.com/yuto67386898/n/n46004af100f2"
-          }
+          },
+          "premise": "C＝CH₂=C(CH₂CH₃)–C(CH₃)₃。"
         },
         {
           "id": "s-titech-chem2025-q12-o5",
           "number": 18,
-          "label": "アルケンの結合と構造　CH₂=C(CH₂CH₃)–C(CH₃)₃ の二重結合をつくる炭素原子の一方には、エチル基が直接結合している。",
+          "label": "問題12 · Cの二重結合をつくる炭素原子の一方には、エチル基が直接結合している。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "CH₂=C(CH₂CH₃)–C(CH₃)₃ の二重結合をつくる炭素原子の一方には、エチル基が直接結合している。",
+          "prompt": "Cの二重結合をつくる炭素原子の一方には、エチル基が直接結合している。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "括弧内の–CH₂CH₃がエチル基で、二重結合の置換側の炭素に直接ついています。",
           "reference": {
             "label": "出典 · 2025年度 東京科学大 化学 問題12 ⑤（解説をもとに再構成）",
             "url": "https://note.com/yuto67386898/n/n46004af100f2"
-          }
+          },
+          "premise": "C＝CH₂=C(CH₂CH₃)–C(CH₃)₃。"
         },
         {
           "id": "s-titech-chem2025-q13-o4",
@@ -9792,238 +10222,402 @@
       "title": "2024年度 東工大 化学",
       "questions": [
         {
+          "id": "s-titech-chem2024-q1-identify",
+          "label": "問題1 · a〜eに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題1 · 物質の特定",
+          "prompt": "a〜eに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "第5周期までの互いに異なる元素a〜eは、いずれも単体が常温・常圧で気体である。aの単体は常温で水と激しく反応し、bの単体を発生する。",
+            "bとcは同じ周期で、cの価電子数はbより小さい。aとdは同じ族で、eの原子には不対電子がある。"
+          ],
+          "explanation": "水と反応して酸素を生じる気体の単体はフッ素です。同じ族の気体は塩素。酸素と同じ第2周期で、価電子が少ない気体の単体は窒素です。残る気体の中で不対電子をもつのは水素原子です。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題1",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          },
+          "answerFields": [
+            {
+              "label": "a",
+              "answer": "F",
+              "symbols": [
+                "H",
+                "N",
+                "O",
+                "F",
+                "Ne",
+                "Cl",
+                "Ar"
+              ]
+            },
+            {
+              "label": "b",
+              "answer": "O",
+              "symbols": [
+                "H",
+                "N",
+                "O",
+                "F",
+                "Ne",
+                "Cl",
+                "Ar"
+              ]
+            },
+            {
+              "label": "c",
+              "answer": "N",
+              "symbols": [
+                "H",
+                "N",
+                "O",
+                "F",
+                "Ne",
+                "Cl",
+                "Ar"
+              ]
+            },
+            {
+              "label": "d",
+              "answer": "Cl",
+              "symbols": [
+                "H",
+                "N",
+                "O",
+                "F",
+                "Ne",
+                "Cl",
+                "Ar"
+              ]
+            },
+            {
+              "label": "e",
+              "answer": "H",
+              "symbols": [
+                "H",
+                "N",
+                "O",
+                "F",
+                "Ne",
+                "Cl",
+                "Ar"
+              ]
+            }
+          ]
+        },
+        {
           "id": "s-titech-chem2024-q1-o1",
           "number": 1,
-          "label": "非金属元素と化合物　フッ化銀(I)は水に溶ける。",
+          "label": "問題1 · aと銀が1：1で化合した塩は水に溶ける。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "フッ化銀(I)は水に溶ける。",
+          "prompt": "aと銀が1：1で化合した塩は水に溶ける。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "AgFは水に溶けます。難溶性のAgCl、AgBr、AgIとの違いが問われています。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題1 ①（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "a＝F、b＝O、c＝N、d＝Cl、e＝H。"
         },
         {
           "id": "s-titech-chem2024-q1-o2",
           "number": 2,
-          "label": "非金属元素と化合物　フッ化水素の水溶液は強酸である。",
+          "label": "問題1 · aとeからなる二原子分子の水溶液は強酸である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "フッ化水素の水溶液は強酸である。",
+          "prompt": "aとeからなる二原子分子の水溶液は強酸である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "HFは水中で一部しか電離しない弱酸です。HCl、HBr、HIの水溶液は強酸です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題1 ②（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "a＝F、b＝O、c＝N、d＝Cl、e＝H。"
         },
         {
           "id": "s-titech-chem2024-q1-o3",
           "number": 3,
-          "label": "非金属元素と化合物　一酸化窒素は無色の気体である。",
+          "label": "問題1 · bとcが1原子ずつ結合した気体は無色である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "一酸化窒素は無色の気体である。",
+          "prompt": "bとcが1原子ずつ結合した気体は無色である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "NO自体には色がありません。空気中の酸素で酸化されると赤褐色のNO₂が生じます。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題1 ③（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "a＝F、b＝O、c＝N、d＝Cl、e＝H。"
         },
         {
           "id": "s-titech-chem2024-q1-o4",
           "number": 4,
-          "label": "非金属元素と化合物　一酸化炭素は金属酸化物を還元できる。",
+          "label": "問題1 · bと炭素が1原子ずつ結合した気体は金属酸化物を還元できる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "一酸化炭素は金属酸化物を還元できる。",
+          "prompt": "bと炭素が1原子ずつ結合した気体は金属酸化物を還元できる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "例えば Fe₂O₃ + 3CO → 2Fe + 3CO₂ では、COが酸素を受け取ってCO₂に酸化されます。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題1 ④（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "a＝F、b＝O、c＝N、d＝Cl、e＝H。"
         },
         {
           "id": "s-titech-chem2024-q1-o5",
           "number": 5,
-          "label": "非金属元素と化合物　ハロゲン単体の酸化力は、フッ素の方が塩素よりも強い。",
+          "label": "問題1 · aの単体はdの単体より酸化力が強い。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ハロゲン単体の酸化力は、フッ素の方が塩素よりも強い。",
+          "prompt": "aの単体はdの単体より酸化力が強い。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "F₂がF⁻になる傾向はCl₂がCl⁻になる傾向より強く、標準電極電位もF₂/F⁻の方が大きくなります。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題1 ⑤（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "a＝F、b＝O、c＝N、d＝Cl、e＝H。"
         },
         {
           "id": "s-titech-chem2024-q1-o6",
           "number": 6,
-          "label": "非金属元素と化合物　硫化水素を塩素で酸化すると硫黄が生じる。",
+          "label": "問題1 · eと硫黄を2：1で含む気体をdの単体で酸化すると、硫黄の単体が生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "硫化水素を塩素で酸化すると硫黄が生じる。",
+          "prompt": "eと硫黄を2：1で含む気体をdの単体で酸化すると、硫黄の単体が生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "H₂S + Cl₂ → S + 2HCl では、硫黄の酸化数が−2から0になります。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題1 ⑥（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "a＝F、b＝O、c＝N、d＝Cl、e＝H。"
+        },
+        {
+          "id": "s-titech-chem2024-q2-identify",
+          "label": "問題2 · A〜Dに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題2 · 物質の特定",
+          "prompt": "A〜Dに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "A〜Dは Ag、Ca、Fe、Na、Pb、Zn のいずれかである。それぞれのイオンの水溶液に少量の塩酸を加えると、AとCだけが沈殿をつくる。",
+            "別々に少量のアンモニア水を加えると、4種類とも沈殿をつくる。過剰のアンモニア水に溶けるのはCとDの沈殿だけである。"
+          ],
+          "explanation": "塩酸で沈殿するのは鉛と銀です。過剰のアンモニア水に溶ける銀がC、鉛がAです。もう一つアンミン錯体をつくって溶ける亜鉛がDで、塩酸では沈殿せずアンモニア水で沈殿したままの鉄がBです。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題2",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
+          },
+          "answerFields": [
+            {
+              "label": "A",
+              "answer": "Pb",
+              "symbols": [
+                "Ag",
+                "Ca",
+                "Fe",
+                "Na",
+                "Pb",
+                "Zn"
+              ]
+            },
+            {
+              "label": "B",
+              "answer": "Fe",
+              "symbols": [
+                "Ag",
+                "Ca",
+                "Fe",
+                "Na",
+                "Pb",
+                "Zn"
+              ]
+            },
+            {
+              "label": "C",
+              "answer": "Ag",
+              "symbols": [
+                "Ag",
+                "Ca",
+                "Fe",
+                "Na",
+                "Pb",
+                "Zn"
+              ]
+            },
+            {
+              "label": "D",
+              "answer": "Zn",
+              "symbols": [
+                "Ag",
+                "Ca",
+                "Fe",
+                "Na",
+                "Pb",
+                "Zn"
+              ]
+            }
+          ]
         },
         {
           "id": "s-titech-chem2024-q2-o1",
           "number": 7,
-          "label": "鉛・鉄・銀・亜鉛　鉛は常温の水に触れると激しく反応する。",
+          "label": "問題2 · Aの単体は常温の水と激しく反応する。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "鉛は常温の水に触れると激しく反応する。",
+          "prompt": "Aの単体は常温の水と激しく反応する。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "鉛は常温の水と激しく反応する金属ではありません。ナトリウムやカリウムは常温の水と激しく反応します。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ①（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q2-o2",
           "number": 8,
-          "label": "鉛・鉄・銀・亜鉛　鉛と銀はいずれも遷移元素である。",
+          "label": "問題2 · AとCはいずれも遷移元素である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "鉛と銀はいずれも遷移元素である。",
+          "prompt": "AとCはいずれも遷移元素である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "Agは11族の遷移元素、Pbは14族の典型元素です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ②（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q2-o3",
           "number": 9,
-          "label": "鉛・鉄・銀・亜鉛　Pb、Fe、Ag、Znの中で熱伝導率が最も大きいのはZnである。",
+          "label": "問題2 · A〜Dの単体で常温・常圧の熱伝導率が最も大きいのはDである。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Pb、Fe、Ag、Znの中で熱伝導率が最も大きいのはZnである。",
+          "prompt": "A〜Dの単体で常温・常圧の熱伝導率が最も大きいのはDである。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "この4種ではAgの熱伝導率が最も大きく、Znのおよそ4倍です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ③（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q2-o4",
           "number": 10,
-          "label": "鉛・鉄・銀・亜鉛　イオン化傾向はFe、Zn、Pb、Agの順に小さくなる。",
+          "label": "問題2 · イオン化傾向はB、D、A、Cの順に小さくなる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "イオン化傾向はFe、Zn、Pb、Agの順に小さくなる。",
+          "prompt": "イオン化傾向はB、D、A、Cの順に小さくなる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "正しい順はZn > Fe > Pb > Agです。例えばZnはFe²⁺を還元してFeを析出させます。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ④（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q2-o5",
           "number": 11,
-          "label": "鉛・鉄・銀・亜鉛　原子番号はFe、Zn、Ag、Pbの順に大きくなる。",
+          "label": "問題2 · 原子番号はB、D、C、Aの順に大きくなる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "原子番号はFe、Zn、Ag、Pbの順に大きくなる。",
+          "prompt": "原子番号はB、D、C、Aの順に大きくなる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "この順に26、30、47、82です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ⑤（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q2-o6",
           "number": 12,
-          "label": "鉛・鉄・銀・亜鉛　銀は常温の濃硝酸に溶けない。",
+          "label": "問題2 · Cの単体は常温の濃硝酸に溶けない。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "銀は常温の濃硝酸に溶けない。",
+          "prompt": "Cの単体は常温の濃硝酸に溶けない。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "濃硝酸は酸化剤として働き、AgをAg⁺に酸化します。このときNO₂が発生します。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ⑥（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q2-o7",
           "number": 13,
-          "label": "鉛・鉄・銀・亜鉛　Zn²⁺水溶液に過剰のアンモニア水を加え、硫化水素を通じると白色沈殿が生じる。",
+          "label": "問題2 · Dの金属イオンを含む水溶液に過剰のアンモニア水を加え、硫化水素を通じると白色沈殿が生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Zn²⁺水溶液に過剰のアンモニア水を加え、硫化水素を通じると白色沈殿が生じる。",
+          "prompt": "Dの金属イオンを含む水溶液に過剰のアンモニア水を加え、硫化水素を通じると白色沈殿が生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "塩基性では硫化水素の電離が進み、難溶性の硫化亜鉛ZnSが白く沈殿します。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題2 ⑦（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12848660077.html"
-          }
+          },
+          "premise": "A＝Pb、B＝Fe、C＝Ag、D＝Zn。"
         },
         {
           "id": "s-titech-chem2024-q6-o1",
@@ -10152,6 +10746,60 @@
           }
         },
         {
+          "id": "s-titech-chem2024-q11-identify",
+          "label": "問題11 · 鎖式飽和のC₅H₁₂Oの構造異性体をすべて選んでください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題11 · 物質の特定",
+          "prompt": "鎖式飽和のC₅H₁₂Oの構造異性体をすべて選んでください。",
+          "conditions": [
+            "アルコールとエーテルの両方を考え、立体異性体は区別しない。"
+          ],
+          "explanation": "アルコールは炭素骨格がペンタン、2-メチルブタン、2,2-ジメチルプロパンの順に3、4、1種類です。エーテルはOの両側の炭素数が1＋4なら4種類、2＋3なら2種類です。合わせて14種類あります。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題11",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          },
+          "choiceSet": {
+            "options": [
+              "1-ペンタノール",
+              "3-ペンタノール",
+              "3-メチル-1-ブタノール",
+              "3-メチル-2-ブタノール",
+              "1-メトキシブタン",
+              "1-メトキシ-2-メチルプロパン",
+              "1-エトキシプロパン",
+              "シクロペンタノール",
+              "1-メトキシプロパン",
+              "2-メチル-2-プロパノール",
+              "1-メトキシペンタン",
+              "2-ペンタノール",
+              "2-メチル-1-ブタノール",
+              "2-メチル-2-ブタノール",
+              "2,2-ジメチル-1-プロパノール",
+              "2-メトキシブタン",
+              "2-メトキシ-2-メチルプロパン",
+              "2-エトキシプロパン"
+            ],
+            "answers": [
+              "1-ペンタノール",
+              "2-ペンタノール",
+              "3-ペンタノール",
+              "2-メチル-1-ブタノール",
+              "3-メチル-1-ブタノール",
+              "2-メチル-2-ブタノール",
+              "3-メチル-2-ブタノール",
+              "2,2-ジメチル-1-プロパノール",
+              "1-メトキシブタン",
+              "2-メトキシブタン",
+              "1-メトキシ-2-メチルプロパン",
+              "2-メトキシ-2-メチルプロパン",
+              "1-エトキシプロパン",
+              "2-エトキシプロパン"
+            ]
+          }
+        },
+        {
           "id": "s-titech-chem2024-q11-o1",
           "number": 21,
           "label": "アルコールとエーテルの異性体　鎖式飽和のC₅H₁₂Oの構造異性体のうち、不斉炭素が1個あるものは4種類である。",
@@ -10159,15 +10807,16 @@
           "language": "ja",
           "prompt": "鎖式飽和のC₅H₁₂Oの構造異性体のうち、不斉炭素が1個あるものは4種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "2-ペンタノール、2-メチル-1-ブタノール、3-メチル-2-ブタノール、2-メトキシブタンの4種類です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題11 ①（解説をもとに再構成）",
             "url": "https://note.com/38mol/n/n4125a984c0a2"
-          }
+          },
+          "premise": "該当する構造は 1-ペンタノール、2-ペンタノール、3-ペンタノール、2-メチル-1-ブタノール、3-メチル-1-ブタノール、2-メチル-2-ブタノール、3-メチル-2-ブタノール、2,2-ジメチル-1-プロパノール、1-メトキシブタン、2-メトキシブタン、1-メトキシ-2-メチルプロパン、2-メトキシ-2-メチルプロパン、1-エトキシプロパン、2-エトキシプロパン です。"
         },
         {
           "id": "s-titech-chem2024-q11-o2",
@@ -10177,15 +10826,16 @@
           "language": "ja",
           "prompt": "鎖式飽和のC₅H₁₂Oの構造異性体には、不斉炭素が2個あるものが存在する。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "アルコール8種類とエーテル6種類を骨格ごとに整理すると、不斉炭素は多くても1個です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題11 ②（解説をもとに再構成）",
             "url": "https://note.com/38mol/n/n4125a984c0a2"
-          }
+          },
+          "premise": "該当する構造は 1-ペンタノール、2-ペンタノール、3-ペンタノール、2-メチル-1-ブタノール、3-メチル-1-ブタノール、2-メチル-2-ブタノール、3-メチル-2-ブタノール、2,2-ジメチル-1-プロパノール、1-メトキシブタン、2-メトキシブタン、1-メトキシ-2-メチルプロパン、2-メトキシ-2-メチルプロパン、1-エトキシプロパン、2-エトキシプロパン です。"
         },
         {
           "id": "s-titech-chem2024-q11-o3",
@@ -10195,15 +10845,16 @@
           "language": "ja",
           "prompt": "鎖式飽和のC₅H₁₂Oのアルコールのうち、第二級アルコールは3種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "OHが結合する炭素に炭素基が二つつくのは、2-ペンタノール、3-ペンタノール、3-メチル-2-ブタノールです。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題11 ③（解説をもとに再構成）",
             "url": "https://note.com/38mol/n/n4125a984c0a2"
-          }
+          },
+          "premise": "該当する構造は 1-ペンタノール、2-ペンタノール、3-ペンタノール、2-メチル-1-ブタノール、3-メチル-1-ブタノール、2-メチル-2-ブタノール、3-メチル-2-ブタノール、2,2-ジメチル-1-プロパノール、1-メトキシブタン、2-メトキシブタン、1-メトキシ-2-メチルプロパン、2-メトキシ-2-メチルプロパン、1-エトキシプロパン、2-エトキシプロパン です。"
         },
         {
           "id": "s-titech-chem2024-q11-o4",
@@ -10213,15 +10864,16 @@
           "language": "ja",
           "prompt": "鎖式飽和のC₅H₁₂Oのアルコールはすべて、OHの付いた炭素とその隣の炭素の間で脱水してアルケンになれる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "2,2-ジメチル-1-プロパノールではOHの付いた炭素の隣に水素がありません。その位置で通常のβ脱離はできません。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題11 ④（解説をもとに再構成）",
             "url": "https://note.com/38mol/n/n4125a984c0a2"
-          }
+          },
+          "premise": "該当する構造は 1-ペンタノール、2-ペンタノール、3-ペンタノール、2-メチル-1-ブタノール、3-メチル-1-ブタノール、2-メチル-2-ブタノール、3-メチル-2-ブタノール、2,2-ジメチル-1-プロパノール、1-メトキシブタン、2-メトキシブタン、1-メトキシ-2-メチルプロパン、2-メトキシ-2-メチルプロパン、1-エトキシプロパン、2-エトキシプロパン です。"
         },
         {
           "id": "s-titech-chem2024-q11-o5",
@@ -10231,14 +10883,52 @@
           "language": "ja",
           "prompt": "分子式C₅H₁₂Oで鎖式飽和のアルコールは、構造異性体を8種類もつ。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "ペンタン骨格から3種類、2-メチルブタン骨格から4種類、2,2-ジメチルプロパン骨格から1種類得られます。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題11 ⑤（解説をもとに再構成）",
             "url": "https://note.com/38mol/n/n4125a984c0a2"
+          },
+          "premise": "該当する構造は 1-ペンタノール、2-ペンタノール、3-ペンタノール、2-メチル-1-ブタノール、3-メチル-1-ブタノール、2-メチル-2-ブタノール、3-メチル-2-ブタノール、2,2-ジメチル-1-プロパノール、1-メトキシブタン、2-メトキシブタン、1-メトキシ-2-メチルプロパン、2-メトキシ-2-メチルプロパン、1-エトキシプロパン、2-エトキシプロパン です。"
+        },
+        {
+          "id": "s-titech-chem2024-q12-identify",
+          "label": "問題12 · 指定された置換基の組合せをもつ構造をすべて選んでください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題12 · 物質の特定",
+          "prompt": "指定された置換基の組合せをもつ構造をすべて選んでください。",
+          "conditions": [
+            "分子式はC₈H₁₀O。ベンゼン環にはメチル基とヒドロキシメチル基、またはメチル基とメトキシ基が1個ずつ直接結合する。"
+          ],
+          "explanation": "置換基の組合せが2通りあり、それぞれオルト、メタ、パラの3種類です。エチルフェノールとフェニルエタノールは分子式が同じでも指定された置換基をもちません。",
+          "reference": {
+            "label": "出典 · 2024年度 東工大 化学 問題12",
+            "url": "https://note.com/38mol/n/n4125a984c0a2"
+          },
+          "choiceSet": {
+            "options": [
+              "2-メチルベンジルアルコール",
+              "4-メチルベンジルアルコール",
+              "3-メトキシトルエン",
+              "2-エチルフェノール",
+              "4-エチルフェノール",
+              "2-フェニルエタノール",
+              "3-メチルベンジルアルコール",
+              "2-メトキシトルエン",
+              "4-メトキシトルエン"
+            ],
+            "answers": [
+              "2-メチルベンジルアルコール",
+              "3-メチルベンジルアルコール",
+              "4-メチルベンジルアルコール",
+              "2-メトキシトルエン",
+              "3-メトキシトルエン",
+              "4-メトキシトルエン"
+            ]
           }
         },
         {
@@ -10249,15 +10939,16 @@
           "language": "ja",
           "prompt": "分子式C₈H₁₀Oで、メチル基とヒドロキシメチル基、またはメチル基とメトキシ基がベンゼン環に結合する構造は合計5種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "二つの置換基の組合せが2通りあり、それぞれオルト・メタ・パラの3種類があるため、合計6種類です。",
           "reference": {
             "label": "出典 · 2024年度 東工大 化学 問題12 ③（解説をもとに再構成）",
             "url": "https://note.com/38mol/n/n4125a984c0a2"
-          }
+          },
+          "premise": "該当する構造は 2-メチルベンジルアルコール、3-メチルベンジルアルコール、4-メチルベンジルアルコール、2-メトキシトルエン、3-メトキシトルエン、4-メトキシトルエン です。"
         },
         {
           "id": "s-titech-chem2024-q12-o5",
@@ -10267,8 +10958,8 @@
           "language": "ja",
           "prompt": "サリチル酸のフェノール性ヒドロキシ基を無水酢酸でアセチル化するとアセチルサリチル酸ができる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "フェノール性の–OHが–OCOCH₃に変わります。カルボキシ基は生成物にも残ります。",
@@ -10843,6 +11534,76 @@
           }
         },
         {
+          "id": "s-titech-chem2023-q11-identify",
+          "label": "問題11 · C₁₀H₁₄の芳香族炭化水素の構造をすべて選んでください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題11 · 物質の特定",
+          "prompt": "C₁₀H₁₄の芳香族炭化水素の構造をすべて選んでください。",
+          "conditions": [
+            "環に付く側鎖の炭素数の合計を考える。鏡像異性体は区別しない。"
+          ],
+          "explanation": "側鎖の炭素数の分け方は4、3＋1、2＋2、2＋1＋1、1＋1＋1＋1です。各場合で枝分かれと置換位置を区別すると、順に4、6、3、6、3種類で計22種類です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題11",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          },
+          "choiceSet": {
+            "options": [
+              "n-ブチルベンゼン",
+              "イソブチルベンゼン",
+              "1-メチル-2-n-プロピルベンゼン",
+              "1-メチル-4-n-プロピルベンゼン",
+              "1-メチル-3-イソプロピルベンゼン",
+              "1,2-ジエチルベンゼン",
+              "1,4-ジエチルベンゼン",
+              "1-エチル-2,4-ジメチルベンゼン",
+              "1-エチル-2,6-ジメチルベンゼン",
+              "1-エチル-3,5-ジメチルベンゼン",
+              "1,2,3,5-テトラメチルベンゼン",
+              "n-プロピルベンゼン",
+              "1,2,4-トリメチルベンゼン",
+              "1-エチル-4-メチルベンゼン",
+              "1,4-ジイソプロピルベンゼン",
+              "sec-ブチルベンゼン",
+              "tert-ブチルベンゼン",
+              "1-メチル-3-n-プロピルベンゼン",
+              "1-メチル-2-イソプロピルベンゼン",
+              "1-メチル-4-イソプロピルベンゼン",
+              "1,3-ジエチルベンゼン",
+              "1-エチル-2,3-ジメチルベンゼン",
+              "1-エチル-2,5-ジメチルベンゼン",
+              "1-エチル-3,4-ジメチルベンゼン",
+              "1,2,3,4-テトラメチルベンゼン",
+              "1,2,4,5-テトラメチルベンゼン"
+            ],
+            "answers": [
+              "n-ブチルベンゼン",
+              "sec-ブチルベンゼン",
+              "イソブチルベンゼン",
+              "tert-ブチルベンゼン",
+              "1-メチル-2-n-プロピルベンゼン",
+              "1-メチル-3-n-プロピルベンゼン",
+              "1-メチル-4-n-プロピルベンゼン",
+              "1-メチル-2-イソプロピルベンゼン",
+              "1-メチル-3-イソプロピルベンゼン",
+              "1-メチル-4-イソプロピルベンゼン",
+              "1,2-ジエチルベンゼン",
+              "1,3-ジエチルベンゼン",
+              "1,4-ジエチルベンゼン",
+              "1-エチル-2,3-ジメチルベンゼン",
+              "1-エチル-2,4-ジメチルベンゼン",
+              "1-エチル-2,5-ジメチルベンゼン",
+              "1-エチル-2,6-ジメチルベンゼン",
+              "1-エチル-3,4-ジメチルベンゼン",
+              "1-エチル-3,5-ジメチルベンゼン",
+              "1,2,3,4-テトラメチルベンゼン",
+              "1,2,3,5-テトラメチルベンゼン",
+              "1,2,4,5-テトラメチルベンゼン"
+            ]
+          }
+        },
+        {
           "id": "s-titech-chem2023-q11-o1",
           "number": 27,
           "label": "芳香族の構造異性体　分子式C₁₀H₁₄の芳香族炭化水素で、不斉炭素をもつ構造は1種類である。",
@@ -10850,15 +11611,16 @@
           "language": "ja",
           "prompt": "分子式C₁₀H₁₄の芳香族炭化水素で、不斉炭素をもつ構造は1種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "ベンゼン環につく炭素は合計4個です。sec-ブチルベンゼンでは環に接した炭素にH・フェニル・メチル・エチルの四つが結合します。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題11 ①（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "該当する構造は n-ブチルベンゼン、sec-ブチルベンゼン、イソブチルベンゼン、tert-ブチルベンゼン、1-メチル-2-n-プロピルベンゼン、1-メチル-3-n-プロピルベンゼン、1-メチル-4-n-プロピルベンゼン、1-メチル-2-イソプロピルベンゼン、1-メチル-3-イソプロピルベンゼン、1-メチル-4-イソプロピルベンゼン、1,2-ジエチルベンゼン、1,3-ジエチルベンゼン、1,4-ジエチルベンゼン、1-エチル-2,3-ジメチルベンゼン、1-エチル-2,4-ジメチルベンゼン、1-エチル-2,5-ジメチルベンゼン、1-エチル-2,6-ジメチルベンゼン、1-エチル-3,4-ジメチルベンゼン、1-エチル-3,5-ジメチルベンゼン、1,2,3,4-テトラメチルベンゼン、1,2,3,5-テトラメチルベンゼン、1,2,4,5-テトラメチルベンゼン です。"
         },
         {
           "id": "s-titech-chem2023-q11-o2",
@@ -10868,15 +11630,16 @@
           "language": "ja",
           "prompt": "C₁₀H₁₄の芳香族炭化水素で、四つの炭素原子に直接結合した炭素をもつものは1種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "tert-ブチルベンゼンに、フェニル基と三つのメチル基が直接結合した第四級炭素があります。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題11 ②（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "該当する構造は n-ブチルベンゼン、sec-ブチルベンゼン、イソブチルベンゼン、tert-ブチルベンゼン、1-メチル-2-n-プロピルベンゼン、1-メチル-3-n-プロピルベンゼン、1-メチル-4-n-プロピルベンゼン、1-メチル-2-イソプロピルベンゼン、1-メチル-3-イソプロピルベンゼン、1-メチル-4-イソプロピルベンゼン、1,2-ジエチルベンゼン、1,3-ジエチルベンゼン、1,4-ジエチルベンゼン、1-エチル-2,3-ジメチルベンゼン、1-エチル-2,4-ジメチルベンゼン、1-エチル-2,5-ジメチルベンゼン、1-エチル-2,6-ジメチルベンゼン、1-エチル-3,4-ジメチルベンゼン、1-エチル-3,5-ジメチルベンゼン、1,2,3,4-テトラメチルベンゼン、1,2,3,5-テトラメチルベンゼン、1,2,4,5-テトラメチルベンゼン です。"
         },
         {
           "id": "s-titech-chem2023-q11-o3",
@@ -10886,15 +11649,16 @@
           "language": "ja",
           "prompt": "C₁₀H₁₄の芳香族炭化水素で、CH₃CH₂CH₂–の部分構造を含むものは4種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "n-ブチルベンゼン1種類と、n-プロピル基とメチル基がオルト・メタ・パラに並んだ3種類です。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題11 ③（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "該当する構造は n-ブチルベンゼン、sec-ブチルベンゼン、イソブチルベンゼン、tert-ブチルベンゼン、1-メチル-2-n-プロピルベンゼン、1-メチル-3-n-プロピルベンゼン、1-メチル-4-n-プロピルベンゼン、1-メチル-2-イソプロピルベンゼン、1-メチル-3-イソプロピルベンゼン、1-メチル-4-イソプロピルベンゼン、1,2-ジエチルベンゼン、1,3-ジエチルベンゼン、1,4-ジエチルベンゼン、1-エチル-2,3-ジメチルベンゼン、1-エチル-2,4-ジメチルベンゼン、1-エチル-2,5-ジメチルベンゼン、1-エチル-2,6-ジメチルベンゼン、1-エチル-3,4-ジメチルベンゼン、1-エチル-3,5-ジメチルベンゼン、1,2,3,4-テトラメチルベンゼン、1,2,3,5-テトラメチルベンゼン、1,2,4,5-テトラメチルベンゼン です。"
         },
         {
           "id": "s-titech-chem2023-q11-o4",
@@ -10904,15 +11668,16 @@
           "language": "ja",
           "prompt": "C₁₀H₁₄の芳香族炭化水素で、ベンゼン環に水素が三つ残る構造は6種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "置換基はエチル基1個とメチル基2個です。エチル基を1位に固定し、対称な配置をまとめると、メチル基は2,3・2,4・2,5・2,6・3,4・3,5の6通りです。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題11 ④（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "該当する構造は n-ブチルベンゼン、sec-ブチルベンゼン、イソブチルベンゼン、tert-ブチルベンゼン、1-メチル-2-n-プロピルベンゼン、1-メチル-3-n-プロピルベンゼン、1-メチル-4-n-プロピルベンゼン、1-メチル-2-イソプロピルベンゼン、1-メチル-3-イソプロピルベンゼン、1-メチル-4-イソプロピルベンゼン、1,2-ジエチルベンゼン、1,3-ジエチルベンゼン、1,4-ジエチルベンゼン、1-エチル-2,3-ジメチルベンゼン、1-エチル-2,4-ジメチルベンゼン、1-エチル-2,5-ジメチルベンゼン、1-エチル-2,6-ジメチルベンゼン、1-エチル-3,4-ジメチルベンゼン、1-エチル-3,5-ジメチルベンゼン、1,2,3,4-テトラメチルベンゼン、1,2,3,5-テトラメチルベンゼン、1,2,4,5-テトラメチルベンゼン です。"
         },
         {
           "id": "s-titech-chem2023-q11-o5",
@@ -10922,15 +11687,16 @@
           "language": "ja",
           "prompt": "C₁₀H₁₄の芳香族炭化水素で、側鎖を十分に酸化するとテレフタル酸になるものは2種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "テレフタル酸はパラ位にカルボキシ基を二つもちます。出発物質のパラ配置の側鎖は、エチル基二つ、メチル基とn-プロピル基、メチル基とイソプロピル基の3通りです。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題11 ⑤（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "該当する構造は n-ブチルベンゼン、sec-ブチルベンゼン、イソブチルベンゼン、tert-ブチルベンゼン、1-メチル-2-n-プロピルベンゼン、1-メチル-3-n-プロピルベンゼン、1-メチル-4-n-プロピルベンゼン、1-メチル-2-イソプロピルベンゼン、1-メチル-3-イソプロピルベンゼン、1-メチル-4-イソプロピルベンゼン、1,2-ジエチルベンゼン、1,3-ジエチルベンゼン、1,4-ジエチルベンゼン、1-エチル-2,3-ジメチルベンゼン、1-エチル-2,4-ジメチルベンゼン、1-エチル-2,5-ジメチルベンゼン、1-エチル-2,6-ジメチルベンゼン、1-エチル-3,4-ジメチルベンゼン、1-エチル-3,5-ジメチルベンゼン、1,2,3,4-テトラメチルベンゼン、1,2,3,5-テトラメチルベンゼン、1,2,4,5-テトラメチルベンゼン です。"
         },
         {
           "id": "s-titech-chem2023-q11-o6",
@@ -10940,87 +11706,189 @@
           "language": "ja",
           "prompt": "C₁₀H₁₄の芳香族炭化水素で、すべての炭素原子が常に同一平面にあるものは3種類である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "側鎖がメチル基だけなら側鎖の炭素も環の平面にあります。テトラメチルベンゼンは1,2,3,4型、1,2,3,5型、1,2,4,5型の3種類です。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題11 ⑥（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "該当する構造は n-ブチルベンゼン、sec-ブチルベンゼン、イソブチルベンゼン、tert-ブチルベンゼン、1-メチル-2-n-プロピルベンゼン、1-メチル-3-n-プロピルベンゼン、1-メチル-4-n-プロピルベンゼン、1-メチル-2-イソプロピルベンゼン、1-メチル-3-イソプロピルベンゼン、1-メチル-4-イソプロピルベンゼン、1,2-ジエチルベンゼン、1,3-ジエチルベンゼン、1,4-ジエチルベンゼン、1-エチル-2,3-ジメチルベンゼン、1-エチル-2,4-ジメチルベンゼン、1-エチル-2,5-ジメチルベンゼン、1-エチル-2,6-ジメチルベンゼン、1-エチル-3,4-ジメチルベンゼン、1-エチル-3,5-ジメチルベンゼン、1,2,3,4-テトラメチルベンゼン、1,2,3,5-テトラメチルベンゼン、1,2,4,5-テトラメチルベンゼン です。"
+        },
+        {
+          "id": "s-titech-chem2023-q12-identify",
+          "label": "問題12 · A〜Fに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題12 · 物質の特定",
+          "prompt": "A〜Fに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "Aはアセトアルデヒドを酸化して得られる。Bは銀鏡反応を示す飽和のカルボン酸である。CはC₂H₂O₄の二価カルボン酸である。",
+            "DはC₃H₆O₃で、不斉炭素を一つもつ。EとFはC₄H₄O₄の二価カルボン酸で、互いに幾何異性体である。Eを加熱すると分子内脱水して酸無水物になる。"
+          ],
+          "explanation": "アセトアルデヒドの酸化で酢酸、銀鏡反応を示す酸はギ酸です。炭素2個でカルボキシ基2個ならシュウ酸で、DはCH₃CH(OH)COOHです。シス体のマレイン酸は二つのカルボキシ基が近いので分子内脱水できます。トランス体はフマル酸です。",
+          "reference": {
+            "label": "出典 · 2023年度 東工大 化学 問題12",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
+          },
+          "answerFields": [
+            {
+              "label": "A",
+              "answer": "酢酸",
+              "symbols": [
+                "ギ酸",
+                "酢酸",
+                "プロピオン酸",
+                "乳酸",
+                "シュウ酸",
+                "マレイン酸",
+                "フマル酸"
+              ]
+            },
+            {
+              "label": "B",
+              "answer": "ギ酸",
+              "symbols": [
+                "ギ酸",
+                "酢酸",
+                "プロピオン酸",
+                "乳酸",
+                "シュウ酸",
+                "マレイン酸",
+                "フマル酸"
+              ]
+            },
+            {
+              "label": "C",
+              "answer": "シュウ酸",
+              "symbols": [
+                "ギ酸",
+                "酢酸",
+                "プロピオン酸",
+                "乳酸",
+                "シュウ酸",
+                "マレイン酸",
+                "フマル酸"
+              ]
+            },
+            {
+              "label": "D",
+              "answer": "乳酸",
+              "symbols": [
+                "ギ酸",
+                "酢酸",
+                "プロピオン酸",
+                "乳酸",
+                "シュウ酸",
+                "マレイン酸",
+                "フマル酸"
+              ]
+            },
+            {
+              "label": "E",
+              "answer": "マレイン酸",
+              "symbols": [
+                "ギ酸",
+                "酢酸",
+                "プロピオン酸",
+                "乳酸",
+                "シュウ酸",
+                "マレイン酸",
+                "フマル酸"
+              ]
+            },
+            {
+              "label": "F",
+              "answer": "フマル酸",
+              "symbols": [
+                "ギ酸",
+                "酢酸",
+                "プロピオン酸",
+                "乳酸",
+                "シュウ酸",
+                "マレイン酸",
+                "フマル酸"
+              ]
+            }
+          ]
         },
         {
           "id": "s-titech-chem2023-q12-o1",
           "number": 33,
-          "label": "カルボン酸の性質　エタノールから微生物を利用して酢酸をつくることができる。",
+          "label": "問題12 · エタノールから微生物を利用してAをつくることができる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "エタノールから微生物を利用して酢酸をつくることができる。",
+          "prompt": "エタノールから微生物を利用してAをつくることができる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "酢酸菌がエタノールを酸化して酢酸を生じます。この過程は酢酸発酵と呼ばれます。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ①（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q12-o2",
           "number": 34,
-          "label": "カルボン酸の性質　水中での酸の強さは、ギ酸の方が酢酸より大きい。",
+          "label": "問題12 · BはAよりも強い酸である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "水中での酸の強さは、ギ酸の方が酢酸より大きい。",
+          "prompt": "BはAよりも強い酸である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "酢酸のメチル基は電子を供与するため、電離で生じる酢酸イオンがギ酸イオンに比べて相対的に不安定です。pKₐはギ酸が約3.75、酢酸が約4.76です。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ②（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q12-o3",
           "number": 35,
-          "label": "カルボン酸の性質　シュウ酸1 molを、過剰な硫酸酸性の過マンガン酸カリウムで酸化すると、二酸化炭素が2 mol生じる。",
+          "label": "問題12 · Cを1 mol、過剰な硫酸酸性の過マンガン酸カリウムで酸化すると、CO₂が2 mol生じる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "シュウ酸1 molを、過剰な硫酸酸性の過マンガン酸カリウムで酸化すると、二酸化炭素が2 mol生じる。",
+          "prompt": "Cを1 mol、過剰な硫酸酸性の過マンガン酸カリウムで酸化すると、CO₂が2 mol生じる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "シュウ酸には炭素原子が二つあり、どちらもCO₂になります。半反応式は H₂C₂O₄ → 2CO₂ + 2H⁺ + 2e⁻ です。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ③（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q12-o4",
           "number": 36,
-          "label": "カルボン酸の性質　水への溶解度は、フマル酸の方がマレイン酸よりも大きい。",
+          "label": "問題12 · 水への溶解度はFの方がEよりも大きい。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "水への溶解度は、フマル酸の方がマレイン酸よりも大きい。",
+          "prompt": "水への溶解度はFの方がEよりも大きい。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "実際にはシス型のマレイン酸の方が水によく溶けます。トランス型のフマル酸は結晶中で分子間の水素結合をつくりやすく、結晶が安定です。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ④（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q12-o5",
@@ -11030,51 +11898,54 @@
           "language": "ja",
           "prompt": "炭素数が等しい天然の脂肪酸を比べると、シス二重結合を多くもつ脂肪酸で構成された油脂の方が、一般に融点は低い。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "シス二重結合で炭化水素鎖が折れ曲がり、分子が密に並びにくくなるためです。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ⑤（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q12-o6",
           "number": 38,
-          "label": "カルボン酸の性質　酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、ヨードホルム反応を示すのは乳酸だけである。",
+          "label": "問題12 · A〜Fのうち、ヨードホルム反応を示すのはDだけである。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、ヨードホルム反応を示すのは乳酸だけである。",
+          "prompt": "A〜Fのうち、ヨードホルム反応を示すのはDだけである。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "乳酸CH₃CH(OH)COOHにはCH₃CH(OH)–の構造があり、反応中の酸化によってCH₃CO–の構造を生じます。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ⑥（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q12-o7",
           "number": 39,
-          "label": "カルボン酸の性質　酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、同じ分子だけで脱水縮合を繰り返してポリエステルをつくれるものは3種類ある。",
+          "label": "問題12 · A〜Fのうち、同じ分子だけで脱水縮合を繰り返してポリエステルをつくれるものは3種類ある。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "酢酸、ギ酸、シュウ酸、乳酸、マレイン酸、フマル酸のうち、同じ分子だけで脱水縮合を繰り返してポリエステルをつくれるものは3種類ある。",
+          "prompt": "A〜Fのうち、同じ分子だけで脱水縮合を繰り返してポリエステルをつくれるものは3種類ある。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "1分子にカルボキシ基とアルコール性OHの両方をもつのは乳酸だけです。乳酸の自己縮合でポリ乳酸ができます。",
           "reference": {
             "label": "出典 · 2023年度 東工大 化学 問題12 ⑦（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12798652243.html"
-          }
+          },
+          "premise": "A＝酢酸、B＝ギ酸、C＝シュウ酸、D＝乳酸、E＝マレイン酸、F＝フマル酸。"
         },
         {
           "id": "s-titech-chem2023-q14-o1",
@@ -11336,130 +12207,216 @@
           }
         },
         {
+          "id": "s-titech-chem2022-q2-identify",
+          "label": "問題2 · A〜Eに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題2 · 物質の特定",
+          "prompt": "A〜Eに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "A〜Eは第6周期までの金属元素で、3〜11族には属さない。A〜Cの周期にある金属元素はこの3つだけで、BはAより原子番号が大きい。Cの酸化物は両性酸化物である。",
+            "Dの単体はダニエル電池の電極に用いられる。Eは第6周期にあるDの同族元素である。"
+          ],
+          "explanation": "金属元素が3つだけの周期は第3周期です。Na・Mg・Alのうち両性酸化物をつくるのはAlで、残りを原子番号順に置くとNa・Mgです。Dはダニエル電池で使うZnとCuのうち12族のZnで、Eは同族のHgです。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題2",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
+          },
+          "answerFields": [
+            {
+              "label": "A",
+              "answer": "Na",
+              "symbols": [
+                "Na",
+                "Mg",
+                "Al",
+                "Zn",
+                "Hg",
+                "Cu"
+              ]
+            },
+            {
+              "label": "B",
+              "answer": "Mg",
+              "symbols": [
+                "Na",
+                "Mg",
+                "Al",
+                "Zn",
+                "Hg",
+                "Cu"
+              ]
+            },
+            {
+              "label": "C",
+              "answer": "Al",
+              "symbols": [
+                "Na",
+                "Mg",
+                "Al",
+                "Zn",
+                "Hg",
+                "Cu"
+              ]
+            },
+            {
+              "label": "D",
+              "answer": "Zn",
+              "symbols": [
+                "Na",
+                "Mg",
+                "Al",
+                "Zn",
+                "Hg",
+                "Cu"
+              ]
+            },
+            {
+              "label": "E",
+              "answer": "Hg",
+              "symbols": [
+                "Na",
+                "Mg",
+                "Al",
+                "Zn",
+                "Hg",
+                "Cu"
+              ]
+            }
+          ]
+        },
+        {
           "id": "s-titech-chem2022-q2-o1",
           "number": 8,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　Na、Mg、Al、Zn、Hgのうち、最もイオン化傾向が小さいのはHgである。",
+          "label": "問題2 · A〜Eのうち、イオン化傾向が最も小さいのはEである。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Na、Mg、Al、Zn、Hgのうち、最もイオン化傾向が小さいのはHgである。",
+          "prompt": "A〜Eのうち、イオン化傾向が最も小さいのはEである。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "Na、Mg、Al、Znはどれも水素よりイオン化傾向が大きく、Hgは水素より小さい金属です。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ①（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q2-o2",
           "number": 9,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　Na、Mg、Al、Zn、Hgの単体はすべて常温で固体である。",
+          "label": "問題2 · A〜Eの単体はすべて常温で固体である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Na、Mg、Al、Zn、Hgの単体はすべて常温で固体である。",
+          "prompt": "A〜Eの単体はすべて常温で固体である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "Hgの融点は約−39 ℃なので、常温では液体です。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ②（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q2-o3",
           "number": 10,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　ナトリウムの単体は常温の水と激しく反応する。",
+          "label": "問題2 · Aの単体は常温の水と激しく反応する。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ナトリウムの単体は常温の水と激しく反応する。",
+          "prompt": "Aの単体は常温の水と激しく反応する。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "2Na + 2H₂O → 2NaOH + H₂ の反応で水素と熱を生じます。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ③（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q2-o4",
           "number": 11,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　ナトリウムと同じ1族には、非金属の元素も含まれる。",
+          "label": "問題2 · Aと同じ族には、非金属元素も含まれる。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ナトリウムと同じ1族には、非金属の元素も含まれる。",
+          "prompt": "Aと同じ族には、非金属元素も含まれる。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "周期表でNaの上にある水素が非金属です。アルカリ金属という区分には水素を含めません。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ④（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q2-o5",
           "number": 12,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　マグネシウムに特徴的な炎色反応は見られない。",
+          "label": "問題2 · Bには特徴的な炎色反応が見られない。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "マグネシウムに特徴的な炎色反応は見られない。",
+          "prompt": "Bには特徴的な炎色反応が見られない。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "Mgの燃焼に伴う白い光と、Naの黄色など炎色反応の特有の色は区別します。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ⑤（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q2-o6",
           "number": 13,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　アルミニウムは濃硝酸によく溶ける。",
+          "label": "問題2 · Cの単体は濃硝酸によく溶ける。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "アルミニウムは濃硝酸によく溶ける。",
+          "prompt": "Cの単体は濃硝酸によく溶ける。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "濃硝酸に触れると緻密な酸化皮膜ができ、不動態となって内部の溶解が抑えられます。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ⑥（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q2-o7",
           "number": 14,
-          "label": "ナトリウム・マグネシウム・アルミニウム・亜鉛・水銀　Zn²⁺水溶液にアンモニア水を少量加えると沈殿が生じ、過剰に加えると沈殿が溶ける。",
+          "label": "問題2 · Dの二価イオンにアンモニア水を少量加えると沈殿が生じ、過剰に加えると溶ける。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "Zn²⁺水溶液にアンモニア水を少量加えると沈殿が生じ、過剰に加えると沈殿が溶ける。",
+          "prompt": "Dの二価イオンにアンモニア水を少量加えると沈殿が生じ、過剰に加えると溶ける。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "初めに白色のZn(OH)₂が沈殿し、過剰のNH₃で水溶性の[Zn(NH₃)₄]²⁺ができます。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題2 ⑦（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817720629.html"
-          }
+          },
+          "premise": "A＝Na、B＝Mg、C＝Al、D＝Zn、E＝Hg。"
         },
         {
           "id": "s-titech-chem2022-q6-o1",
@@ -11948,112 +12905,181 @@
           }
         },
         {
+          "id": "s-titech-chem2022-q12-identify",
+          "label": "問題12 · A〜Dに当たる物質をそれぞれ特定してください。",
+          "kind": "identification",
+          "language": "ja",
+          "instruction": "問題12 · 物質の特定",
+          "prompt": "A〜Dに当たる物質をそれぞれ特定してください。",
+          "conditions": [
+            "A〜Dは互いに異なるC₅H₁₀Oのカルボニル化合物である。Aを還元すると、この分子式のカルボニル化合物から得られるアルコールのうち沸点が最も高いものになる。",
+            "BとCは還元により不斉炭素が1個増える。Bの還元物を脱水すると、幾何異性体を含め3種類のアルケンができる。Dは銀鏡反応を示さない。"
+          ],
+          "explanation": "Aの還元物は枝分かれのない第一級の1-ペンタノールです。Bは還元・脱水で1-ペンテンと2-ペンテンのシス・トランス体を与えます。Cは還元で新たに不斉炭素が生じるもう一つのケトンです。残るケトンの3-ペンタノンがDです。",
+          "reference": {
+            "label": "出典 · 2022年度 東工大 化学 問題12",
+            "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
+          },
+          "answerFields": [
+            {
+              "label": "A",
+              "answer": "ペンタナール",
+              "symbols": [
+                "ペンタナール",
+                "2-ペンタノン",
+                "3-ペンタノン",
+                "2-メチルブタナール",
+                "3-メチル-2-ブタノン"
+              ]
+            },
+            {
+              "label": "B",
+              "answer": "2-ペンタノン",
+              "symbols": [
+                "ペンタナール",
+                "2-ペンタノン",
+                "3-ペンタノン",
+                "2-メチルブタナール",
+                "3-メチル-2-ブタノン"
+              ]
+            },
+            {
+              "label": "C",
+              "answer": "3-メチル-2-ブタノン",
+              "symbols": [
+                "ペンタナール",
+                "2-ペンタノン",
+                "3-ペンタノン",
+                "2-メチルブタナール",
+                "3-メチル-2-ブタノン"
+              ]
+            },
+            {
+              "label": "D",
+              "answer": "3-ペンタノン",
+              "symbols": [
+                "ペンタナール",
+                "2-ペンタノン",
+                "3-ペンタノン",
+                "2-メチルブタナール",
+                "3-メチル-2-ブタノン"
+              ]
+            }
+          ]
+        },
+        {
           "id": "s-titech-chem2022-q12-o1",
           "number": 42,
-          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのいずれにも不斉炭素原子はない。",
+          "label": "問題12 · A〜Dはいずれも不斉炭素原子をもたない。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのいずれにも不斉炭素原子はない。",
+          "prompt": "A〜Dはいずれも不斉炭素原子をもたない。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "カルボニル炭素はいずれも平面構造です。3-メチル-2-ブタノンの3位の炭素には等価なメチル基が2個付いており、他の飽和炭素にも同じ置換基が重複しています。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題12 ①（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
-          }
+          },
+          "premise": "A＝ペンタナール、B＝2-ペンタノン、C＝3-メチル-2-ブタノン、D＝3-ペンタノン。"
         },
         {
           "id": "s-titech-chem2022-q12-o2",
           "number": 43,
-          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンには、いずれも末端のエチル基 CH₃CH₂– がある。",
+          "label": "問題12 · A〜Dには、いずれも末端のエチル基 CH₃CH₂– がある。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンには、いずれも末端のエチル基 CH₃CH₂– がある。",
+          "prompt": "A〜Dには、いずれも末端のエチル基 CH₃CH₂– がある。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "3-メチル-2-ブタノンの構造はCH₃–CO–CH(CH₃)₂で、CH₂がありません。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題12 ②（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
-          }
+          },
+          "premise": "A＝ペンタナール、B＝2-ペンタノン、C＝3-メチル-2-ブタノン、D＝3-ペンタノン。"
         },
         {
           "id": "s-titech-chem2022-q12-o3",
           "number": 44,
-          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、2種がヨードホルム反応を示す。",
+          "label": "問題12 · A〜Dのうち、2種がヨードホルム反応を示す。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、2種がヨードホルム反応を示す。",
+          "prompt": "A〜Dのうち、2種がヨードホルム反応を示す。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "2-ペンタノンと3-メチル-2-ブタノンに、メチルケトンの構造 CH₃–CO– が含まれます。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題12 ③（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
-          }
+          },
+          "premise": "A＝ペンタナール、B＝2-ペンタノン、C＝3-メチル-2-ブタノン、D＝3-ペンタノン。"
         },
         {
           "id": "s-titech-chem2022-q12-o4",
           "number": 45,
-          "label": "カルボニル化合物　3-メチル-2-ブタノンを還元し、得られたアルコールを脱水して生じる位置異性体には、シス・トランス異性体がない。",
+          "label": "問題12 · Cを還元し、得られたアルコールを脱水してできるアルケンには、シス・トランス異性体がない。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "3-メチル-2-ブタノンを還元し、得られたアルコールを脱水して生じる位置異性体には、シス・トランス異性体がない。",
+          "prompt": "Cを還元し、得られたアルコールを脱水してできるアルケンには、シス・トランス異性体がない。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "3-メチル-1-ブテンでは末端炭素に水素が二つ付いています。2-メチル-2-ブテンでは二重結合の片方の炭素にメチル基が二つ付いています。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題12 ④（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
-          }
+          },
+          "premise": "A＝ペンタナール、B＝2-ペンタノン、C＝3-メチル-2-ブタノン、D＝3-ペンタノン。"
         },
         {
           "id": "s-titech-chem2022-q12-o5",
           "number": 46,
-          "label": "カルボニル化合物　ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、フェーリング液を還元するのは1種である。",
+          "label": "問題12 · A〜Dのうち、フェーリング液を還元するのは1種である。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ペンタナール、2-ペンタノン、3-メチル-2-ブタノン、3-ペンタノンのうち、フェーリング液を還元するのは1種である。",
+          "prompt": "A〜Dのうち、フェーリング液を還元するのは1種である。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 0,
           "explanation": "唯一の脂肪族アルデヒドであるペンタナールがフェーリング液を還元し、Cu₂Oの赤色沈殿を生じます。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題12 ⑤（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
-          }
+          },
+          "premise": "A＝ペンタナール、B＝2-ペンタノン、C＝3-メチル-2-ブタノン、D＝3-ペンタノン。"
         },
         {
           "id": "s-titech-chem2022-q12-o6",
           "number": 47,
-          "label": "カルボニル化合物　ペンタナールと2-ペンタノンをそれぞれ還元してから脱水しても、共通して生じるアルケンはない。",
+          "label": "問題12 · AとBをそれぞれ還元してから脱水しても、共通して生じるアルケンはない。",
           "kind": "true-false",
           "language": "ja",
-          "prompt": "ペンタナールと2-ペンタノンをそれぞれ還元してから脱水しても、共通して生じるアルケンはない。",
+          "prompt": "AとBをそれぞれ還元してから脱水しても、共通して生じるアルケンはない。",
           "choices": [
-            "正しい",
-            "誤り"
+            "○",
+            "×"
           ],
           "answer": 1,
           "explanation": "還元でそれぞれ1-ペンタノールと2-ペンタノールになります。どちらも1位と2位の間に二重結合をつくり、1-ペンテンを生じ得ます。",
           "reference": {
             "label": "出典 · 2022年度 東工大 化学 問題12 ⑥（原題掲載ページ）",
             "url": "https://ameblo.jp/tamakoakuto/entry-12817809761.html"
-          }
+          },
+          "premise": "A＝ペンタナール、B＝2-ペンタノン、C＝3-メチル-2-ブタノン、D＝3-ペンタノン。"
         },
         {
           "id": "s-titech-chem2022-q13-o1",

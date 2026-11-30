@@ -91,6 +91,7 @@ export function deviceHistory(local, paper) {
         correct: entry.correct - (paperEntry ? paperEntry.correct : 0),
         lastCorrect: entry.lastCorrect,
         lastAt: entry.lastAt ?? 1,
+        ...(entry.review && { review: entry.review }),
       };
     }
   }
@@ -107,11 +108,15 @@ export function combinedHistory(local, remote, id) {
     for (const [question, entry] of Object.entries(contribution)) {
       const previous = results[question];
       const latest = !previous || (entry.lastAt ?? 0) >= (previous.lastAt ?? 0) ? entry : previous;
+      const review = (entry.review?.at ?? 0) >= (previous?.review?.at ?? 0)
+        ? entry.review
+        : previous.review;
       results[question] = {
         attempts: (previous?.attempts ?? 0) + entry.attempts,
         correct: (previous?.correct ?? 0) + entry.correct,
         lastCorrect: latest.lastCorrect,
         lastAt: latest.lastAt ?? 0,
+        ...(review && { review }),
       };
     }
   }

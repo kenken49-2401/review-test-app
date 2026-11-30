@@ -1,11 +1,12 @@
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs';
+  syncHistory, syncSettings } from './github-sync.mjs?v=2';
 
 const app = document.querySelector('#app');
 const storageKey = 'review-test-app:history:v1';
 const filters = [
   ['all', 'すべての問題'],
   ['missed', '前回不正解'],
+  ['review', '前回不正解・要復習'],
   ['ever-missed', '一度でも不正解'],
   ['low', '正答率が低い'],
   ['unseen', '未回答'],
@@ -27,7 +28,7 @@ const instructions = {
 let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
-  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=3' },
+  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=4' },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=1' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
@@ -187,11 +188,16 @@ function record(question, correct) {
   }
   const previous = local[question.id];
   local[question.id] = {
+    ...previous,
     attempts: (previous?.attempts ?? 0) + 1,
     correct: (previous?.correct ?? 0) + Number(correct),
     lastCorrect: correct,
     lastAt: Date.now(),
   };
+  saveHistory(local);
+}
+
+function saveHistory(local) {
   updateHistory(local);
   if (storageFailed) return;
   try {
@@ -201,11 +207,40 @@ function record(question, correct) {
   }
 }
 
+function reviewButton(question) {
+  const toggle = button('要復習', () => {
+    let local = localHistory;
+    if (!storageFailed) {
+      try {
+        local = readHistory();
+      } catch {
+        storageFailed = true;
+      }
+    }
+    const entry = local[question.id] ?? localHistory[question.id];
+    if (!entry) return;
+    local[question.id] = {
+      ...entry,
+      review: { marked: !count(question).review?.marked, at: Date.now() },
+    };
+    saveHistory(local);
+    refresh();
+    document.querySelector('#storage-warning').hidden = !storageFailed;
+    void requestSync();
+  }, 'secondary review-toggle');
+  function refresh() {
+    toggle.setAttribute('aria-pressed', String(Boolean(count(question).review?.marked)));
+  }
+  refresh();
+  return toggle;
+}
+
 function filteredQuestions() {
   return questionsInScope().filter(question => {
     const stats = count(question);
     switch (filter) {
       case 'missed': return stats.lastCorrect === false;
+      case 'review': return stats.lastCorrect === false || !!stats.review?.marked;
       case 'ever-missed': return stats.attempts > stats.correct;
       case 'low': return stats.attempts > 0 && stats.correct * 100 < threshold * stats.attempts;
       case 'unseen': return stats.attempts === 0;
@@ -311,7 +346,7 @@ function showHome(moveFocus) {
     openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
   });
   const quickFilters = el('div', null, 'quick-filters');
-  const shortcuts = ['all', 'missed', 'unseen'].map(id => {
+  const shortcuts = ['all', 'review', 'unseen'].map(id => {
     const name = filters.find(([value]) => id === value)[1];
     const item = button(name, () => {
       filterField.value = id;
@@ -388,7 +423,7 @@ function showStats(moveFocus) {
           const current = count(question);
           const row = el('li', null, 'row result-row');
           const name = question.label || question.prompt;
-          row.append(el('span', name, 'stat-name'), el('span', current.attempts
+          row.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
             ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
           results.append(row);
         }
@@ -575,6 +610,7 @@ function examAnswerForm(fields, position, submit) {
   const inputs = fields.map(({ label, symbols }, index) => {
     if (symbols) {
       const [wrapper, field] = select(label, [['', '記号を選ぶ'], ...symbols.map(symbol => [symbol, symbol])], draft[index] ?? '');
+      field.setAttribute('aria-label', label);
       field.required = true;
       entries.append(wrapper);
       return field;
@@ -602,6 +638,40 @@ function examAnswerForm(fields, position, submit) {
     if (response.every(value => normalizeAnswer(value))) submit(response);
   });
   fieldset.append(legend, entries, check);
+  form.append(fieldset);
+  return { form, fieldset };
+}
+
+function choiceSetForm({ options }, position, submit) {
+  const form = el('form');
+  const fieldset = el('fieldset', null, 'exam-fields');
+  const entries = el('div', null, 'stack');
+  const draft = session.drafts.get(position) ?? [];
+  const inputs = options.map(option => {
+    const label = el('label', null, 'choice set-choice');
+    const input = el('input');
+    input.type = 'checkbox';
+    input.value = option;
+    input.checked = draft.includes(option);
+    label.append(input, el('span', option));
+    entries.append(label);
+    return input;
+  });
+  const check = el('button', '採点する', 'primary');
+  check.type = 'submit';
+  const selected = () => inputs.filter(input => input.checked).map(input => input.value);
+  check.disabled = !draft.length;
+  form.addEventListener('change', () => {
+    const response = selected();
+    session.drafts.set(position, response);
+    check.disabled = !response.length;
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const response = selected();
+    if (response.length) submit(response);
+  });
+  fieldset.append(el('legend', '該当する構造をすべて選ぶ'), entries, check);
   form.append(fieldset);
   return { form, fieldset };
 }
@@ -857,6 +927,7 @@ function showDiagramQuiz(question, moveFocus) {
       const explanation = el('section', null, 'explanation stack');
       showQuestionExplanation(explanation, item, item.note ?? explanations[item.id]);
       detail.append(explanation);
+      if (answers.get(first + index) === item.answer) detail.append(reviewButton(item));
       results.append(detail);
     }
   } else {
@@ -902,8 +973,11 @@ function showQuiz(moveFocus) {
   if (!question) return showSummary(moveFocus);
   if (question.diagram) return showDiagramQuiz(question, moveFocus);
   const imageOnly = question.kind === 'source';
-  const { answerFields } = question;
-  const isCorrect = response => answerFields
+  const { answerFields, choiceSet } = question;
+  const isCorrect = response => choiceSet
+    ? Array.isArray(response) && response.length === choiceSet.answers.length
+      && choiceSet.answers.every(answer => response.includes(answer))
+    : answerFields
     ? matchesAnswerFields(response, answerFields, question.unorderedAnswers)
     : question.answer === response;
 
@@ -926,6 +1000,8 @@ function showQuiz(moveFocus) {
   feedback.setAttribute('role', 'status');
   const explanation = el('section', null, 'explanation stack');
   explanation.hidden = true;
+  const review = el('div');
+  review.hidden = true;
   const actions = el('div', null, 'quiz-actions');
   actions.hidden = position === 0 && !answers.has(position);
   body.classList.toggle('has-quiz-actions', !actions.hidden);
@@ -946,7 +1022,7 @@ function showQuiz(moveFocus) {
     if (response === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
     const note = question.note ?? explanations[question.id];
-    const choice = answerFields
+    const choice = choiceSet ? choiceSet.answers.join(' / ') : answerFields
       ? answerFields.map(field => field.answer).join(' / ') + (question.unorderedAnswers ? '（順不同）' : '')
       : question.choices[question.answer];
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
@@ -957,6 +1033,8 @@ function showQuiz(moveFocus) {
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
+    review.replaceChildren(...(correct ? [reviewButton(question)] : []));
+    review.hidden = !correct;
     if (question.booklet) showBookletExplanation(explanation, question);
     else showQuestionExplanation(explanation, question, note);
     actions.hidden = false;
@@ -989,7 +1067,9 @@ function showQuiz(moveFocus) {
     pick.append(choiceText);
     return pick;
   });
-  const written = answerFields && examAnswerForm(answerFields, position, submit);
+  const written = choiceSet
+    ? choiceSetForm(choiceSet, position, submit)
+    : answerFields && examAnswerForm(answerFields, position, submit);
   const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   options.append(...choices);
   feedback.hidden = true;
@@ -999,6 +1079,12 @@ function showQuiz(moveFocus) {
   const instruction = question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
+  for (const paragraph of question.conditions ?? []) card.append(el('p', paragraph));
+  if (question.premise) {
+    const details = el('details');
+    details.append(el('summary', '特定した物質を確認'), el('p', question.premise));
+    card.append(details);
+  }
   if (question.source) card.append(questionImage(question, imageOnly));
   if (question.booklet) card.append(bookletReader(question));
   if (question.reference) {
@@ -1009,7 +1095,7 @@ function showQuiz(moveFocus) {
     const originalExam = question.kind === 'exam-mark' || question.kind === 'exam-written';
     card.append(originalExam ? examPassage(question.reference, question.prompt, reference) : reference);
   }
-  card.append(written ? written.form : options, unknown, feedback, explanation);
+  card.append(written ? written.form : options, unknown, feedback, review, explanation);
   body.append(heading(title), card, actions);
   render(body, moveFocus);
 }
@@ -1058,6 +1144,7 @@ function showPaperImport(payload, moveFocus) {
           const previous = saved[question.id];
           const correct = !wrong.has(question.id);
           saved[question.id] = {
+            ...previous,
             attempts: (previous?.attempts ?? 0) + 1,
             correct: (previous?.correct ?? 0) + Number(correct),
             lastCorrect: previous?.attempts ? previous.lastCorrect : correct,
