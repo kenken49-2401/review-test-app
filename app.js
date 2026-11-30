@@ -28,6 +28,7 @@ let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=3' },
+  { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=1' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
 ];
@@ -554,6 +555,17 @@ function normalizeAnswer(value) {
   return /^(?:x|×|ばつ|バツ)$/.test(normalized) ? '×' : normalized;
 }
 
+function matchesAnswerFields(response, fields, unordered) {
+  if (!Array.isArray(response) || response.length !== fields.length) return false;
+  const actual = response.map(normalizeAnswer);
+  const expected = fields.map(({ answer }) => normalizeAnswer(answer));
+  if (unordered) {
+    actual.sort();
+    expected.sort();
+  }
+  return expected.every((answer, index) => actual[index] === answer);
+}
+
 function examAnswerForm(fields, position, submit) {
   const form = el('form');
   const fieldset = el('fieldset', null, 'exam-fields');
@@ -892,7 +904,7 @@ function showQuiz(moveFocus) {
   const imageOnly = question.kind === 'source';
   const { answerFields } = question;
   const isCorrect = response => answerFields
-    ? Array.isArray(response) && answerFields.every(({ answer }, i) => normalizeAnswer(response[i]) === normalizeAnswer(answer))
+    ? matchesAnswerFields(response, answerFields, question.unorderedAnswers)
     : question.answer === response;
 
   const body = el('div', null, 'roomy quiz-page');
@@ -934,7 +946,9 @@ function showQuiz(moveFocus) {
     if (response === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
     const note = question.note ?? explanations[question.id];
-    const choice = answerFields ? answerFields.map(field => field.answer).join(' / ') : question.choices[question.answer];
+    const choice = answerFields
+      ? answerFields.map(field => field.answer).join(' / ') + (question.unorderedAnswers ? '（順不同）' : '')
+      : question.choices[question.answer];
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
     const result = hasAnswerDisagreement
