@@ -30,7 +30,7 @@ const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=4' },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=1' },
-  { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=1' },
+  { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=2' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
 ];
