@@ -103,6 +103,13 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .exam-passage h3 { margin: 0; }
 .exam-passage iframe { display: block; width: 100%; height: clamp(280px, 60vh, 620px); border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
 .exam-passage-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.booklet-reader { min-width: 0; gap: 9px; }
+.booklet-controls { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: end; gap: 6px; }
+.booklet-controls label { max-width: 9rem; justify-self: center; }
+.booklet-controls button { padding-inline: 7px; font-size: .85rem; }
+.booklet-zoom { display: block; }
+.booklet-page { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.booklet-quote { margin: 0; padding: 8px 12px; border-inline-start: 3px solid var(--line); color: var(--muted); }
 .exam-fields { display: grid; gap: 14px; min-width: 0; margin: 0; padding: 0; border: 0; }
 .exam-fields legend { padding: 0 0 7px; font-weight: 700; }
 .exam-fields input { width: 100%; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); }

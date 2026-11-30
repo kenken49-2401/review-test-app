@@ -27,8 +27,10 @@ let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=3' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
 ];
 const sectionsBySubject = new Map();
+const booklets = new Map();
 let activeSubject = 'english';
 const titlesByQuestion = new Map();
 let history = {};
@@ -631,6 +633,77 @@ function examPassage(reference, heading, sourceLink) {
   return reader;
 }
 
+function bookletReader(question) {
+  const { id, page, intro } = question.booklet;
+  const { pages, url } = booklets.get(id);
+  let current = page;
+  const reader = el('section', null, 'booklet-reader stack');
+  const image = el('img', null, 'booklet-page');
+  const zoom = el('a', null, 'booklet-zoom');
+  zoom.target = '_blank';
+  zoom.rel = 'noopener';
+  zoom.setAttribute('aria-label', '問題冊子の表示ページを拡大');
+  zoom.append(image);
+
+  const [pageLabel, pageField] = select('冊子のページ',
+    Array.from({ length: pages }, (_, index) => [String(index + 1), (index + 1) + ' / ' + pages]), String(page));
+  const previous = button('前のページ', () => showPage(current - 1), 'secondary');
+  const next = button('次のページ', () => showPage(current + 1), 'secondary');
+  const goToQuestion = button('設問のページに戻る', () => showPage(page), 'secondary');
+  pageField.addEventListener('change', () => showPage(Number(pageField.value)));
+  const controls = el('div', null, 'booklet-controls');
+  controls.append(previous, pageLabel, next);
+  const links = el('div', null, 'exam-passage-links');
+  const original = el('a', '元の問題冊子（PDF）');
+  original.target = '_blank';
+  original.rel = 'noopener';
+  const jumpLinks = el('div', null, 'exam-passage-links');
+  jumpLinks.append(button('大問の冒頭を読む', () => showPage(intro), 'secondary'), goToQuestion);
+  links.append(original);
+  reader.append(controls, jumpLinks, zoom, links);
+  showPage(page);
+  return reader;
+
+  function showPage(number) {
+    current = number;
+    const asset = './exam-booklets/' + id + '/' + current + '.webp';
+    image.src = asset;
+    image.alt = '政治・経済 問題冊子 ' + current + 'ページ';
+    zoom.href = asset;
+    original.href = url + '#page=' + current;
+    pageField.value = String(current);
+    previous.disabled = current === 1;
+    next.disabled = current === pages;
+    goToQuestion.hidden = current === page;
+  }
+}
+
+function showBookletExplanation(container, question) {
+  const official = el('a', '正答表（PDF）');
+  official.href = booklets.get(question.booklet.id).answerUrl;
+  official.target = '_blank';
+  official.rel = 'noopener';
+  const links = el('div', null, 'exam-passage-links');
+  const note = question.answerNote;
+  if (note) {
+    container.append(el('h3', '解説'));
+    if (note.summary) container.append(el('p', note.summary));
+    if (note.quote) {
+      const quote = el('blockquote', note.quote, 'booklet-quote');
+      quote.cite = note.url;
+      container.append(quote);
+    }
+    const source = el('a', note.name + 'の解説');
+    source.href = note.url;
+    source.target = '_blank';
+    source.rel = 'noopener';
+    links.append(source);
+  }
+  links.append(official);
+  container.append(links);
+  container.hidden = false;
+}
+
 function showQuestionExplanation(explanation, question, note) {
   const imageOnly = question.kind === 'source';
   const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
@@ -680,7 +753,7 @@ function showQuestionExplanation(explanation, question, note) {
     }
     explanation.append(reasons);
     explanation.hidden = false;
-  } else if (!question.explanation) {
+  } else if (!question.explanation && !question.booklet) {
     explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
     explanation.hidden = false;
   }
@@ -826,7 +899,7 @@ function showQuiz(moveFocus) {
   }
   const options = el('div', null, 'choices');
   options.setAttribute('aria-label', '選択肢');
-  if (question.kind === 'exam-mark') options.classList.add('exam-symbols');
+  if (question.kind === 'exam-mark' || question.booklet) options.classList.add('exam-symbols');
   const feedback = el('p', '', 'feedback');
   feedback.setAttribute('role', 'status');
   const explanation = el('section', null, 'explanation stack');
@@ -860,7 +933,8 @@ function showQuiz(moveFocus) {
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
-    showQuestionExplanation(explanation, question, note);
+    if (question.booklet) showBookletExplanation(explanation, question);
+    else showQuestionExplanation(explanation, question, note);
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -887,7 +961,7 @@ function showQuiz(moveFocus) {
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
-    if (question.kind !== 'exam-mark' && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
+    if (question.kind !== 'exam-mark' && !question.booklet && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
     pick.append(choiceText);
     return pick;
   });
@@ -902,6 +976,7 @@ function showQuiz(moveFocus) {
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
   if (question.source) card.append(questionImage(question, imageOnly));
+  if (question.booklet) card.append(bookletReader(question));
   if (question.reference) {
     const reference = el('a', question.reference.label, 'muted');
     reference.href = question.reference.url;
@@ -1010,8 +1085,9 @@ async function initialize() {
     await Promise.all(subjectBanks.map(async bank => {
       const response = await fetch(bank.url);
       if (!response.ok) throw new Error('HTTP ' + response.status);
-      const { sections: loaded } = await response.json();
+      const { sections: loaded, booklets: documents } = await response.json();
       if (!loaded?.length) throw new Error('No questions');
+      for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
       for (const section of loaded) {
         for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
