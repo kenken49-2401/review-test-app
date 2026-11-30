@@ -15,6 +15,7 @@ const instructions = {
   'english-delete': '英文から取り除く必要がある語を選んでください。',
   'english-error': '英文で訂正が必要な語句を選んでください。',
   'english-order': '空欄に入る、文法と文脈に合う語順を選んでください。',
+  'booklet-mark': '出題当時の制度や資料に基づき、該当する解答番号の選択肢を選んでください。',
   pair: '2つの語句の意味が近いか、反対かを選んでください。',
   boolean: '文の内容が正しければ Yes、誤っていれば No を選んでください。',
   multiple: '空欄に最も適した語句を選んでください。',
@@ -28,6 +29,7 @@ const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=3' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
 ];
 const sectionsBySubject = new Map();
 const booklets = new Map();
@@ -635,7 +637,7 @@ function examPassage(reference, heading, sourceLink) {
 
 function bookletReader(question) {
   const { id, page, intro } = question.booklet;
-  const { pages, url } = booklets.get(id);
+  const { pages, url, subject = '政治・経済' } = booklets.get(id);
   let current = page;
   const reader = el('section', null, 'booklet-reader stack');
   const image = el('img', null, 'booklet-page');
@@ -668,7 +670,7 @@ function bookletReader(question) {
     current = number;
     const asset = './exam-booklets/' + id + '/' + current + '.webp';
     image.src = asset;
-    image.alt = '政治・経済 問題冊子 ' + current + 'ページ';
+    image.alt = subject + ' 問題冊子 ' + current + 'ページ';
     zoom.href = asset;
     original.href = url + '#page=' + current;
     pageField.value = String(current);
@@ -698,6 +700,14 @@ function showBookletExplanation(container, question) {
     source.target = '_blank';
     source.rel = 'noopener';
     links.append(source);
+    if (note.update) {
+      container.append(el('p', note.update.text));
+      const updateSource = el('a', note.update.label);
+      updateSource.href = note.update.url;
+      updateSource.target = '_blank';
+      updateSource.rel = 'noopener';
+      links.append(updateSource);
+    }
   }
   links.append(official);
   container.append(links);
