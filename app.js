@@ -30,7 +30,7 @@ const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=4' },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=1' },
-  { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=2' },
+  { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=3' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
 ];
@@ -591,18 +591,18 @@ function normalizeAnswer(value) {
   return /^(?:x|×|ばつ|バツ)$/.test(normalized) ? '×' : normalized;
 }
 
-function matchesAnswerFields(response, fields, unordered) {
-  if (!Array.isArray(response) || response.length !== fields.length) return false;
+function matchesAnswerFields(response, expected, unordered) {
+  if (!Array.isArray(response) || response.length !== expected.length) return false;
   const actual = response.map(normalizeAnswer);
-  const expected = fields.map(({ answer }) => normalizeAnswer(answer));
-  const interchangeable = unordered === true ? fields.map((_, index) => index) : unordered ?? [];
+  const correct = expected.map(normalizeAnswer);
+  const interchangeable = unordered === true ? correct.map((_, index) => index) : unordered ?? [];
   if (interchangeable.length) {
-    for (const marks of [actual, expected]) {
+    for (const marks of [actual, correct]) {
       const sorted = interchangeable.map(index => marks[index]).sort();
       interchangeable.forEach((index, position) => { marks[index] = sorted[position]; });
     }
   }
-  return expected.every((answer, index) => actual[index] === answer);
+  return correct.every((answer, index) => actual[index] === answer);
 }
 
 function examAnswerForm(fields, position, submit) {
@@ -1023,11 +1023,12 @@ function showQuiz(moveFocus) {
   if (question.diagram) return showDiagramQuiz(question, moveFocus);
   const imageOnly = question.kind === 'source';
   const { answerFields, choiceSet } = question;
+  const answerSets = answerFields && [answerFields.map(({ answer }) => answer), ...(question.answerVariants ?? [])];
   const isCorrect = response => choiceSet
     ? Array.isArray(response) && response.length === choiceSet.answers.length
       && choiceSet.answers.every(answer => response.includes(answer))
-    : answerFields
-    ? matchesAnswerFields(response, answerFields, question.unorderedFields ?? question.unorderedAnswers)
+    : answerSets
+    ? answerSets.some(expected => matchesAnswerFields(response, expected, question.unorderedFields ?? question.unorderedAnswers))
     : question.answer === response;
 
   const body = el('div', null, 'roomy quiz-page');
@@ -1074,7 +1075,7 @@ function showQuiz(moveFocus) {
     const unordered = question.unorderedFields?.map(index => answerFields[index].label).join('・');
     const orderNote = unordered ? '（' + unordered + 'は順不同）' : question.unorderedAnswers ? '（順不同）' : '';
     const choice = choiceSet ? choiceSet.answers.join(' / ') : answerFields
-      ? answerFields.map(field => field.answer).join(' / ') + orderNote
+      ? answerSets.map(expected => expected.join(' / ')).join(' または ') + orderNote
       : question.choices[question.answer];
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
