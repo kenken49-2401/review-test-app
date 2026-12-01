@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 53.44 55.59">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #009100;
+      }
+
+      .cls-2 {
+        stroke: #ff7000;
+      }
+
+      .cls-2, ._黒_1, .cls-3, ._黒_2, .cls-4 {
+        fill: none;
+        stroke-linejoin: bevel;
+      }
+
+      .cls-2, .cls-3, ._黒_2 {
+        stroke-width: .57px;
+      }
+
+      ._黒_1, ._黒_2 {
+        stroke: #000;
+      }
+
+      ._黒_1, .cls-4 {
+        stroke-width: .28px;
+      }
+
+      .cls-3 {
+        stroke: #221714;
+      }
+
+      .cls-4 {
+        stroke: #009cff;
+      }
+    </style>
+  </defs>
+  <g id="Workplace">
+    <g id="_1A_3_03" data-name="1A_3_03">
+      <path class="cls-1" d="M27.33,10.8c0-.94.76-1.7,1.7-1.7s1.7.76,1.7,1.7-.76,1.7-1.7,1.7-1.7-.76-1.7-1.7ZM25.86,10.8c0-.94-.76-1.7-1.7-1.7s-1.7.76-1.7,1.7.76,1.7,1.7,1.7,1.7-.76,1.7-1.7Z"/>
+      <rect id="_直角" data-name="直角" class="cls-4" x="22.34" y="49.92" width="4.25" height="4.25"/>
+      <g>
+        <line class="_黒_1" x1="26.59" y1=".13" x2="26.59" y2="54.17"/>
+        <polygon class="_黒_2" points="26.59 .13 0 54.17 53.19 54.17 26.59 .13"/>
+        <path class="cls-3" d="M38.62,27.78l2.54-1.25M14.57,27.78l-2.54-1.25"/>
+      </g>
+      <path class="cls-2" d="M12.55,52.76v2.83M14.04,52.76v2.83M39.15,52.76v2.83M40.64,52.76v2.83"/>
+    </g>
+  </g>
+</svg>

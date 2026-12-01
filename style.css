@@ -110,6 +110,19 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .booklet-zoom { display: block; }
 .booklet-page { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 .booklet-quote { margin: 0; padding: 8px 12px; border-inline-start: 3px solid var(--line); color: var(--muted); }
+.math-lesson, .math-lesson-body { min-width: 0; }
+.math-lesson-body { overflow-x: auto; }
+.math-lesson-body math[display="block"] { margin-block: .5em; }
+.math-lesson-body figure { margin: 12px 0; }
+.math-lesson-body img, .math-lesson-body svg { max-width: 100%; height: auto; }
+.math-lesson-body table { border-collapse: collapse; margin-block: 8px; }
+.math-lesson-body th, .math-lesson-body td { border: 1px solid var(--line); padding: 4px 8px; }
+.math-lesson-body .color_aka { color: #9c2222; }
+.math-lesson-body .color_midori { color: #127040; }
+.math-lesson-body .color_sora { color: #00658a; }
+.math-lesson-body .color_daidai { color: #93420b; }
+.math-lesson-body .color_murasaki { color: #773e8b; }
+.math-lesson-credit { margin: 0; }
 .exam-fields { display: grid; gap: 14px; min-width: 0; margin: 0; padding: 0; border: 0; }
 .exam-fields legend { padding: 0 0 7px; font-weight: 700; }
 .exam-fields input { width: 100%; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); }

@@ -30,7 +30,7 @@ const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=4' },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=2' },
-  { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=3' },
+  { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=4' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
 ];
@@ -819,7 +819,13 @@ function showBookletExplanation(container, question) {
   const links = el('div', null, 'exam-passage-links');
   const note = question.answerNote;
   container.append(el('h3', '解説'));
-  if (note?.summary) {
+  if (note?.lesson) {
+    const lesson = el('div', null, 'math-lesson stack');
+    lesson.setAttribute('aria-live', 'polite');
+    lesson.append(el('p', '解説を読み込んでいます。', 'muted'));
+    container.append(lesson);
+    loadMathLesson(lesson, note);
+  } else if (note?.summary) {
     for (const paragraph of note.summary.split('\n')) container.append(el('p', paragraph));
   } else {
     container.append(el('p', 'この設問の解説は準備中です。', 'muted'));
@@ -834,6 +840,41 @@ function showBookletExplanation(container, question) {
   links.append(official);
   container.append(links);
   container.hidden = false;
+}
+
+const mathLessons = new Map();
+
+async function loadMathLesson(container, { lesson, chapters }) {
+  try {
+    if (!mathLessons.has(lesson)) {
+      const pending = fetch('./math-explanations/' + lesson + '.json?v=1').then(response => {
+        if (!response.ok) throw new Error('Could not load math explanation');
+        return response.json();
+      });
+      mathLessons.set(lesson, pending);
+    }
+    const content = await mathLessons.get(lesson);
+    const body = el('div', null, 'math-lesson-body');
+    // These fragments are generated and sanitized before publication.
+    body.innerHTML = chapters.map(index => content[index]).join('');
+
+    const credit = el('p', '原作 ', 'explanation-notice math-lesson-credit');
+    const source = el('a', 'おおぞらラボ（かるちる）');
+    const [year, page] = lesson.split('/');
+    source.href = 'https://www.ozl.jp/dnk/' + year + 'tui/' + page + '.html';
+    const license = el('a', 'CC BY-SA 4.0');
+    license.href = 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja';
+    for (const link of [source, license]) {
+      link.target = '_blank';
+      link.rel = 'noopener';
+    }
+    credit.append(source, ' · ', license, ' · 解説を抜粋し、表示用に整形');
+    container.replaceChildren(body, credit);
+  } catch {
+    mathLessons.delete(lesson);
+    container.replaceChildren(el('p', '解説を読み込めませんでした。', 'muted'),
+      button('解説を再読み込み', () => loadMathLesson(container, { lesson, chapters }), 'secondary'));
+  }
 }
 
 function showQuestionExplanation(explanation, question, note) {
