@@ -29,7 +29,7 @@ let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
   { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=4' },
-  { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=1' },
+  { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=2' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=3' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=1' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
@@ -818,28 +818,19 @@ function showBookletExplanation(container, question) {
   official.rel = 'noopener';
   const links = el('div', null, 'exam-passage-links');
   const note = question.answerNote;
-  if (note) {
-    container.append(el('h3', '解説'));
-    if (note.summary) container.append(el('p', note.summary));
-    if (note.quote) {
-      const quote = el('blockquote', note.quote, 'booklet-quote');
-      quote.cite = note.url;
-      container.append(quote);
-    }
-    const source = el('a', note.name + 'の解説');
-    source.href = note.url;
-    source.target = '_blank';
-    source.rel = 'noopener';
-    links.append(source);
-    if (note.update) {
-      container.append(el('p', note.update.text));
-      const updateSource = el('a', note.update.label);
-      updateSource.href = note.update.url;
-      updateSource.target = '_blank';
-      updateSource.rel = 'noopener';
-      links.append(updateSource);
-    }
+  container.append(el('h3', '解説'));
+  if (note?.summary) {
+    for (const paragraph of note.summary.split('\n')) container.append(el('p', paragraph));
+  } else {
+    container.append(el('p', 'この設問の解説は準備中です。', 'muted'));
   }
+  if (note?.quote) {
+    const quote = el('blockquote', note.quote, 'booklet-quote');
+    if (note.url) quote.cite = note.url;
+    if (note.name) quote.append(el('footer', note.name));
+    container.append(quote);
+  }
+  if (note?.update) container.append(el('p', note.update.text));
   links.append(official);
   container.append(links);
   container.hidden = false;
