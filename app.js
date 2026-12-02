@@ -27,8 +27,8 @@ const instructions = {
 };
 let sections = [];
 const subjectBanks = [
-  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=9' },
-  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=4' },
+  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=10' },
+  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=5' },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=5' },
@@ -586,15 +586,19 @@ function moveQuiz(offset) {
   window.scrollTo(0, 0);
 }
 
-function normalizeAnswer(value) {
-  const normalized = value.normalize('NFKC').trim().toLowerCase().replace(/[.,]+$/, '');
+function normalizeAnswer(value, format) {
+  const text = value.normalize('NFKC').replace(/−/g, '-');
+  if (format === 'formula') {
+    return text.replace(/[\s^]/g, '').replace(/->/g, '→').replace(/[。.,]+$/, '');
+  }
+  const normalized = text.trim().toLowerCase().replace(/[。.,]+$/, '');
   return /^(?:x|×|ばつ|バツ)$/.test(normalized) ? '×' : normalized;
 }
 
-function matchesAnswerFields(response, expected, unordered) {
+function matchesAnswerFields(response, expected, unordered, fields) {
   if (!Array.isArray(response) || response.length !== expected.length) return false;
-  const actual = response.map(normalizeAnswer);
-  const correct = expected.map(normalizeAnswer);
+  const actual = response.map((value, index) => normalizeAnswer(value, fields[index].format));
+  const correct = expected.map((value, index) => normalizeAnswer(value, fields[index].format));
   const interchangeable = unordered === true ? correct.map((_, index) => index) : unordered ?? [];
   if (interchangeable.length) {
     for (const marks of [actual, correct]) {
@@ -602,7 +606,11 @@ function matchesAnswerFields(response, expected, unordered) {
       interchangeable.forEach((index, position) => { marks[index] = sorted[position]; });
     }
   }
-  return correct.every((answer, index) => actual[index] === answer);
+  return correct.every((answer, index) => {
+    if (actual[index] === answer) return true;
+    const { aliases, format } = fields[index];
+    return aliases?.some(value => actual[index] === normalizeAnswer(value, format)) ?? false;
+  });
 }
 
 function examAnswerForm(fields, position, submit) {
@@ -611,7 +619,7 @@ function examAnswerForm(fields, position, submit) {
   const legend = el('legend', '解答欄');
   const draft = session.drafts.get(position) ?? [];
   const entries = el('div', null, 'controls');
-  const inputs = fields.map(({ label, symbols }, index) => {
+  const inputs = fields.map(({ label, symbols, inputMode, language }, index) => {
     if (symbols) {
       const [wrapper, field] = select(label, [['', '記号を選ぶ'], ...symbols.map(symbol => [symbol, symbol])], draft[index] ?? '');
       field.setAttribute('aria-label', label);
@@ -622,7 +630,8 @@ function examAnswerForm(fields, position, submit) {
     const wrapper = el('label', label);
     const field = el('input');
     field.type = 'text';
-    field.lang = 'en';
+    field.lang = language ?? 'en';
+    if (inputMode) field.inputMode = inputMode;
     field.autocomplete = 'off';
     field.autocapitalize = 'off';
     field.spellcheck = false;
@@ -644,6 +653,38 @@ function examAnswerForm(fields, position, submit) {
   fieldset.append(legend, entries, check);
   form.append(fieldset);
   return { form, fieldset };
+}
+
+function selfGradedAnswerForm(question, position, submit) {
+  const form = el('form', null, 'stack');
+  const fieldset = el('fieldset', null, 'exam-fields');
+  const label = el('label', '解答');
+  const input = el('textarea');
+  input.rows = 4;
+  input.required = true;
+  input.value = session.drafts.get(position) ?? '';
+  label.append(input);
+  const check = el('button', '模範解答を見る', 'primary');
+  check.type = 'submit';
+  fieldset.append(el('legend', '記述式・自己採点'), label, check);
+  const example = el('section', null, 'explanation stack');
+  example.hidden = true;
+  example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
+  const grades = el('div', null, 'controls');
+  grades.append(button('正解として記録', () => submit(true)),
+    button('不正解として記録', () => submit(false), 'secondary'));
+  example.append(grades);
+  input.addEventListener('input', () => session.drafts.set(position, input.value));
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!input.value.trim()) return;
+    fieldset.disabled = true;
+    grades.hidden = false;
+    example.hidden = false;
+    example.scrollIntoView({ block: 'nearest' });
+  });
+  form.append(fieldset, example);
+  return { form, fieldset, showResult() { example.hidden = false; grades.hidden = true; } };
 }
 
 function choiceSetForm({ options }, position, submit) {
@@ -1056,11 +1097,11 @@ function showQuiz(moveFocus) {
   const imageOnly = question.kind === 'source';
   const { answerFields, choiceSet } = question;
   const answerSets = answerFields && [answerFields.map(({ answer }) => answer), ...(question.answerVariants ?? [])];
-  const isCorrect = response => choiceSet
+  const isCorrect = response => question.sampleAnswer ? response === true : choiceSet
     ? Array.isArray(response) && response.length === choiceSet.answers.length
       && choiceSet.answers.every(answer => response.includes(answer))
     : answerSets
-    ? answerSets.some(expected => matchesAnswerFields(response, expected, question.unorderedFields ?? question.unorderedAnswers))
+    ? answerSets.some(expected => matchesAnswerFields(response, expected, question.unorderedFields ?? question.unorderedAnswers, answerFields))
     : question.answer === response;
 
   const body = el('div', null, 'roomy quiz-page');
@@ -1100,18 +1141,19 @@ function showQuiz(moveFocus) {
       else if (choiceIndex === response) choiceButton.classList.add('is-wrong');
     });
     if (written) written.fieldset.disabled = true;
+    written?.showResult?.();
     unknown.disabled = true;
     if (response === -1) unknown.classList.add('is-wrong');
     progress.value = position + 1;
     const note = question.note ?? explanations[question.id];
     const unordered = question.unorderedFields?.map(index => answerFields[index].label).join('・');
     const orderNote = unordered ? '（' + unordered + 'は順不同）' : question.unorderedAnswers ? '（順不同）' : '';
-    const choice = choiceSet ? choiceSet.answers.join(' / ') : answerFields
+    const choice = question.sampleAnswer ?? (choiceSet ? choiceSet.answers.join(' / ') : answerFields
       ? answerSets.map(expected => expected.join(' / ')).join(' または ') + orderNote
-      : question.choices[question.answer];
+      : question.choices[question.answer]);
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
-    const result = hasAnswerDisagreement
+    const result = question.sampleAnswer ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
     feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
@@ -1151,7 +1193,9 @@ function showQuiz(moveFocus) {
     pick.append(choiceText);
     return pick;
   });
-  const written = choiceSet
+  const written = question.sampleAnswer
+    ? selfGradedAnswerForm(question, position, submit)
+    : choiceSet
     ? choiceSetForm(choiceSet, position, submit)
     : question.markSymbols
       ? markSheetForm(answerFields, question.markSymbols, position, submit)
