@@ -33,7 +33,7 @@ let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=6',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=7',
     collections: ['東工大・東京科学大 化学', '東大化学', '復習テスト', '暗記・想起マスターリスト'],
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
@@ -44,6 +44,12 @@ const subjectBanks = [
 ];
 const sectionsBySubject = new Map();
 const sectionGroupStates = new Map();
+const chemistryTopics = [
+  ['organic', '有機'],
+  ['inorganic', '無機'],
+  ['theory', '理論'],
+  ['lab', '実験・その他'],
+];
 const booklets = new Map();
 let activeSubject = 'english';
 const titlesByQuestion = new Map();
@@ -327,6 +333,50 @@ function studyOverview(questions) {
   return overview;
 }
 
+function sectionGroup(title, countLabel, key, defaultOpen, className) {
+  const group = el('details', null, className);
+  group.open = sectionGroupStates.get(key) ?? defaultOpen;
+  group.addEventListener('toggle', () => sectionGroupStates.set(key, group.open));
+  const summary = el('summary', title);
+  summary.append(el('span', countLabel, 'muted'));
+  group.append(summary);
+  return group;
+}
+
+function sectionList(items) {
+  const list = el('ul', null, 'section-list');
+  for (const section of items) {
+    const item = el('li');
+    const link = button(null, () => openSection(section), 'section-link');
+    const stats = aggregate(section.questions);
+    const top = el('span', null, 'row section-title');
+    top.append(el('strong', section.title), el('span', stats.percent + '%', 'section-rate'));
+    link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
+      sectionAccuracyBar(stats.percent, section.title));
+    item.append(link);
+    list.append(item);
+  }
+  return list;
+}
+
+function chemistryTopicGroups(items, collectionKey) {
+  const groups = chemistryTopics.map(([topic, title]) => {
+    const matching = items.flatMap(section => {
+      const questions = section.questions.filter(question => (question.topic ?? section.topic ?? 'lab') === topic);
+      if (!questions.length) return [];
+      if (questions.length === section.questions.length) return [section];
+      return [{ ...section, title: section.title + '・' + title, questions }];
+    });
+    return [topic, title, matching];
+  }).filter(([, , matching]) => matching.length > 0);
+  return groups.map(([topic, title, matching]) => {
+    const count = matching.reduce((total, section) => total + section.questions.length, 0);
+    const group = sectionGroup(title, count + '問', collectionKey + ':' + topic, groups.length === 1, 'section-topic');
+    group.append(sectionList(matching));
+    return group;
+  });
+}
+
 function showHome(moveFocus) {
   const body = el('div', null, 'roomy');
   const all = sections.flatMap(section => section.questions);
@@ -394,25 +444,9 @@ function showHome(moveFocus) {
   const bySection = el('section', null, 'stack');
   bySection.append(el('h2', 'セクションから始める'));
   for (const [name, items] of groups) {
-    const group = el('details', null, 'section-group');
     const key = activeSubject + ':' + name;
-    group.open = sectionGroupStates.get(key) ?? (groups.length === 1);
-    group.addEventListener('toggle', () => sectionGroupStates.set(key, group.open));
-    const summary = el('summary', name);
-    summary.append(el('span', items.length + 'セクション', 'muted'));
-    const list = el('ul', null, 'section-list');
-    for (const section of items) {
-      const item = el('li');
-      const link = button(null, () => openSection(section), 'section-link');
-      const stats = aggregate(section.questions);
-      const top = el('span', null, 'row section-title');
-      top.append(el('strong', section.title), el('span', stats.percent + '%', 'section-rate'));
-      link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-        sectionAccuracyBar(stats.percent, section.title));
-      item.append(link);
-      list.append(item);
-    }
-    group.append(summary, list);
+    const group = sectionGroup(name, items.length + 'セクション', key, groups.length === 1, 'section-group');
+    group.append(...(activeSubject === 'chemistry' ? chemistryTopicGroups(items, key) : [sectionList(items)]));
     bySection.append(group);
   }
   const related = el('nav', null, 'related-atlases');
