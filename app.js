@@ -31,14 +31,19 @@ const instructions = {
 };
 let sections = [];
 const subjectBanks = [
-  { id: 'english', title: '英語', collection: '英単語教材', url: './questions.json?v=10' },
-  { id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=5' },
+  { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
+  {
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=6',
+    collections: ['東工大・東京科学大 化学', '東大化学', '復習テスト', '暗記・想起マスターリスト'],
+    collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
+  },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
   { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=5' },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
 ];
 const sectionsBySubject = new Map();
+const sectionGroupStates = new Map();
 const booklets = new Map();
 let activeSubject = 'english';
 const titlesByQuestion = new Map();
@@ -108,14 +113,18 @@ function select(label, choices, value) {
 }
 
 function sectionGroups() {
-  const fallback = subjectBanks.find(bank => bank.id === activeSubject).collection;
-  const groups = new Map();
+  const bank = subjectBanks.find(bank => bank.id === activeSubject);
+  const groups = new Map([bank.collection, ...(bank.collections ?? [])].map(name => [name, []]));
   for (const section of sections) {
-    const collection = section.collection ?? fallback;
+    const collection = bank.collectionAliases?.[section.collection] ?? section.collection ?? bank.collection;
     if (!groups.has(collection)) groups.set(collection, []);
-    groups.get(collection).push([section.id, section.title]);
+    groups.get(collection).push(section);
   }
-  return [...groups];
+  return [...groups].filter(([, items]) => items.length > 0);
+}
+
+function sectionScopeOptions(groups) {
+  return groups.map(([name, items]) => [name, items.map(section => [section.id, section.title])]);
 }
 
 function readHistory() {
@@ -321,9 +330,10 @@ function studyOverview(questions) {
 function showHome(moveFocus) {
   const body = el('div', null, 'roomy');
   const all = sections.flatMap(section => section.questions);
+  const groups = sectionGroups();
   const tools = el('div', null, 'stack');
   const controls = el('div', null, 'controls');
-  const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sectionGroups()], scope);
+  const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sectionScopeOptions(groups)], scope);
   const [filterLabel, filterField] = select('出題条件', filters, filter);
   const [thresholdLabel, thresholdField] = select('正答率がこの値未満', [50, 60, 70, 80, 90, 100].map(value => [value, value + '%']), String(threshold));
   controls.append(sectionLabel, filterLabel, thresholdLabel);
@@ -381,20 +391,30 @@ function showHome(moveFocus) {
   actions.append(match, start);
   tools.append(panel(el('h2', '絞り込み練習'), quickFilters, controls, actions, preview));
 
-  const list = el('ul', null, 'section-list');
-  for (const section of sections) {
-    const item = el('li');
-    const link = button(null, () => openSection(section), 'section-link');
-    const stats = aggregate(section.questions);
-    const top = el('span', null, 'row section-title');
-    top.append(el('strong', section.title), el('span', stats.percent + '%', 'section-rate'));
-    link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-      sectionAccuracyBar(stats.percent, section.title));
-    item.append(link);
-    list.append(item);
-  }
   const bySection = el('section', null, 'stack');
-  bySection.append(el('h2', 'セクションから始める'), list);
+  bySection.append(el('h2', 'セクションから始める'));
+  for (const [name, items] of groups) {
+    const group = el('details', null, 'section-group');
+    const key = activeSubject + ':' + name;
+    group.open = sectionGroupStates.get(key) ?? (groups.length === 1);
+    group.addEventListener('toggle', () => sectionGroupStates.set(key, group.open));
+    const summary = el('summary', name);
+    summary.append(el('span', items.length + 'セクション', 'muted'));
+    const list = el('ul', null, 'section-list');
+    for (const section of items) {
+      const item = el('li');
+      const link = button(null, () => openSection(section), 'section-link');
+      const stats = aggregate(section.questions);
+      const top = el('span', null, 'row section-title');
+      top.append(el('strong', section.title), el('span', stats.percent + '%', 'section-rate'));
+      link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
+        sectionAccuracyBar(stats.percent, section.title));
+      item.append(link);
+      list.append(item);
+    }
+    group.append(summary, list);
+    bySection.append(group);
+  }
   const related = el('nav', null, 'related-atlases');
   related.setAttribute('aria-label', '関連する学習アプリ');
   for (const [title, path] of [['Study Atlas', 'study-atlas.html'], ['Anki Atlas', '']]) {
@@ -413,7 +433,8 @@ function showStats(moveFocus) {
   body.append(subjectPicker());
   body.append(studyOverview(sections.flatMap(section => section.questions)));
   body.append(syncSettingsPanel());
-  const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sectionGroups()], 'all');
+  const groups = sectionGroups();
+  const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sectionScopeOptions(groups)], 'all');
   const list = el('div', null, 'roomy stats-list');
   function showSections() {
     list.replaceChildren();
@@ -1285,6 +1306,12 @@ function showQuiz(moveFocus) {
   const instruction = question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
+  if (question.figure) {
+    const figure = el('img', null, 'question-figure');
+    figure.src = './question-diagrams/' + question.figure.file + '.svg';
+    figure.alt = question.figure.alt;
+    card.append(figure);
+  }
   for (const paragraph of question.conditions ?? []) card.append(el('p', paragraph));
   if (question.premise) {
     const details = el('details');
