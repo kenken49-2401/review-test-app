@@ -1,6 +1,8 @@
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
   syncHistory, syncSettings } from './github-sync.mjs?v=2';
 
+import { englishExplanation } from './english-explanation.mjs?v=1';
+
 const app = document.querySelector('#app');
 const storageKey = 'review-test-app:history:v1';
 const filters = [
@@ -918,7 +920,8 @@ async function loadMathLesson(container, { lesson, chapters }) {
   }
 }
 
-function showQuestionExplanation(explanation, question, note) {
+function showQuestionExplanation(explanation, question, original, english = false) {
+  const note = english ? englishExplanation(question, original) : original;
   const imageOnly = question.kind === 'source';
   const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
   if (note) {
@@ -927,6 +930,11 @@ function showQuestionExplanation(explanation, question, note) {
       explanation.append(el('p', 'この問題の訳や詳しい理由は、原文を判読できた範囲でのみ表示します。', 'explanation-notice'));
     } else if (note.quality === 'auto') {
       explanation.append(el('p', '自動生成の学習補足', 'explanation-notice'));
+    }
+    if (note.point) {
+      const point = el('div', null, 'stack');
+      point.append(el('h4', '判断のポイント'), el('p', note.point));
+      explanation.append(point);
     }
     if (note.review) {
       explanation.append(el('p', '教材との照合メモ　' + note.review, 'explanation-notice'));
@@ -938,7 +946,11 @@ function showQuestionExplanation(explanation, question, note) {
     }
     if (details.childElementCount) explanation.append(details);
     const reasons = el('ul', null, 'reason-list');
-    for (const [i, reason] of note.reasons.entries()) {
+    const choices = [...note.reasons.entries()];
+    if (english && Number.isInteger(question.answer)) {
+      choices.sort(([a], [b]) => Number(b === question.answer) - Number(a === question.answer));
+    }
+    for (const [i, reason] of choices) {
       const item = el('li', null, i === question.answer ? 'reason-correct' : '');
       const choice = imageOnly ? note.choices?.[i] ?? question.choices[i] : question.choices[i];
       const mark = hasAnswerDisagreement
@@ -954,7 +966,7 @@ function showQuestionExplanation(explanation, question, note) {
         const sentence = el('p', alternative.sentence);
         sentence.lang = 'en';
         example.append(sentence);
-        if (alternative.translation) {
+        if (alternative.translation && (!english || i === question.answer || i === note.analysisChoice)) {
           const translation = el('p', null, 'choice-translation');
           if (alternative.machineTranslation) translation.append(el('span', '訳の目安', 'muted'));
           translation.append(alternative.translation);
@@ -965,7 +977,31 @@ function showQuestionExplanation(explanation, question, note) {
       item.append(el('p', alternative?.reason ?? reason));
       reasons.append(item);
     }
-    explanation.append(reasons);
+    if (reasons.childElementCount) {
+      if (english && reasons.childElementCount > 1 && !hasAnswerDisagreement) {
+        const [answer, ...distractors] = [...reasons.children];
+        const wrong = el('details');
+        wrong.append(el('summary', note.matching ? 'ほかの語句の意味' : 'ほかの選択肢が合わない理由'));
+        if (note.alternatives) wrong.append(el('p', '各選択肢を入れた文です。正しい英文とは限りません。', 'muted'));
+        const alternatives = el('ul', null, 'reason-list');
+        alternatives.append(...distractors);
+        wrong.append(alternatives);
+        if (note.point && note.focused) {
+          // The reviewed rationale takes precedence over an older, conflicting one.
+          if (note.alternatives?.[question.answer]) {
+            const example = answer.querySelector('.choice-example');
+            const caption = answer.querySelector('.reason-caption');
+            answer.replaceChildren(...[caption, example].filter(Boolean));
+            explanation.append(reasons);
+          }
+        } else {
+          explanation.append(reasons);
+        }
+        explanation.append(wrong);
+      } else {
+        explanation.append(reasons);
+      }
+    }
     explanation.hidden = false;
   } else if (!question.explanation && !question.booklet) {
     explanation.replaceChildren(el('p', 'この問題の詳しい解説は準備中です。', 'muted'));
@@ -1047,7 +1083,7 @@ function showDiagramQuiz(question, moveFocus) {
       const mark = answers.get(first + index) === item.answer ? '正解' : '不正解';
       detail.append(el('summary', item.number + '　' + mark + ' · ' + symbols[item.answer] + '. ' + item.choices[item.answer]));
       const explanation = el('section', null, 'explanation stack');
-      showQuestionExplanation(explanation, item, item.note ?? explanations[item.id]);
+      showQuestionExplanation(explanation, item, item.note ?? explanations[item.id], activeSubject === 'english');
       detail.append(explanation);
       if (answers.get(first + index) === item.answer) detail.append(reviewButton(item));
       results.append(detail);
@@ -1156,13 +1192,13 @@ function showQuiz(moveFocus) {
     const result = question.sampleAnswer ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
-    feedback.textContent = question.explanation ? result + ' ' + question.explanation : result;
+    feedback.textContent = question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question)] : []));
     review.hidden = !correct;
     if (question.booklet) showBookletExplanation(explanation, question);
-    else showQuestionExplanation(explanation, question, note);
+    else showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
