@@ -560,11 +560,16 @@ function elapsedQuizSeconds() {
   return session.elapsedSeconds ?? Math.floor((performance.now() - session.startedAt) / 1000);
 }
 
+function formatQuizDuration(seconds) {
+  if (seconds < 60) return seconds + '秒';
+  return Math.floor(seconds / 60) + '分' + (seconds % 60) + '秒';
+}
+
 function updateQuizTimer() {
   const visible = location.hash === '#quiz' && Boolean(session?.questions[session.position]);
   quizTimerBar.hidden = !visible;
   if (visible) {
-    const label = '経過時間 ' + elapsedQuizSeconds() + '秒';
+    const label = '経過時間 ' + formatQuizDuration(elapsedQuizSeconds());
     if (quizTimer.textContent !== label) quizTimer.textContent = label;
   }
   if (visible && session.elapsedSeconds === null) {
@@ -1301,7 +1306,7 @@ function showSummary(moveFocus) {
   const { correct, missed, questions, title, elapsedSeconds } = session;
   const stats = { correct, attempts: questions.length };
   const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'),
-    el('p', '所要時間 ' + elapsedSeconds + '秒'));
+    el('p', '所要時間 ' + formatQuizDuration(elapsedSeconds)));
   if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
