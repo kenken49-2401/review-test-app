@@ -544,7 +544,10 @@ function openSection(section) {
 }
 
 function openQuiz(questions, title) {
-  session = { questions, title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [] };
+  session = {
+    questions, title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
+    startedAt: performance.now(), elapsedSeconds: null,
+  };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
 }
@@ -1017,6 +1020,9 @@ const diagrams = {
 
 function recordQuizAnswer(question, position, response, correct) {
   session.answers.set(position, response);
+  if (session.answers.size === session.questions.length && session.elapsedSeconds === null) {
+    session.elapsedSeconds = Math.floor((performance.now() - session.startedAt) / 1000);
+  }
   record(question, correct);
   session.correct += Number(correct);
   if (!correct) session.missed.push(question);
@@ -1268,9 +1274,10 @@ function showQuiz(moveFocus) {
 
 function showSummary(moveFocus) {
   const body = el('div', null, 'roomy');
-  const { correct, missed, questions, title } = session;
+  const { correct, missed, questions, title, elapsedSeconds } = session;
   const stats = { correct, attempts: questions.length };
-  const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'));
+  const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'),
+    el('p', '所要時間 ' + elapsedSeconds + '秒'));
   if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
