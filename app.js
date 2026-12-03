@@ -4,6 +4,8 @@ import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSe
 import { englishExplanation } from './english-explanation.mjs?v=1';
 
 const app = document.querySelector('#app');
+const quizTimer = document.querySelector('#quiz-timer');
+const quizTimerBar = document.querySelector('.quiz-timer-bar');
 const storageKey = 'review-test-app:history:v1';
 const filters = [
   ['all', 'すべての問題'],
@@ -50,6 +52,7 @@ let syncing = null;
 let explanations = {};
 let storageFailed = false;
 let session = null;
+let quizTimerInterval = null;
 let scope = 'all';
 let filter = 'all';
 let threshold = 80;
@@ -276,6 +279,7 @@ function render(content, moveFocus = false) {
   warning.id = 'storage-warning';
   warning.hidden = !storageFailed;
   app.replaceChildren(warning, content);
+  updateQuizTimer();
   if (moveFocus) app.focus();
 }
 
@@ -550,6 +554,25 @@ function openQuiz(questions, title) {
   };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
+}
+
+function elapsedQuizSeconds() {
+  return session.elapsedSeconds ?? Math.floor((performance.now() - session.startedAt) / 1000);
+}
+
+function updateQuizTimer() {
+  const visible = location.hash === '#quiz' && Boolean(session?.questions[session.position]);
+  quizTimerBar.hidden = !visible;
+  if (visible) {
+    const label = '経過時間 ' + elapsedQuizSeconds() + '秒';
+    if (quizTimer.textContent !== label) quizTimer.textContent = label;
+  }
+  if (visible && session.elapsedSeconds === null) {
+    quizTimerInterval ??= window.setInterval(updateQuizTimer, 250);
+  } else {
+    window.clearInterval(quizTimerInterval);
+    quizTimerInterval = null;
+  }
 }
 
 function questionImage(question, showExcerpt) {
@@ -1021,7 +1044,8 @@ const diagrams = {
 function recordQuizAnswer(question, position, response, correct) {
   session.answers.set(position, response);
   if (session.answers.size === session.questions.length && session.elapsedSeconds === null) {
-    session.elapsedSeconds = Math.floor((performance.now() - session.startedAt) / 1000);
+    session.elapsedSeconds = elapsedQuizSeconds();
+    updateQuizTimer();
   }
   record(question, correct);
   session.correct += Number(correct);
