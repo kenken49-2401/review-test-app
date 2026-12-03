@@ -550,14 +550,15 @@ function openSection(section) {
 function openQuiz(questions, title) {
   session = {
     questions, title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
-    startedAt: performance.now(), elapsedSeconds: null,
+    elapsedMilliseconds: 0, activeSince: null,
   };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
 }
 
-function elapsedQuizSeconds() {
-  return session.elapsedSeconds ?? Math.floor((performance.now() - session.startedAt) / 1000);
+function elapsedQuizSeconds(now = performance.now()) {
+  const activeMilliseconds = now - (session.activeSince ?? now);
+  return Math.floor((session.elapsedMilliseconds + activeMilliseconds) / 1000);
 }
 
 function formatQuizDuration(seconds) {
@@ -566,17 +567,24 @@ function formatQuizDuration(seconds) {
 }
 
 function updateQuizTimer() {
-  const visible = location.hash === '#quiz' && Boolean(session?.questions[session.position]);
-  quizTimerBar.hidden = !visible;
-  if (visible) {
-    const label = '経過時間 ' + formatQuizDuration(elapsedQuizSeconds());
-    if (quizTimer.textContent !== label) quizTimer.textContent = label;
-  }
-  if (visible && session.elapsedSeconds === null) {
+  if (!session) return;
+  const visible = location.hash === '#quiz' && Boolean(session.questions[session.position]);
+  const running = visible && session.answers.size < session.questions.length
+    && document.visibilityState === 'visible' && document.hasFocus();
+  const now = performance.now();
+  if (running) {
+    session.activeSince ??= now;
     quizTimerInterval ??= window.setInterval(updateQuizTimer, 250);
-  } else {
+  } else if (session.activeSince !== null) {
+    session.elapsedMilliseconds += now - session.activeSince;
+    session.activeSince = null;
     window.clearInterval(quizTimerInterval);
     quizTimerInterval = null;
+  }
+  quizTimerBar.hidden = !visible;
+  if (visible) {
+    const label = '経過時間 ' + formatQuizDuration(elapsedQuizSeconds(now));
+    if (quizTimer.textContent !== label) quizTimer.textContent = label;
   }
 }
 
@@ -1048,10 +1056,7 @@ const diagrams = {
 
 function recordQuizAnswer(question, position, response, correct) {
   session.answers.set(position, response);
-  if (session.answers.size === session.questions.length && session.elapsedSeconds === null) {
-    session.elapsedSeconds = elapsedQuizSeconds();
-    updateQuizTimer();
-  }
+  if (session.answers.size === session.questions.length) updateQuizTimer();
   record(question, correct);
   session.correct += Number(correct);
   if (!correct) session.missed.push(question);
@@ -1303,10 +1308,10 @@ function showQuiz(moveFocus) {
 
 function showSummary(moveFocus) {
   const body = el('div', null, 'roomy');
-  const { correct, missed, questions, title, elapsedSeconds } = session;
+  const { correct, missed, questions, title } = session;
   const stats = { correct, attempts: questions.length };
   const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'),
-    el('p', '所要時間 ' + formatQuizDuration(elapsedSeconds)));
+    el('p', '所要時間 ' + formatQuizDuration(elapsedQuizSeconds())));
   if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
@@ -1416,6 +1421,9 @@ async function initialize() {
       if (success && location.hash !== '#quiz') route(false);
     });
     window.addEventListener('online', () => { void requestSync(); });
+    document.addEventListener('visibilitychange', updateQuizTimer);
+    window.addEventListener('blur', updateQuizTimer);
+    window.addEventListener('focus', updateQuizTimer);
     window.addEventListener('hashchange', () => {
       route(true);
       window.scrollTo(0, 0);
