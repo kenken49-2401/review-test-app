@@ -39,8 +39,8 @@ const subjectBanks = [
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=7' },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=2' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=8' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=3' },
 ];
 const sectionsBySubject = new Map();
 const sectionGroupStates = new Map();
@@ -461,6 +461,9 @@ function showHome(moveFocus) {
   for (const [name, items] of groups) {
     const key = activeSubject + ':' + name;
     const group = sectionGroup(name, items.length + 'セクション', key, groups.length === 1, 'section-group');
+    if (activeSubject === 'politics-economics' && name === '12月4日 原文の問題') {
+      group.append(el('p', '冊子28〜29ページは写真待ちです。', 'muted'));
+    }
     group.append(...(activeSubject === 'chemistry' ? chemistryTopicGroups(items, key) : chapterGroups(items, key)));
     bySection.append(group);
   }
@@ -766,6 +769,45 @@ function examAnswerForm(fields, position, submit) {
   return { form, fieldset };
 }
 
+function workbookScan(question, side) {
+  const { page, index, photo, fullPrompt } = question.workbook;
+  const showPage = side === 'prompt' && fullPrompt;
+  const label = side === 'prompt' ? '問題の原文' : '解答・解説の原文';
+  const base = './workbook-dec04/' + page + '-' + side;
+  const fragment = document.createDocumentFragment();
+  const excerpt = el('img', null, 'source-page');
+  excerpt.alt = '冊子 ' + page + 'ページ 問題 ' + question.number + ' ' + label;
+  excerpt.src = base + (showPage ? '' : '-' + index) + '.webp';
+  const detail = el('details');
+  detail.append(el('summary', 'このページの' + label + 'を表示'));
+  const image = el('img', null, 'source-page');
+  image.alt = '冊子 ' + page + 'ページ ' + label;
+  const link = el('a', '画像を開いて拡大');
+  link.href = base + '.webp';
+  link.target = '_blank';
+  link.rel = 'noopener';
+  detail.append(image, link);
+  detail.addEventListener('toggle', () => {
+    if (detail.open && !image.hasAttribute('src')) image.src = link.href;
+  });
+  const zoom = el('a');
+  zoom.href = excerpt.src;
+  zoom.target = '_blank';
+  zoom.rel = 'noopener';
+  zoom.append(excerpt);
+  fragment.append(zoom);
+  if (showPage) fragment.append(link);
+  else fragment.append(detail);
+  if (side === 'answer') {
+    const original = el('a', '撮影したページ全体を開く');
+    original.href = './workbook-dec04/photo-' + photo + '.webp';
+    original.target = '_blank';
+    original.rel = 'noopener';
+    fragment.append(original);
+  }
+  return fragment;
+}
+
 function selfGradedAnswerForm(question, position, submit) {
   const form = el('form', null, 'stack');
   const fieldset = el('fieldset', null, 'exam-fields');
@@ -775,12 +817,13 @@ function selfGradedAnswerForm(question, position, submit) {
   input.required = true;
   input.value = session.drafts.get(position) ?? '';
   label.append(input);
-  const check = el('button', '模範解答を見る', 'primary');
+  const check = el('button', question.workbook ? '解答・解説を見る' : '模範解答を見る', 'primary');
   check.type = 'submit';
   fieldset.append(el('legend', '記述式・自己採点'), label, check);
   const example = el('section', null, 'explanation stack');
   example.hidden = true;
-  example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
+  if (question.workbook) example.append(el('h3', '解答・解説の原文'), workbookScan(question, 'answer'));
+  else example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
   const grades = el('div', null, 'controls');
   grades.append(button('正解として記録', () => submit(true)),
     button('不正解として記録', () => submit(false), 'secondary'));
@@ -1242,8 +1285,9 @@ function showQuiz(moveFocus) {
   if (question.diagram) return showDiagramQuiz(question, moveFocus);
   const imageOnly = question.kind === 'source';
   const { answerFields, choiceSet } = question;
+  const selfGraded = question.sampleAnswer || (question.workbook && !question.choices);
   const answerSets = answerFields && [answerFields.map(({ answer }) => answer), ...(question.answerVariants ?? [])];
-  const isCorrect = response => question.sampleAnswer ? response === true : choiceSet
+  const isCorrect = response => selfGraded ? response === true : choiceSet
     ? Array.isArray(response) && response.length === choiceSet.answers.length
       && choiceSet.answers.every(answer => response.includes(answer))
     : answerSets
@@ -1296,10 +1340,10 @@ function showQuiz(moveFocus) {
     const orderNote = unordered ? '（' + unordered + 'は順不同）' : question.unorderedAnswers ? '（順不同）' : '';
     const choice = question.sampleAnswer ?? (choiceSet ? choiceSet.answers.join(' / ') : answerFields
       ? answerSets.map(expected => expected.join(' / ')).join(' または ') + orderNote
-      : question.choices[question.answer]);
+      : question.choices?.[question.answer]);
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
-    const result = question.sampleAnswer ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
+    const result = selfGraded ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
     feedback.textContent = question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
@@ -1307,7 +1351,10 @@ function showQuiz(moveFocus) {
     feedback.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question)] : []));
     review.hidden = !correct;
-    if (question.booklet) showBookletExplanation(explanation, question);
+    if (question.workbook && !selfGraded) {
+      explanation.replaceChildren(el('h3', '解答・解説の原文'), workbookScan(question, 'answer'));
+      explanation.hidden = false;
+    } else if (question.booklet) showBookletExplanation(explanation, question);
     else showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
     next.hidden = false;
@@ -1339,7 +1386,7 @@ function showQuiz(moveFocus) {
     pick.append(choiceText);
     return pick;
   });
-  const written = question.sampleAnswer
+  const written = selfGraded
     ? selfGradedAnswerForm(question, position, submit)
     : choiceSet
     ? choiceSetForm(choiceSet, position, submit)
@@ -1355,6 +1402,7 @@ function showQuiz(moveFocus) {
   const instruction = question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
+  if (question.workbook) card.append(workbookScan(question, 'prompt'));
   if (question.figure) {
     const figure = el('img', null, 'question-figure');
     figure.src = './question-diagrams/' + question.figure.file + '.svg';
