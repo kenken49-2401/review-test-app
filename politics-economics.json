@@ -100,225 +100,258 @@
     "answerUrl": "https://xs190437.xsrv.jp/common-test/2010/main/2010_PoliticsEconomics_main_answers.pdf"
   }
 },"sections":[
-  {"id":"s-class-261204-seikei-youth","title":"青年期と社会との関わり","collection":"12月4日 写真教材","questions": [
-    {"id":"s-class-261204-seikei-youth-q1","number":1,"kind":"true-false","language":"ja","prompt":"成人式のように、社会における立場の変化を示す儀礼を通過儀礼という。","choices":["正しい","誤り"],"answer":0,"explanation":"誕生・成人・結婚など人生の節目に行われ、新しい社会的な立場への移行を示す。"},
-    {"id":"s-class-261204-seikei-youth-q2","number":2,"kind":"true-false","language":"ja","prompt":"ルソーは青年期を「第二反抗期」と呼んだことで知られる。","choices":["正しい","誤り"],"answer":1,"explanation":"ルソーは『エミール』で青年期を「第二の誕生」ととらえた。青年期の親からの自立に伴う反抗は、第二反抗期という別の概念である。"},
-    {"id":"s-class-261204-seikei-youth-q3","number":3,"kind":"true-false","language":"ja","prompt":"エリクソンは、青年期の発達課題としてアイデンティティの確立を挙げた。","choices":["正しい","誤り"],"answer":0,"explanation":"これまでの経験や周囲との関係を踏まえ、自分が何者で、どのように生きるかについて一貫した感覚を育てることを指す。"},
-    {"id":"s-class-261204-seikei-youth-q4","number":4,"kind":"true-false","language":"ja","prompt":"レヴィンによる青年期の「境界人」とは、すでに大人の集団に完全に所属した人のことである。","choices":["正しい","誤り"],"answer":1,"explanation":"子どもと大人のどちらの集団にも十分に所属しない過渡的な位置にある人を指す。"},
-    {"id":"s-class-261204-seikei-youth-q5","number":5,"kind":"true-false","language":"ja","prompt":"欲求を直接満たす代わりに、そのエネルギーを芸術など社会的に認められる活動に向けることを昇華という。","choices":["正しい","誤り"],"answer":0,"explanation":"昇華は防衛機制の一つで、欲求を別の価値ある活動に振り向ける。"},
-    {"id":"s-class-261204-seikei-youth-q6","number":6,"kind":"true-false","language":"ja","prompt":"広い意味でのキャリアは、就職した後の職歴に限られる。","choices":["正しい","誤り"],"answer":1,"explanation":"広義のキャリアには家庭生活や学校生活、地域活動などでの生き方や経験も含まれる。"},
-    {"id":"s-class-261204-seikei-youth-q7","number":7,"kind":"true-false","language":"ja","prompt":"ミルの他者危害の原則によれば、本人を本人自身から守ることだけでは、本人の自由を強制的に制限する理由にならない。","choices":["正しい","誤り"],"answer":0,"explanation":"自由を強制的に制限できる根拠は、他者への危害を防ぐことにあるとした。"},
-    {"id":"s-class-261204-seikei-youth-q8","number":8,"kind":"true-false","language":"ja","prompt":"医療で本人が説明を受け、自分で治療を選ぶ権利をパターナリズムという。","choices":["正しい","誤り"],"answer":1,"explanation":"これは自己決定の考え方。パターナリズムは、本人の利益を理由に他者が本人の選択に介入する考え方である。"},
-    {"id":"s-class-261204-seikei-youth-q9","number":9,"kind":"true-false","language":"ja","prompt":"ハーバーマスは、対等な人々の討議による合意を重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"立場や権力によらず、互いに理由を示して理解し合う対話が、社会的な合意形成を支えると考えた。"}
-  ]},
-  {"id":"s-class-261204-seikei-ethics","title":"倫理・思想と公共","collection":"12月4日 写真教材","questions": [
-    {"id":"s-class-261204-seikei-ethics-q1","number":1,"kind":"true-false","language":"ja","prompt":"功利主義では、行為の結果が人々にもたらす幸福の大きさを考慮しない。","choices":["正しい","誤り"],"answer":1,"explanation":"ベンサムらの功利主義は、行為や制度がもたらす幸福や苦痛という結果を重視する。"},
-    {"id":"s-class-261204-seikei-ethics-q2","number":2,"kind":"true-false","language":"ja","prompt":"カントは、人を単なる手段としてだけでなく、同時に目的として扱うべきだと考えた。","choices":["正しい","誤り"],"answer":0,"explanation":"人には、自律する人格として他の目的のためだけには利用されない尊厳があると考えた。"},
-    {"id":"s-class-261204-seikei-ethics-q3","number":3,"kind":"true-false","language":"ja","prompt":"ロールズの「無知のヴェール」の下では、自分の所得や社会的地位を知ったうえで社会の原則を選ぶ。","choices":["正しい","誤り"],"answer":1,"explanation":"自分が社会のどの立場になるかを知らない条件で原則を選ぶという思考実験で、公平な判断を促す。"},
-    {"id":"s-class-261204-seikei-ethics-q4","number":4,"kind":"true-false","language":"ja","prompt":"患者が医療内容の説明を受け、理解したうえで治療に同意する手続をインフォームド・コンセントという。","choices":["正しい","誤り"],"answer":0,"explanation":"患者が利益・危険性・代替手段を知り、自ら治療を選べるようにする仕組みである。"},
-    {"id":"s-class-261204-seikei-ethics-q5","number":5,"kind":"true-false","language":"ja","prompt":"持続可能な開発では、将来世代への影響は考えず、現在世代の需要だけに応える。","choices":["正しい","誤り"],"answer":1,"explanation":"将来世代がニーズを満たす能力を損なわずに、現在世代のニーズを満たす開発を指す。"},
-    {"id":"s-class-261204-seikei-ethics-q6","number":6,"kind":"true-false","language":"ja","prompt":"iPS細胞は、体細胞から作製できる多能性幹細胞である。","choices":["正しい","誤り"],"answer":0,"explanation":"体細胞を初期化して作り、さまざまな細胞へ分化できる性質を持たせる。"},
-    {"id":"s-class-261204-seikei-ethics-q7","number":7,"kind":"true-false","language":"ja","prompt":"ソクラテスは、自分が知らないことを自覚する必要はないと説いた。","choices":["正しい","誤り"],"answer":1,"explanation":"無知の自覚を出発点として、対話で自分や相手の考えを吟味した。"},
-    {"id":"s-class-261204-seikei-ethics-q8","number":8,"kind":"true-false","language":"ja","prompt":"アリストテレスの配分的正義は、地位や財などを一定の基準に応じて配分することに関わる。","choices":["正しい","誤り"],"answer":0,"explanation":"配分的正義は比例に基づく配分を扱う。取引や損害で生じた不均衡を正すのは矯正的正義である。"},
-    {"id":"s-class-261204-seikei-ethics-q9","number":9,"kind":"true-false","language":"ja","prompt":"ブッダは、苦しみをなくすには欲望や執着を強めればよいと説いた。","choices":["正しい","誤り"],"answer":1,"explanation":"仏教の四諦では、執着を生む渇愛を苦の原因ととらえ、その原因をなくす道を説く。"},
-    {"id":"s-class-261204-seikei-ethics-q10","number":10,"kind":"true-false","language":"ja","prompt":"孟子は性善説、荀子は性悪説を唱えた。","choices":["正しい","誤り"],"answer":0,"explanation":"孟子は人に善の芽が備わると考え、荀子は生まれつきの欲望を礼や学びで整える必要を説いた。"},
-    {"id":"s-class-261204-seikei-ethics-q11","number":11,"kind":"true-false","language":"ja","prompt":"朱子学は、物事の理を究める格物致知を重視する。","choices":["正しい","誤り"],"answer":0,"explanation":"朱熹は、物事に備わる理を学び究めることを、人間の道徳的な修養に結び付けた。"},
-    {"id":"s-class-261204-seikei-ethics-q12","number":12,"kind":"true-false","language":"ja","prompt":"福沢諭吉は、個人が他者に依存して生きることを「独立自尊」と呼んだ。","choices":["正しい","誤り"],"answer":1,"explanation":"独立自尊は、自ら判断して行動し、自分と他者の人格を尊重するという考え方である。"},
-    {"id":"s-class-261204-seikei-ethics-q13","number":13,"kind":"true-false","language":"ja","prompt":"パスカルは、人間の弱さと考える能力を「考える葦」という言葉で表した。","choices":["正しい","誤り"],"answer":0,"explanation":"人間は自然の中で弱い存在でも、自分の弱さや死を自覚して考えられる点に尊厳があるとした。"},
-    {"id":"s-class-261204-seikei-ethics-q14","number":14,"kind":"true-false","language":"ja","prompt":"サルトルにとって「実存が本質に先立つ」とは、人間が生まれる前からその生き方が決まっているという意味である。","choices":["正しい","誤り"],"answer":1,"explanation":"人間はあらかじめ定められた本質に従うのではなく、自らの選択と行動を通じて生き方を形づくるとした。"},
-    {"id":"s-class-261204-seikei-ethics-q15","number":15,"kind":"true-false","language":"ja","prompt":"デューイは、経験を通じて学ぶことを重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"プラグマティズムの立場で、経験の中で問題を見つけ、探究を通して解決することを重視した。"}
-  ]},
-  {"id":"s-class-261204-seikei-democracy","title":"民主主義・人権の発展","collection":"12月4日 写真教材","questions": [
-    {"id":"s-class-261204-seikei-democracy-q1","number":1,"kind":"true-false","language":"ja","prompt":"多数決を用いる民主主義では、少数意見を検討する必要はない。","choices":["正しい","誤り"],"answer":1,"explanation":"討議を通して少数の意見や権利を尊重することも、民主的な意思決定に欠かせない。"},
-    {"id":"s-class-261204-seikei-democracy-q2","number":2,"kind":"true-false","language":"ja","prompt":"代議制では、主権者が選挙で代表者を選び、代表者が議会などで意思決定する。","choices":["正しい","誤り"],"answer":0,"explanation":"有権者自身が個々の案件を直接決める直接民主制と区別される。"},
-    {"id":"s-class-261204-seikei-democracy-q3","number":3,"kind":"true-false","language":"ja","prompt":"コモンズとは、地域共同体などで共同利用・管理される資源を指すことがある。","choices":["正しい","誤り"],"answer":0,"explanation":"共有の森林・水・漁場などが例で、利用のルールと資源の持続性が課題になる。"},
-    {"id":"s-class-261204-seikei-democracy-q4","number":4,"kind":"true-false","language":"ja","prompt":"ホッブズは、自然状態を誰も争わない安定した社会と考えた。","choices":["正しい","誤り"],"answer":1,"explanation":"ホッブズは、共通権力のない自然状態を「万人の万人に対する闘争」と表し、安全を求める社会契約を説いた。"},
-    {"id":"s-class-261204-seikei-democracy-q5","number":5,"kind":"true-false","language":"ja","prompt":"ロックは、政府が人々の権利を侵害したときに人々が抵抗できると考えた。","choices":["正しい","誤り"],"answer":0,"explanation":"政府は生命・自由・財産を守るために権力を信託された存在だと考えた。"},
-    {"id":"s-class-261204-seikei-democracy-q6","number":6,"kind":"true-false","language":"ja","prompt":"ルソーは、人民の主権を代表者に完全に譲り渡せると考えた。","choices":["正しい","誤り"],"answer":1,"explanation":"ルソーの人民主権では、主権は一般意志の行使であり、譲渡や代表ができないとした。"},
-    {"id":"s-class-261204-seikei-democracy-q7","number":7,"kind":"true-false","language":"ja","prompt":"立憲主義は、憲法を通じて公権力を制限し、人権を保障する考え方である。","choices":["正しい","誤り"],"answer":0,"explanation":"権力を持つ側も憲法に拘束されることが、恣意的な権力行使を防ぐ。"},
-    {"id":"s-class-261204-seikei-democracy-q8","number":8,"kind":"true-false","language":"ja","prompt":"モンテスキューが論じた権力分立の目的は、立法・行政・司法を一つの機関に集中させることにある。","choices":["正しい","誤り"],"answer":1,"explanation":"権力を分けて相互に抑制させることで、自由を守り権力の濫用を防ぐ。"},
-    {"id":"s-class-261204-seikei-democracy-q9","number":9,"kind":"true-false","language":"ja","prompt":"マグナ・カルタは、中世イギリスで国王の権力にも制限を設ける契機となった。","choices":["正しい","誤り"],"answer":0,"explanation":"1215年の文書で、当時の権利保障は全住民に平等に認めたものではなかったが、王権の制限に意義がある。"},
-    {"id":"s-class-261204-seikei-democracy-q10","number":10,"kind":"true-false","language":"ja","prompt":"ワイマール憲法は、フランス革命の際にフランスで制定された。","choices":["正しい","誤り"],"answer":1,"explanation":"ワイマール憲法は1919年のドイツの憲法で、社会権の保障を掲げた。フランス人権宣言は1789年に採択された。"},
-    {"id":"s-class-261204-seikei-democracy-q11","number":11,"kind":"true-false","language":"ja","prompt":"世界人権宣言は、1948年に国連総会で採択された。","choices":["正しい","誤り"],"answer":0,"explanation":"すべての人に共通する人権の基準を示した宣言で、その後の国際人権規約などにつながった。"},
-    {"id":"s-class-261204-seikei-democracy-q12","number":12,"kind":"true-false","language":"ja","prompt":"世界人権宣言は、それ自体が各国に批准を求める条約である。","choices":["正しい","誤り"],"answer":1,"explanation":"世界人権宣言は国連総会の宣言。批准・加入によって締約国を法的に拘束する国際人権規約とは異なる。"}
-  ]},
-  {"id":"s-class-261204-seikei-constitution","title":"各国の政治体制と日本国憲法","collection":"12月4日 写真教材","questions": [
-    {"id":"s-class-261204-seikei-constitution-q1","number":1,"kind":"true-false","language":"ja","prompt":"イギリスでは、内閣は下院の信任を基礎として政権を担う。","choices":["正しい","誤り"],"answer":0,"explanation":"イギリスは議院内閣制をとり、首相は通常、下院で多数を確保できる政党の党首などが務める。"},
-    {"id":"s-class-261204-seikei-constitution-q2","number":2,"kind":"true-false","language":"ja","prompt":"アメリカでは、大統領は連邦議会の通常の不信任決議だけで罷免される。","choices":["正しい","誤り"],"answer":1,"explanation":"大統領と連邦議会は別個の選挙を基盤とする。弾劾と有罪評決は通常の不信任とは別の手続である。"},
-    {"id":"s-class-261204-seikei-constitution-q3","number":3,"kind":"true-false","language":"ja","prompt":"アメリカ大統領は、連邦議会が可決した法案に拒否権を行使できる。","choices":["正しい","誤り"],"answer":0,"explanation":"ただし連邦議会は、上下両院でそれぞれ必要な3分の2の多数を得て再可決すれば拒否権を覆せる。"},
-    {"id":"s-class-261204-seikei-constitution-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本国憲法は、天皇に国政を決定する権能を認めている。","choices":["正しい","誤り"],"answer":1,"explanation":"天皇は日本国と日本国民統合の象徴であり、憲法に定める国事行為のみを行い、国政に関する権能を持たない。"},
-    {"id":"s-class-261204-seikei-constitution-q5","number":5,"kind":"true-false","language":"ja","prompt":"日本国憲法は、1946年に公布され、1947年に施行された。","choices":["正しい","誤り"],"answer":0,"explanation":"公布日は1946年11月3日、施行日は1947年5月3日である。"},
-    {"id":"s-class-261204-seikei-constitution-q6","number":6,"kind":"true-false","language":"ja","prompt":"日本国憲法の改正は、各議院の出席議員の過半数だけで発議できる。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法96条により、各議院の総議員の3分の2以上の賛成による発議と、国民投票などでの過半数の承認が必要である。"},
-    {"id":"s-class-261204-seikei-constitution-q7","number":7,"kind":"true-false","language":"ja","prompt":"日本国憲法14条は、法の下の平等を定めている。","choices":["正しい","誤り"],"answer":0,"explanation":"人種・信条・性別・社会的身分・門地により、政治的・経済的・社会的関係で差別されないことを定める。"},
-    {"id":"s-class-261204-seikei-constitution-q8","number":8,"kind":"true-false","language":"ja","prompt":"日本国憲法が保障する表現の自由には、報道や出版の自由は含まれない。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法21条は集会、結社、言論、出版その他一切の表現の自由を保障する。報道の自由もそこに含まれる。"},
-    {"id":"s-class-261204-seikei-constitution-q9","number":9,"kind":"true-false","language":"ja","prompt":"日本国憲法は、国やその機関が宗教教育その他の宗教的活動をすることを禁じている。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法20条は個人の信教の自由を保障し、国やその機関に対する宗教的活動の制限も定める。"}
-  ]},
-  {"id":"s-class-261204-seikei-rights","title":"基本的人権と新しい人権","collection":"12月4日 写真教材","questions": [
-    {"id":"s-class-261204-seikei-rights-q1","number":1,"kind":"true-false","language":"ja","prompt":"日本国憲法では、被告人に自己に不利益な供述を強制できる。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法38条は自己に不利益な供述の強要を禁止し、強制などによる自白の証拠能力も否定する。"},
-    {"id":"s-class-261204-seikei-rights-q2","number":2,"kind":"true-false","language":"ja","prompt":"日本国憲法は、公共のために私有財産を用いるときは正当な補償が必要だと定めている。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法29条3項の規定。財産権を保障しつつ、正当な補償の下で公共のために利用できる。"},
-    {"id":"s-class-261204-seikei-rights-q3","number":3,"kind":"true-false","language":"ja","prompt":"人身の自由とは、居住地や職業を選ぶ自由だけを指す。","choices":["正しい","誤り"],"answer":1,"explanation":"人身の自由は、不当な逮捕・拘禁・処罰から身体を守る保障。居住・移転や職業選択は主に経済活動の自由として整理される。"},
-    {"id":"s-class-261204-seikei-rights-q4","number":4,"kind":"true-false","language":"ja","prompt":"生存権は、健康で文化的な最低限度の生活を営む権利である。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法25条は生存権を定め、国に社会福祉、社会保障及び公衆衛生の向上・増進に努めることを求める。"},
-    {"id":"s-class-261204-seikei-rights-q5","number":5,"kind":"true-false","language":"ja","prompt":"日本国憲法では、労働三権の内容は労働者の団結権、教育を受ける権利、納税の義務である。","choices":["正しい","誤り"],"answer":1,"explanation":"労働三権は団結権、団体交渉権、団体行動権で、憲法28条に定められている。"},
-    {"id":"s-class-261204-seikei-rights-q6","number":6,"kind":"true-false","language":"ja","prompt":"義務教育の無償は、日本国憲法に規定されている。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法26条は教育を受ける権利と、保護する子どもに普通教育を受けさせる義務を定め、義務教育を無償とする。"},
-    {"id":"s-class-261204-seikei-rights-q7","number":7,"kind":"true-false","language":"ja","prompt":"請願権とは、裁判所に判決内容を指定できる権利である。","choices":["正しい","誤り"],"answer":1,"explanation":"請願権は、法律の制定や公務員の罷免などについて平穏に要望を申し出ることができる権利で、要求どおりの決定を保障しない。"},
-    {"id":"s-class-261204-seikei-rights-q8","number":8,"kind":"true-false","language":"ja","prompt":"公務員の違法な行為によって損害を受けた場合、法律に基づき国や公共団体に賠償を求められることがある。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法17条の国家賠償請求権を、国家賠償法が具体化している。"},
-    {"id":"s-class-261204-seikei-rights-q9","number":9,"kind":"true-false","language":"ja","prompt":"プライバシーの権利は、日本国憲法に「プライバシー」という語で明記されている。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法にその語はない。個人の尊重を定める13条などを根拠に、判例や学説で認められてきた。"},
-    {"id":"s-class-261204-seikei-rights-q10","number":10,"kind":"true-false","language":"ja","prompt":"知る権利は、国民が政治に参加する際に必要な情報を得ることと関わる。","choices":["正しい","誤り"],"answer":0,"explanation":"表現・報道の自由を情報の受け手の側から支える考え方で、情報公開制度とも関係する。"},
-    {"id":"s-class-261204-seikei-rights-q11","number":11,"kind":"true-false","language":"ja","prompt":"環境アセスメントは、事業を始めた後にだけ行う環境調査である。","choices":["正しい","誤り"],"answer":1,"explanation":"事業の実施前に環境への影響を調査・予測・評価し、その結果を計画や環境保全措置に反映する仕組みである。"}
-  ]},
-  {"id":"s-class-261204-seikei-government","title":"国会・内閣と地方自治","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-19","title":"19 政治と国家、政治参加と民主主義の変容","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
     {"id":"s-class-261204-seikei-government-q1","number":1,"kind":"true-false","language":"ja","prompt":"ウェーバーは、支配の正当性を伝統的・カリスマ的・合法的の三つに類型化した。","choices":["正しい","誤り"],"answer":0,"explanation":"慣習、指導者への人格的な信任、制度化された規則という、服従を正当化する根拠で分けた。"},
-    {"id":"s-class-261204-seikei-government-q2","number":2,"kind":"true-false","language":"ja","prompt":"地方公共団体の首長は、地方議会の議員による選挙で選ばれる。","choices":["正しい","誤り"],"answer":1,"explanation":"都道府県知事や市町村長は住民が直接選ぶ。議員も住民が直接選ぶ仕組みなので、二元代表制と呼ばれる。"},
-    {"id":"s-class-261204-seikei-government-q3","number":3,"kind":"true-false","language":"ja","prompt":"地方議会は、法令に違反しない範囲で条例を制定できる。","choices":["正しい","誤り"],"answer":0,"explanation":"条例は地方公共団体の地域的な法規で、地方自治の実現手段の一つである。"},
-    {"id":"s-class-261204-seikei-government-q4","number":4,"kind":"true-false","language":"ja","prompt":"地方分権一括法による改革で、機関委任事務は拡大された。","choices":["正しい","誤り"],"answer":1,"explanation":"機関委任事務制度は廃止された。地方公共団体の事務は、自治事務と法定受託事務に整理された。"},
-    {"id":"s-class-261204-seikei-government-q5","number":5,"kind":"true-false","language":"ja","prompt":"住民には、法律の要件を満たして地方公共団体の事務に関する直接請求を行う制度がある。","choices":["正しい","誤り"],"answer":0,"explanation":"条例の制定・改廃請求、事務の監査請求、議会の解散や首長・議員の解職請求などがある。"},
-    {"id":"s-class-261204-seikei-government-q6","number":6,"kind":"true-false","language":"ja","prompt":"参議院には解散があり、衆議院には解散がない。","choices":["正しい","誤り"],"answer":1,"explanation":"解散があるのは衆議院。参議院議員の任期は6年で、3年ごとに半数が改選される。"},
-    {"id":"s-class-261204-seikei-government-q7","number":7,"kind":"true-false","language":"ja","prompt":"予算は、衆議院に先に提出しなければならない。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法60条が定める衆議院の予算先議権であり、予算の議決にも衆議院の優越がある。"},
-    {"id":"s-class-261204-seikei-government-q8","number":8,"kind":"true-false","language":"ja","prompt":"内閣総理大臣は、国会議員以外の者から自由に指名できる。","choices":["正しい","誤り"],"answer":1,"explanation":"内閣総理大臣は、国会議員の中から国会の議決で指名され、天皇が任命する。"},
-    {"id":"s-class-261204-seikei-government-q9","number":9,"kind":"true-false","language":"ja","prompt":"内閣は、行政権の行使について国会に対し連帯して責任を負う。","choices":["正しい","誤り"],"answer":0,"explanation":"日本の議院内閣制を示す憲法66条3項の規定である。"},
-    {"id":"s-class-261204-seikei-government-q10","number":10,"kind":"true-false","language":"ja","prompt":"衆議院が内閣不信任決議を可決した場合でも、内閣は何も手続を取らずに存続できる。","choices":["正しい","誤り"],"answer":1,"explanation":"10日以内に衆議院が解散されない限り、内閣は総辞職しなければならない。"},
-    {"id":"s-class-261204-seikei-government-q11","number":11,"kind":"true-false","language":"ja","prompt":"行政手続法は、行政運営の公正と透明性を高めることを目的の一つとする。","choices":["正しい","誤り"],"answer":0,"explanation":"申請に対する処分、不利益処分、行政指導などの手続に共通のルールを定める。"},
-    {"id":"s-class-261204-seikei-government-q12","number":12,"kind":"true-false","language":"ja","prompt":"中央省庁再編では、内閣の政策調整を担う内閣府が廃止された。","choices":["正しい","誤り"],"answer":1,"explanation":"2001年の中央省庁再編で内閣府が新設され、重要政策の企画立案や総合調整を担うようになった。"}
+    {"id":"s-class-261204-theme-19-q2","number":2,"kind":"true-false","language":"ja","prompt":"国家の三要素として、一般に領域・国民・主権が挙げられる。","choices":["正しい","誤り"],"answer":0,"explanation":"領域は統治が及ぶ場所、国民は国家の構成員、主権は国内の最高の統治権や対外的独立を指す。"},
+    {"id":"s-class-261204-theme-19-q3","number":3,"kind":"true-false","language":"ja","prompt":"政治参加には、選挙で投票する行為しか含まれない。","choices":["正しい","誤り"],"answer":1,"explanation":"請願、政策への意見提出、地域の活動などを通じて公共の意思決定に関わる方法もある。"},
+    {"id":"s-class-261204-theme-19-q4","number":4,"kind":"true-false","language":"ja","prompt":"代表民主制を採用している国では、住民投票などの直接参加の制度を併用できない。","choices":["正しい","誤り"],"answer":1,"explanation":"代表者を通じた意思決定を基礎にしながら、案件ごとに住民自身が意思を示す手続を取り入れられる。"}
   ]},
-  {"id":"s-class-261204-seikei-election","title":"選挙制度・政党・政治参加","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-20","title":"20 地方自治制度","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-government-q2","number":1,"kind":"true-false","language":"ja","prompt":"地方公共団体の首長は、地方議会の議員による選挙で選ばれる。","choices":["正しい","誤り"],"answer":1,"explanation":"都道府県知事や市町村長は住民が直接選ぶ。議員も住民が直接選ぶ仕組みなので、二元代表制と呼ばれる。"},
+    {"id":"s-class-261204-seikei-government-q3","number":2,"kind":"true-false","language":"ja","prompt":"地方議会は、法令に違反しない範囲で条例を制定できる。","choices":["正しい","誤り"],"answer":0,"explanation":"条例は地方公共団体の地域的な法規で、地方自治の実現手段の一つである。"},
+    {"id":"s-class-261204-seikei-government-q5","number":3,"kind":"true-false","language":"ja","prompt":"住民には、法律の要件を満たして地方公共団体の事務に関する直接請求を行う制度がある。","choices":["正しい","誤り"],"answer":0,"explanation":"条例の制定・改廃請求、事務の監査請求、議会の解散や首長・議員の解職請求などがある。"},
+    {"id":"s-class-261204-theme-20-q4","number":4,"kind":"true-false","language":"ja","prompt":"地方自治の「団体自治」とは、住民が選挙などで自治に参加する側面だけを指す。","choices":["正しい","誤り"],"answer":1,"explanation":"団体自治は地方公共団体が国から一定の独立性をもって運営すること。住民の意思に基づく側面は住民自治である。"}
+  ]},
+  {"id":"s-class-261204-theme-21","title":"21 地方分権改革と地方自治の新たな動向","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-government-q4","number":1,"kind":"true-false","language":"ja","prompt":"地方分権一括法による改革で、機関委任事務は拡大された。","choices":["正しい","誤り"],"answer":1,"explanation":"機関委任事務制度は廃止された。地方公共団体の事務は、自治事務と法定受託事務に整理された。"},
+    {"id":"s-class-261204-theme-21-q2","number":2,"kind":"true-false","language":"ja","prompt":"地方分権改革では、国と地方の関係を上下・主従から対等・協力へ改める方向が示された。","choices":["正しい","誤り"],"answer":0,"explanation":"地方公共団体が地域の課題に自ら対応できるよう、国の関与の見直しなどが進められた。"},
+    {"id":"s-class-261204-theme-21-q3","number":3,"kind":"true-false","language":"ja","prompt":"道州制は全国で導入済みで、都道府県は廃止された。","choices":["正しい","誤り"],"answer":1,"explanation":"広域行政の制度として提案されてきたが、現在の地方自治制度には引き続き都道府県がある。"},
+    {"id":"s-class-261204-theme-21-q4","number":4,"kind":"true-false","language":"ja","prompt":"市町村合併には、広域の行政需要に応じられる一方、旧市町村の要望が届きにくくなる場合がある。","choices":["正しい","誤り"],"answer":0,"explanation":"行政の規模が変わることは業務効率だけでなく、住民と役所の距離や地域の代表性にも関係する。"}
+  ]},
+  {"id":"s-class-261204-theme-22","title":"22 国会の仕組みと役割","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-government-q6","number":1,"kind":"true-false","language":"ja","prompt":"参議院には解散があり、衆議院には解散がない。","choices":["正しい","誤り"],"answer":1,"explanation":"解散があるのは衆議院。参議院議員の任期は6年で、3年ごとに半数が改選される。"},
+    {"id":"s-class-261204-seikei-government-q7","number":2,"kind":"true-false","language":"ja","prompt":"予算は、衆議院に先に提出しなければならない。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法60条が定める衆議院の予算先議権であり、予算の議決にも衆議院の優越がある。"},
+    {"id":"s-class-261204-theme-22-q3","number":3,"kind":"true-false","language":"ja","prompt":"憲法上、国会は衆議院と参議院の二院で構成される。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法42条が二院制を定める。異なる任期や選挙制度の二院で審議を行う。"},
+    {"id":"s-class-261204-theme-22-q4","number":4,"kind":"true-false","language":"ja","prompt":"憲法改正の発議に必要な賛成を参議院で得られなかった場合、衆議院の再可決だけで発議できる。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法改正の発議には各議院それぞれで総議員の3分の2以上の賛成が必要になる。"}
+  ]},
+  {"id":"s-class-261204-theme-23","title":"23 内閣の仕組みと権限","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-government-q8","number":1,"kind":"true-false","language":"ja","prompt":"内閣総理大臣は、国会議員以外の者から自由に指名できる。","choices":["正しい","誤り"],"answer":1,"explanation":"内閣総理大臣は、国会議員の中から国会の議決で指名され、天皇が任命する。"},
+    {"id":"s-class-261204-seikei-government-q9","number":2,"kind":"true-false","language":"ja","prompt":"内閣は、行政権の行使について国会に対し連帯して責任を負う。","choices":["正しい","誤り"],"answer":0,"explanation":"日本の議院内閣制を示す憲法66条3項の規定である。"},
+    {"id":"s-class-261204-seikei-government-q10","number":3,"kind":"true-false","language":"ja","prompt":"衆議院が内閣不信任決議を可決した場合でも、内閣は何も手続を取らずに存続できる。","choices":["正しい","誤り"],"answer":1,"explanation":"10日以内に衆議院が解散されない限り、内閣は総辞職しなければならない。"},
+    {"id":"s-class-261204-theme-23-q4","number":4,"kind":"true-false","language":"ja","prompt":"国務大臣の任命は内閣総理大臣が行い、その過半数は国会議員から選ばなければならない。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法68条の規定。内閣総理大臣には国務大臣を任意に罷免する権限もある。"}
+  ]},
+  {"id":"s-class-261204-theme-24","title":"24 行政の民主化と行政改革","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-government-q11","number":1,"kind":"true-false","language":"ja","prompt":"行政手続法は、行政運営の公正と透明性を高めることを目的の一つとする。","choices":["正しい","誤り"],"answer":0,"explanation":"申請に対する処分、不利益処分、行政指導などの手続に共通のルールを定める。"},
+    {"id":"s-class-261204-seikei-government-q12","number":2,"kind":"true-false","language":"ja","prompt":"中央省庁再編では、内閣の政策調整を担う内閣府が廃止された。","choices":["正しい","誤り"],"answer":1,"explanation":"2001年の中央省庁再編で内閣府が新設され、重要政策の企画立案や総合調整を担うようになった。"},
+    {"id":"s-class-261204-theme-24-q3","number":3,"kind":"true-false","language":"ja","prompt":"行政指導は、相手が従わない限り法律に基づく申請を受け付けないという強制の制度である。","choices":["正しい","誤り"],"answer":1,"explanation":"行政手続法では、行政指導への協力は相手方の任意である。従わなかったことだけを理由とした不利益な扱いも禁止される。"},
+    {"id":"s-class-261204-theme-24-q4","number":4,"kind":"true-false","language":"ja","prompt":"情報公開制度は、行政の活動を市民が検証する手段になる。","choices":["正しい","誤り"],"answer":0,"explanation":"行政機関が保有する文書の開示を請求できる。個人情報など、法定の不開示情報は除かれる。"}
+  ]},
+  {"id":"s-class-261204-theme-25","title":"25 選挙① 選挙制度","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
     {"id":"s-class-261204-seikei-election-q1","number":1,"kind":"true-false","language":"ja","prompt":"普通選挙は、財産や納税額などによって選挙権を制限しないという原則である。","choices":["正しい","誤り"],"answer":0,"explanation":"日本では1925年に男子普通選挙が実現し、戦後に女性にも選挙権が認められた。"},
     {"id":"s-class-261204-seikei-election-q2","number":2,"kind":"true-false","language":"ja","prompt":"小選挙区制では、一つの選挙区から得票に応じて複数の議員を選ぶ。","choices":["正しい","誤り"],"answer":1,"explanation":"小選挙区制は一選挙区から一人を選ぶ。比例代表制は政党などの得票に応じて議席を配分する。"},
     {"id":"s-class-261204-seikei-election-q3","number":3,"kind":"true-false","language":"ja","prompt":"衆議院議員総選挙では、小選挙区選挙と比例代表選挙を別々に集計して議席を決める。","choices":["正しい","誤り"],"answer":0,"explanation":"小選挙区比例代表並立制では、それぞれの制度で当選者・議席を決める。"},
-    {"id":"s-class-261204-seikei-election-q4","number":4,"kind":"true-false","language":"ja","prompt":"衆議院の比例代表は、全国を一つの選挙区として議席を配分する。","choices":["正しい","誤り"],"answer":1,"explanation":"衆議院の比例代表では全国を複数のブロックに分ける。参議院の比例代表は全国単位で行う。"},
-    {"id":"s-class-261204-seikei-election-q5","number":5,"kind":"true-false","language":"ja","prompt":"選挙区ごとの有権者数と議席数の関係に大きな差があると、一票の価値の格差が生じる。","choices":["正しい","誤り"],"answer":0,"explanation":"投票価値の平等に照らして区割りや議席配分が問題となる。"},
-    {"id":"s-class-261204-seikei-election-q6","number":6,"kind":"true-false","language":"ja","prompt":"期日前投票制度は、投票日に投票所へ行けない有権者のための制度ではない。","choices":["正しい","誤り"],"answer":1,"explanation":"仕事や旅行などで投票日に投票所へ行けないと見込まれる場合に、投票日前に投票できる。"},
-    {"id":"s-class-261204-seikei-election-q7","number":7,"kind":"true-false","language":"ja","prompt":"圧力団体は、特定の利益や要求を政治に反映するために政策決定に働きかける。","choices":["正しい","誤り"],"answer":0,"explanation":"政権獲得を主な目標とする政党とは異なり、業界や市民運動などの利益を反映させることが中心となる。"},
-    {"id":"s-class-261204-seikei-election-q8","number":8,"kind":"true-false","language":"ja","prompt":"いわゆる55年体制のもとで、日本では1993年まで毎回の衆議院総選挙で政権交代が起きた。","choices":["正しい","誤り"],"answer":1,"explanation":"55年体制では自民党の政権が長く続き、社会党が主要野党だった。1993年に非自民の連立政権が発足した。"},
-    {"id":"s-class-261204-seikei-election-q9","number":9,"kind":"true-false","language":"ja","prompt":"政党助成制度では、一定の要件を満たす政党に公費による政党交付金が交付される。","choices":["正しい","誤り"],"answer":0,"explanation":"政党の活動を公的に支え、政治資金の公正と透明性を高めることが制度の目的に含まれる。"}
+    {"id":"s-class-261204-seikei-election-q4","number":4,"kind":"true-false","language":"ja","prompt":"衆議院の比例代表は、全国を一つの選挙区として議席を配分する。","choices":["正しい","誤り"],"answer":1,"explanation":"衆議院の比例代表では全国を複数のブロックに分ける。参議院の比例代表は全国単位で行う。"}
   ]},
-  {"id":"s-class-261204-seikei-law","title":"法・契約と裁判","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-26","title":"26 選挙② 日本の選挙制度の問題点と世論・圧力団体","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-election-q5","number":1,"kind":"true-false","language":"ja","prompt":"選挙区ごとの有権者数と議席数の関係に大きな差があると、一票の価値の格差が生じる。","choices":["正しい","誤り"],"answer":0,"explanation":"投票価値の平等に照らして区割りや議席配分が問題となる。"},
+    {"id":"s-class-261204-seikei-election-q6","number":2,"kind":"true-false","language":"ja","prompt":"期日前投票制度は、投票日に投票所へ行けない有権者のための制度ではない。","choices":["正しい","誤り"],"answer":1,"explanation":"仕事や旅行などで投票日に投票所へ行けないと見込まれる場合に、投票日前に投票できる。"},
+    {"id":"s-class-261204-seikei-election-q7","number":3,"kind":"true-false","language":"ja","prompt":"圧力団体は、特定の利益や要求を政治に反映するために政策決定に働きかける。","choices":["正しい","誤り"],"answer":0,"explanation":"政権獲得を主な目標とする政党とは異なり、業界や市民運動などの利益を反映させることが中心となる。"},
+    {"id":"s-class-261204-theme-26-q4","number":4,"kind":"true-false","language":"ja","prompt":"選挙報道や世論調査を見るときは、質問の文言や調査方法を確かめることが大切である。","choices":["正しい","誤り"],"answer":0,"explanation":"質問の誘導性、回答者の抽出方法、回答率などによって、結果が世論をどの程度表すかは変わる。"}
+  ]},
+  {"id":"s-class-261204-theme-27","title":"27 政党","collection":"12月4日 写真教材","chapter":"政治的な主体","questions": [
+    {"id":"s-class-261204-seikei-election-q8","number":1,"kind":"true-false","language":"ja","prompt":"いわゆる55年体制のもとで、日本では1993年まで毎回の衆議院総選挙で政権交代が起きた。","choices":["正しい","誤り"],"answer":1,"explanation":"55年体制では自民党の政権が長く続き、社会党が主要野党だった。1993年に非自民の連立政権が発足した。"},
+    {"id":"s-class-261204-seikei-election-q9","number":2,"kind":"true-false","language":"ja","prompt":"政党助成制度では、一定の要件を満たす政党に公費による政党交付金が交付される。","choices":["正しい","誤り"],"answer":0,"explanation":"政党の活動を公的に支え、政治資金の公正と透明性を高めることが制度の目的に含まれる。"},
+    {"id":"s-class-261204-theme-27-q3","number":3,"kind":"true-false","language":"ja","prompt":"連立政権とは、一つの政党が他党との協力を一切せずに運営する政権である。","choices":["正しい","誤り"],"answer":1,"explanation":"連立政権は、複数の政党が政策などに合意し、協力して運営する政権を指す。"},
+    {"id":"s-class-261204-theme-27-q4","number":4,"kind":"true-false","language":"ja","prompt":"二大政党制では、二つの大政党が政権獲得を競うことが政治の中心となる。","choices":["正しい","誤り"],"answer":0,"explanation":"二つの政党以外の存在が禁止されるという意味ではなく、政権を担う力が主に二党に集中することを指す。"}
+  ]},
+  {"id":"s-class-261204-theme-28","title":"28 法と社会規範の意義および役割","collection":"12月4日 写真教材","chapter":"法的な主体","questions": [
     {"id":"s-class-261204-seikei-law-q1","number":1,"kind":"true-false","language":"ja","prompt":"法と道徳はどちらも社会規範だが、法は国家の制度を通じた強制を伴うことがある。","choices":["正しい","誤り"],"answer":0,"explanation":"法は違反に対し裁判や強制執行、刑罰などの仕組みを備える場合がある。"},
     {"id":"s-class-261204-seikei-law-q2","number":2,"kind":"true-false","language":"ja","prompt":"公法は主として対等な私人同士の関係を規律し、私法は主として国家の統治機構を定める。","choices":["正しい","誤り"],"answer":1,"explanation":"主語が逆。民法などの私法は私人間の関係を、憲法・行政法などの公法は国家の組織や公権力との関係を扱う。"},
     {"id":"s-class-261204-seikei-law-q3","number":3,"kind":"true-false","language":"ja","prompt":"裁判外紛争解決手続（ADR）には、調停や仲裁などがある。","choices":["正しい","誤り"],"answer":0,"explanation":"裁判による判決以外の手続を通じて、当事者の紛争の解決を図る。"},
-    {"id":"s-class-261204-seikei-law-q4","number":4,"kind":"true-false","language":"ja","prompt":"契約は、当事者が書面に署名しなければ一切成立しない。","choices":["正しい","誤り"],"answer":1,"explanation":"申込みと承諾の合致で原則として成立し、法令に特別の定めがある場合などを除き書面は不要である。"},
-    {"id":"s-class-261204-seikei-law-q5","number":5,"kind":"true-false","language":"ja","prompt":"未成年者が法定代理人の同意を得ずに行った契約は、原則として取り消せる。","choices":["正しい","誤り"],"answer":0,"explanation":"民法は未成年者を保護するために取消しを認める。単に権利を得る行為などは例外になる。"},
-    {"id":"s-class-261204-seikei-law-q6","number":6,"kind":"true-false","language":"ja","prompt":"刑罰の対象となる行為は、裁判所が事件の後になって自由に創設できる。","choices":["正しい","誤り"],"answer":1,"explanation":"罪刑法定主義により、犯罪と刑罰はあらかじめ法で定める。事後法による処罰も憲法で禁じられている。"},
-    {"id":"s-class-261204-seikei-law-q7","number":7,"kind":"true-false","language":"ja","prompt":"最高裁判所は、法令や処分が憲法に適合するかを最終的に判断する権限を持つ。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法81条は最高裁を違憲審査の終審裁判所とする。下級裁判所にも具体的な事件で違憲審査を行う権限がある。"},
-    {"id":"s-class-261204-seikei-law-q8","number":8,"kind":"true-false","language":"ja","prompt":"裁判員制度は、民事裁判の損害賠償額を一般市民だけで決める制度である。","choices":["正しい","誤り"],"answer":1,"explanation":"対象は一定の重大な刑事事件。裁判員が裁判官とともに有罪・無罪や量刑を判断する。"},
-    {"id":"s-class-261204-seikei-law-q9","number":9,"kind":"true-false","language":"ja","prompt":"検察審査会は、検察官の不起訴処分が妥当かを審査する。","choices":["正しい","誤り"],"answer":0,"explanation":"選挙権を持つ人から選ばれた審査員が、不起訴の判断を市民の立場から審査する。"}
+    {"id":"s-class-261204-theme-28-q4","number":4,"kind":"true-false","language":"ja","prompt":"六法は、憲法・民法・刑法・商法・民事訴訟法・刑事訴訟法を指す。","choices":["正しい","誤り"],"answer":0,"explanation":"基本となる六つの法の呼称。『六法全書』のような刊行物には、ほかの法令も掲載される。"}
   ]},
-  {"id":"s-class-261204-seikei-economic-systems","title":"経済体制・経済主体と企業","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-29","title":"29 市民生活と私法、刑事司法","collection":"12月4日 写真教材","chapter":"法的な主体","questions": [
+    {"id":"s-class-261204-seikei-law-q4","number":1,"kind":"true-false","language":"ja","prompt":"契約は、当事者が書面に署名しなければ一切成立しない。","choices":["正しい","誤り"],"answer":1,"explanation":"申込みと承諾の合致で原則として成立し、法令に特別の定めがある場合などを除き書面は不要である。"},
+    {"id":"s-class-261204-seikei-law-q5","number":2,"kind":"true-false","language":"ja","prompt":"未成年者が法定代理人の同意を得ずに行った契約は、原則として取り消せる。","choices":["正しい","誤り"],"answer":0,"explanation":"民法は未成年者を保護するために取消しを認める。単に権利を得る行為などは例外になる。"},
+    {"id":"s-class-261204-seikei-law-q6","number":3,"kind":"true-false","language":"ja","prompt":"刑罰の対象となる行為は、裁判所が事件の後になって自由に創設できる。","choices":["正しい","誤り"],"answer":1,"explanation":"罪刑法定主義により、犯罪と刑罰はあらかじめ法で定める。事後法による処罰も憲法で禁じられている。"},
+    {"id":"s-class-261204-theme-29-q4","number":4,"kind":"true-false","language":"ja","prompt":"刑事裁判で被告人を有罪とするには、被告人が自分の無罪を証明できなければ十分である。","choices":["正しい","誤り"],"answer":1,"explanation":"無罪推定のもと、検察官が犯罪事実を合理的な疑いが残らない程度に証明する必要がある。"}
+  ]},
+  {"id":"s-class-261204-theme-30","title":"30 裁判所と国民の司法参加","collection":"12月4日 写真教材","chapter":"法的な主体","questions": [
+    {"id":"s-class-261204-seikei-law-q7","number":1,"kind":"true-false","language":"ja","prompt":"最高裁判所は、法令や処分が憲法に適合するかを最終的に判断する権限を持つ。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法81条は最高裁を違憲審査の終審裁判所とする。下級裁判所にも具体的な事件で違憲審査を行う権限がある。"},
+    {"id":"s-class-261204-seikei-law-q8","number":2,"kind":"true-false","language":"ja","prompt":"裁判員制度は、民事裁判の損害賠償額を一般市民だけで決める制度である。","choices":["正しい","誤り"],"answer":1,"explanation":"対象は一定の重大な刑事事件。裁判員が裁判官とともに有罪・無罪や量刑を判断する。"},
+    {"id":"s-class-261204-seikei-law-q9","number":3,"kind":"true-false","language":"ja","prompt":"検察審査会は、検察官の不起訴処分が妥当かを審査する。","choices":["正しい","誤り"],"answer":0,"explanation":"選挙権を持つ人から選ばれた審査員が、不起訴の判断を市民の立場から審査する。"},
+    {"id":"s-class-261204-theme-30-q4","number":4,"kind":"true-false","language":"ja","prompt":"最高裁判所裁判官の国民審査は、国民が候補者の中から裁判官を任命する選挙である。","choices":["正しい","誤り"],"answer":1,"explanation":"国民審査では、任命を受けた裁判官を罷免すべきかどうかを国民が判断する。"}
+  ]},
+  {"id":"s-class-261204-theme-31","title":"31 資本主義体制の成立・発展と変容","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
     {"id":"s-class-261204-seikei-economic-systems-q1","number":1,"kind":"true-false","language":"ja","prompt":"アダム・スミスは、市場での私人の活動をすべて政府が指示することを自由主義経済の基本とした。","choices":["正しい","誤り"],"answer":1,"explanation":"スミスは分業と自由な交換を重視し、価格や競争による市場の調整に着目した。"},
     {"id":"s-class-261204-seikei-economic-systems-q2","number":2,"kind":"true-false","language":"ja","prompt":"産業革命は機械制工場の普及をもたらし、工業生産と労働のあり方を変えた。","choices":["正しい","誤り"],"answer":0,"explanation":"イギリスで先行し、工場で機械を使う生産が広がって工業化と都市化が進んだ。"},
     {"id":"s-class-261204-seikei-economic-systems-q3","number":3,"kind":"true-false","language":"ja","prompt":"ケインズは、不況時でも有効需要を増やすために財政を用いる余地はないと考えた。","choices":["正しい","誤り"],"answer":1,"explanation":"需要不足による失業が続く可能性を指摘し、不況時の公共投資などによる有効需要の拡大を重視した。"},
-    {"id":"s-class-261204-seikei-economic-systems-q4","number":4,"kind":"true-false","language":"ja","prompt":"社会主義の計画経済では、主要な生産や資源配分を国家の計画で決める。","choices":["正しい","誤り"],"answer":0,"explanation":"生産手段の公有を基礎とし、自由な市場価格よりも中央の計画が大きな役割を担う。"},
-    {"id":"s-class-261204-seikei-economic-systems-q5","number":5,"kind":"true-false","language":"ja","prompt":"中国の改革・開放政策は、市場の役割をなくしてすべての対外取引を停止する政策だった。","choices":["正しい","誤り"],"answer":1,"explanation":"改革・開放では市場メカニズムを段階的に導入し、経済特区などを通して対外開放を進めた。"},
-    {"id":"s-class-261204-seikei-economic-systems-q6","number":6,"kind":"true-false","language":"ja","prompt":"シュンペーターは、イノベーションを経済発展の原動力として重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"新製品・新しい生産方法・新市場などの「新結合」が、経済を変化させると考えた。"},
-    {"id":"s-class-261204-seikei-economic-systems-q7","number":7,"kind":"true-false","language":"ja","prompt":"家計は消費だけを行い、企業に労働力を提供することはない。","choices":["正しい","誤り"],"answer":1,"explanation":"家計は財やサービスの需要主体であると同時に、労働などの生産要素を供給し、賃金などを受け取る。"},
-    {"id":"s-class-261204-seikei-economic-systems-q8","number":8,"kind":"true-false","language":"ja","prompt":"企業の内部留保を利用した資金調達は、内部金融の例である。","choices":["正しい","誤り"],"answer":0,"explanation":"社内に留保された利益などを用いる。借入や社債・株式の発行による調達は外部金融に当たる。"},
-    {"id":"s-class-261204-seikei-economic-systems-q9","number":9,"kind":"true-false","language":"ja","prompt":"政府支出の増加は、国民所得に波及する可能性がない。","choices":["正しい","誤り"],"answer":1,"explanation":"受注先や労働者の所得が増え、その一部が消費に回ることで需要が波及する場合がある。"},
-    {"id":"s-class-261204-seikei-economic-systems-q10","number":10,"kind":"true-false","language":"ja","prompt":"株式会社の株主は、原則としてその引受価額を限度とする有限責任を負う。","choices":["正しい","誤り"],"answer":0,"explanation":"会社の負債全部を株主が個人の財産で負担する仕組みではない。"},
-    {"id":"s-class-261204-seikei-economic-systems-q11","number":11,"kind":"true-false","language":"ja","prompt":"株式会社で、所有者としての株主の権利と、経営を執行する取締役の役割は区別されない。","choices":["正しい","誤り"],"answer":1,"explanation":"株主は株主総会などを通じて権利を行使し、取締役などが経営を担う。これが所有と経営の分離につながる。"},
-    {"id":"s-class-261204-seikei-economic-systems-q12","number":12,"kind":"true-false","language":"ja","prompt":"企業のM&Aには、企業の合併や買収が含まれる。","choices":["正しい","誤り"],"answer":0,"explanation":"合併は企業を一体化すること、買収は株式取得などにより企業の支配権を得ることを指す。"}
+    {"id":"s-class-261204-theme-31-q4","number":4,"kind":"true-false","language":"ja","prompt":"大恐慌後のアメリカでは、公共事業などを含むニューディール政策が実施された。","choices":["正しい","誤り"],"answer":0,"explanation":"ルーズベルト政権は雇用創出や金融制度の改革などを進め、景気回復を図った。"}
   ]},
-  {"id":"s-class-261204-seikei-market-finance","title":"市場・金融・財政","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-32","title":"32 社会主義経済の成立と変容および経済学説","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-economic-systems-q4","number":1,"kind":"true-false","language":"ja","prompt":"社会主義の計画経済では、主要な生産や資源配分を国家の計画で決める。","choices":["正しい","誤り"],"answer":0,"explanation":"生産手段の公有を基礎とし、自由な市場価格よりも中央の計画が大きな役割を担う。"},
+    {"id":"s-class-261204-seikei-economic-systems-q5","number":2,"kind":"true-false","language":"ja","prompt":"中国の改革・開放政策は、市場の役割をなくしてすべての対外取引を停止する政策だった。","choices":["正しい","誤り"],"answer":1,"explanation":"改革・開放では市場メカニズムを段階的に導入し、経済特区などを通して対外開放を進めた。"},
+    {"id":"s-class-261204-seikei-economic-systems-q6","number":3,"kind":"true-false","language":"ja","prompt":"シュンペーターは、イノベーションを経済発展の原動力として重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"新製品・新しい生産方法・新市場などの「新結合」が、経済を変化させると考えた。"},
+    {"id":"s-class-261204-theme-32-q4","number":4,"kind":"true-false","language":"ja","prompt":"ソ連のペレストロイカは、市場の要素の導入などをすべて排し、改革を拒む政策だった。","choices":["正しい","誤り"],"answer":1,"explanation":"ゴルバチョフ政権が経済や政治の体制の立て直しをめざした改革で、情報公開も進めた。"}
+  ]},
+  {"id":"s-class-261204-theme-33","title":"33 経済主体と経済循環","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-economic-systems-q7","number":1,"kind":"true-false","language":"ja","prompt":"家計は消費だけを行い、企業に労働力を提供することはない。","choices":["正しい","誤り"],"answer":1,"explanation":"家計は財やサービスの需要主体であると同時に、労働などの生産要素を供給し、賃金などを受け取る。"},
+    {"id":"s-class-261204-seikei-economic-systems-q8","number":2,"kind":"true-false","language":"ja","prompt":"企業の内部留保を利用した資金調達は、内部金融の例である。","choices":["正しい","誤り"],"answer":0,"explanation":"社内に留保された利益などを用いる。借入や社債・株式の発行による調達は外部金融に当たる。"},
+    {"id":"s-class-261204-seikei-economic-systems-q9","number":3,"kind":"true-false","language":"ja","prompt":"政府支出の増加は、国民所得に波及する可能性がない。","choices":["正しい","誤り"],"answer":1,"explanation":"受注先や労働者の所得が増え、その一部が消費に回ることで需要が波及する場合がある。"},
+    {"id":"s-class-261204-theme-33-q4","number":4,"kind":"true-false","language":"ja","prompt":"給付金などの移転支出は、政府から家計へ所得を移す働きを持つ。","choices":["正しい","誤り"],"answer":0,"explanation":"政府による財やサービスの購入とは区別され、受け取った家計を通じて消費に影響することがある。"}
+  ]},
+  {"id":"s-class-261204-theme-34","title":"34 現代の企業","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-economic-systems-q10","number":1,"kind":"true-false","language":"ja","prompt":"株式会社の株主は、原則としてその引受価額を限度とする有限責任を負う。","choices":["正しい","誤り"],"answer":0,"explanation":"会社の負債全部を株主が個人の財産で負担する仕組みではない。"},
+    {"id":"s-class-261204-seikei-economic-systems-q11","number":2,"kind":"true-false","language":"ja","prompt":"株式会社で、所有者としての株主の権利と、経営を執行する取締役の役割は区別されない。","choices":["正しい","誤り"],"answer":1,"explanation":"株主は株主総会などを通じて権利を行使し、取締役などが経営を担う。これが所有と経営の分離につながる。"},
+    {"id":"s-class-261204-seikei-economic-systems-q12","number":3,"kind":"true-false","language":"ja","prompt":"企業のM&Aには、企業の合併や買収が含まれる。","choices":["正しい","誤り"],"answer":0,"explanation":"合併は企業を一体化すること、買収は株式取得などにより企業の支配権を得ることを指す。"},
+    {"id":"s-class-261204-theme-34-q4","number":4,"kind":"true-false","language":"ja","prompt":"企業の社会的責任（CSR）には、取引先や労働者、環境への配慮は含まれない。","choices":["正しい","誤り"],"answer":1,"explanation":"CSRは、法令順守に加え、事業活動が社会や環境に与える影響について企業が責任を負うという考え方である。"}
+  ]},
+  {"id":"s-class-261204-theme-35","title":"35 市場機構","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
     {"id":"s-class-261204-seikei-market-finance-q1","number":1,"kind":"true-false","language":"ja","prompt":"需要曲線が右に移動し供給曲線が変わらないとき、通常の需要・供給曲線では均衡価格が上がる。","choices":["正しい","誤り"],"answer":0,"explanation":"同じ価格でも需要が増えるため、需要と供給が一致するのは以前より高い価格になる。"},
     {"id":"s-class-261204-seikei-market-finance-q2","number":2,"kind":"true-false","language":"ja","prompt":"他の条件が同じなら、通常、供給の増加によって均衡価格は上がる。","choices":["正しい","誤り"],"answer":1,"explanation":"供給曲線が右に移動すると、需要曲線が変わらなければ均衡価格は下がり、均衡取引量は増える。"},
     {"id":"s-class-261204-seikei-market-finance-q3","number":3,"kind":"true-false","language":"ja","prompt":"コーヒーと紅茶が代替財の関係なら、コーヒーが高くなると紅茶の需要が増え得る。","choices":["正しい","誤り"],"answer":0,"explanation":"消費者が高くなったコーヒーを紅茶に置き換えるため、紅茶の需要曲線が右に移動する。"},
-    {"id":"s-class-261204-seikei-market-finance-q4","number":4,"kind":"true-false","language":"ja","prompt":"公害は、環境に与えた費用が市場価格に十分反映されている場合だけに生じる。","choices":["正しい","誤り"],"answer":1,"explanation":"被害を第三者が負担し、社会的費用が価格に反映されない場合は、負の外部性の例になる。"},
-    {"id":"s-class-261204-seikei-market-finance-q5","number":5,"kind":"true-false","language":"ja","prompt":"防災情報のように、ある人が利用してもほかの人の利用が妨げられず、利用者の排除も難しい財は、公共財の性質を持つ。","choices":["正しい","誤り"],"answer":0,"explanation":"公共財の典型的な性質は、非競合性と非排除性である。"},
-    {"id":"s-class-261204-seikei-market-finance-q6","number":6,"kind":"true-false","language":"ja","prompt":"同業者どうしの価格カルテルは、市場の自由な価格競争を促す。","choices":["正しい","誤り"],"answer":1,"explanation":"企業が価格などを取り決めると競争が制限される。日本では独占禁止法の対象となる。"},
-    {"id":"s-class-261204-seikei-market-finance-q7","number":7,"kind":"true-false","language":"ja","prompt":"銀行からの借入は間接金融、企業が投資家に社債を発行するのは直接金融である。","choices":["正しい","誤り"],"answer":0,"explanation":"間接金融では銀行などが資金を仲介し、直接金融では資金の出し手が企業の発行した証券などを取得する。"},
-    {"id":"s-class-261204-seikei-market-finance-q8","number":8,"kind":"true-false","language":"ja","prompt":"日本銀行が金融機関から国債などを買い入れると、ほかの条件が同じなら金融機関への資金供給は減る。","choices":["正しい","誤り"],"answer":1,"explanation":"買い入れの代金が金融機関に渡るため、中央銀行からの資金供給は増える。"},
-    {"id":"s-class-261204-seikei-market-finance-q9","number":9,"kind":"true-false","language":"ja","prompt":"預金を受け入れる銀行の貸出は、預金通貨の増加につながり得る。","choices":["正しい","誤り"],"answer":0,"explanation":"銀行が貸出を行い、その資金が預金として戻ることで預金通貨がつくられる。この働きを信用創造という。"},
-    {"id":"s-class-261204-seikei-market-finance-q10","number":10,"kind":"true-false","language":"ja","prompt":"累進課税は、所得が大きいほど税率が低くなる仕組みである。","choices":["正しい","誤り"],"answer":1,"explanation":"累進課税では課税所得の増加に応じて高い税率が適用され、所得再分配の一手段になる。"},
-    {"id":"s-class-261204-seikei-market-finance-q11","number":11,"kind":"true-false","language":"ja","prompt":"財政の機能には、資源配分の調整、所得再分配、経済の安定化がある。","choices":["正しい","誤り"],"answer":0,"explanation":"公共財の供給、税・社会保障による再分配、税や支出による景気変動の緩和がそれぞれの例である。"},
-    {"id":"s-class-261204-seikei-market-finance-q12","number":12,"kind":"true-false","language":"ja","prompt":"ビルトイン・スタビライザーは、景気が変化するたび新しい法律を制定して初めて働く仕組みである。","choices":["正しい","誤り"],"answer":1,"explanation":"税収や失業給付が既存制度の下で変動し、家計や企業への景気の影響を自動的に緩和する。"},
-    {"id":"s-class-261204-seikei-market-finance-q13","number":13,"kind":"true-false","language":"ja","prompt":"金融の自由化は、金融機関の業務などに対する規制を緩和し、競争や選択肢を広げる方向の改革である。","choices":["正しい","誤り"],"answer":0,"explanation":"規制緩和で新規参入や業務の多角化が進む一方、利用者保護のための監督も必要になる。"},
-    {"id":"s-class-261204-seikei-market-finance-q14","number":14,"kind":"true-false","language":"ja","prompt":"バブル崩壊後、日本の金融機関では貸出の回収が容易になり、不良債権が解消した。","choices":["正しい","誤り"],"answer":1,"explanation":"資産価格の下落で担保価値が落ち、返済が困難になる案件が増えて不良債権問題が深刻化した。"}
+    {"id":"s-class-261204-theme-35-q4","number":4,"kind":"true-false","language":"ja","prompt":"需要量と供給量が一致する価格を、均衡価格という。","choices":["正しい","誤り"],"answer":0,"explanation":"超過需要や超過供給が解消され、売り手と買い手の希望数量が釣り合う価格である。"}
   ]},
-  {"id":"s-class-261204-seikei-japanese-economy","title":"国民所得・景気と日本経済","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-36","title":"36 市場の寡占化と市場の失敗","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-market-finance-q4","number":1,"kind":"true-false","language":"ja","prompt":"公害は、環境に与えた費用が市場価格に十分反映されている場合だけに生じる。","choices":["正しい","誤り"],"answer":1,"explanation":"被害を第三者が負担し、社会的費用が価格に反映されない場合は、負の外部性の例になる。"},
+    {"id":"s-class-261204-seikei-market-finance-q5","number":2,"kind":"true-false","language":"ja","prompt":"防災情報のように、ある人が利用してもほかの人の利用が妨げられず、利用者の排除も難しい財は、公共財の性質を持つ。","choices":["正しい","誤り"],"answer":0,"explanation":"公共財の典型的な性質は、非競合性と非排除性である。"},
+    {"id":"s-class-261204-seikei-market-finance-q6","number":3,"kind":"true-false","language":"ja","prompt":"同業者どうしの価格カルテルは、市場の自由な価格競争を促す。","choices":["正しい","誤り"],"answer":1,"explanation":"企業が価格などを取り決めると競争が制限される。日本では独占禁止法の対象となる。"},
+    {"id":"s-class-261204-theme-36-q4","number":4,"kind":"true-false","language":"ja","prompt":"中古車の売り手だけが車の状態を詳しく知っている市場でも、情報の非対称性は生じない。","choices":["正しい","誤り"],"answer":1,"explanation":"売り手と買い手の知識に差があり、買い手が品質を見分けにくい。低品質の車が市場に残る逆選択にもつながり得る。"}
+  ]},
+  {"id":"s-class-261204-theme-37","title":"37 金融の基礎と現代日本の金融","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-market-finance-q7","number":1,"kind":"true-false","language":"ja","prompt":"銀行からの借入は間接金融、企業が投資家に社債を発行するのは直接金融である。","choices":["正しい","誤り"],"answer":0,"explanation":"間接金融では銀行などが資金を仲介し、直接金融では資金の出し手が企業の発行した証券などを取得する。"},
+    {"id":"s-class-261204-seikei-market-finance-q8","number":2,"kind":"true-false","language":"ja","prompt":"日本銀行が金融機関から国債などを買い入れると、ほかの条件が同じなら金融機関への資金供給は減る。","choices":["正しい","誤り"],"answer":1,"explanation":"買い入れの代金が金融機関に渡るため、中央銀行からの資金供給は増える。"},
+    {"id":"s-class-261204-seikei-market-finance-q9","number":3,"kind":"true-false","language":"ja","prompt":"預金を受け入れる銀行の貸出は、預金通貨の増加につながり得る。","choices":["正しい","誤り"],"answer":0,"explanation":"銀行が貸出を行い、その資金が預金として戻ることで預金通貨がつくられる。この働きを信用創造という。"},
+    {"id":"s-class-261204-theme-37-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本で銀行券を発行するのは、各民間銀行である。","choices":["正しい","誤り"],"answer":1,"explanation":"銀行券は日本銀行が発行する。民間銀行が貸出などを通じて生み出す預金通貨とは区別される。"}
+  ]},
+  {"id":"s-class-261204-theme-38","title":"38 財政","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-market-finance-q10","number":1,"kind":"true-false","language":"ja","prompt":"累進課税は、所得が大きいほど税率が低くなる仕組みである。","choices":["正しい","誤り"],"answer":1,"explanation":"累進課税では課税所得の増加に応じて高い税率が適用され、所得再分配の一手段になる。"},
+    {"id":"s-class-261204-seikei-market-finance-q11","number":2,"kind":"true-false","language":"ja","prompt":"財政の機能には、資源配分の調整、所得再分配、経済の安定化がある。","choices":["正しい","誤り"],"answer":0,"explanation":"公共財の供給、税・社会保障による再分配、税や支出による景気変動の緩和がそれぞれの例である。"},
+    {"id":"s-class-261204-seikei-market-finance-q12","number":3,"kind":"true-false","language":"ja","prompt":"ビルトイン・スタビライザーは、景気が変化するたび新しい法律を制定して初めて働く仕組みである。","choices":["正しい","誤り"],"answer":1,"explanation":"税収や失業給付が既存制度の下で変動し、家計や企業への景気の影響を自動的に緩和する。"},
+    {"id":"s-class-261204-theme-38-q4","number":4,"kind":"true-false","language":"ja","prompt":"消費者が負担した消費税を事業者が納付する仕組みは、間接税の例である。","choices":["正しい","誤り"],"answer":0,"explanation":"納税者と実質的な負担者が異なることを予定している税が間接税である。"}
+  ]},
+  {"id":"s-class-261204-theme-39","title":"39 現代日本の財政と金融の動向","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-market-finance-q13","number":1,"kind":"true-false","language":"ja","prompt":"金融の自由化は、金融機関の業務などに対する規制を緩和し、競争や選択肢を広げる方向の改革である。","choices":["正しい","誤り"],"answer":0,"explanation":"規制緩和で新規参入や業務の多角化が進む一方、利用者保護のための監督も必要になる。"},
+    {"id":"s-class-261204-seikei-market-finance-q14","number":2,"kind":"true-false","language":"ja","prompt":"バブル崩壊後、日本の金融機関では貸出の回収が容易になり、不良債権が解消した。","choices":["正しい","誤り"],"answer":1,"explanation":"資産価格の下落で担保価値が落ち、返済が困難になる案件が増えて不良債権問題が深刻化した。"},
+    {"id":"s-class-261204-theme-39-q3","number":3,"kind":"true-false","language":"ja","prompt":"日本の財政で、歳入に占める公債金の割合は公債依存度と呼ばれる。","choices":["正しい","誤り"],"answer":0,"explanation":"予算の財源を国債の発行にどの程度頼るかを示す。国債残高そのものの比率ではない。"},
+    {"id":"s-class-261204-theme-39-q4","number":4,"kind":"true-false","language":"ja","prompt":"プライマリー・バランスは、国債の発行による収入と債務返済の支出だけを比較する指標である。","choices":["正しい","誤り"],"answer":1,"explanation":"税収など借入れを除く収入と、国債の元利払いを除く政策経費を比べ、現在の政策を現在の収入で賄えているかを見る。"}
+  ]},
+  {"id":"s-class-261204-theme-40","title":"40 国民所得と経済成長","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
     {"id":"s-class-261204-seikei-japanese-economy-q1","number":1,"kind":"true-false","language":"ja","prompt":"GDPは一定時点に蓄積された国民の資産総額を示すストックである。","choices":["正しい","誤り"],"answer":1,"explanation":"国内総生産（GDP）は、一定期間に国内で生み出された付加価値の合計であり、フローの指標である。"},
     {"id":"s-class-261204-seikei-japanese-economy-q2","number":2,"kind":"true-false","language":"ja","prompt":"海外から受け取る雇用者報酬や投資収益などの純額が増えても、それだけでGDPが増えるわけではない。","choices":["正しい","誤り"],"answer":0,"explanation":"GNIはGDPに海外との第一次所得の受取と支払の差を加える。GDPの基準は生産が国内で行われたかどうかである。"},
     {"id":"s-class-261204-seikei-japanese-economy-q3","number":3,"kind":"true-false","language":"ja","prompt":"名目GDPが増えれば、物価変動の影響を取り除いた実質GDPも必ず増える。","choices":["正しい","誤り"],"answer":1,"explanation":"物価の上昇だけでも名目額は増える。実質GDPは物価の影響を調整して経済活動の量を比べる。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q4","number":4,"kind":"true-false","language":"ja","prompt":"物価が持続的に上がる現象をインフレーションと呼ぶ。","choices":["正しい","誤り"],"answer":0,"explanation":"一般物価が継続して上がる現象で、名目所得が変わらなければ購買力は下がる。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q5","number":5,"kind":"true-false","language":"ja","prompt":"スタグフレーションとは、不況と物価下落が同時に続く現象である。","choices":["正しい","誤り"],"answer":1,"explanation":"景気の停滞と物価上昇が同時に起こる現象で、供給費用の急上昇がきっかけになることがある。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q6","number":6,"kind":"true-false","language":"ja","prompt":"戦後日本の傾斜生産方式では、鉄鋼と石炭に資材などが優先的に配分された。","choices":["正しい","誤り"],"answer":0,"explanation":"復興に不可欠な石炭・鉄鋼の生産を相互に増やして、産業全体の回復を図った。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q7","number":7,"kind":"true-false","language":"ja","prompt":"日本の高度経済成長は、第一次石油危機より後に始まった。","choices":["正しい","誤り"],"answer":1,"explanation":"高度成長は1950年代半ばから続いた。1973年の第一次石油危機を境に成長率が低下した。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q8","number":8,"kind":"true-false","language":"ja","prompt":"第一次石油危機では原油価格上昇が日本企業の生産費用を押し上げた。","choices":["正しい","誤り"],"answer":0,"explanation":"輸入原油に依存していたため負担が増え、省エネルギー化や産業構造の変化が進んだ。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q9","number":9,"kind":"true-false","language":"ja","prompt":"プラザ合意後、為替相場では円安・ドル高が急速に進んだ。","choices":["正しい","誤り"],"answer":1,"explanation":"1985年のプラザ合意はドル高の是正をめざし、その後は円高・ドル安が進んだ。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q10","number":10,"kind":"true-false","language":"ja","prompt":"事業所数でみると、日本の企業の多くを中小企業が占める。","choices":["正しい","誤り"],"answer":0,"explanation":"中小企業は企業数や雇用で大きな割合を占める。中小企業の区分の基準は業種によって異なる。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q11","number":11,"kind":"true-false","language":"ja","prompt":"ベンチャービジネスとは、既存の技術・市場を維持するだけで新しい事業を試みない企業を指す。","choices":["正しい","誤り"],"answer":1,"explanation":"新しい技術・商品・サービスや事業モデルに挑戦する企業を指す。"},
-    {"id":"s-class-261204-seikei-japanese-economy-q12","number":12,"kind":"true-false","language":"ja","prompt":"食料自給率の値は、品目や測り方によって異なる。","choices":["正しい","誤り"],"answer":0,"explanation":"供給熱量を基準とするカロリーベースと、金額で測る生産額ベースなどがある。"}
+    {"id":"s-class-261204-theme-40-q4","number":4,"kind":"true-false","language":"ja","prompt":"生産・分配・支出の各面から見た国内総生産は、概念上は等しくなる。","choices":["正しい","誤り"],"answer":0,"explanation":"生産した付加価値は所得として分配され、その財やサービスの購入などに対応する。これを三面等価という。"}
   ]},
-  {"id":"s-class-261204-seikei-society","title":"消費者・労働・社会保障","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-41","title":"41 景気変動と物価","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-japanese-economy-q4","number":1,"kind":"true-false","language":"ja","prompt":"物価が持続的に上がる現象をインフレーションと呼ぶ。","choices":["正しい","誤り"],"answer":0,"explanation":"一般物価が継続して上がる現象で、名目所得が変わらなければ購買力は下がる。"},
+    {"id":"s-class-261204-seikei-japanese-economy-q5","number":2,"kind":"true-false","language":"ja","prompt":"スタグフレーションとは、不況と物価下落が同時に続く現象である。","choices":["正しい","誤り"],"answer":1,"explanation":"景気の停滞と物価上昇が同時に起こる現象で、供給費用の急上昇がきっかけになることがある。"},
+    {"id":"s-class-261204-theme-41-q3","number":3,"kind":"true-false","language":"ja","prompt":"デフレーションとは、一部の商品の値段が一度だけ下がることをいう。","choices":["正しい","誤り"],"answer":1,"explanation":"デフレーションは経済全体の物価水準が持続的に下落する現象である。"},
+    {"id":"s-class-261204-theme-41-q4","number":4,"kind":"true-false","language":"ja","prompt":"景気が後退すると、一般に企業の生産や雇用が縮小しやすくなる。","choices":["正しい","誤り"],"answer":0,"explanation":"需要が弱まると受注や販売が減り、企業が生産や雇用を抑えることがある。"}
+  ]},
+  {"id":"s-class-261204-theme-42","title":"42 戦後復興と高度経済成長","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-japanese-economy-q6","number":1,"kind":"true-false","language":"ja","prompt":"戦後日本の傾斜生産方式では、鉄鋼と石炭に資材などが優先的に配分された。","choices":["正しい","誤り"],"answer":0,"explanation":"復興に不可欠な石炭・鉄鋼の生産を相互に増やして、産業全体の回復を図った。"},
+    {"id":"s-class-261204-seikei-japanese-economy-q7","number":2,"kind":"true-false","language":"ja","prompt":"日本の高度経済成長は、第一次石油危機より後に始まった。","choices":["正しい","誤り"],"answer":1,"explanation":"高度成長は1950年代半ばから続いた。1973年の第一次石油危機を境に成長率が低下した。"},
+    {"id":"s-class-261204-theme-42-q3","number":3,"kind":"true-false","language":"ja","prompt":"戦後の農地改革では、地主の小作地を買い上げ、小作農に売り渡すなどして自作農を増やした。","choices":["正しい","誤り"],"answer":0,"explanation":"戦前の地主・小作関係を見直し、耕作する農民が農地を所有しやすくした。"},
+    {"id":"s-class-261204-theme-42-q4","number":4,"kind":"true-false","language":"ja","prompt":"ドッジ・ラインは、戦後のインフレーションを抑えるため、財政赤字の拡大を目標にした。","choices":["正しい","誤り"],"answer":1,"explanation":"均衡予算や固定為替相場などを通じてインフレ抑制と経済の安定を図った。"}
+  ]},
+  {"id":"s-class-261204-theme-43","title":"43 石油危機以降の日本経済と産業構造の変化","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-japanese-economy-q8","number":1,"kind":"true-false","language":"ja","prompt":"第一次石油危機では原油価格上昇が日本企業の生産費用を押し上げた。","choices":["正しい","誤り"],"answer":0,"explanation":"輸入原油に依存していたため負担が増え、省エネルギー化や産業構造の変化が進んだ。"},
+    {"id":"s-class-261204-seikei-japanese-economy-q9","number":2,"kind":"true-false","language":"ja","prompt":"プラザ合意後、為替相場では円安・ドル高が急速に進んだ。","choices":["正しい","誤り"],"answer":1,"explanation":"1985年のプラザ合意はドル高の是正をめざし、その後は円高・ドル安が進んだ。"},
+    {"id":"s-class-261204-theme-43-q3","number":3,"kind":"true-false","language":"ja","prompt":"バブル経済期の日本では、株価や地価が大幅に上昇した。","choices":["正しい","誤り"],"answer":0,"explanation":"資金が株式や不動産に流れ、資産価格が上昇した。その後の急落は金融機関や企業の財務を悪化させた。"},
+    {"id":"s-class-261204-theme-43-q4","number":4,"kind":"true-false","language":"ja","prompt":"第一次石油危機の後、日本ではエネルギーの節約や効率化の必要性がなくなった。","choices":["正しい","誤り"],"answer":1,"explanation":"原油価格の高騰でその必要性がむしろ高まり、製造業などで省エネルギーへの転換が進んだ。"}
+  ]},
+  {"id":"s-class-261204-theme-44","title":"44 中小企業・農業問題","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-japanese-economy-q10","number":1,"kind":"true-false","language":"ja","prompt":"事業所数でみると、日本の企業の多くを中小企業が占める。","choices":["正しい","誤り"],"answer":0,"explanation":"中小企業は企業数や雇用で大きな割合を占める。中小企業の区分の基準は業種によって異なる。"},
+    {"id":"s-class-261204-seikei-japanese-economy-q11","number":2,"kind":"true-false","language":"ja","prompt":"ベンチャービジネスとは、既存の技術・市場を維持するだけで新しい事業を試みない企業を指す。","choices":["正しい","誤り"],"answer":1,"explanation":"新しい技術・商品・サービスや事業モデルに挑戦する企業を指す。"},
+    {"id":"s-class-261204-seikei-japanese-economy-q12","number":3,"kind":"true-false","language":"ja","prompt":"食料自給率の値は、品目や測り方によって異なる。","choices":["正しい","誤り"],"answer":0,"explanation":"供給熱量を基準とするカロリーベースと、金額で測る生産額ベースなどがある。"},
+    {"id":"s-class-261204-theme-44-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本では、農地の分散や農業の担い手の高齢化が農業の課題として扱われる。","choices":["正しい","誤り"],"answer":0,"explanation":"経営を引き継ぐ人を確保し、分散した農地を活用しやすい形にまとめる取組が行われている。"}
+  ]},
+  {"id":"s-class-261204-theme-45","title":"45 公害問題と消費者問題","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
     {"id":"s-class-261204-seikei-society-q1","number":1,"kind":"true-false","language":"ja","prompt":"日本の公害対策基本法は、環境基本法より後に制定された。","choices":["正しい","誤り"],"answer":1,"explanation":"公害対策基本法は1967年、環境基本法は1993年。環境基本法は地球規模の課題も含めた基本枠組みを示す。"},
     {"id":"s-class-261204-seikei-society-q2","number":2,"kind":"true-false","language":"ja","prompt":"製造物責任法では、製造物の欠陥で損害を受けた消費者は、製造業者の過失を証明せずに賠償を求められる場合がある。","choices":["正しい","誤り"],"answer":0,"explanation":"欠陥、損害、欠陥と損害の因果関係などが問題になる。製造業者の過失を要件とする仕組みではない。"},
     {"id":"s-class-261204-seikei-society-q3","number":3,"kind":"true-false","language":"ja","prompt":"クーリング・オフは、店頭なども含めすべての購入に無条件で適用される。","choices":["正しい","誤り"],"answer":1,"explanation":"訪問販売など、法律で対象とされた取引で一定期間内に利用できる。取引の種類によって条件が異なる。"},
-    {"id":"s-class-261204-seikei-society-q4","number":4,"kind":"true-false","language":"ja","prompt":"消費者契約法では、事業者の不実告知などで誤認して結んだ契約を取り消せる場合がある。","choices":["正しい","誤り"],"answer":0,"explanation":"事業者と消費者の情報や交渉力の格差を踏まえ、一定の不当な勧誘から消費者を守る。"},
-    {"id":"s-class-261204-seikei-society-q5","number":5,"kind":"true-false","language":"ja","prompt":"労働基準法は、労働組合の結成や団体交渉の保護だけを定める法律である。","choices":["正しい","誤り"],"answer":1,"explanation":"労働基準法は労働時間・賃金などの最低基準を定める。労働組合や団体交渉の保護は主に労働組合法が扱う。"},
-    {"id":"s-class-261204-seikei-society-q6","number":6,"kind":"true-false","language":"ja","prompt":"労働契約で労働基準法の基準に満たない条件を定めた場合、その部分は無効となる。","choices":["正しい","誤り"],"answer":0,"explanation":"基準に達しない部分には、法定の基準が適用される。"},
-    {"id":"s-class-261204-seikei-society-q7","number":7,"kind":"true-false","language":"ja","prompt":"日本では、育児休業は母親だけが取得できる。","choices":["正しい","誤り"],"answer":1,"explanation":"法律上の要件を満たせば、父親も母親も育児休業を取得できる。"},
-    {"id":"s-class-261204-seikei-society-q8","number":8,"kind":"true-false","language":"ja","prompt":"労働関係調整法は、労働争議の予防や解決のための手続を定めている。","choices":["正しい","誤り"],"answer":0,"explanation":"あっせん、調停、仲裁などにより、労働争議の解決を支援する。"},
-    {"id":"s-class-261204-seikei-society-q9","number":9,"kind":"true-false","language":"ja","prompt":"公的扶助は、被保護者自身が積み立てた保険料だけを財源とする。","choices":["正しい","誤り"],"answer":1,"explanation":"生活保護などの公的扶助は公費で賄われる。加入者などが保険料を負担する社会保険とは財源の仕組みが異なる。"},
-    {"id":"s-class-261204-seikei-society-q10","number":10,"kind":"true-false","language":"ja","prompt":"日本の公的年金は、基礎年金を中心とする国民年金と、被用者が加入する厚生年金からなる。","choices":["正しい","誤り"],"answer":0,"explanation":"厚生年金の加入者は原則として基礎年金も受け取るので、二階建ての仕組みと説明される。"},
-    {"id":"s-class-261204-seikei-society-q11","number":11,"kind":"true-false","language":"ja","prompt":"日本の介護保険では、40歳から64歳までの加入者は、介護が必要になれば原因を問わず給付を受けられる。","choices":["正しい","誤り"],"answer":1,"explanation":"第2号被保険者である40歳以上65歳未満の医療保険加入者は、特定疾病により要介護・要支援となった場合に対象となる。"},
-    {"id":"s-class-261204-seikei-society-q12","number":12,"kind":"true-false","language":"ja","prompt":"ベヴァリッジ報告は、第二次世界大戦期のイギリスで、戦後の社会保障を構想するうえで重要だった。","choices":["正しい","誤り"],"answer":0,"explanation":"包括的な社会保険を通じて生活を保障する提案が、戦後イギリスの福祉国家の形成に影響を与えた。"}
+    {"id":"s-class-261204-seikei-society-q4","number":4,"kind":"true-false","language":"ja","prompt":"消費者契約法では、事業者の不実告知などで誤認して結んだ契約を取り消せる場合がある。","choices":["正しい","誤り"],"answer":0,"explanation":"事業者と消費者の情報や交渉力の格差を踏まえ、一定の不当な勧誘から消費者を守る。"}
   ]},
-  {"id":"s-class-261204-seikei-global-politics","title":"国際社会・国連と戦後の国際政治","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-46","title":"46 労働問題","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-society-q5","number":1,"kind":"true-false","language":"ja","prompt":"労働基準法は、労働組合の結成や団体交渉の保護だけを定める法律である。","choices":["正しい","誤り"],"answer":1,"explanation":"労働基準法は労働時間・賃金などの最低基準を定める。労働組合や団体交渉の保護は主に労働組合法が扱う。"},
+    {"id":"s-class-261204-seikei-society-q6","number":2,"kind":"true-false","language":"ja","prompt":"労働契約で労働基準法の基準に満たない条件を定めた場合、その部分は無効となる。","choices":["正しい","誤り"],"answer":0,"explanation":"基準に達しない部分には、法定の基準が適用される。"},
+    {"id":"s-class-261204-seikei-society-q7","number":3,"kind":"true-false","language":"ja","prompt":"日本では、育児休業は母親だけが取得できる。","choices":["正しい","誤り"],"answer":1,"explanation":"法律上の要件を満たせば、父親も母親も育児休業を取得できる。"},
+    {"id":"s-class-261204-seikei-society-q8","number":4,"kind":"true-false","language":"ja","prompt":"労働関係調整法は、労働争議の予防や解決のための手続を定めている。","choices":["正しい","誤り"],"answer":0,"explanation":"あっせん、調停、仲裁などにより、労働争議の解決を支援する。"}
+  ]},
+  {"id":"s-class-261204-theme-47","title":"47 社会保障制度と福祉の充実","collection":"12月4日 写真教材","chapter":"経済主体","questions": [
+    {"id":"s-class-261204-seikei-society-q9","number":1,"kind":"true-false","language":"ja","prompt":"公的扶助は、被保護者自身が積み立てた保険料だけを財源とする。","choices":["正しい","誤り"],"answer":1,"explanation":"生活保護などの公的扶助は公費で賄われる。加入者などが保険料を負担する社会保険とは財源の仕組みが異なる。"},
+    {"id":"s-class-261204-seikei-society-q10","number":2,"kind":"true-false","language":"ja","prompt":"日本の公的年金は、基礎年金を中心とする国民年金と、被用者が加入する厚生年金からなる。","choices":["正しい","誤り"],"answer":0,"explanation":"厚生年金の加入者は原則として基礎年金も受け取るので、二階建ての仕組みと説明される。"},
+    {"id":"s-class-261204-seikei-society-q11","number":3,"kind":"true-false","language":"ja","prompt":"日本の介護保険では、40歳から64歳までの加入者は、介護が必要になれば原因を問わず給付を受けられる。","choices":["正しい","誤り"],"answer":1,"explanation":"第2号被保険者である40歳以上65歳未満の医療保険加入者は、特定疾病により要介護・要支援となった場合に対象となる。"},
+    {"id":"s-class-261204-seikei-society-q12","number":4,"kind":"true-false","language":"ja","prompt":"ベヴァリッジ報告は、第二次世界大戦期のイギリスで、戦後の社会保障を構想するうえで重要だった。","choices":["正しい","誤り"],"answer":0,"explanation":"包括的な社会保険を通じて生活を保障する提案が、戦後イギリスの福祉国家の形成に影響を与えた。"}
+  ]},
+  {"id":"s-class-261204-theme-48","title":"48 国際社会の成立と国際連盟","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
     {"id":"s-class-261204-seikei-global-politics-q1","number":1,"kind":"true-false","language":"ja","prompt":"ウェストファリア条約は、ヨーロッパの主権国家体制の形成と関連づけられる。","choices":["正しい","誤り"],"answer":0,"explanation":"1648年に三十年戦争を終わらせた一連の条約で、主権国家が並び立つ国際秩序の節目とされる。"},
     {"id":"s-class-261204-seikei-global-politics-q2","number":2,"kind":"true-false","language":"ja","prompt":"グロティウスは、戦争や国際関係には法を適用できないと主張した。","choices":["正しい","誤り"],"answer":1,"explanation":"『戦争と平和の法』で国家間の関係にも法が通用することを論じ、国際法の基礎を築いた。"},
     {"id":"s-class-261204-seikei-global-politics-q3","number":3,"kind":"true-false","language":"ja","prompt":"国際連盟の設立を提唱したアメリカは、実際には連盟に加盟しなかった。","choices":["正しい","誤り"],"answer":0,"explanation":"ウィルソン大統領が提唱したが、条約が上院の承認を得られず、アメリカは加盟しなかった。"},
-    {"id":"s-class-261204-seikei-global-politics-q4","number":4,"kind":"true-false","language":"ja","prompt":"国際連盟も国際連合も、原加盟国を含むすべての国が常に加盟していた。","choices":["正しい","誤り"],"answer":1,"explanation":"国際連盟にアメリカは加盟せず、国連にも創設後に加盟した国が多数ある。"},
-    {"id":"s-class-261204-seikei-global-politics-q5","number":5,"kind":"true-false","language":"ja","prompt":"国連総会では、原則として加盟国一国につき一票である。","choices":["正しい","誤り"],"answer":0,"explanation":"総会では加盟国が平等に表決する。安全保障理事会の常任理事国の拒否権は、総会における投票権とは別である。"},
-    {"id":"s-class-261204-seikei-global-politics-q6","number":6,"kind":"true-false","language":"ja","prompt":"安全保障理事会の常任理事国は、手続事項にも拒否権を行使できる。","choices":["正しい","誤り"],"answer":1,"explanation":"常任理事国の反対が決議を妨げる拒否権は、手続事項ではなく実質事項に関するものである。"},
-    {"id":"s-class-261204-seikei-global-politics-q7","number":7,"kind":"true-false","language":"ja","prompt":"国連難民高等弁務官事務所（UNHCR）は、難民の国際的な保護を担う。","choices":["正しい","誤り"],"answer":0,"explanation":"難民を保護し、自発的な帰還や受入国での統合など、問題の長期的な解決を支援する。"},
-    {"id":"s-class-261204-seikei-global-politics-q8","number":8,"kind":"true-false","language":"ja","prompt":"冷戦期に西側諸国が結成した軍事同盟は、ワルシャワ条約機構である。","choices":["正しい","誤り"],"answer":1,"explanation":"西側の軍事同盟はNATO。ワルシャワ条約機構はソ連と東欧諸国を中心に結成された。"},
-    {"id":"s-class-261204-seikei-global-politics-q9","number":9,"kind":"true-false","language":"ja","prompt":"トルーマン・ドクトリンは、冷戦初期のアメリカの封じ込め政策を示す。","choices":["正しい","誤り"],"answer":0,"explanation":"1947年、アメリカはギリシャ・トルコへの援助方針を示し、ソ連の影響力の拡大を抑えようとした。"},
-    {"id":"s-class-261204-seikei-global-politics-q10","number":10,"kind":"true-false","language":"ja","prompt":"キューバ危機は、ソ連崩壊後に発生した。","choices":["正しい","誤り"],"answer":1,"explanation":"1962年の事件で、アメリカとソ連がキューバへのソ連のミサイル配備をめぐって対立した。"},
-    {"id":"s-class-261204-seikei-global-politics-q11","number":11,"kind":"true-false","language":"ja","prompt":"ベルリンの壁の開放は、東西ドイツ統一に先立って起こった。","choices":["正しい","誤り"],"answer":0,"explanation":"壁の開放は1989年、ドイツ統一は翌1990年。冷戦終結へ向かう過程で起きた。"},
-    {"id":"s-class-261204-seikei-global-politics-q12","number":12,"kind":"true-false","language":"ja","prompt":"ワルシャワ条約機構は冷戦終了後も存続し、現在のEUになった。","choices":["正しい","誤り"],"answer":1,"explanation":"東側の軍事同盟だった同機構は1991年に解体された。EUは欧州共同体（EC）を基礎に発足した。"}
+    {"id":"s-class-261204-seikei-global-politics-q4","number":4,"kind":"true-false","language":"ja","prompt":"国際連盟も国際連合も、原加盟国を含むすべての国が常に加盟していた。","choices":["正しい","誤り"],"answer":1,"explanation":"国際連盟にアメリカは加盟せず、国連にも創設後に加盟した国が多数ある。"}
   ]},
-  {"id":"s-class-261204-seikei-security","title":"軍縮・平和主義と日本の安全保障","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-49","title":"49 国際連合の役割","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-global-politics-q5","number":1,"kind":"true-false","language":"ja","prompt":"国連総会では、原則として加盟国一国につき一票である。","choices":["正しい","誤り"],"answer":0,"explanation":"総会では加盟国が平等に表決する。安全保障理事会の常任理事国の拒否権は、総会における投票権とは別である。"},
+    {"id":"s-class-261204-seikei-global-politics-q6","number":2,"kind":"true-false","language":"ja","prompt":"安全保障理事会の常任理事国は、手続事項にも拒否権を行使できる。","choices":["正しい","誤り"],"answer":1,"explanation":"常任理事国の反対が決議を妨げる拒否権は、手続事項ではなく実質事項に関するものである。"},
+    {"id":"s-class-261204-seikei-global-politics-q7","number":3,"kind":"true-false","language":"ja","prompt":"国連難民高等弁務官事務所（UNHCR）は、難民の国際的な保護を担う。","choices":["正しい","誤り"],"answer":0,"explanation":"難民を保護し、自発的な帰還や受入国での統合など、問題の長期的な解決を支援する。"},
+    {"id":"s-class-261204-theme-49-q4","number":4,"kind":"true-false","language":"ja","prompt":"国際司法裁判所は、国家間の法的な紛争を扱う国連の主要機関である。","choices":["正しい","誤り"],"answer":0,"explanation":"ハーグに置かれ、原則として当事国の同意に基づき紛争を裁判する。個人の国際犯罪を扱う国際刑事裁判所とは別の機関である。"}
+  ]},
+  {"id":"s-class-261204-theme-50","title":"50 戦後国際政治の動向①","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-global-politics-q8","number":1,"kind":"true-false","language":"ja","prompt":"冷戦期に西側諸国が結成した軍事同盟は、ワルシャワ条約機構である。","choices":["正しい","誤り"],"answer":1,"explanation":"西側の軍事同盟はNATO。ワルシャワ条約機構はソ連と東欧諸国を中心に結成された。"},
+    {"id":"s-class-261204-seikei-global-politics-q9","number":2,"kind":"true-false","language":"ja","prompt":"トルーマン・ドクトリンは、冷戦初期のアメリカの封じ込め政策を示す。","choices":["正しい","誤り"],"answer":0,"explanation":"1947年、アメリカはギリシャ・トルコへの援助方針を示し、ソ連の影響力の拡大を抑えようとした。"},
+    {"id":"s-class-261204-seikei-global-politics-q10","number":3,"kind":"true-false","language":"ja","prompt":"キューバ危機は、ソ連崩壊後に発生した。","choices":["正しい","誤り"],"answer":1,"explanation":"1962年の事件で、アメリカとソ連がキューバへのソ連のミサイル配備をめぐって対立した。"},
+    {"id":"s-class-261204-theme-50-q4","number":4,"kind":"true-false","language":"ja","prompt":"東西冷戦の初期、マーシャル・プランは東欧の計画経済を軍事的に統合するために作られた。","choices":["正しい","誤り"],"answer":1,"explanation":"アメリカが西欧諸国を中心に戦後復興を支援した計画で、経済復興を通じて政治の安定を図った。"}
+  ]},
+  {"id":"s-class-261204-theme-51","title":"51 戦後国際政治の動向②","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-global-politics-q11","number":1,"kind":"true-false","language":"ja","prompt":"ベルリンの壁の開放は、東西ドイツ統一に先立って起こった。","choices":["正しい","誤り"],"answer":0,"explanation":"壁の開放は1989年、ドイツ統一は翌1990年。冷戦終結へ向かう過程で起きた。"},
+    {"id":"s-class-261204-seikei-global-politics-q12","number":2,"kind":"true-false","language":"ja","prompt":"ワルシャワ条約機構は冷戦終了後も存続し、現在のEUになった。","choices":["正しい","誤り"],"answer":1,"explanation":"東側の軍事同盟だった同機構は1991年に解体された。EUは欧州共同体（EC）を基礎に発足した。"},
+    {"id":"s-class-261204-theme-51-q3","number":3,"kind":"true-false","language":"ja","prompt":"ソ連解体後、旧ソ連の複数の共和国が独立国家共同体（CIS）に参加した。","choices":["正しい","誤り"],"answer":0,"explanation":"1991年に旧ソ連諸国が設立した緩やかな協力枠組みで、旧ソ連を一つの国家として再建する制度ではない。"},
+    {"id":"s-class-261204-theme-51-q4","number":4,"kind":"true-false","language":"ja","prompt":"東西冷戦の終結によって、旧ユーゴスラビアでは民族や領土をめぐる紛争が起こらなくなった。","choices":["正しい","誤り"],"answer":1,"explanation":"1990年代、旧ユーゴスラビアの解体過程ではボスニアやコソボなどで紛争が生じた。"}
+  ]},
+  {"id":"s-class-261204-theme-52","title":"52 国際平和の構築に向けて―軍縮の進展と日本の役割","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
     {"id":"s-class-261204-seikei-security-q1","number":1,"kind":"true-false","language":"ja","prompt":"部分的核実験禁止条約（PTBT）は、地下核実験まで全面的に禁止した。","choices":["正しい","誤り"],"answer":1,"explanation":"大気圏内、宇宙空間、水中の核実験を禁止したが、一定の地下核実験は禁止の対象外だった。"},
     {"id":"s-class-261204-seikei-security-q2","number":2,"kind":"true-false","language":"ja","prompt":"IAEAの保障措置は、原子力の平和利用のための核物質が軍事目的に転用されていないかを確認する。","choices":["正しい","誤り"],"answer":0,"explanation":"申告や査察を通じて、核物質・原子力活動の平和利用を検証する。"},
     {"id":"s-class-261204-seikei-security-q3","number":3,"kind":"true-false","language":"ja","prompt":"対人地雷禁止やクラスター弾規制に向けた国際的な動きに、NGOは関与しなかった。","choices":["正しい","誤り"],"answer":1,"explanation":"NGOは被害の実態を調査・周知し、世論形成や条約制定の働きかけに関与した。"},
-    {"id":"s-class-261204-seikei-security-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本国憲法9条には、戦争の放棄に関する規定がある。","choices":["正しい","誤り"],"answer":0,"explanation":"第1項は国際紛争を解決する手段としての戦争、武力による威嚇または武力の行使の放棄を規定する。"},
-    {"id":"s-class-261204-seikei-security-q5","number":5,"kind":"true-false","language":"ja","prompt":"非核三原則は「核兵器を持たず、つくらず、輸出せず」である。","choices":["正しい","誤り"],"answer":1,"explanation":"非核三原則は「持たず、つくらず、持ち込ませず」である。"},
-    {"id":"s-class-261204-seikei-security-q6","number":6,"kind":"true-false","language":"ja","prompt":"自衛隊より前に、警察予備隊が発足した。","choices":["正しい","誤り"],"answer":0,"explanation":"朝鮮戦争が始まった1950年に警察予備隊が発足し、その後の保安隊などを経て1954年に自衛隊が発足した。"},
-    {"id":"s-class-261204-seikei-security-q7","number":7,"kind":"true-false","language":"ja","prompt":"防衛出動は国会の承認を必要とする場合が一切ない。","choices":["正しい","誤り"],"answer":1,"explanation":"原則として事前の国会承認が必要で、特に緊急の場合の事後承認という例外がある。"},
-    {"id":"s-class-261204-seikei-security-q8","number":8,"kind":"true-false","language":"ja","prompt":"1992年成立のPKO協力法は、日本が国連の平和維持活動などに協力するための枠組みを定めた。","choices":["正しい","誤り"],"answer":0,"explanation":"国際平和協力業務として人員や物資の協力を行う制度を設けた。"},
-    {"id":"s-class-261204-seikei-security-q9","number":9,"kind":"true-false","language":"ja","prompt":"日本の文民統制では、自衛隊が国会・内閣などの統制を受けずに政策を決定する。","choices":["正しい","誤り"],"answer":1,"explanation":"自衛隊を民主的な政治の統制下に置く考え方で、憲法は内閣総理大臣と国務大臣を文民とする。"}
+    {"id":"s-class-261204-theme-52-q4","number":4,"kind":"true-false","language":"ja","prompt":"核兵器不拡散条約（NPT）の柱には、原子力の平和利用は含まれない。","choices":["正しい","誤り"],"answer":1,"explanation":"核兵器の不拡散、核軍縮、原子力の平和利用がNPTの三つの柱とされる。"}
   ]},
-  {"id":"s-class-261204-seikei-trade","title":"貿易・国際収支と経済統合","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-53","title":"53 日本の平和主義","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-security-q4","number":1,"kind":"true-false","language":"ja","prompt":"日本国憲法9条には、戦争の放棄に関する規定がある。","choices":["正しい","誤り"],"answer":0,"explanation":"第1項は国際紛争を解決する手段としての戦争、武力による威嚇または武力の行使の放棄を規定する。"},
+    {"id":"s-class-261204-seikei-security-q5","number":2,"kind":"true-false","language":"ja","prompt":"非核三原則は「核兵器を持たず、つくらず、輸出せず」である。","choices":["正しい","誤り"],"answer":1,"explanation":"非核三原則は「持たず、つくらず、持ち込ませず」である。"},
+    {"id":"s-class-261204-seikei-security-q6","number":3,"kind":"true-false","language":"ja","prompt":"自衛隊より前に、警察予備隊が発足した。","choices":["正しい","誤り"],"answer":0,"explanation":"朝鮮戦争が始まった1950年に警察予備隊が発足し、その後の保安隊などを経て1954年に自衛隊が発足した。"},
+    {"id":"s-class-261204-theme-53-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本国憲法の前文には、全世界の国民が平和のうちに生存する権利を有するという考え方が示されている。","choices":["正しい","誤り"],"answer":0,"explanation":"戦争放棄を規定する9条とともに、憲法の平和主義を理解する手がかりになる。"}
+  ]},
+  {"id":"s-class-261204-theme-54","title":"54 日本の安全保障をめぐる諸問題","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-security-q7","number":1,"kind":"true-false","language":"ja","prompt":"防衛出動は国会の承認を必要とする場合が一切ない。","choices":["正しい","誤り"],"answer":1,"explanation":"原則として事前の国会承認が必要で、特に緊急の場合の事後承認という例外がある。"},
+    {"id":"s-class-261204-seikei-security-q8","number":2,"kind":"true-false","language":"ja","prompt":"1992年成立のPKO協力法は、日本が国連の平和維持活動などに協力するための枠組みを定めた。","choices":["正しい","誤り"],"answer":0,"explanation":"国際平和協力業務として人員や物資の協力を行う制度を設けた。"},
+    {"id":"s-class-261204-seikei-security-q9","number":3,"kind":"true-false","language":"ja","prompt":"日本の文民統制では、自衛隊が国会・内閣などの統制を受けずに政策を決定する。","choices":["正しい","誤り"],"answer":1,"explanation":"自衛隊を民主的な政治の統制下に置く考え方で、憲法は内閣総理大臣と国務大臣を文民とする。"},
+    {"id":"s-class-261204-theme-54-q4","number":4,"kind":"true-false","language":"ja","prompt":"日米安全保障条約の締約国に対する武力攻撃への共同対処は、条文上、日本の施政下にある領域に限定されていない。","choices":["正しい","誤り"],"answer":1,"explanation":"条約5条の共同対処は、日本の施政下にある領域における、いずれか一方に対する武力攻撃に関する規定である。"}
+  ]},
+  {"id":"s-class-261204-theme-55","title":"55 貿易と国際収支","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
     {"id":"s-class-261204-seikei-trade-q1","number":1,"kind":"true-false","language":"ja","prompt":"リカードの比較生産費説では、一国がすべての財で絶対優位を持つ場合でも、比較優位に基づく分業で貿易利益が生まれ得る。","choices":["正しい","誤り"],"answer":0,"explanation":"各国が、他の財を断念する費用である機会費用が相対的に低い財に特化することで、全体の生産可能性を広げられる。"},
     {"id":"s-class-261204-seikei-trade-q2","number":2,"kind":"true-false","language":"ja","prompt":"日本の居住者が海外から受け取る利子・配当は、国際収支の貿易収支に計上される。","choices":["正しい","誤り"],"answer":1,"explanation":"海外からの利子・配当などは第一次所得収支。商品の輸出入は貿易収支に計上される。"},
     {"id":"s-class-261204-seikei-trade-q3","number":3,"kind":"true-false","language":"ja","prompt":"経常収支には、貿易・サービス収支のほか、第一次所得収支と第二次所得収支が含まれる。","choices":["正しい","誤り"],"answer":0,"explanation":"投資収益や雇用者報酬は第一次所得収支、対価のない経常的な資金移転などは第二次所得収支に入る。"},
     {"id":"s-class-261204-seikei-trade-q4","number":4,"kind":"true-false","language":"ja","prompt":"1ドルが100円から150円になる変化は、円高・ドル安である。","choices":["正しい","誤り"],"answer":1,"explanation":"同じ1ドルを買うために150円を要するので、円の対ドル価値が下がった円安・ドル高である。"},
-    {"id":"s-class-261204-seikei-trade-q5","number":5,"kind":"true-false","language":"ja","prompt":"ドル建ての輸入商品の価格が同じなら、円安が進むと円で支払う金額は増える。","choices":["正しい","誤り"],"answer":0,"explanation":"一ドルを買うのに必要な円が増えるため、輸入額を円に換算すると高くなる。"},
-    {"id":"s-class-261204-seikei-trade-q6","number":6,"kind":"true-false","language":"ja","prompt":"ブレトンウッズ体制のもとでは、発足当初から各国通貨の対ドル相場を自由に変動させた。","choices":["正しい","誤り"],"answer":1,"explanation":"各国通貨が対ドル平価を設定し、ドルが金と交換される固定相場制が基本だった。"},
-    {"id":"s-class-261204-seikei-trade-q7","number":7,"kind":"true-false","language":"ja","prompt":"IMFは、国際通貨の安定に努め、国際収支の問題に直面した加盟国に融資を行う。","choices":["正しい","誤り"],"answer":0,"explanation":"国際収支の一時的な困難などへの融資や、加盟国の経済・金融政策の監視を担う。"},
-    {"id":"s-class-261204-seikei-trade-q8","number":8,"kind":"true-false","language":"ja","prompt":"1971年にアメリカがドルと金の交換を停止すると、ブレトンウッズ体制の固定相場制はそのまま安定した。","choices":["正しい","誤り"],"answer":1,"explanation":"金・ドル交換の停止は体制の動揺を決定的にし、スミソニアン合意を経て主要国は変動相場制に移行した。"},
-    {"id":"s-class-261204-seikei-trade-q9","number":9,"kind":"true-false","language":"ja","prompt":"WTOの紛争解決制度は、加盟国間で貿易協定の適用をめぐる対立を処理する仕組みである。","choices":["正しい","誤り"],"answer":0,"explanation":"GATTを引き継いだWTOはルールの対象を広げ、協定違反などを審査する枠組みを設けた。"},
-    {"id":"s-class-261204-seikei-trade-q10","number":10,"kind":"true-false","language":"ja","prompt":"欧州石炭鉄鋼共同体（ECSC）は、EUが発足した後に作られた。","choices":["正しい","誤り"],"answer":1,"explanation":"ECSCが先に石炭と鉄鋼の共同管理を進め、欧州経済共同体や欧州共同体を経てEUへと統合が進んだ。"},
-    {"id":"s-class-261204-seikei-trade-q11","number":11,"kind":"true-false","language":"ja","prompt":"EU加盟国がすべて共通通貨ユーロを使用しているわけではない。","choices":["正しい","誤り"],"answer":0,"explanation":"ユーロを採用する国々がユーロ圏を構成し、EU加盟国でも採用していない国がある。"},
-    {"id":"s-class-261204-seikei-trade-q12","number":12,"kind":"true-false","language":"ja","prompt":"APECは、すべての参加国・地域に拘束力のある共通関税を課す関税同盟である。","choices":["正しい","誤り"],"answer":1,"explanation":"APECはアジア太平洋の経済協力の枠組みで、コンセンサスや自主性を重視する。"}
+    {"id":"s-class-261204-seikei-trade-q5","number":5,"kind":"true-false","language":"ja","prompt":"ドル建ての輸入商品の価格が同じなら、円安が進むと円で支払う金額は増える。","choices":["正しい","誤り"],"answer":0,"explanation":"一ドルを買うのに必要な円が増えるため、輸入額を円に換算すると高くなる。"}
   ]},
-  {"id":"s-class-261204-seikei-development","title":"南北問題・国際経済と日本","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-56","title":"56 戦後国際経済の動向","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-trade-q6","number":1,"kind":"true-false","language":"ja","prompt":"ブレトンウッズ体制のもとでは、発足当初から各国通貨の対ドル相場を自由に変動させた。","choices":["正しい","誤り"],"answer":1,"explanation":"各国通貨が対ドル平価を設定し、ドルが金と交換される固定相場制が基本だった。"},
+    {"id":"s-class-261204-seikei-trade-q7","number":2,"kind":"true-false","language":"ja","prompt":"IMFは、国際通貨の安定に努め、国際収支の問題に直面した加盟国に融資を行う。","choices":["正しい","誤り"],"answer":0,"explanation":"国際収支の一時的な困難などへの融資や、加盟国の経済・金融政策の監視を担う。"},
+    {"id":"s-class-261204-seikei-trade-q8","number":3,"kind":"true-false","language":"ja","prompt":"1971年にアメリカがドルと金の交換を停止すると、ブレトンウッズ体制の固定相場制はそのまま安定した。","choices":["正しい","誤り"],"answer":1,"explanation":"金・ドル交換の停止は体制の動揺を決定的にし、スミソニアン合意を経て主要国は変動相場制に移行した。"},
+    {"id":"s-class-261204-seikei-trade-q9","number":4,"kind":"true-false","language":"ja","prompt":"WTOの紛争解決制度は、加盟国間で貿易協定の適用をめぐる対立を処理する仕組みである。","choices":["正しい","誤り"],"answer":0,"explanation":"GATTを引き継いだWTOはルールの対象を広げ、協定違反などを審査する枠組みを設けた。"}
+  ]},
+  {"id":"s-class-261204-theme-57","title":"57 経済統合の進展","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-trade-q10","number":1,"kind":"true-false","language":"ja","prompt":"欧州石炭鉄鋼共同体（ECSC）は、EUが発足した後に作られた。","choices":["正しい","誤り"],"answer":1,"explanation":"ECSCが先に石炭と鉄鋼の共同管理を進め、欧州経済共同体や欧州共同体を経てEUへと統合が進んだ。"},
+    {"id":"s-class-261204-seikei-trade-q11","number":2,"kind":"true-false","language":"ja","prompt":"EU加盟国がすべて共通通貨ユーロを使用しているわけではない。","choices":["正しい","誤り"],"answer":0,"explanation":"ユーロを採用する国々がユーロ圏を構成し、EU加盟国でも採用していない国がある。"},
+    {"id":"s-class-261204-seikei-trade-q12","number":3,"kind":"true-false","language":"ja","prompt":"APECは、すべての参加国・地域に拘束力のある共通関税を課す関税同盟である。","choices":["正しい","誤り"],"answer":1,"explanation":"APECはアジア太平洋の経済協力の枠組みで、コンセンサスや自主性を重視する。"},
+    {"id":"s-class-261204-theme-57-q4","number":4,"kind":"true-false","language":"ja","prompt":"関税同盟では、加盟国間の関税をなくすことに加え、域外に対して共通の関税を設ける。","choices":["正しい","誤り"],"answer":0,"explanation":"域内で関税をなくすだけの自由貿易地域と比べ、域外に対する通商政策の共通化が進む。"}
+  ]},
+  {"id":"s-class-261204-theme-58","title":"58 南北問題と国際経済における日本の役割","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
     {"id":"s-class-261204-seikei-development-q1","number":1,"kind":"true-false","language":"ja","prompt":"モノカルチャー経済は、少数の一次産品の生産・輸出に経済が大きく依存する状態を指す。","choices":["正しい","誤り"],"answer":0,"explanation":"輸出先の需要や世界価格の変化によって、国内の所得や外貨収入が大きく変動しやすい。"},
     {"id":"s-class-261204-seikei-development-q2","number":2,"kind":"true-false","language":"ja","prompt":"UNCTADは、先進工業国だけの通貨統合を進めるために設立された。","choices":["正しい","誤り"],"answer":1,"explanation":"国連貿易開発会議は、貿易や開発に関する途上国の課題を扱うため1964年に設立された。"},
     {"id":"s-class-261204-seikei-development-q3","number":3,"kind":"true-false","language":"ja","prompt":"ODAには、途上国への技術協力のほか、無償資金協力や条件を満たす有償資金協力が含まれる。","choices":["正しい","誤り"],"answer":0,"explanation":"政府などが行う開発目的の援助であり、資金供与だけでなく技術協力も含む。"},
-    {"id":"s-class-261204-seikei-development-q4","number":4,"kind":"true-false","language":"ja","prompt":"ODAの国際的な量の目標は、各国がGDPの7％を援助に充てることである。","choices":["正しい","誤り"],"answer":1,"explanation":"国連で掲げられてきた目標は、先進国の政府開発援助をGNIの0.7％とすること。"},
-    {"id":"s-class-261204-seikei-development-q5","number":5,"kind":"true-false","language":"ja","prompt":"日本は1960年代に貿易の自由化を進め、1964年にOECDに加盟した。","choices":["正しい","誤り"],"answer":0,"explanation":"1964年にはIMF8条国にも移行した。これらは戦後日本が国際経済体制に本格的に加わる節目となった。"},
-    {"id":"s-class-261204-seikei-development-q6","number":6,"kind":"true-false","language":"ja","prompt":"1980年代の日本とアメリカの貿易摩擦では、自動車の輸出が問題になることはなかった。","choices":["正しい","誤り"],"answer":1,"explanation":"日本車の対米輸出拡大は争点の一つとなり、日本は1981年に対米自動車輸出の自主規制を始めた。"},
-    {"id":"s-class-261204-seikei-development-q7","number":7,"kind":"true-false","language":"ja","prompt":"企業が外国に工場を建てて自ら経営することは、直接投資の一例である。","choices":["正しい","誤り"],"answer":0,"explanation":"経営への継続的な関与を伴う投資であり、主に利回りを目的とする証券投資と区別する。"},
-    {"id":"s-class-261204-seikei-development-q8","number":8,"kind":"true-false","language":"ja","prompt":"海外生産が増えれば、国内の生産と雇用はどの産業でも必ず増加する。","choices":["正しい","誤り"],"answer":1,"explanation":"海外移転は国内の製造工程や雇用を減らす場合がある一方、国内の研究・管理部門などに別の効果も生じ得る。"}
+    {"id":"s-class-261204-seikei-development-q4","number":4,"kind":"true-false","language":"ja","prompt":"ODAの国際的な量の目標は、各国がGDPの7％を援助に充てることである。","choices":["正しい","誤り"],"answer":1,"explanation":"国連で掲げられてきた目標は、先進国の政府開発援助をGNIの0.7％とすること。"}
   ]},
-  {"id":"s-class-261204-seikei-environment","title":"地球環境・資源と探究","collection":"12月4日 写真教材","questions": [
+  {"id":"s-class-261204-theme-59","title":"59 国際経済と日本経済","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
+    {"id":"s-class-261204-seikei-development-q5","number":1,"kind":"true-false","language":"ja","prompt":"日本は1960年代に貿易の自由化を進め、1964年にOECDに加盟した。","choices":["正しい","誤り"],"answer":0,"explanation":"1964年にはIMF8条国にも移行した。これらは戦後日本が国際経済体制に本格的に加わる節目となった。"},
+    {"id":"s-class-261204-seikei-development-q6","number":2,"kind":"true-false","language":"ja","prompt":"1980年代の日本とアメリカの貿易摩擦では、自動車の輸出が問題になることはなかった。","choices":["正しい","誤り"],"answer":1,"explanation":"日本車の対米輸出拡大は争点の一つとなり、日本は1981年に対米自動車輸出の自主規制を始めた。"},
+    {"id":"s-class-261204-seikei-development-q7","number":3,"kind":"true-false","language":"ja","prompt":"企業が外国に工場を建てて自ら経営することは、直接投資の一例である。","choices":["正しい","誤り"],"answer":0,"explanation":"経営への継続的な関与を伴う投資であり、主に利回りを目的とする証券投資と区別する。"},
+    {"id":"s-class-261204-seikei-development-q8","number":4,"kind":"true-false","language":"ja","prompt":"海外生産が増えれば、国内の生産と雇用はどの産業でも必ず増加する。","choices":["正しい","誤り"],"answer":1,"explanation":"海外移転は国内の製造工程や雇用を減らす場合がある一方、国内の研究・管理部門などに別の効果も生じ得る。"}
+  ]},
+  {"id":"s-class-261204-theme-60","title":"60 地球環境問題と資源・エネルギー問題","collection":"12月4日 写真教材","chapter":"国際社会","questions": [
     {"id":"s-class-261204-seikei-environment-q1","number":1,"kind":"true-false","language":"ja","prompt":"モントリオール議定書は、主として二酸化炭素の排出量を規制するための制度である。","choices":["正しい","誤り"],"answer":1,"explanation":"主な目的は、オゾン層を破壊するフロン類などの生産・消費を規制することである。"},
     {"id":"s-class-261204-seikei-environment-q2","number":2,"kind":"true-false","language":"ja","prompt":"気候変動枠組条約のもとで採択された京都議定書は、先進国などに温室効果ガスの削減目標を課した。","choices":["正しい","誤り"],"answer":0,"explanation":"国ごとの数量目標や排出量取引などの仕組みを規定した。"},
     {"id":"s-class-261204-seikei-environment-q3","number":3,"kind":"true-false","language":"ja","prompt":"1992年の地球サミットで採択されたアジェンダ21は、国連の平和維持活動の軍事規則である。","choices":["正しい","誤り"],"answer":1,"explanation":"環境と開発に関する持続可能な行動計画で、国や地域、自治体などが取り組む課題を示した。"},
-    {"id":"s-class-261204-seikei-environment-q4","number":4,"kind":"true-false","language":"ja","prompt":"再生可能エネルギーには、太陽光や風力を利用する発電が含まれる。","choices":["正しい","誤り"],"answer":0,"explanation":"繰り返し利用できる自然のエネルギーを用いる。太陽光や風力では変動する発電量をどう調整するかも課題となる。"},
-    {"id":"s-class-261204-seikei-environment-q5","number":5,"kind":"true-false","language":"ja","prompt":"ブレインストーミングでは、出された案をすぐに批判して数を減らすことが基本である。","choices":["正しい","誤り"],"answer":1,"explanation":"発想の段階では評価や批判を控え、多くの案を出し、互いの案を組み合わせたり発展させたりする。"},
-    {"id":"s-class-261204-seikei-environment-q6","number":6,"kind":"true-false","language":"ja","prompt":"ネット上の情報を使うときは、発信者や根拠を調べ、他の資料と照合するとよい。","choices":["正しい","誤り"],"answer":0,"explanation":"根拠が確かかを検討することは、情報を批判的に活用するメディア・リテラシーに含まれる。"},
-    {"id":"s-class-261204-seikei-environment-q7","number":7,"kind":"true-false","language":"ja","prompt":"大人数に同じ質問項目を配って回答を集める方法は、通常、インタビュー調査と呼ぶ。","choices":["正しい","誤り"],"answer":1,"explanation":"統一した質問票を配って回答を集計するのはアンケート調査。インタビューは、聞き取りを通じて考えや経験の詳しい内容を調べられる。"},
-    {"id":"s-class-261204-seikei-environment-q8","number":8,"kind":"true-false","language":"ja","prompt":"年度ごとの数値の推移を読み取るには、一般に円グラフより折れ線グラフが向いている。","choices":["正しい","誤り"],"answer":0,"explanation":"折れ線は時間に沿う増減や傾向を示しやすく、円グラフは一時点の構成割合を表すのに向く。"},
-    {"id":"s-class-261204-seikei-environment-q9","number":9,"kind":"true-false","language":"ja","prompt":"ディベートでは、主張を裏付ける理由や根拠を示さず、参加者の印象だけで意見を交わす。","choices":["正しい","誤り"],"answer":1,"explanation":"一定のルールのもとで肯定・否定などの立場を分け、根拠を示して論じ合う。"}
+    {"id":"s-class-261204-seikei-environment-q4","number":4,"kind":"true-false","language":"ja","prompt":"再生可能エネルギーには、太陽光や風力を利用する発電が含まれる。","choices":["正しい","誤り"],"answer":0,"explanation":"繰り返し利用できる自然のエネルギーを用いる。太陽光や風力では変動する発電量をどう調整するかも課題となる。"}
   ]},
   {"id":"s-center-seikei-2020-main","title":"2020年度 センター試験 本試験","collection":"センター試験 本試験","questions":[
     {"id":"s-center-seikei-2020-main-q1","number":1,"kind":"booklet-mark","language":"ja","prompt":"第1問 問1（解答番号 1）","label":"2020年度 本試験 · 第1問 問1（解答番号 1）","booklet":{"id":"2020-main","page":2,"intro":1},"choices":["①","②","③","④","⑤","⑥","⑦","⑧","⑨"],"answer":1,"answerNote":{"name":"大学受験の森","url":"https://juken-library.com/center-2020-honshiken-seiji-keizai-kaisetsu/","summary":"ウェーバーの正統性三類型は合法的・伝統的・カリスマ的で、ポリスは含まれない。"}},

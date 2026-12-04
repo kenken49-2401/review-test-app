@@ -66,6 +66,125 @@
     "answerUrl": "https://xs190437.xsrv.jp/common-test/2010/main/2010_ContemporarySociety_main_answers.pdf"
   }
 },"sections":[
+  {"id":"s-class-261204-theme-01","title":"01 現代社会に生きる青年","collection":"12月4日 写真教材","chapter":"公共的な空間を作る私たち","questions": [
+    {"id":"s-class-261204-seikei-youth-q1","number":1,"kind":"true-false","language":"ja","prompt":"成人式のように、社会における立場の変化を示す儀礼を通過儀礼という。","choices":["正しい","誤り"],"answer":0,"explanation":"誕生・成人・結婚など人生の節目に行われ、新しい社会的な立場への移行を示す。"},
+    {"id":"s-class-261204-seikei-youth-q2","number":2,"kind":"true-false","language":"ja","prompt":"ルソーは青年期を「第二反抗期」と呼んだことで知られる。","choices":["正しい","誤り"],"answer":1,"explanation":"ルソーは『エミール』で青年期を「第二の誕生」ととらえた。青年期の親からの自立に伴う反抗は、第二反抗期という別の概念である。"},
+    {"id":"s-class-261204-seikei-youth-q3","number":3,"kind":"true-false","language":"ja","prompt":"エリクソンは、青年期の発達課題としてアイデンティティの確立を挙げた。","choices":["正しい","誤り"],"answer":0,"explanation":"これまでの経験や周囲との関係を踏まえ、自分が何者で、どのように生きるかについて一貫した感覚を育てることを指す。"},
+    {"id":"s-class-261204-seikei-youth-q4","number":4,"kind":"true-false","language":"ja","prompt":"レヴィンによる青年期の「境界人」とは、すでに大人の集団に完全に所属した人のことである。","choices":["正しい","誤り"],"answer":1,"explanation":"子どもと大人のどちらの集団にも十分に所属しない過渡的な位置にある人を指す。"},
+    {"id":"s-class-261204-seikei-youth-q5","number":5,"kind":"true-false","language":"ja","prompt":"欲求を直接満たす代わりに、そのエネルギーを芸術など社会的に認められる活動に向けることを昇華という。","choices":["正しい","誤り"],"answer":0,"explanation":"昇華は防衛機制の一つで、欲求を別の価値ある活動に振り向ける。"},
+    {"id":"s-class-261204-seikei-youth-q6","number":6,"kind":"true-false","language":"ja","prompt":"広い意味でのキャリアは、就職した後の職歴に限られる。","choices":["正しい","誤り"],"answer":1,"explanation":"広義のキャリアには家庭生活や学校生活、地域活動などでの生き方や経験も含まれる。"}
+  ]},
+  {"id":"s-class-261204-theme-02","title":"02 社会的な関係の中で生きる人間","collection":"12月4日 写真教材","chapter":"公共的な空間を作る私たち","questions": [
+    {"id":"s-class-261204-seikei-youth-q7","number":1,"kind":"true-false","language":"ja","prompt":"ミルの他者危害の原則によれば、本人を本人自身から守ることだけでは、本人の自由を強制的に制限する理由にならない。","choices":["正しい","誤り"],"answer":0,"explanation":"自由を強制的に制限できる根拠は、他者への危害を防ぐことにあるとした。"},
+    {"id":"s-class-261204-seikei-youth-q8","number":2,"kind":"true-false","language":"ja","prompt":"医療で本人が説明を受け、自分で治療を選ぶ権利をパターナリズムという。","choices":["正しい","誤り"],"answer":1,"explanation":"これは自己決定の考え方。パターナリズムは、本人の利益を理由に他者が本人の選択に介入する考え方である。"},
+    {"id":"s-class-261204-seikei-youth-q9","number":3,"kind":"true-false","language":"ja","prompt":"ハーバーマスは、対等な人々の討議による合意を重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"立場や権力によらず、互いに理由を示して理解し合う対話が、社会的な合意形成を支えると考えた。"},
+    {"id":"s-class-261204-theme-02-q4","number":4,"kind":"true-false","language":"ja","prompt":"アーレントは、人々が言葉や行為を通して他者と関わる公共の領域を重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"異なる人々が集い、共通の問題を語り合って行動することに公共性を見いだした。"}
+  ]},
+  {"id":"s-class-261204-theme-03","title":"03 選択・判断の手がかりとなる考え方","collection":"12月4日 写真教材","chapter":"人間のあり方・生き方と倫理","questions": [
+    {"id":"s-class-261204-seikei-ethics-q1","number":1,"kind":"true-false","language":"ja","prompt":"功利主義では、行為の結果が人々にもたらす幸福の大きさを考慮しない。","choices":["正しい","誤り"],"answer":1,"explanation":"ベンサムらの功利主義は、行為や制度がもたらす幸福や苦痛という結果を重視する。"},
+    {"id":"s-class-261204-seikei-ethics-q2","number":2,"kind":"true-false","language":"ja","prompt":"カントは、人を単なる手段としてだけでなく、同時に目的として扱うべきだと考えた。","choices":["正しい","誤り"],"answer":0,"explanation":"人には、自律する人格として他の目的のためだけには利用されない尊厳があると考えた。"},
+    {"id":"s-class-261204-seikei-ethics-q3","number":3,"kind":"true-false","language":"ja","prompt":"ロールズの「無知のヴェール」の下では、自分の所得や社会的地位を知ったうえで社会の原則を選ぶ。","choices":["正しい","誤り"],"answer":1,"explanation":"自分が社会のどの立場になるかを知らない条件で原則を選ぶという思考実験で、公平な判断を促す。"},
+    {"id":"s-class-261204-theme-03-q4","number":4,"kind":"true-false","language":"ja","prompt":"ベンサムは、快楽や苦痛の大きさを行為の評価に結びつけた。","choices":["正しい","誤り"],"answer":0,"explanation":"快楽の強度や持続時間などを考え、関係する人々の幸福全体がどう変わるかを見ようとした。"}
+  ]},
+  {"id":"s-class-261204-theme-04","title":"04 環境倫理、生命倫理・医療倫理","collection":"12月4日 写真教材","chapter":"人間のあり方・生き方と倫理","questions": [
+    {"id":"s-class-261204-seikei-ethics-q4","number":1,"kind":"true-false","language":"ja","prompt":"患者が医療内容の説明を受け、理解したうえで治療に同意する手続をインフォームド・コンセントという。","choices":["正しい","誤り"],"answer":0,"explanation":"患者が利益・危険性・代替手段を知り、自ら治療を選べるようにする仕組みである。"},
+    {"id":"s-class-261204-seikei-ethics-q5","number":2,"kind":"true-false","language":"ja","prompt":"持続可能な開発では、将来世代への影響は考えず、現在世代の需要だけに応える。","choices":["正しい","誤り"],"answer":1,"explanation":"将来世代がニーズを満たす能力を損なわずに、現在世代のニーズを満たす開発を指す。"},
+    {"id":"s-class-261204-seikei-ethics-q6","number":3,"kind":"true-false","language":"ja","prompt":"iPS細胞は、体細胞から作製できる多能性幹細胞である。","choices":["正しい","誤り"],"answer":0,"explanation":"体細胞を初期化して作り、さまざまな細胞へ分化できる性質を持たせる。"},
+    {"id":"s-class-261204-theme-04-q4","number":4,"kind":"true-false","language":"ja","prompt":"生命倫理でいうQOLは、延命できた期間だけで生命を評価する考え方である。","choices":["正しい","誤り"],"answer":1,"explanation":"QOLは生活の質を意味し、患者の苦痛や日常生活、本人が大切にすることも含めて考える。"}
+  ]},
+  {"id":"s-class-261204-theme-05","title":"05 先哲の思想① 哲学と人間としてのあり方・生き方、世界三大宗教","collection":"12月4日 写真教材","chapter":"人間のあり方・生き方と倫理","questions": [
+    {"id":"s-class-261204-seikei-ethics-q7","number":1,"kind":"true-false","language":"ja","prompt":"ソクラテスは、自分が知らないことを自覚する必要はないと説いた。","choices":["正しい","誤り"],"answer":1,"explanation":"無知の自覚を出発点として、対話で自分や相手の考えを吟味した。"},
+    {"id":"s-class-261204-seikei-ethics-q8","number":2,"kind":"true-false","language":"ja","prompt":"アリストテレスの配分的正義は、地位や財などを一定の基準に応じて配分することに関わる。","choices":["正しい","誤り"],"answer":0,"explanation":"配分的正義は比例に基づく配分を扱う。取引や損害で生じた不均衡を正すのは矯正的正義である。"},
+    {"id":"s-class-261204-seikei-ethics-q9","number":3,"kind":"true-false","language":"ja","prompt":"ブッダは、苦しみをなくすには欲望や執着を強めればよいと説いた。","choices":["正しい","誤り"],"answer":1,"explanation":"仏教の四諦では、執着を生む渇愛を苦の原因ととらえ、その原因をなくす道を説く。"},
+    {"id":"s-class-261204-theme-05-q4","number":4,"kind":"true-false","language":"ja","prompt":"仏教の八正道は、苦しみを滅するための実践の道として説かれる。","choices":["正しい","誤り"],"answer":0,"explanation":"正しい見方や言葉、行いなど八つの実践を指す。四諦のうち、道諦で示される。"},
+    {"id":"s-class-261204-theme-05-q5","number":5,"kind":"true-false","language":"ja","prompt":"イスラームでアッラーとは、ムハンマドと並ぶ複数の神のうちの一柱を指す。","choices":["正しい","誤り"],"answer":1,"explanation":"イスラームは唯一神アッラーを信仰し、ムハンマドを預言者とする。"},
+    {"id":"s-class-261204-theme-05-q6","number":6,"kind":"true-false","language":"ja","prompt":"キリスト教では、イエスは神への愛と隣人への愛を重視したとされる。","choices":["正しい","誤り"],"answer":0,"explanation":"隣人への愛は、他者との関係や行いを考えるうえで重要な教えになっている。"}
+  ]},
+  {"id":"s-class-261204-theme-06","title":"06 先哲の思想② 中国の思想、日本の思想","collection":"12月4日 写真教材","chapter":"人間のあり方・生き方と倫理","questions": [
+    {"id":"s-class-261204-seikei-ethics-q10","number":1,"kind":"true-false","language":"ja","prompt":"孟子は性善説、荀子は性悪説を唱えた。","choices":["正しい","誤り"],"answer":0,"explanation":"孟子は人に善の芽が備わると考え、荀子は生まれつきの欲望を礼や学びで整える必要を説いた。"},
+    {"id":"s-class-261204-seikei-ethics-q11","number":2,"kind":"true-false","language":"ja","prompt":"朱子学は、物事の理を究める格物致知を重視する。","choices":["正しい","誤り"],"answer":0,"explanation":"朱熹は、物事に備わる理を学び究めることを、人間の道徳的な修養に結び付けた。"},
+    {"id":"s-class-261204-seikei-ethics-q12","number":3,"kind":"true-false","language":"ja","prompt":"福沢諭吉は、個人が他者に依存して生きることを「独立自尊」と呼んだ。","choices":["正しい","誤り"],"answer":1,"explanation":"独立自尊は、自ら判断して行動し、自分と他者の人格を尊重するという考え方である。"},
+    {"id":"s-class-261204-theme-06-q4","number":4,"kind":"true-false","language":"ja","prompt":"老子は、細かな制度と強制による統治を無為自然と呼んだ。","choices":["正しい","誤り"],"answer":1,"explanation":"無為自然は人為の過剰な介入を避け、道に従って自然のあり方に任せる立場を指す。"}
+  ]},
+  {"id":"s-class-261204-theme-07","title":"07 先哲の思想③ 西洋の近現代思想","collection":"12月4日 写真教材","chapter":"人間のあり方・生き方と倫理","questions": [
+    {"id":"s-class-261204-seikei-ethics-q13","number":1,"kind":"true-false","language":"ja","prompt":"パスカルは、人間の弱さと考える能力を「考える葦」という言葉で表した。","choices":["正しい","誤り"],"answer":0,"explanation":"人間は自然の中で弱い存在でも、自分の弱さや死を自覚して考えられる点に尊厳があるとした。"},
+    {"id":"s-class-261204-seikei-ethics-q14","number":2,"kind":"true-false","language":"ja","prompt":"サルトルにとって「実存が本質に先立つ」とは、人間が生まれる前からその生き方が決まっているという意味である。","choices":["正しい","誤り"],"answer":1,"explanation":"人間はあらかじめ定められた本質に従うのではなく、自らの選択と行動を通じて生き方を形づくるとした。"},
+    {"id":"s-class-261204-seikei-ethics-q15","number":3,"kind":"true-false","language":"ja","prompt":"デューイは、経験を通じて学ぶことを重視した。","choices":["正しい","誤り"],"answer":0,"explanation":"プラグマティズムの立場で、経験の中で問題を見つけ、探究を通して解決することを重視した。"},
+    {"id":"s-class-261204-theme-07-q4","number":4,"kind":"true-false","language":"ja","prompt":"マルクスは、資本主義で生産手段を所有する側と賃金労働する側の区別に意味はないと考えた。","choices":["正しい","誤り"],"answer":1,"explanation":"マルクスは両者の関係を資本主義の分析の中心に置き、階級の対立に着目した。"}
+  ]},
+  {"id":"s-class-261204-theme-08","title":"08 公共空間における協働と民主主義","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-democracy-q1","number":1,"kind":"true-false","language":"ja","prompt":"多数決を用いる民主主義では、少数意見を検討する必要はない。","choices":["正しい","誤り"],"answer":1,"explanation":"討議を通して少数の意見や権利を尊重することも、民主的な意思決定に欠かせない。"},
+    {"id":"s-class-261204-seikei-democracy-q2","number":2,"kind":"true-false","language":"ja","prompt":"代議制では、主権者が選挙で代表者を選び、代表者が議会などで意思決定する。","choices":["正しい","誤り"],"answer":0,"explanation":"有権者自身が個々の案件を直接決める直接民主制と区別される。"},
+    {"id":"s-class-261204-seikei-democracy-q3","number":3,"kind":"true-false","language":"ja","prompt":"コモンズとは、地域共同体などで共同利用・管理される資源を指すことがある。","choices":["正しい","誤り"],"answer":0,"explanation":"共有の森林・水・漁場などが例で、利用のルールと資源の持続性が課題になる。"},
+    {"id":"s-class-261204-theme-08-q4","number":4,"kind":"true-false","language":"ja","prompt":"熟議を重視する民主主義では、決定の前に異なる立場から理由を出し合うことを避ける。","choices":["正しい","誤り"],"answer":1,"explanation":"熟議では、理由を示して意見を交換し、判断を見直したり合意を探ったりする過程を重視する。"}
+  ]},
+  {"id":"s-class-261204-theme-09","title":"09 民主政治の確立と社会契約説","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-democracy-q4","number":1,"kind":"true-false","language":"ja","prompt":"ホッブズは、自然状態を誰も争わない安定した社会と考えた。","choices":["正しい","誤り"],"answer":1,"explanation":"ホッブズは、共通権力のない自然状態を「万人の万人に対する闘争」と表し、安全を求める社会契約を説いた。"},
+    {"id":"s-class-261204-seikei-democracy-q5","number":2,"kind":"true-false","language":"ja","prompt":"ロックは、政府が人々の権利を侵害したときに人々が抵抗できると考えた。","choices":["正しい","誤り"],"answer":0,"explanation":"政府は生命・自由・財産を守るために権力を信託された存在だと考えた。"},
+    {"id":"s-class-261204-seikei-democracy-q6","number":3,"kind":"true-false","language":"ja","prompt":"ルソーは、人民の主権を代表者に完全に譲り渡せると考えた。","choices":["正しい","誤り"],"answer":1,"explanation":"ルソーの人民主権では、主権は一般意志の行使であり、譲渡や代表ができないとした。"},
+    {"id":"s-class-261204-theme-09-q4","number":4,"kind":"true-false","language":"ja","prompt":"社会契約説は、政治権力の正当性を人々の合意によって説明する。","choices":["正しい","誤り"],"answer":0,"explanation":"ホッブズ・ロック・ルソーは、合意の内容や主権の所在についてそれぞれ異なる考え方を示した。"}
+  ]},
+  {"id":"s-class-261204-theme-10","title":"10 法の支配と立憲主義","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-democracy-q7","number":1,"kind":"true-false","language":"ja","prompt":"立憲主義は、憲法を通じて公権力を制限し、人権を保障する考え方である。","choices":["正しい","誤り"],"answer":0,"explanation":"権力を持つ側も憲法に拘束されることが、恣意的な権力行使を防ぐ。"},
+    {"id":"s-class-261204-seikei-democracy-q8","number":2,"kind":"true-false","language":"ja","prompt":"モンテスキューが論じた権力分立の目的は、立法・行政・司法を一つの機関に集中させることにある。","choices":["正しい","誤り"],"answer":1,"explanation":"権力を分けて相互に抑制させることで、自由を守り権力の濫用を防ぐ。"},
+    {"id":"s-class-261204-theme-10-q3","number":3,"kind":"true-false","language":"ja","prompt":"イギリスのエドワード・コークは、国王も法の下にあるという立場を示した。","choices":["正しい","誤り"],"answer":0,"explanation":"王権を法の上に置かない考え方で、近代における「法の支配」の発展と結びつく。"},
+    {"id":"s-class-261204-theme-10-q4","number":4,"kind":"true-false","language":"ja","prompt":"法の支配では、支配者が作った法律であれば、権力の制約に反していても常に正当とみなす。","choices":["正しい","誤り"],"answer":1,"explanation":"法の支配は、権力を行使する側も法に従い、恣意的な支配を受けないようにする考え方である。"}
+  ]},
+  {"id":"s-class-261204-theme-11","title":"11 人権保障の発達","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-democracy-q9","number":1,"kind":"true-false","language":"ja","prompt":"マグナ・カルタは、中世イギリスで国王の権力にも制限を設ける契機となった。","choices":["正しい","誤り"],"answer":0,"explanation":"1215年の文書で、当時の権利保障は全住民に平等に認めたものではなかったが、王権の制限に意義がある。"},
+    {"id":"s-class-261204-seikei-democracy-q10","number":2,"kind":"true-false","language":"ja","prompt":"ワイマール憲法は、フランス革命の際にフランスで制定された。","choices":["正しい","誤り"],"answer":1,"explanation":"ワイマール憲法は1919年のドイツの憲法で、社会権の保障を掲げた。フランス人権宣言は1789年に採択された。"},
+    {"id":"s-class-261204-seikei-democracy-q11","number":3,"kind":"true-false","language":"ja","prompt":"世界人権宣言は、1948年に国連総会で採択された。","choices":["正しい","誤り"],"answer":0,"explanation":"すべての人に共通する人権の基準を示した宣言で、その後の国際人権規約などにつながった。"},
+    {"id":"s-class-261204-seikei-democracy-q12","number":4,"kind":"true-false","language":"ja","prompt":"世界人権宣言は、それ自体が各国に批准を求める条約である。","choices":["正しい","誤り"],"answer":1,"explanation":"世界人権宣言は国連総会の宣言。批准・加入によって締約国を法的に拘束する国際人権規約とは異なる。"}
+  ]},
+  {"id":"s-class-261204-theme-12","title":"12 世界の主要な政治体制","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-constitution-q1","number":1,"kind":"true-false","language":"ja","prompt":"イギリスでは、内閣は下院の信任を基礎として政権を担う。","choices":["正しい","誤り"],"answer":0,"explanation":"イギリスは議院内閣制をとり、首相は通常、下院で多数を確保できる政党の党首などが務める。"},
+    {"id":"s-class-261204-seikei-constitution-q2","number":2,"kind":"true-false","language":"ja","prompt":"アメリカでは、大統領は連邦議会の通常の不信任決議だけで罷免される。","choices":["正しい","誤り"],"answer":1,"explanation":"大統領と連邦議会は別個の選挙を基盤とする。弾劾と有罪評決は通常の不信任とは別の手続である。"},
+    {"id":"s-class-261204-seikei-constitution-q3","number":3,"kind":"true-false","language":"ja","prompt":"アメリカ大統領は、連邦議会が可決した法案に拒否権を行使できる。","choices":["正しい","誤り"],"answer":0,"explanation":"ただし連邦議会は、上下両院でそれぞれ必要な3分の2の多数を得て再可決すれば拒否権を覆せる。"},
+    {"id":"s-class-261204-theme-12-q4","number":4,"kind":"true-false","language":"ja","prompt":"アメリカの大統領が条約を批准する際、上院は関与しない。","choices":["正しい","誤り"],"answer":1,"explanation":"アメリカ憲法では、条約の締結には上院の出席議員の3分の2以上による助言と同意が必要である。"}
+  ]},
+  {"id":"s-class-261204-theme-13","title":"13 日本国憲法の制定とその基本原理","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-constitution-q4","number":1,"kind":"true-false","language":"ja","prompt":"日本国憲法は、天皇に国政を決定する権能を認めている。","choices":["正しい","誤り"],"answer":1,"explanation":"天皇は日本国と日本国民統合の象徴であり、憲法に定める国事行為のみを行い、国政に関する権能を持たない。"},
+    {"id":"s-class-261204-seikei-constitution-q5","number":2,"kind":"true-false","language":"ja","prompt":"日本国憲法は、1946年に公布され、1947年に施行された。","choices":["正しい","誤り"],"answer":0,"explanation":"公布日は1946年11月3日、施行日は1947年5月3日である。"},
+    {"id":"s-class-261204-seikei-constitution-q6","number":3,"kind":"true-false","language":"ja","prompt":"日本国憲法の改正は、各議院の出席議員の過半数だけで発議できる。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法96条により、各議院の総議員の3分の2以上の賛成による発議と、国民投票などでの過半数の承認が必要である。"},
+    {"id":"s-class-261204-theme-13-q4","number":4,"kind":"true-false","language":"ja","prompt":"大日本帝国憲法の下での天皇の地位は、日本国憲法の象徴天皇制とは異なる。","choices":["正しい","誤り"],"answer":0,"explanation":"大日本帝国憲法は天皇に統治権を総攬する地位を認めた。日本国憲法では国民主権の下で天皇を象徴とする。"}
+  ]},
+  {"id":"s-class-261204-theme-14","title":"14 基本的人権と新しい人権① 平等権、自由権（精神の自由）","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-constitution-q7","number":1,"kind":"true-false","language":"ja","prompt":"日本国憲法14条は、法の下の平等を定めている。","choices":["正しい","誤り"],"answer":0,"explanation":"人種・信条・性別・社会的身分・門地により、政治的・経済的・社会的関係で差別されないことを定める。"},
+    {"id":"s-class-261204-seikei-constitution-q8","number":2,"kind":"true-false","language":"ja","prompt":"日本国憲法が保障する表現の自由には、報道や出版の自由は含まれない。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法21条は集会、結社、言論、出版その他一切の表現の自由を保障する。報道の自由もそこに含まれる。"},
+    {"id":"s-class-261204-seikei-constitution-q9","number":3,"kind":"true-false","language":"ja","prompt":"日本国憲法は、国やその機関が宗教教育その他の宗教的活動をすることを禁じている。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法20条は個人の信教の自由を保障し、国やその機関に対する宗教的活動の制限も定める。"},
+    {"id":"s-class-261204-theme-14-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本国憲法は、行政機関が出版物の発表前に内容を検閲することを広く認めている。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法21条2項は検閲の禁止を定め、言論や出版の自由を守っている。"}
+  ]},
+  {"id":"s-class-261204-theme-15","title":"15 基本的人権と新しい人権② 自由権（人身の自由と経済の自由）","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-rights-q1","number":1,"kind":"true-false","language":"ja","prompt":"日本国憲法では、被告人に自己に不利益な供述を強制できる。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法38条は自己に不利益な供述の強要を禁止し、強制などによる自白の証拠能力も否定する。"},
+    {"id":"s-class-261204-seikei-rights-q2","number":2,"kind":"true-false","language":"ja","prompt":"日本国憲法は、公共のために私有財産を用いるときは正当な補償が必要だと定めている。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法29条3項の規定。財産権を保障しつつ、正当な補償の下で公共のために利用できる。"},
+    {"id":"s-class-261204-seikei-rights-q3","number":3,"kind":"true-false","language":"ja","prompt":"人身の自由とは、居住地や職業を選ぶ自由だけを指す。","choices":["正しい","誤り"],"answer":1,"explanation":"人身の自由は、不当な逮捕・拘禁・処罰から身体を守る保障。居住・移転や職業選択は主に経済活動の自由として整理される。"},
+    {"id":"s-class-261204-theme-15-q4","number":4,"kind":"true-false","language":"ja","prompt":"日本国憲法は、何人も奴隷的拘束を受けないと定める。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法18条は奴隷的拘束を禁じ、犯罪による処罰の場合を除いて、意に反する苦役も禁じている。"}
+  ]},
+  {"id":"s-class-261204-theme-16","title":"16 基本的人権と新しい人権③ 社会権","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-rights-q4","number":1,"kind":"true-false","language":"ja","prompt":"生存権は、健康で文化的な最低限度の生活を営む権利である。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法25条は生存権を定め、国に社会福祉、社会保障及び公衆衛生の向上・増進に努めることを求める。"},
+    {"id":"s-class-261204-seikei-rights-q5","number":2,"kind":"true-false","language":"ja","prompt":"日本国憲法では、労働三権の内容は労働者の団結権、教育を受ける権利、納税の義務である。","choices":["正しい","誤り"],"answer":1,"explanation":"労働三権は団結権、団体交渉権、団体行動権で、憲法28条に定められている。"},
+    {"id":"s-class-261204-seikei-rights-q6","number":3,"kind":"true-false","language":"ja","prompt":"義務教育の無償は、日本国憲法に規定されている。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法26条は教育を受ける権利と、保護する子どもに普通教育を受けさせる義務を定め、義務教育を無償とする。"},
+    {"id":"s-class-261204-theme-16-q4","number":4,"kind":"true-false","language":"ja","prompt":"労働条件の基準は、憲法上、使用者が法律と関係なく決めることとされている。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法27条2項は賃金・就業時間・休息など労働条件の基準は法律で定めるとしている。"}
+  ]},
+  {"id":"s-class-261204-theme-17","title":"17 基本的人権と新しい人権④ 基本的人権を確保するための権利と公共の福祉","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-rights-q7","number":1,"kind":"true-false","language":"ja","prompt":"請願権とは、裁判所に判決内容を指定できる権利である。","choices":["正しい","誤り"],"answer":1,"explanation":"請願権は、法律の制定や公務員の罷免などについて平穏に要望を申し出ることができる権利で、要求どおりの決定を保障しない。"},
+    {"id":"s-class-261204-seikei-rights-q8","number":2,"kind":"true-false","language":"ja","prompt":"公務員の違法な行為によって損害を受けた場合、法律に基づき国や公共団体に賠償を求められることがある。","choices":["正しい","誤り"],"answer":0,"explanation":"憲法17条の国家賠償請求権を、国家賠償法が具体化している。"},
+    {"id":"s-class-261204-theme-17-q3","number":3,"kind":"true-false","language":"ja","prompt":"公共の福祉は、対立する人権を調整する際の考え方として用いられる。","choices":["正しい","誤り"],"answer":0,"explanation":"複数の人の権利が衝突するとき、双方の権利を踏まえて正当な調整が必要になる。"},
+    {"id":"s-class-261204-theme-17-q4","number":4,"kind":"true-false","language":"ja","prompt":"無罪の裁判を受けた人が拘禁されていた場合でも、国に補償を求める権利は憲法に定められていない。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法40条は、抑留・拘禁された後に無罪の裁判を受けた人が、法律に従って国に補償を求められると定める。"}
+  ]},
+  {"id":"s-class-261204-theme-18","title":"18 基本的人権と新しい人権⑤ 新しい人権と人権の現代的課題","collection":"12月4日 写真教材","chapter":"公共空間の基本原理","questions": [
+    {"id":"s-class-261204-seikei-rights-q9","number":1,"kind":"true-false","language":"ja","prompt":"プライバシーの権利は、日本国憲法に「プライバシー」という語で明記されている。","choices":["正しい","誤り"],"answer":1,"explanation":"憲法にその語はない。個人の尊重を定める13条などを根拠に、判例や学説で認められてきた。"},
+    {"id":"s-class-261204-seikei-rights-q10","number":2,"kind":"true-false","language":"ja","prompt":"知る権利は、国民が政治に参加する際に必要な情報を得ることと関わる。","choices":["正しい","誤り"],"answer":0,"explanation":"表現・報道の自由を情報の受け手の側から支える考え方で、情報公開制度とも関係する。"},
+    {"id":"s-class-261204-seikei-rights-q11","number":3,"kind":"true-false","language":"ja","prompt":"環境アセスメントは、事業を始めた後にだけ行う環境調査である。","choices":["正しい","誤り"],"answer":1,"explanation":"事業の実施前に環境への影響を調査・予測・評価し、その結果を計画や環境保全措置に反映する仕組みである。"},
+    {"id":"s-class-261204-theme-18-q4","number":4,"kind":"true-false","language":"ja","prompt":"自己情報をコントロールする権利は、プライバシーの権利の現代的な側面として論じられる。","choices":["正しい","誤り"],"answer":0,"explanation":"自分の情報が誰に収集され、何に使われるかを本人が把握し、適切に関与できることを重視する。"}
+  ]},
+  {"id":"s-class-261204-theme-61","title":"61 課題探究学習活動の方法","collection":"12月4日 写真教材","chapter":"課題探究学習","questions": [
+    {"id":"s-class-261204-seikei-environment-q5","number":1,"kind":"true-false","language":"ja","prompt":"ブレインストーミングでは、出された案をすぐに批判して数を減らすことが基本である。","choices":["正しい","誤り"],"answer":1,"explanation":"発想の段階では評価や批判を控え、多くの案を出し、互いの案を組み合わせたり発展させたりする。"},
+    {"id":"s-class-261204-seikei-environment-q6","number":2,"kind":"true-false","language":"ja","prompt":"ネット上の情報を使うときは、発信者や根拠を調べ、他の資料と照合するとよい。","choices":["正しい","誤り"],"answer":0,"explanation":"根拠が確かかを検討することは、情報を批判的に活用するメディア・リテラシーに含まれる。"},
+    {"id":"s-class-261204-seikei-environment-q7","number":3,"kind":"true-false","language":"ja","prompt":"大人数に同じ質問項目を配って回答を集める方法は、通常、インタビュー調査と呼ぶ。","choices":["正しい","誤り"],"answer":1,"explanation":"統一した質問票を配って回答を集計するのはアンケート調査。インタビューは、聞き取りを通じて考えや経験の詳しい内容を調べられる。"},
+    {"id":"s-class-261204-seikei-environment-q8","number":4,"kind":"true-false","language":"ja","prompt":"年度ごとの数値の推移を読み取るには、一般に円グラフより折れ線グラフが向いている。","choices":["正しい","誤り"],"answer":0,"explanation":"折れ線は時間に沿う増減や傾向を示しやすく、円グラフは一時点の構成割合を表すのに向く。"},
+    {"id":"s-class-261204-seikei-environment-q9","number":5,"kind":"true-false","language":"ja","prompt":"ディベートでは、主張を裏付ける理由や根拠を示さず、参加者の印象だけで意見を交わす。","choices":["正しい","誤り"],"answer":1,"explanation":"一定のルールのもとで肯定・否定などの立場を分け、根拠を示して論じ合う。"}
+  ]},
   {"id":"s-center-public-2020-main","title":"2020年度 センター試験 現代社会","collection":"センター試験 現代社会から選定","questions":[
     {"id":"s-center-public-2020-main-q1","number":1,"kind":"booklet-mark","language":"ja","prompt":"第1問 問1（解答番号 1）","label":"2020年度 現代社会 · 解答番号 1　環境法・国際環境協力","booklet":{"id":"gendai-2020-main","page":2,"intro":1},"choices":["①","②","③","④","⑤","⑥","⑦","⑧","⑨"],"answer":2,"answerNote":{"name":"東進","url":"https://www.toshin.com/center/sp/kaisetsu/g-shakai_k.pdf#page=1","summary":"地球サミットで気候変動枠組条約と生物多様性条約が採択された。","quote":"気候変動枠組み条約や生物多様性条約などが採択された。"}},
     {"id":"s-center-public-2020-main-q2","number":2,"kind":"booklet-mark","language":"ja","prompt":"第1問 問2（解答番号 2）","label":"2020年度 現代社会 · 解答番号 2　戦後の経済政策・税制","booklet":{"id":"gendai-2020-main","page":2,"intro":1},"choices":["①","②","③","④","⑤","⑥","⑦","⑧","⑨"],"answer":0,"answerNote":{"name":"東進","url":"https://www.toshin.com/center/sp/kaisetsu/g-shakai_k.pdf#page=1","summary":"国民所得倍増計画は1960年に池田内閣が掲げた。シャウプ勧告は直接税中心の税制を提唱した。"}},

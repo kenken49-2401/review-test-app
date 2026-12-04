@@ -39,8 +39,8 @@ const subjectBanks = [
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=6' },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=1' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=7' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=2' },
 ];
 const sectionsBySubject = new Map();
 const sectionGroupStates = new Map();
@@ -359,6 +359,25 @@ function sectionList(items) {
   return list;
 }
 
+function sectionSubgroup(title, items, key, defaultOpen) {
+  const count = items.reduce((total, section) => total + section.questions.length, 0);
+  const group = sectionGroup(title, count + '問', key, defaultOpen, 'section-topic');
+  group.append(sectionList(items));
+  return group;
+}
+
+function chapterGroups(items, collectionKey) {
+  const chapters = new Map();
+  for (const section of items) {
+    const chapter = section.chapter;
+    if (!chapters.has(chapter)) chapters.set(chapter, []);
+    chapters.get(chapter).push(section);
+  }
+  return [...chapters].map(([title, sections]) => title
+    ? sectionSubgroup(title, sections, collectionKey + ':' + title, chapters.size === 1)
+    : sectionList(sections));
+}
+
 function chemistryTopicGroups(items, collectionKey) {
   const groups = chemistryTopics.map(([topic, title]) => {
     const matching = items.flatMap(section => {
@@ -369,12 +388,8 @@ function chemistryTopicGroups(items, collectionKey) {
     });
     return [topic, title, matching];
   }).filter(([, , matching]) => matching.length > 0);
-  return groups.map(([topic, title, matching]) => {
-    const count = matching.reduce((total, section) => total + section.questions.length, 0);
-    const group = sectionGroup(title, count + '問', collectionKey + ':' + topic, groups.length === 1, 'section-topic');
-    group.append(sectionList(matching));
-    return group;
-  });
+  return groups.map(([topic, title, matching]) =>
+    sectionSubgroup(title, matching, collectionKey + ':' + topic, groups.length === 1));
 }
 
 function showHome(moveFocus) {
@@ -446,7 +461,7 @@ function showHome(moveFocus) {
   for (const [name, items] of groups) {
     const key = activeSubject + ':' + name;
     const group = sectionGroup(name, items.length + 'セクション', key, groups.length === 1, 'section-group');
-    group.append(...(activeSubject === 'chemistry' ? chemistryTopicGroups(items, key) : [sectionList(items)]));
+    group.append(...(activeSubject === 'chemistry' ? chemistryTopicGroups(items, key) : chapterGroups(items, key)));
     bySection.append(group);
   }
   const related = el('nav', null, 'related-atlases');
