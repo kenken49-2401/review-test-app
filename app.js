@@ -39,8 +39,8 @@ const subjectBanks = [
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=8' },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=3' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=9' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=4' },
 ];
 const sectionsBySubject = new Map();
 const sectionGroupStates = new Map();
@@ -461,9 +461,6 @@ function showHome(moveFocus) {
   for (const [name, items] of groups) {
     const key = activeSubject + ':' + name;
     const group = sectionGroup(name, items.length + 'セクション', key, groups.length === 1, 'section-group');
-    if (activeSubject === 'politics-economics' && name === '12月4日 原文の問題') {
-      group.append(el('p', '冊子28〜29ページは写真待ちです。', 'muted'));
-    }
     group.append(...(activeSubject === 'chemistry' ? chemistryTopicGroups(items, key) : chapterGroups(items, key)));
     bySection.append(group);
   }
@@ -705,6 +702,8 @@ function normalizeAnswer(value, format) {
   if (format === 'formula') {
     return text.replace(/[\s^]/g, '').replace(/->/g, '→').replace(/[。.,]+$/, '');
   }
+  if (format === 'numeric') return text.trim().replace(/(\d),(?=\d{3}(?:\D|$))/g, '$1').replace(/\s*%$/, '');
+  if (format === 'digit-sequence') return text.trim().replace(/(?:[\s,、・→]|->)+/g, '');
   const normalized = text.trim().toLowerCase().replace(/[。.,]+$/, '');
   return /^(?:x|×|ばつ|バツ)$/.test(normalized) ? '×' : normalized;
 }
@@ -777,6 +776,7 @@ function workbookScan(question, side) {
   const fragment = document.createDocumentFragment();
   const excerpt = el('img', null, 'source-page');
   excerpt.alt = '冊子 ' + page + 'ページ 問題 ' + question.number + ' ' + label;
+  excerpt.loading = 'lazy';
   excerpt.src = base + (showPage ? '' : '-' + index) + '.webp';
   const detail = el('details');
   detail.append(el('summary', 'このページの' + label + 'を表示'));
@@ -808,6 +808,26 @@ function workbookScan(question, side) {
   return fragment;
 }
 
+function workbookReference(question, side, open = false) {
+  const detail = el('details', null, 'workbook-photo');
+  detail.open = open;
+  detail.append(el('summary', side === 'prompt' ? '問題の写真' : '解答・解説の写真'));
+  const load = () => {
+    if (detail.open && detail.childElementCount === 1) detail.append(workbookScan(question, side));
+  };
+  detail.addEventListener('toggle', load);
+  load();
+  return detail;
+}
+
+function showWorkbookExplanation(container, question) {
+  const { answerText, reviewAnswer, noScan } = question.workbook;
+  container.append(el('h3', '解答・解説'));
+  if (answerText) container.append(el('p', answerText, 'sample-answer'));
+  if (reviewAnswer) container.append(el('p', '文字起こしに判読しにくい箇所があります。', 'muted'));
+  if (!noScan) container.append(workbookReference(question, 'answer', !answerText));
+}
+
 function selfGradedAnswerForm(question, position, submit) {
   const form = el('form', null, 'stack');
   const fieldset = el('fieldset', null, 'exam-fields');
@@ -822,7 +842,7 @@ function selfGradedAnswerForm(question, position, submit) {
   fieldset.append(el('legend', '記述式・自己採点'), label, check);
   const example = el('section', null, 'explanation stack');
   example.hidden = true;
-  if (question.workbook) example.append(el('h3', '解答・解説の原文'), workbookScan(question, 'answer'));
+  if (question.workbook) showWorkbookExplanation(example, question);
   else example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
   const grades = el('div', null, 'controls');
   grades.append(button('正解として記録', () => submit(true)),
@@ -1285,7 +1305,7 @@ function showQuiz(moveFocus) {
   if (question.diagram) return showDiagramQuiz(question, moveFocus);
   const imageOnly = question.kind === 'source';
   const { answerFields, choiceSet } = question;
-  const selfGraded = question.sampleAnswer || (question.workbook && !question.choices);
+  const selfGraded = question.sampleAnswer || (question.workbook && !question.choices && !answerFields);
   const answerSets = answerFields && [answerFields.map(({ answer }) => answer), ...(question.answerVariants ?? [])];
   const isCorrect = response => selfGraded ? response === true : choiceSet
     ? Array.isArray(response) && response.length === choiceSet.answers.length
@@ -1297,7 +1317,8 @@ function showQuiz(moveFocus) {
   const body = el('div', null, 'roomy quiz-page');
   const progress = progressBar(position, questions.length, '練習の進捗');
   const number = question.number ? ' · 問題 ' + question.number : '';
-  const context = el('p', titlesByQuestion.get(question.id) + number + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
+  const sourcePage = question.workbook ? ' · 冊子' + question.workbook.page + 'ページ' : '';
+  const context = el('p', titlesByQuestion.get(question.id) + number + sourcePage + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
   const prompt = el('h2', null, 'prompt');
   if (!imageOnly) prompt.lang = question.language ?? (question.kind === 'body' ? 'ja' : 'en');
   if (question.kind === 'meaning') {
@@ -1308,6 +1329,8 @@ function showQuiz(moveFocus) {
   }
   const options = el('div', null, 'choices');
   options.setAttribute('aria-label', '選択肢');
+  const workbookTrueFalse = question.workbook && question.kind === 'true-false';
+  if (workbookTrueFalse) options.classList.add('workbook-marks');
   if (question.kind === 'exam-mark' || question.booklet) options.classList.add('exam-symbols');
   const feedback = el('p', '', 'feedback');
   feedback.setAttribute('role', 'status');
@@ -1351,9 +1374,11 @@ function showQuiz(moveFocus) {
     feedback.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question)] : []));
     review.hidden = !correct;
-    if (question.workbook && !selfGraded) {
-      explanation.replaceChildren(el('h3', '解答・解説の原文'), workbookScan(question, 'answer'));
-      explanation.hidden = false;
+    if (question.workbook) {
+      if (!selfGraded) {
+        showWorkbookExplanation(explanation, question);
+        explanation.hidden = false;
+      }
     } else if (question.booklet) showBookletExplanation(explanation, question);
     else showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
@@ -1382,7 +1407,7 @@ function showQuiz(moveFocus) {
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
-    if (question.kind !== 'exam-mark' && !question.booklet && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
+    if (!workbookTrueFalse && question.kind !== 'exam-mark' && !question.booklet && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
     pick.append(choiceText);
     return pick;
   });
@@ -1402,7 +1427,12 @@ function showQuiz(moveFocus) {
   const instruction = question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
-  if (question.workbook) card.append(workbookScan(question, 'prompt'));
+  if (question.workbook) {
+    prompt.classList.add('workbook-text');
+    const { reviewPrompt, noScan } = question.workbook;
+    if (reviewPrompt) card.append(el('p', '文字起こしに判読しにくい箇所があります。', 'muted'));
+    if (!noScan) card.append(workbookReference(question, 'prompt', !question.workbook.hasPromptText));
+  }
   if (question.figure) {
     const figure = el('img', null, 'question-figure');
     figure.src = './question-diagrams/' + question.figure.file + '.svg';
