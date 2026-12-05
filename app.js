@@ -1567,9 +1567,37 @@ function noteLink(label, number) {
   return link;
 }
 
-function noteSpoiler(answer) {
+function noteSpoiler(answer, gradeKey, number) {
   let revealed = false;
-  const mask = '●'.repeat(Math.min(6, [...answer].length));
+  let grade = null;
+  try {
+    grade = localStorage.getItem(gradeKey);
+  } catch {
+    // Self-grading stays available while this page is open.
+  }
+  const mask = '伏字';
+  const blank = el('span', null, 'note-blank');
+  const grades = el('span', null, 'note-grades');
+  grades.setAttribute('role', 'group');
+  grades.setAttribute('aria-label', '伏字 ' + number + ' の自己採点');
+  const options = [['○', 'わかった'], ['×', '分からなかった']];
+  for (const [mark, label] of options) {
+    const choice = button(mark, () => {
+      grade = grade === mark ? null : mark;
+      for (const item of grades.children) {
+        item.setAttribute('aria-pressed', String(item.textContent === grade));
+      }
+      try {
+        if (grade) localStorage.setItem(gradeKey, grade);
+        else localStorage.removeItem(gradeKey);
+      } catch {
+        // A storage error does not undo the selection on screen.
+      }
+    }, 'note-grade');
+    choice.setAttribute('aria-label', mark + ' ' + label);
+    choice.setAttribute('aria-pressed', String(grade === mark));
+    grades.append(choice);
+  }
   const toggle = button(mask, () => {
     revealed = !revealed;
     toggle.textContent = revealed ? answer : mask;
@@ -1579,16 +1607,17 @@ function noteSpoiler(answer) {
   }, 'note-spoiler');
   toggle.setAttribute('aria-expanded', 'false');
   toggle.setAttribute('aria-label', '伏字を表示');
-  return toggle;
+  blank.append(grades, toggle);
+  return blank;
 }
 
-function appendNoteText(block, text) {
+function appendNoteText(block, text, spoiler) {
   const markup = /\|\|([^|\n]+)\|\||\*\*([^*\n]+)\*\*|__([^_\n]+)__/g;
   let cursor = 0;
   for (const match of text.matchAll(markup)) {
     const [token, answer, bold, underline] = match;
     block.append(text.slice(cursor, match.index));
-    if (answer !== undefined) block.append(noteSpoiler(answer));
+    if (answer !== undefined) block.append(spoiler(answer));
     else if (underline !== undefined) block.append(el('strong', underline, 'note-underlined'));
     else block.append(el('strong', bold));
     cursor = match.index + token.length;
@@ -1596,11 +1625,19 @@ function appendNoteText(block, text) {
   block.append(text.slice(cursor));
 }
 
-function noteArticle(text) {
+function noteArticle(note) {
   const article = el('article', null, 'panel study-note');
+  const occurrences = new Map();
+  let blankNumber = 0;
+  function spoiler(answer) {
+    const occurrence = (occurrences.get(answer) ?? 0) + 1;
+    occurrences.set(answer, occurrence);
+    const gradeKey = 'review-test-app:note-grade:v1:' + note.number + ':' + occurrence + ':' + answer;
+    return noteSpoiler(answer, gradeKey, ++blankNumber);
+  }
   let section = article;
   let table;
-  for (const line of text.split('\n')) {
+  for (const line of note.text.split('\n')) {
     if (line.startsWith('| ') && line.endsWith(' |')) {
       const head = !table;
       if (head) {
@@ -1611,7 +1648,7 @@ function noteArticle(text) {
       for (const cell of line.slice(2, -2).split(' | ')) {
         const column = el(head ? 'th' : 'td');
         if (head) column.scope = 'col';
-        appendNoteText(column, cell);
+        appendNoteText(column, cell, spoiler);
         row.append(column);
       }
       continue;
@@ -1625,7 +1662,7 @@ function noteArticle(text) {
     }
     if (heading) {
       const title = el('h' + heading[1].length);
-      appendNoteText(title, heading[2]);
+      appendNoteText(title, heading[2], spoiler);
       section.append(title);
       continue;
     }
@@ -1633,7 +1670,7 @@ function noteArticle(text) {
     if (/^(?:\*\*|__)?(?:[①-㊿●]|[（(][a-z0-9][）)]|[a-zａ-ｚ][)）])/i.test(line)) {
       block.classList.add('note-item');
     }
-    appendNoteText(block, line);
+    appendNoteText(block, line, spoiler);
     section.append(block);
   }
   return article;
@@ -1658,7 +1695,7 @@ async function showStudyNotes(page, moveFocus) {
     const note = notes.find(item => page === 'notes-' + String(item.number).padStart(2, '0'));
     if (note) {
       const header = heading(String(note.number).padStart(2, '0') + ' ' + note.title, note.subject + ' · ' + note.chapter);
-      const article = noteArticle(note.text);
+      const article = noteArticle(note);
       const links = el('div', null, 'note-pagination');
       const index = notes.indexOf(note);
       if (index > 0) links.append(noteLink('前のまとめ', notes[index - 1].number));
@@ -1672,7 +1709,7 @@ async function showStudyNotes(page, moveFocus) {
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(item);
     }
-    body.replaceChildren(heading('公共・政治経済のまとめ', '赤字の伏字をタップすると、内容を表示できます。'));
+    body.replaceChildren(heading('公共・政治経済のまとめ', '思い出せたら○、分からなかったら×。伏字をタップすると答えを表示できます。'));
     for (const [label, items] of groups) {
       const group = el('details', null, 'panel note-group');
       group.append(el('summary', label + '（' + items.length + 'テーマ）'));

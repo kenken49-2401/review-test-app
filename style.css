@@ -291,17 +291,54 @@ details[open] summary { margin-bottom: 7px; }
 .note-links { display: grid; gap: 4px; padding-left: 22px; }
 .note-links a { display: block; padding: 7px 0; overflow-wrap: anywhere; }
 .note-pagination { display: flex; justify-content: space-between; gap: 12px; }
-.note-spoiler {
-  display: inline;
-  min-height: 0;
+.note-blank {
+  display: inline-block;
   max-width: 100%;
-  padding: .12em .35em;
+  margin-inline: .12em;
+  text-align: center;
+  text-indent: 0;
+  vertical-align: baseline;
+}
+.note-grades {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  margin-bottom: 2px;
+}
+.note-grade {
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  border: 1px solid #d3e5df;
+  border-radius: 5px;
+  background: var(--white);
+  color: #4d645d;
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.note-grade:first-child[aria-pressed="true"] {
+  border-color: var(--green);
+  background: var(--wash);
+  color: var(--green);
+}
+.note-grade:last-child[aria-pressed="true"] {
+  border-color: var(--red);
+  background: #fff2f1;
+  color: var(--red);
+}
+.note-spoiler {
+  min-width: 58px;
+  min-height: 28px;
+  max-width: 100%;
+  padding: .1em .4em;
   border: 0;
   border-radius: .3em;
   background: var(--accent-soft);
   color: var(--accent-dark);
   overflow-wrap: anywhere;
   white-space: normal;
+  line-height: 1.35;
 }
 .note-spoiler[aria-expanded="true"] {
   background: #fff2f1;
