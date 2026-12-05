@@ -291,6 +291,26 @@ details[open] summary { margin-bottom: 7px; }
 .note-links { display: grid; gap: 4px; padding-left: 22px; }
 .note-links a { display: block; padding: 7px 0; overflow-wrap: anywhere; }
 .note-pagination { display: flex; justify-content: space-between; gap: 12px; }
+.note-sheet {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: .55em;
+  border: 1px solid #d9b7b7;
+  border-radius: 9px;
+  padding: .35em .65em;
+  color: var(--red);
+  background: var(--white);
+  font-weight: 700;
+}
+.note-sheet[aria-checked="true"] { border-color: var(--red); background: #fff2f1; }
+.note-sheet-state {
+  border-radius: 5px;
+  padding: .1em .45em;
+  background: #f5efef;
+  font-size: .875rem;
+}
+.note-sheet[aria-checked="true"] .note-sheet-state { background: var(--red); color: var(--white); }
 .note-blank {
   display: inline-block;
   max-width: 100%;
@@ -340,13 +360,13 @@ details[open] summary { margin-bottom: 7px; }
   white-space: normal;
   line-height: 1.35;
 }
-.note-spoiler[aria-expanded="true"] {
-  background: #fff2f1;
+.note-answer, .note-spoiler[aria-expanded="true"] {
   color: var(--red);
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: .16em;
 }
+.note-spoiler[aria-expanded="true"] { background: #fff2f1; }
 @media (max-width: 400px) {
   .header-inner { gap: 6px; }
   .header-inner nav { gap: 2px; }

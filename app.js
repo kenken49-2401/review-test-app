@@ -1560,6 +1560,13 @@ function showPaperImport(payload, moveFocus) {
 }
 
 let studyNotesRequest;
+const noteSheetKey = 'review-test-app:note-red-sheet:v1';
+let noteSheetEnabled = true;
+try {
+  noteSheetEnabled = localStorage.getItem(noteSheetKey) !== 'off';
+} catch {
+  // Default to practice mode when storage is unavailable.
+}
 
 function noteLink(label, number) {
   const link = el('a', label);
@@ -1598,17 +1605,23 @@ function noteSpoiler(answer, gradeKey, number) {
     choice.setAttribute('aria-pressed', String(grade === mark));
     grades.append(choice);
   }
-  const toggle = button(mask, () => {
-    revealed = !revealed;
+  function setRevealed(show) {
+    revealed = show;
     toggle.textContent = revealed ? answer : mask;
     toggle.setAttribute('aria-expanded', String(revealed));
     if (revealed) toggle.removeAttribute('aria-label');
     else toggle.setAttribute('aria-label', '伏字を表示');
-  }, 'note-spoiler');
-  toggle.setAttribute('aria-expanded', 'false');
-  toggle.setAttribute('aria-label', '伏字を表示');
+  }
+  const toggle = button(mask, () => setRevealed(!revealed), 'note-spoiler');
   blank.append(grades, toggle);
-  return blank;
+  const content = el('span');
+  const answerText = el('span', answer, 'note-answer');
+  function setSheet(enabled) {
+    setRevealed(false);
+    content.replaceChildren(enabled ? blank : answerText);
+  }
+  setSheet(noteSheetEnabled);
+  return { content, setSheet };
 }
 
 function appendNoteText(block, text, spoiler) {
@@ -1628,12 +1641,15 @@ function appendNoteText(block, text, spoiler) {
 function noteArticle(note) {
   const article = el('article', null, 'panel study-note');
   const occurrences = new Map();
+  const spoilers = [];
   let blankNumber = 0;
   function spoiler(answer) {
     const occurrence = (occurrences.get(answer) ?? 0) + 1;
     occurrences.set(answer, occurrence);
     const gradeKey = 'review-test-app:note-grade:v1:' + note.number + ':' + occurrence + ':' + answer;
-    return noteSpoiler(answer, gradeKey, ++blankNumber);
+    const { content, setSheet } = noteSpoiler(answer, gradeKey, ++blankNumber);
+    spoilers.push(setSheet);
+    return content;
   }
   let section = article;
   let table;
@@ -1673,7 +1689,30 @@ function noteArticle(note) {
     appendNoteText(block, line, spoiler);
     section.append(block);
   }
-  return article;
+  return { article, spoilers };
+}
+
+function noteSheetSwitch(spoilers) {
+  const state = el('span', null, 'note-sheet-state');
+  state.setAttribute('aria-hidden', 'true');
+  const control = button('赤シート', () => {
+    noteSheetEnabled = !noteSheetEnabled;
+    for (const setSheet of spoilers) setSheet(noteSheetEnabled);
+    update();
+    try {
+      localStorage.setItem(noteSheetKey, noteSheetEnabled ? 'on' : 'off');
+    } catch {
+      // Keep the chosen mode for navigation within this tab.
+    }
+  }, 'note-sheet');
+  control.setAttribute('role', 'switch');
+  control.append(state);
+  function update() {
+    control.setAttribute('aria-checked', String(noteSheetEnabled));
+    state.textContent = noteSheetEnabled ? 'あり' : 'なし';
+  }
+  update();
+  return control;
 }
 
 async function showStudyNotes(page, moveFocus) {
@@ -1695,12 +1734,12 @@ async function showStudyNotes(page, moveFocus) {
     const note = notes.find(item => page === 'notes-' + String(item.number).padStart(2, '0'));
     if (note) {
       const header = heading(String(note.number).padStart(2, '0') + ' ' + note.title, note.subject + ' · ' + note.chapter);
-      const article = noteArticle(note);
+      const { article, spoilers } = noteArticle(note);
       const links = el('div', null, 'note-pagination');
       const index = notes.indexOf(note);
       if (index > 0) links.append(noteLink('前のまとめ', notes[index - 1].number));
       if (index + 1 < notes.length) links.append(noteLink('次のまとめ', notes[index + 1].number));
-      body.replaceChildren(noteLink('まとめ一覧に戻る'), header, article, links);
+      body.replaceChildren(noteLink('まとめ一覧に戻る'), header, noteSheetSwitch(spoilers), article, links);
       return;
     }
     const groups = new Map();
@@ -1709,7 +1748,7 @@ async function showStudyNotes(page, moveFocus) {
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(item);
     }
-    body.replaceChildren(heading('公共・政治経済のまとめ', '思い出せたら○、分からなかったら×。伏字をタップすると答えを表示できます。'));
+    body.replaceChildren(heading('公共・政治経済のまとめ', '赤シートで赤字を隠せます。伏字をタップして答えを確認し、思い出せたら○、分からなかったら×。'));
     for (const [label, items] of groups) {
       const group = el('details', null, 'panel note-group');
       group.append(el('summary', label + '（' + items.length + 'テーマ）'));
