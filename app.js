@@ -39,10 +39,11 @@ const subjectBanks = [
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=10' },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=5' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=11' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=6' },
 ];
 const sectionsBySubject = new Map();
+const themeSectionsBySubject = new Map();
 const sectionGroupStates = new Map();
 const chemistryTopics = [
   ['organic', '有機'],
@@ -118,10 +119,20 @@ function select(label, choices, value) {
   return [wrapper, field];
 }
 
-function sectionGroups() {
+function currentThemeSections() {
+  return themeSectionsBySubject.get(activeSubject) ?? [];
+}
+
+function sectionInScope() {
+  return sections.find(section => section.id === scope)
+    ?? currentThemeSections().find(section => section.id === scope);
+}
+
+function sectionGroups(includeThemes = false) {
   const bank = subjectBanks.find(bank => bank.id === activeSubject);
   const groups = new Map([bank.collection, ...(bank.collections ?? [])].map(name => [name, []]));
-  for (const section of sections) {
+  const visibleSections = includeThemes ? [...currentThemeSections(), ...sections] : sections;
+  for (const section of visibleSections) {
     const collection = bank.collectionAliases?.[section.collection] ?? section.collection ?? bank.collection;
     if (!groups.has(collection)) groups.set(collection, []);
     groups.get(collection).push(section);
@@ -271,8 +282,9 @@ function filteredQuestions() {
 }
 
 function questionsInScope() {
-  return sections.filter(section => scope === 'all' || section.id === scope)
-    .flatMap(section => section.questions);
+  return scope === 'all'
+    ? sections.flatMap(section => section.questions)
+    : sectionInScope()?.questions ?? [];
 }
 
 function subjectPicker() {
@@ -395,7 +407,7 @@ function chemistryTopicGroups(items, collectionKey) {
 function showHome(moveFocus) {
   const body = el('div', null, 'roomy');
   const all = sections.flatMap(section => section.questions);
-  const groups = sectionGroups();
+  const groups = sectionGroups(true);
   const tools = el('div', null, 'stack');
   const controls = el('div', null, 'controls');
   const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sectionScopeOptions(groups)], scope);
@@ -422,7 +434,7 @@ function showHome(moveFocus) {
   const start = button('練習を始める', () => {
     const questions = filteredQuestions();
     if (!questions.length) return;
-    const section = sections.find(section => section.id === scope);
+    const section = sectionInScope();
     if (section && filter === 'all') return openSection(section);
     const title = section?.title ?? '全セクション';
     openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
@@ -1557,10 +1569,16 @@ async function initialize() {
     await Promise.all(subjectBanks.map(async bank => {
       const response = await fetch(bank.url);
       if (!response.ok) throw new Error('HTTP ' + response.status);
-      const { sections: loaded, booklets: documents } = await response.json();
+      const { sections: loaded, booklets: documents, themeSections } = await response.json();
       if (!loaded?.length) throw new Error('No questions');
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
+      if (themeSections?.length) {
+        const questions = new Map(loaded.flatMap(section => section.questions.map(question => [question.id, question])));
+        themeSectionsBySubject.set(bank.id, themeSections.map(({ questionIds, ...section }) => ({
+          ...section, questions: questionIds.map(id => questions.get(id)).filter(Boolean),
+        })).filter(section => section.questions.length));
+      }
       for (const section of loaded) {
         for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
       }
