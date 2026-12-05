@@ -1646,7 +1646,7 @@ async function showStudyNotes(page, moveFocus) {
   body.append(status);
   render(body, moveFocus);
   try {
-    studyNotesRequest ??= fetch('./study-notes.json?v=5').then(response => {
+    studyNotesRequest ??= fetch('./study-notes.json?v=6').then(response => {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     }).catch(error => {
