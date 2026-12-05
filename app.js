@@ -39,8 +39,8 @@ const subjectBanks = [
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=12' },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=7' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=13' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=8' },
 ];
 const sectionsBySubject = new Map();
 const themeSectionsBySubject = new Map();
@@ -856,6 +856,23 @@ function selfGradedAnswerForm(question, position, submit) {
   example.hidden = true;
   if (question.workbook) showWorkbookExplanation(example, question);
   else example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
+  if (question.provenance) {
+    const p = question.provenance;
+    const detail = el('details', null, 'stack');
+    detail.append(el('summary', '出典・参考資料'), el('p', '出典：' + p.originalSource),
+      el('p', p.creationNote), el('p', '照合状況：' + p.verificationStatus));
+    for (const ref of p.references ?? []) {
+      const item = el('div', null, 'stack');
+      const link = el('a', ref.name + (ref.locator ? ' — ' + ref.locator : ''));
+      if (/^https?:\/\//.test(ref.url)) { link.href = ref.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+      item.append(el('strong', ref.label), link);
+      if (ref.topic) item.append(el('p', '関連内容：' + ref.topic, 'muted'));
+      if (ref.relationship) item.append(el('p', ref.relationship, 'muted'));
+      detail.append(item);
+    }
+    if (p.unresolvedReason) detail.append(el('p', p.unresolvedReason, 'muted'));
+    example.append(detail);
+  }
   const grades = el('div', null, 'controls');
   grades.append(button('正解として記録', () => submit(true)),
     button('不正解として記録', () => submit(false), 'secondary'));
@@ -1392,7 +1409,7 @@ function showQuiz(moveFocus) {
         explanation.hidden = false;
       }
     } else if (question.booklet) showBookletExplanation(explanation, question);
-    else showQuestionExplanation(explanation, question, note, activeSubject === 'english');
+    else if (!question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
