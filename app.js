@@ -1560,6 +1560,8 @@ function showPaperImport(payload, moveFocus) {
 }
 
 let studyNotesRequest;
+let noteEditing;
+const customMasksByNote = new Map();
 const noteSheetKey = 'review-test-app:note-red-sheet:v1';
 let noteSheetEnabled = true;
 try {
@@ -1574,37 +1576,10 @@ function noteLink(label, number) {
   return link;
 }
 
-function noteSpoiler(answer, gradeKey, number) {
+function noteSpoiler(answer) {
   let revealed = false;
-  let grade = null;
-  try {
-    grade = localStorage.getItem(gradeKey);
-  } catch {
-    // Self-grading stays available while this page is open.
-  }
   const mask = '伏字';
   const blank = el('span', null, 'note-blank');
-  const grades = el('span', null, 'note-grades');
-  grades.setAttribute('role', 'group');
-  grades.setAttribute('aria-label', '伏字 ' + number + ' の自己採点');
-  const options = [['○', 'わかった'], ['×', '分からなかった']];
-  for (const [mark, label] of options) {
-    const choice = button(mark, () => {
-      grade = grade === mark ? null : mark;
-      for (const item of grades.children) {
-        item.setAttribute('aria-pressed', String(item.textContent === grade));
-      }
-      try {
-        if (grade) localStorage.setItem(gradeKey, grade);
-        else localStorage.removeItem(gradeKey);
-      } catch {
-        // A storage error does not undo the selection on screen.
-      }
-    }, 'note-grade');
-    choice.setAttribute('aria-label', mark + ' ' + label);
-    choice.setAttribute('aria-pressed', String(grade === mark));
-    grades.append(choice);
-  }
   function setRevealed(show) {
     revealed = show;
     toggle.textContent = revealed ? answer : mask;
@@ -1613,7 +1588,7 @@ function noteSpoiler(answer, gradeKey, number) {
     else toggle.setAttribute('aria-label', '伏字を表示');
   }
   const toggle = button(mask, () => setRevealed(!revealed), 'note-spoiler');
-  blank.append(grades, toggle);
+  blank.append(toggle);
   const content = el('span');
   const answerText = el('span', answer, 'note-answer');
   function setSheet(enabled) {
@@ -1624,30 +1599,68 @@ function noteSpoiler(answer, gradeKey, number) {
   return { content, setSheet };
 }
 
-function appendNoteText(block, text, spoiler) {
+function appendNoteText(block, text, spoiler, customMasks, blocks) {
   const markup = /\|\|([^|\n]+)\|\||\*\*([^*\n]+)\*\*|__([^_\n]+)__/g;
+  const parts = [];
+  let plain = '';
+  function addPart(value, style) {
+    if (!value) return;
+    parts.push({ start: plain.length, end: plain.length + value.length, style });
+    plain += value;
+  }
   let cursor = 0;
   for (const match of text.matchAll(markup)) {
     const [token, answer, bold, underline] = match;
-    block.append(text.slice(cursor, match.index));
-    if (answer !== undefined) block.append(spoiler(answer));
-    else if (underline !== undefined) block.append(el('strong', underline, 'note-underlined'));
-    else block.append(el('strong', bold));
+    addPart(text.slice(cursor, match.index));
+    addPart(answer ?? bold ?? underline, answer !== undefined ? 'red' : underline !== undefined ? 'underline' : 'bold');
     cursor = match.index + token.length;
   }
-  block.append(text.slice(cursor));
+  addPart(text.slice(cursor));
+
+  const index = blocks.length;
+  const masked = parts.filter(part => part.style === 'red');
+  for (const mask of customMasks) {
+    if (mask.block === index && plain.slice(mask.start, mask.end) === mask.text &&
+        !masked.some(other => mask.start < other.end && mask.end > other.start)) {
+      masked.push(mask);
+    }
+  }
+  masked.sort((a, b) => a.start - b.start);
+  const segments = [];
+  blocks.push({ plain, masked, segments });
+  block.dataset.noteBlock = String(index);
+
+  function appendRange(start, end) {
+    for (const part of parts) {
+      const from = Math.max(start, part.start);
+      const to = Math.min(end, part.end);
+      if (from >= to) continue;
+      const node = document.createTextNode(plain.slice(from, to));
+      if (part.style) {
+        const strong = el('strong', null, part.style === 'underline' ? 'note-underlined' : undefined);
+        strong.append(node);
+        block.append(strong);
+      } else {
+        block.append(node);
+      }
+      segments.push({ node, start: from });
+    }
+  }
+  cursor = 0;
+  for (const mask of masked) {
+    appendRange(cursor, mask.start);
+    block.append(spoiler(plain.slice(mask.start, mask.end)));
+    cursor = mask.end;
+  }
+  appendRange(cursor, plain.length);
 }
 
-function noteArticle(note) {
+function noteArticle(note, customMasks) {
   const article = el('article', null, 'panel study-note');
-  const occurrences = new Map();
   const spoilers = [];
-  let blankNumber = 0;
+  const blocks = [];
   function spoiler(answer) {
-    const occurrence = (occurrences.get(answer) ?? 0) + 1;
-    occurrences.set(answer, occurrence);
-    const gradeKey = 'review-test-app:note-grade:v1:' + note.number + ':' + occurrence + ':' + answer;
-    const { content, setSheet } = noteSpoiler(answer, gradeKey, ++blankNumber);
+    const { content, setSheet } = noteSpoiler(answer);
     spoilers.push(setSheet);
     return content;
   }
@@ -1664,7 +1677,7 @@ function noteArticle(note) {
       for (const cell of line.slice(2, -2).split(' | ')) {
         const column = el(head ? 'th' : 'td');
         if (head) column.scope = 'col';
-        appendNoteText(column, cell, spoiler);
+        appendNoteText(column, cell, spoiler, customMasks, blocks);
         row.append(column);
       }
       continue;
@@ -1678,7 +1691,7 @@ function noteArticle(note) {
     }
     if (heading) {
       const title = el('h' + heading[1].length);
-      appendNoteText(title, heading[2], spoiler);
+      appendNoteText(title, heading[2], spoiler, customMasks, blocks);
       section.append(title);
       continue;
     }
@@ -1686,18 +1699,18 @@ function noteArticle(note) {
     if (/^(?:\*\*|__)?(?:[①-㊿●]|[（(][a-z0-9][）)]|[a-zａ-ｚ][)）])/i.test(line)) {
       block.classList.add('note-item');
     }
-    appendNoteText(block, line, spoiler);
+    appendNoteText(block, line, spoiler, customMasks, blocks);
     section.append(block);
   }
-  return { article, spoilers };
+  return { article, spoilers, blocks };
 }
 
-function noteSheetSwitch(spoilers) {
+function noteSheetSwitch(updateSpoilers) {
   const state = el('span', null, 'note-sheet-state');
   state.setAttribute('aria-hidden', 'true');
   const control = button('赤シート', () => {
     noteSheetEnabled = !noteSheetEnabled;
-    for (const setSheet of spoilers) setSheet(noteSheetEnabled);
+    updateSpoilers(noteSheetEnabled);
     update();
     try {
       localStorage.setItem(noteSheetKey, noteSheetEnabled ? 'on' : 'off');
@@ -1713,6 +1726,139 @@ function noteSheetSwitch(spoilers) {
   }
   update();
   return control;
+}
+
+function selectedNoteText({ article, blocks }) {
+  const selection = window.getSelection();
+  if (!selection?.rangeCount || selection.isCollapsed) return null;
+  const range = selection.getRangeAt(0);
+  const root = range.commonAncestorContainer;
+  const block = (root instanceof Element ? root : root.parentElement)?.closest('[data-note-block]');
+  if (!block || !article.contains(block)) return null;
+
+  const index = Number(block.dataset.noteBlock);
+  const { plain, masked, segments } = blocks[index];
+  const selected = segments.filter(({ node }) => range.intersectsNode(node));
+  if (!selected.length) return null;
+  const first = selected[0];
+  const last = selected.at(-1);
+  let start = first.start + (range.startContainer === first.node ? range.startOffset : 0);
+  let end = last.start + (range.endContainer === last.node ? range.endOffset : last.node.length);
+  const raw = plain.slice(start, end);
+  const text = raw.trim();
+  if (!text || text !== selection.toString().trim()) return null;
+  start += raw.length - raw.trimStart().length;
+  end = start + text.length;
+  if (masked.some(mask => start < mask.end && end > mask.start)) return null;
+  return { block: index, start, end, text };
+}
+
+function noteView(note) {
+  const storage = 'review-test-app:custom-note-masks:v1:' + note.number;
+  function readMasks() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storage) ?? '[]');
+      if (Array.isArray(saved)) return saved;
+    } catch {
+      // Keep editing available for the current tab.
+    }
+    return [];
+  }
+  let masks = customMasksByNote.get(note.number) ?? readMasks();
+  let view = noteArticle(note, masks);
+  let pending = null;
+  const content = el('div', null, 'note-content');
+  content.append(view.article);
+  const controls = el('div', null, 'note-controls');
+  const message = el('p', '本文の語句を選択してください。スマホでは長押しで選択できます。');
+  message.setAttribute('role', 'status');
+  const editor = el('div', null, 'panel note-editor');
+  const list = el('details', null, 'note-custom-list');
+  const rows = el('ul');
+  const listTitle = el('summary');
+  list.append(listTitle, rows);
+  list.hidden = true;
+  editor.hidden = true;
+
+  function setPending(value, label) {
+    pending = value;
+    add.disabled = !value;
+    message.textContent = label;
+  }
+  function save(next, label) {
+    masks = next;
+    try {
+      localStorage.setItem(storage, JSON.stringify(masks));
+      customMasksByNote.delete(note.number);
+    } catch {
+      customMasksByNote.set(note.number, masks);
+      label += ' このタブを開いている間だけ保持します。';
+    }
+    window.getSelection()?.removeAllRanges();
+    view = noteArticle(note, masks);
+    content.replaceChildren(view.article);
+    updateList();
+    setPending(null, label);
+  }
+  function currentMasks() {
+    return customMasksByNote.get(note.number) ?? readMasks();
+  }
+  function updateList() {
+    listTitle.textContent = '追加した伏字（' + masks.length + '件）';
+    rows.replaceChildren();
+    for (const mask of masks) {
+      const item = el('li');
+      const remove = button('削除', () => {
+        save(currentMasks().filter(value => value.id !== mask.id), '伏字を削除しました。');
+        listTitle.focus();
+      }, 'secondary');
+      remove.setAttribute('aria-label', '「' + mask.text + '」の伏字を削除');
+      item.append(el('span', mask.text), remove);
+      rows.append(item);
+    }
+    if (!masks.length) rows.append(el('li', '追加した伏字はありません。'));
+  }
+  const add = button('選択箇所を伏字に', () => {
+    if (!pending) return;
+    const latest = currentMasks();
+    const { block, start, end } = pending;
+    if (latest.some(mask => mask.block === block && start < mask.end && end > mask.start)) {
+      save(latest, 'その箇所にはすでに伏字があります。');
+      return;
+    }
+    save([...latest, { ...pending, id: crypto.randomUUID() }], '伏字を追加しました。');
+  });
+  add.disabled = true;
+  function setEditing(editing) {
+    noteEditing?.abort();
+    editor.hidden = !editing;
+    list.hidden = !editing;
+    edit.setAttribute('aria-expanded', String(editing));
+    content.classList.toggle('note-editing', editing);
+    setPending(null, '本文の語句を選択してください。スマホでは長押しで選択できます。');
+    if (!editing) return;
+    noteEditing = new AbortController();
+    document.addEventListener('selectionchange', () => {
+      // Mobile browsers can collapse the selection as the Add button is tapped.
+      if (window.getSelection()?.isCollapsed) return;
+      const picked = selectedNoteText(view);
+      setPending(picked, picked ? '選択中「' + picked.text + '」' : '伏字を含まない、同じ段落内の語句を選択してください。');
+    }, { signal: noteEditing.signal });
+  }
+  const edit = button('自分の伏字を編集', () => setEditing(editor.hidden), 'secondary');
+  edit.setAttribute('aria-expanded', 'false');
+  const close = button('完了', () => {
+    setEditing(false);
+    edit.focus({ preventScroll: true });
+  }, 'secondary');
+  const actions = el('div', null, 'note-edit-actions');
+  actions.append(add, close);
+  editor.append(message, actions);
+  controls.append(noteSheetSwitch(enabled => {
+    for (const setSheet of view.spoilers) setSheet(enabled);
+  }), edit);
+  updateList();
+  return [controls, list, content, editor];
 }
 
 async function showStudyNotes(page, moveFocus) {
@@ -1734,12 +1880,11 @@ async function showStudyNotes(page, moveFocus) {
     const note = notes.find(item => page === 'notes-' + String(item.number).padStart(2, '0'));
     if (note) {
       const header = heading(String(note.number).padStart(2, '0') + ' ' + note.title, note.subject + ' · ' + note.chapter);
-      const { article, spoilers } = noteArticle(note);
       const links = el('div', null, 'note-pagination');
       const index = notes.indexOf(note);
       if (index > 0) links.append(noteLink('前のまとめ', notes[index - 1].number));
       if (index + 1 < notes.length) links.append(noteLink('次のまとめ', notes[index + 1].number));
-      body.replaceChildren(noteLink('まとめ一覧に戻る'), header, noteSheetSwitch(spoilers), article, links);
+      body.replaceChildren(noteLink('まとめ一覧に戻る'), header, ...noteView(note), links);
       return;
     }
     const groups = new Map();
@@ -1748,7 +1893,7 @@ async function showStudyNotes(page, moveFocus) {
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(item);
     }
-    body.replaceChildren(heading('公共・政治経済のまとめ', '赤シートで赤字を隠せます。伏字をタップして答えを確認し、思い出せたら○、分からなかったら×。'));
+    body.replaceChildren(heading('公共・政治経済のまとめ', '赤シートで赤字を隠せます。伏字をタップすると答えを確認できます。'));
     for (const [label, items] of groups) {
       const group = el('details', null, 'panel note-group');
       group.append(el('summary', label + '（' + items.length + 'テーマ）'));
@@ -1767,6 +1912,7 @@ async function showStudyNotes(page, moveFocus) {
 }
 
 function route(moveFocus) {
+  noteEditing?.abort();
   const page = location.hash.slice(1);
   const isNotes = page === 'notes' || /^notes-\d{2}$/.test(page);
   for (const name of ['home', 'notes', 'stats']) {

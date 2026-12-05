@@ -319,34 +319,50 @@ details[open] summary { margin-bottom: 7px; }
   text-indent: 0;
   vertical-align: baseline;
 }
-.note-grades {
+.note-controls {
   display: flex;
-  justify-content: center;
-  gap: 2px;
-  margin-bottom: 2px;
+  flex-wrap: wrap;
+  gap: 8px;
 }
-.note-grade {
-  min-width: 28px;
-  min-height: 28px;
-  padding: 0;
-  border: 1px solid #d3e5df;
-  border-radius: 5px;
-  background: var(--white);
-  color: #4d645d;
+.note-content { min-width: 0; }
+.note-content.note-editing { margin-bottom: 110px; }
+.note-editing, .note-editing p, .note-editing strong {
+  -webkit-user-select: text;
+  user-select: text;
+}
+.note-editor {
+  position: fixed;
+  z-index: 3;
+  inset: auto 0 0;
+  width: min(100%, 40rem);
+  margin-inline: auto;
+  border-radius: 14px 14px 0 0;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+}
+.note-editor p {
+  margin-bottom: 6px;
+  overflow: auto;
+  max-height: 3em;
+  overflow-wrap: anywhere;
   font-size: .875rem;
-  font-weight: 700;
-  line-height: 1;
 }
-.note-grade:first-child[aria-pressed="true"] {
-  border-color: var(--green);
-  background: var(--wash);
-  color: var(--green);
+.note-edit-actions { display: flex; gap: 8px; }
+.note-custom-list {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
 }
-.note-grade:last-child[aria-pressed="true"] {
-  border-color: var(--red);
-  background: #fff2f1;
-  color: var(--red);
+.note-custom-list ul { margin: 0; padding: 0; list-style: none; }
+.note-custom-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-block: 6px;
+  overflow-wrap: anywhere;
 }
+.note-custom-list button { flex: none; }
 .note-spoiler {
   min-width: 58px;
   min-height: 28px;
