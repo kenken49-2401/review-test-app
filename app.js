@@ -1567,26 +1567,76 @@ function noteLink(label, number) {
   return link;
 }
 
-function appendNoteText(paragraph, text) {
-  const parts = text.split(/\|\|([^|]+)\|\|/g);
-  for (const [index, part] of parts.entries()) {
-    if (index % 2 === 0) {
-      paragraph.append(part);
+function noteSpoiler(answer) {
+  let revealed = false;
+  const mask = '●'.repeat(Math.min(6, [...answer].length));
+  const toggle = button(mask, () => {
+    revealed = !revealed;
+    toggle.textContent = revealed ? answer : mask;
+    toggle.setAttribute('aria-expanded', String(revealed));
+    if (revealed) toggle.removeAttribute('aria-label');
+    else toggle.setAttribute('aria-label', '伏字を表示');
+  }, 'note-spoiler');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-label', '伏字を表示');
+  return toggle;
+}
+
+function appendNoteText(block, text) {
+  const markup = /\|\|([^|\n]+)\|\||\*\*([^*\n]+)\*\*|__([^_\n]+)__/g;
+  let cursor = 0;
+  for (const match of text.matchAll(markup)) {
+    const [token, answer, bold, underline] = match;
+    block.append(text.slice(cursor, match.index));
+    if (answer !== undefined) block.append(noteSpoiler(answer));
+    else if (underline !== undefined) block.append(el('strong', underline, 'note-underlined'));
+    else block.append(el('strong', bold));
+    cursor = match.index + token.length;
+  }
+  block.append(text.slice(cursor));
+}
+
+function noteArticle(text) {
+  const article = el('article', null, 'panel study-note');
+  let section = article;
+  let table;
+  for (const line of text.split('\n')) {
+    if (line.startsWith('| ') && line.endsWith(' |')) {
+      const head = !table;
+      if (head) {
+        table = el('table', null, 'note-table');
+        section.append(table);
+      }
+      const row = table.insertRow();
+      for (const cell of line.slice(2, -2).split(' | ')) {
+        const column = el(head ? 'th' : 'td');
+        if (head) column.scope = 'col';
+        appendNoteText(column, cell);
+        row.append(column);
+      }
       continue;
     }
-    let revealed = false;
-    const mask = '●'.repeat(Math.min(6, [...part].length));
-    const toggle = button(mask, () => {
-      revealed = !revealed;
-      toggle.textContent = revealed ? part : mask;
-      toggle.setAttribute('aria-expanded', String(revealed));
-      if (revealed) toggle.removeAttribute('aria-label');
-      else toggle.setAttribute('aria-label', '伏字を表示');
-    }, 'note-spoiler');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', '伏字を表示');
-    paragraph.append(toggle);
+    table = undefined;
+    if (!line.trim()) continue;
+    const heading = /^(#{2,3}) (.+)$/.exec(line);
+    if (heading?.[1] === '##') {
+      section = el('section', null, 'note-section');
+      article.append(section);
+    }
+    if (heading) {
+      const title = el('h' + heading[1].length);
+      appendNoteText(title, heading[2]);
+      section.append(title);
+      continue;
+    }
+    const block = el('p');
+    if (/^(?:\*\*|__)?(?:[①-㊿●]|[（(][a-z0-9][）)]|[a-zａ-ｚ][)）])/i.test(line)) {
+      block.classList.add('note-item');
+    }
+    appendNoteText(block, line);
+    section.append(block);
   }
+  return article;
 }
 
 async function showStudyNotes(page, moveFocus) {
@@ -1596,7 +1646,7 @@ async function showStudyNotes(page, moveFocus) {
   body.append(status);
   render(body, moveFocus);
   try {
-    studyNotesRequest ??= fetch('./study-notes.json?v=3').then(response => {
+    studyNotesRequest ??= fetch('./study-notes.json?v=4').then(response => {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     }).catch(error => {
@@ -1608,12 +1658,7 @@ async function showStudyNotes(page, moveFocus) {
     const note = notes.find(item => page === 'notes-' + String(item.number).padStart(2, '0'));
     if (note) {
       const header = heading(String(note.number).padStart(2, '0') + ' ' + note.title, note.subject + ' · ' + note.chapter);
-      const article = el('article', null, 'panel stack study-note');
-      for (const text of note.text.split(/\n\s*\n/)) {
-        const paragraph = el('p');
-        appendNoteText(paragraph, text);
-        article.append(paragraph);
-      }
+      const article = noteArticle(note.text);
       const links = el('div', null, 'note-pagination');
       const index = notes.indexOf(note);
       if (index > 0) links.append(noteLink('前のまとめ', notes[index - 1].number));

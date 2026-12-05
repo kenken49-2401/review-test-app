@@ -239,7 +239,54 @@ details[open] summary { margin-bottom: 7px; }
   .quiz-actions button { flex: 1; min-width: 0; }
 }
 
-.study-note p { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.9; }
+.study-note {
+  --note-accent: #17665e;
+  --note-tint: #eaf5f1;
+  color: #21362f;
+}
+.study-note > * + *, .note-section > * + * { margin-top: .65rem; }
+.study-note .note-section + .note-section { margin-top: 2.15rem; }
+.study-note h2, .study-note h3, .study-note p { overflow-wrap: anywhere; }
+.study-note h2 {
+  margin: 0;
+  border-inline-start: 4px solid var(--note-accent);
+  border-radius: 4px;
+  padding: .55rem .7rem;
+  background: var(--note-tint);
+  color: #164f48;
+  font-size: 1.17rem;
+  line-height: 1.45;
+}
+.study-note h3 {
+  margin: 1.2rem 0 .42rem;
+  border-bottom: 1px solid #cfe4de;
+  padding-bottom: .28rem;
+  color: var(--note-accent);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+.study-note p { line-height: 1.85; }
+.study-note p.note-item { padding-inline-start: .9rem; text-indent: -.9rem; }
+.study-note strong { font-weight: 700; }
+.note-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .875rem;
+  line-height: 1.55;
+}
+.note-table :is(th, td) {
+  border: 1px solid #cfe4de;
+  padding: .4em .5em;
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.note-table th { background: var(--note-tint); color: #164f48; }
+.note-underlined {
+  text-decoration: underline wavy #247b70;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
 .note-group summary { margin-bottom: 0; }
 .note-links { display: grid; gap: 4px; padding-left: 22px; }
 .note-links a { display: block; padding: 7px 0; overflow-wrap: anywhere; }
@@ -256,7 +303,13 @@ details[open] summary { margin-bottom: 7px; }
   overflow-wrap: anywhere;
   white-space: normal;
 }
-.note-spoiler[aria-expanded="true"] { background: #fff2f1; color: var(--red); }
+.note-spoiler[aria-expanded="true"] {
+  background: #fff2f1;
+  color: var(--red);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
 @media (max-width: 400px) {
   .header-inner { gap: 6px; }
   .header-inner nav { gap: 2px; }
