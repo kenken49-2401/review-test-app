@@ -846,7 +846,6 @@ function selfGradedAnswerForm(question, position, submit) {
   const label = el('label', '解答');
   const input = el('textarea');
   input.rows = 4;
-  input.required = true;
   input.value = session.drafts.get(position) ?? '';
   label.append(input);
   const check = el('button', question.workbook ? '解答・解説を見る' : '模範解答を見る', 'primary');
@@ -880,7 +879,6 @@ function selfGradedAnswerForm(question, position, submit) {
   input.addEventListener('input', () => session.drafts.set(position, input.value));
   form.addEventListener('submit', event => {
     event.preventDefault();
-    if (!input.value.trim()) return;
     fieldset.disabled = true;
     grades.hidden = false;
     example.hidden = false;
