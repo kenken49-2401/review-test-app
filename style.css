@@ -363,6 +363,7 @@ details[open] summary { margin-bottom: 7px; }
   overflow-wrap: anywhere;
 }
 .note-custom-list button { flex: none; }
+.note-mask-context { display: block; color: var(--muted); }
 .note-spoiler {
   min-width: 58px;
   min-height: 28px;
