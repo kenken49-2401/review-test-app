@@ -1559,14 +1559,102 @@ function showPaperImport(payload, moveFocus) {
     button('成績を見る', () => { location.hash = 'stats'; }, 'secondary')), moveFocus);
 }
 
+let studyNotesRequest;
+
+function noteLink(label, number) {
+  const link = el('a', label);
+  link.href = number ? '#notes-' + String(number).padStart(2, '0') : '#notes';
+  return link;
+}
+
+function appendNoteText(paragraph, text) {
+  const parts = text.split(/\|\|([^|]+)\|\|/g);
+  for (const [index, part] of parts.entries()) {
+    if (index % 2 === 0) {
+      paragraph.append(part);
+      continue;
+    }
+    let revealed = false;
+    const mask = '●'.repeat(Math.min(6, [...part].length));
+    const toggle = button(mask, () => {
+      revealed = !revealed;
+      toggle.textContent = revealed ? part : mask;
+      toggle.setAttribute('aria-expanded', String(revealed));
+      if (revealed) toggle.removeAttribute('aria-label');
+      else toggle.setAttribute('aria-label', '伏字を表示');
+    }, 'note-spoiler');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', '伏字を表示');
+    paragraph.append(toggle);
+  }
+}
+
+async function showStudyNotes(page, moveFocus) {
+  const body = el('div', null, 'roomy');
+  const status = el('p', 'まとめを読み込み中…', 'muted');
+  status.setAttribute('role', 'status');
+  body.append(status);
+  render(body, moveFocus);
+  try {
+    studyNotesRequest ??= fetch('./study-notes.json?v=1').then(response => {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.json();
+    }).catch(error => {
+      studyNotesRequest = undefined;
+      throw error;
+    });
+    const notes = await studyNotesRequest;
+    if (location.hash.slice(1) !== page || !body.isConnected) return;
+    const note = notes.find(item => page === 'notes-' + String(item.number).padStart(2, '0'));
+    if (note) {
+      const header = heading(String(note.number).padStart(2, '0') + ' ' + note.title, note.subject + ' · ' + note.chapter);
+      const article = el('article', null, 'panel stack study-note');
+      for (const text of note.text.split(/\n\s*\n/)) {
+        const paragraph = el('p');
+        appendNoteText(paragraph, text);
+        article.append(paragraph);
+      }
+      const links = el('div', null, 'note-pagination');
+      const index = notes.indexOf(note);
+      if (index > 0) links.append(noteLink('前のまとめ', notes[index - 1].number));
+      if (index + 1 < notes.length) links.append(noteLink('次のまとめ', notes[index + 1].number));
+      body.replaceChildren(noteLink('まとめ一覧に戻る'), header, article, links);
+      return;
+    }
+    const groups = new Map();
+    for (const item of notes) {
+      const key = item.subject + ' · ' + item.chapter;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(item);
+    }
+    body.replaceChildren(heading('公共・政治経済のまとめ', '赤字の伏字をタップすると、内容を表示できます。'));
+    for (const [label, items] of groups) {
+      const group = el('details', null, 'panel note-group');
+      group.append(el('summary', label + '（' + items.length + 'テーマ）'));
+      const list = el('ul', null, 'note-links');
+      for (const item of items) {
+        const row = el('li');
+        row.append(noteLink(String(item.number).padStart(2, '0') + ' ' + item.title, item.number));
+        list.append(row);
+      }
+      group.append(list);
+      body.append(group);
+    }
+  } catch {
+    if (body.isConnected) status.replaceWith(el('p', 'まとめを読み込めませんでした。'), button('再試行', () => showStudyNotes(page, true)));
+  }
+}
+
 function route(moveFocus) {
   const page = location.hash.slice(1);
-  for (const name of ['home', 'stats']) {
+  const isNotes = page === 'notes' || /^notes-\d{2}$/.test(page);
+  for (const name of ['home', 'notes', 'stats']) {
     const nav = document.querySelector('#nav-' + name);
-    if (name === (page === 'stats' ? 'stats' : 'home')) nav.setAttribute('aria-current', 'page');
+    if (name === (isNotes ? 'notes' : page === 'stats' ? 'stats' : 'home')) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
   }
   if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
+  else if (isNotes) void showStudyNotes(page, moveFocus);
   else if (page === 'stats') showStats(moveFocus);
   else if (page === 'quiz' && session) showQuiz(moveFocus);
   else showHome(moveFocus);
@@ -1605,7 +1693,7 @@ async function initialize() {
     } catch {}
     route(false);
     if (syncSettings()) void requestSync().then(success => {
-      if (success && location.hash !== '#quiz') route(false);
+      if (success && location.hash !== '#quiz' && !location.hash.startsWith('#notes')) route(false);
     });
     window.addEventListener('online', () => { void requestSync(); });
     document.addEventListener('visibilitychange', updateQuizTimer);
@@ -1619,7 +1707,7 @@ async function initialize() {
       if (event.key !== storageKey || storageFailed) return;
       try {
         updateHistory(readHistory());
-        if (location.hash !== '#quiz') route(false);
+        if (location.hash !== '#quiz' && !location.hash.startsWith('#notes')) route(false);
       } catch {
         storageFailed = true;
         document.querySelector('#storage-warning').hidden = false;
