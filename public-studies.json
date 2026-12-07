@@ -17959,6 +17959,183 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8254",
+      "title": "地方自治のしくみ（IMG_8254）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8254-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "「地方自治は民主主義の学校」と述べた英国の政治学者は？",
+          "sampleAnswer": "ジェームズ・ブライス",
+          "explanation": "住民が身近な政治に参加し、民主主義を実践できるという考え方。トクヴィルも地方自治の重要性を論じた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方自治の本旨のうち、地方公共団体が国から一定の自立性をもって地域の事務を処理するという原則は？",
+          "sampleAnswer": "団体自治",
+          "explanation": "住民が意思決定に関わる「住民自治」と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "住民自身の意思に基づいて地方政治を行うという、地方自治の本旨を構成する原則は？",
+          "sampleAnswer": "住民自治",
+          "explanation": "代表の選挙だけでなく、直接請求などの参加も含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "住民が地方議会の議員と首長をそれぞれ直接選ぶしくみは？",
+          "sampleAnswer": "二元代表制",
+          "explanation": "議会が首長を選ぶのではなく、双方が住民から直接の信任を得る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方公共団体で条例を制定・改廃し、予算を議決する機関は？",
+          "sampleAnswer": "地方議会",
+          "explanation": "議会は議決機関、首長は執行機関。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方公共団体で予算案を提出し、議決された予算を執行するのは誰か？",
+          "sampleAnswer": "首長（都道府県知事・市町村長など）",
+          "explanation": "議会が予算を議決し、首長が執行する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方議会の条例や予算の議決に異議があるとき、首長は議会に何を求められるか？",
+          "sampleAnswer": "再議",
+          "explanation": "不信任議決に対する議会の解散とは別の制度。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公園や地域の文化施設の管理など、法定受託事務以外の地方公共団体の事務を何というか？",
+          "sampleAnswer": "自治事務",
+          "explanation": "国・都道府県の役割に関わり、法律等により地方に処理を委ねるものが法定受託事務。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q9",
+          "number": 9,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律などで地方公共団体が処理するとされ、本来は国や都道府県が果たすべき役割に関わる事務は？",
+          "sampleAnswer": "法定受託事務",
+          "explanation": "自治事務と区別する。旅券の交付などが代表例。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8254-q10",
+          "number": 10,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "一人ひとりに保障されるべき最低限の公共サービスの水準を表す言葉は？",
+          "sampleAnswer": "シビル・ミニマム",
+          "explanation": "住民の生活に直結するサービスと地方自治の関係を示す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "地方自治のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8254、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }

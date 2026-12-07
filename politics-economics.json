@@ -62656,6 +62656,377 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8257",
+      "title": "行政国家と行政改革（IMG_8257）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8257-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "福祉や経済など国の役割が広がり、行政の機能が強まった国家のあり方は？",
+          "sampleAnswer": "行政国家",
+          "explanation": "行政機能の拡大がポイントで、官僚による独裁という意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律で大枠を定め、具体的な内容を政令や省令などに委ねるしくみは？",
+          "sampleAnswer": "委任立法",
+          "explanation": "専門性や機動性を確保できる一方、行政の裁量が広がりうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律に基づいて申請を審査したり営業などを認めたりする、行政の権限を何というか？",
+          "sampleAnswer": "許認可権",
+          "explanation": "安全などの公益を守る一方、権限の運用に透明性が必要となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "議員・官僚・業界団体が互いの利益を支え合う構造を、この分野では何というか？",
+          "sampleAnswer": "政・官・財の癒着（鉄の三角形／癒着の三角形）",
+          "explanation": "許認可・有利な政策・業界からの支援などが結びつく。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "退職した官僚が、在職時に関係の深かった企業・団体などへ再就職することを何というか？",
+          "sampleAnswer": "天下り",
+          "explanation": "許認可などに対する行政の公正さが問われる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行政の許認可や行政指導などの手続を整え、公正さと透明性を高める法律は？",
+          "sampleAnswer": "行政手続法",
+          "explanation": "行政文書の開示を求める制度を定めた情報公開法と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国の行政機関が保有する文書について、誰でも開示を請求できる仕組みを定める法律は？",
+          "sampleAnswer": "情報公開法（行政機関の保有する情報の公開に関する法律）",
+          "explanation": "不開示情報などの例外はある。個人情報保護法とは目的が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2014年に設けられ、各府省の幹部人事の一元管理を担う組織は？",
+          "sampleAnswer": "内閣人事局",
+          "explanation": "内閣の政策を担う幹部を政府全体で人事管理する。人事院とは別の機関。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8257-q9",
+          "number": 9,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行政のデジタル化を政府全体で進めるため2021年に発足した組織は？",
+          "sampleAnswer": "デジタル庁",
+          "explanation": "手続のデジタル化や省庁間の連携などを担う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "行政国家と行政改革",
+            "originalSource": "自作（提供された教材の写真 IMG_8257、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8258",
+      "title": "国会のしくみと衆議院の優越（IMG_8258）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8258-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法41条は、国会を国権の最高機関であると同時に何と位置づけるか？",
+          "sampleAnswer": "国の唯一の立法機関",
+          "explanation": "内閣も法律案を提出できるが、国の立法機関は国会。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院議員と参議院議員の任期は、それぞれ何年か？",
+          "sampleAnswer": "衆議院4年、参議院6年",
+          "explanation": "衆議院は解散で任期が短くなりうる。参議院に解散はなく3年ごとに半数改選。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国会議員が会期中、法律で定める場合を除き逮捕されない特権は？",
+          "sampleAnswer": "不逮捕特権",
+          "explanation": "院内での演説や表決について院外の責任を問われない免責特権とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国会議員が議院で行った演説・討論・表決について院外で責任を問われない特権は？",
+          "sampleAnswer": "免責特権",
+          "explanation": "憲法51条。不逮捕特権とは守る対象が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "参議院が法律案を衆議院と異なる内容で議決した場合、衆議院で再可決するには出席議員のどれだけの賛成が必要か？",
+          "sampleAnswer": "3分の2以上",
+          "explanation": "法律案では自動的に衆議院の議決が国会の議決になるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "参議院が受け取った法律案を一定期間内に議決しないとき、衆議院が否決とみなせる期間は何日か？",
+          "sampleAnswer": "60日（国会休会中の期間を除く）",
+          "explanation": "60日で自動成立ではない。衆議院が否決とみなした後、再可決の手続がありうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "予算を先に審議する議院はどちらか？",
+          "sampleAnswer": "衆議院",
+          "explanation": "予算の先議は憲法60条。内閣が予算を作成し国会に提出する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "参議院が衆議院の可決した予算を受け取ってから議決しない場合、衆議院の議決が国会の議決になるまでの期間は？",
+          "sampleAnswer": "30日（国会休会中の期間を除く）",
+          "explanation": "条約の承認にも同じ仕組みが準用される。法律案は60日、首相の指名は10日。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q9",
+          "number": 9,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院が内閣総理大臣を指名した後、参議院が指名を議決しない場合、衆議院の議決が国会の議決になるまでの期間は？",
+          "sampleAnswer": "10日（国会休会中の期間を除く）",
+          "explanation": "予算や条約の30日と混同しない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q10",
+          "number": 10,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院と参議院のどちらが内閣不信任決議を行えるか？",
+          "sampleAnswer": "衆議院のみ",
+          "explanation": "参議院の問責決議と違い、憲法上は総辞職または衆議院解散につながる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q11",
+          "number": 11,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "両議院が政治や行政について調べ、証人の出頭や記録提出を求める権限は？",
+          "sampleAnswer": "国政調査権",
+          "explanation": "国会全体の立法権とは別で、それぞれの議院がもつ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8258-q12",
+          "number": 12,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "裁判官の罷免を審理するため、両議院の議員で構成する機関は？",
+          "sampleAnswer": "弾劾裁判所",
+          "explanation": "通常の裁判所ではなく国会に設けられる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会のしくみと衆議院の優越",
+            "originalSource": "自作（提供された教材の写真 IMG_8258、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
