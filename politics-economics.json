@@ -64767,6 +64767,1181 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8280",
+      "title": "国民経済と経済成長｜4-2 景気循環と物価変動",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8280-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "景気循環の四つの局面を、好況から順に挙げると？",
+          "sampleAnswer": "好況→後退→不況→回復",
+          "explanation": "回復後に再び好況へ向かう。長期の経済成長とは別の動き。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8280-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "設備投資がまとまって増減することで生じる、約10年周期の景気の波は？",
+          "sampleAnswer": "ジュグラーの波",
+          "explanation": "より短いキチンの波は在庫変動による。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8280-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "小売段階で消費者が買う財・サービスの価格の変動を表す指標は？",
+          "sampleAnswer": "消費者物価指数（CPI）",
+          "explanation": "企業間取引の価格を測る企業物価指数と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8280-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "需要の増加で起きるインフレと、原材料費の上昇で起きるインフレは、それぞれ何というか？",
+          "sampleAnswer": "ディマンド・プル・インフレとコスト・プッシュ・インフレ",
+          "explanation": "同じ物価上昇でも、需要側か費用側かで原因が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8280-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "景気の停滞と物価上昇が同時に起こる現象は？",
+          "sampleAnswer": "スタグフレーション",
+          "explanation": "需要が旺盛な好況に伴う物価上昇とは違う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8280-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "物価下落が売上や賃金を押し下げ、需要が減ってさらに物価が下がる悪循環を何というか？",
+          "sampleAnswer": "デフレスパイラル",
+          "explanation": "単に物価が下がるデフレではなく、それが景気悪化を通じて繰り返される状態。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8280-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "物価が下がり、借金の名目額が変わらないとき、借り手の実質的な負担はどうなるか？",
+          "sampleAnswer": "重くなる",
+          "explanation": "同じ返済額の購買力が上がるため。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-2 景気循環と物価変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8280、100–101ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8281",
+      "title": "財政金融政策｜5-1 財政と予算",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8281-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "財政の三つの基本的な役割は？",
+          "sampleAnswer": "資源配分の調整・所得の再分配・景気の安定化",
+          "explanation": "公共財の供給、税と社会保障、景気対策がそれぞれの例。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-1 財政と予算",
+            "originalSource": "自作（提供された教材の写真 IMG_8281、106–107ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8281-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "不況時に追加の公共事業や減税を決定して景気を刺激する政策は？",
+          "sampleAnswer": "裁量的財政政策",
+          "explanation": "制度が自動的に働く自動安定化装置とは違う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-1 財政と予算",
+            "originalSource": "自作（提供された教材の写真 IMG_8281、106–107ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8281-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "累進課税や失業給付などが、追加の政策決定なしに景気変動を和らげる仕組みは？",
+          "sampleAnswer": "自動安定化装置（ビルトイン・スタビライザー）",
+          "explanation": "不況時には税負担の減少や給付が家計の所得を下支えする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-1 財政と予算",
+            "originalSource": "自作（提供された教材の写真 IMG_8281、106–107ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8281-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政府の予算を国民の代表である国会が審議・議決し、財政を統制する考え方は？",
+          "sampleAnswer": "財政民主主義",
+          "explanation": "予算案は内閣が作成するが、政府だけで決めるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-1 財政と予算",
+            "originalSource": "自作（提供された教材の写真 IMG_8281、106–107ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8281-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "年度の途中で、当初予算だけでは足りなくなった際に追加・変更する予算は？",
+          "sampleAnswer": "補正予算",
+          "explanation": "新年度までに当初予算が成立しない場合のつなぎは暫定予算。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-1 財政と予算",
+            "originalSource": "自作（提供された教材の写真 IMG_8281、106–107ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8281-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政府が社会資本の整備や中小企業支援などのため、投資や融資を行う仕組みは？",
+          "sampleAnswer": "財政投融資",
+          "explanation": "税だけで賄う一般の歳出とは区別し、融資の場合は返済を前提とする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-1 財政と予算",
+            "originalSource": "自作（提供された教材の写真 IMG_8281、106–107ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8282",
+      "title": "財政金融政策｜5-2 租税と財政健全化",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8282-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律上の納税者と、税を実際に負担すると想定される人が異なる税は？",
+          "sampleAnswer": "間接税",
+          "explanation": "消費税では事業者が納付し、消費者に負担が転嫁される仕組み。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8282-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "負担能力が同程度の人には同程度の税負担を求める原則は？",
+          "sampleAnswer": "水平的公平",
+          "explanation": "負担能力の高い人により重い負担を求める垂直的公平とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8282-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "所得が高くなるほど、所得の該当部分に高い税率をかける仕組みは？",
+          "sampleAnswer": "累進課税",
+          "explanation": "超過累進税率では、高い税率が所得の全額に適用されるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8282-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "同じ消費税率でも、低所得者ほど所得に占める負担の割合が重くなりやすい性質は？",
+          "sampleAnswer": "逆進性",
+          "explanation": "所得に対する負担割合を比較するのがポイント。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8282-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公共事業などの財源に充てる建設国債に対し、歳入不足を補うために発行する国債は？",
+          "sampleAnswer": "赤字国債（特例国債）",
+          "explanation": "発行のために特例法が必要とされる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8282-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "歳入全体に占める公債金の割合を何というか？",
+          "sampleAnswer": "公債依存度",
+          "explanation": "年間の歳入に占める借入の割合で、債務残高の対GDP比とは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8282-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国債の新規発行収入と、過去の国債の元利払いを除いた歳入・歳出の差は？",
+          "sampleAnswer": "基礎的財政収支（プライマリー・バランス）",
+          "explanation": "政策に必要な支出を税収などでどれだけ賄えているかを見る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-2 租税と財政健全化",
+            "originalSource": "自作（提供された教材の写真 IMG_8282、108–109ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8283",
+      "title": "財政金融政策｜5-3 日銀と金融政策",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8283-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本銀行の三つの基本的な役割は、発券銀行、銀行の銀行と、もう一つは？",
+          "sampleAnswer": "政府の銀行",
+          "explanation": "銀行券を発行し、金融機関と取引し、国庫金の出納などを扱う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-3 日銀と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8283、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8283-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "金融危機の際、他から資金を調達しにくい金融機関に中央銀行が資金を供給する役割は？",
+          "sampleAnswer": "最後の貸し手",
+          "explanation": "資金不足が金融システム全体へ波及するのを抑える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-3 日銀と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8283、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8283-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中央銀行が金融機関から国債などを買い、資金を供給する公開市場操作は？",
+          "sampleAnswer": "買いオペレーション（買いオペ）",
+          "explanation": "売りオペは、中央銀行が売却して市場の資金を吸収する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-3 日銀と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8283、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8283-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "現金通貨と金融機関の日銀当座預金を合わせた指標は？",
+          "sampleAnswer": "マネタリーベース",
+          "explanation": "民間経済に流通する預金なども広く含むマネーストックとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-3 日銀と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8283、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8283-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "預貯金を扱う金融機関に対し、預金の一定割合を日銀に預けさせる制度で、その割合を変える手段は？",
+          "sampleAnswer": "預金準備率操作",
+          "explanation": "割合を引き下げると、他の条件が同じなら貸出余力が増える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-3 日銀と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8283、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8283-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2016年に日銀が導入したマイナス金利は、市中銀行のどの資金に適用されたか？",
+          "sampleAnswer": "日銀当座預金の一部",
+          "explanation": "一般の預金者の預金すべてに直接マイナス金利をかけた政策ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-3 日銀と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8283、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8284",
+      "title": "財政金融政策｜5-4 金融の自由化とデジタル化",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8284-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "金融機関の経営を強く保護し、破綻を避けることを重視した日本の従来の金融行政は？",
+          "sampleAnswer": "護送船団方式",
+          "explanation": "競争や業務の自由を広げる金融自由化とは対照的。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-4 金融の自由化とデジタル化",
+            "originalSource": "自作（提供された教材の写真 IMG_8284、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8284-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1990年代後半から進められた、大規模な金融市場改革の通称は？",
+          "sampleAnswer": "日本版金融ビッグバン",
+          "explanation": "金利・手数料の自由化や業態間の参入規制の緩和などを進めた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-4 金融の自由化とデジタル化",
+            "originalSource": "自作（提供された教材の写真 IMG_8284、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8284-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "融資のうち、貸出先からの返済が滞り、将来の回収が難しくなっているものは？",
+          "sampleAnswer": "不良債権",
+          "explanation": "バブル崩壊後の金融機関の経営を圧迫した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-4 金融の自由化とデジタル化",
+            "originalSource": "自作（提供された教材の写真 IMG_8284、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8284-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "金融機関が損失に耐えられるよう、国際的に自己資本の水準などを求める規制は？",
+          "sampleAnswer": "BIS規制（バーゼル規制）",
+          "explanation": "金融機関の健全性を確保するもので、預金保険とは目的が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-4 金融の自由化とデジタル化",
+            "originalSource": "自作（提供された教材の写真 IMG_8284、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8284-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2008年の世界金融危機の背景にあった、米国で信用力の低い借り手向けの住宅ローンは？",
+          "sampleAnswer": "サブプライムローン",
+          "explanation": "ローンを組み込んだ証券化商品を通じ、住宅市場の問題が広く金融市場に及んだ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-4 金融の自由化とデジタル化",
+            "originalSource": "自作（提供された教材の写真 IMG_8284、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8284-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "金融と情報技術を組み合わせた新しい金融サービスを何というか？",
+          "sampleAnswer": "フィンテック",
+          "explanation": "金融を意味する finance と技術を意味する technology を組み合わせた語。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "財政金融政策｜5-4 金融の自由化とデジタル化",
+            "originalSource": "自作（提供された教材の写真 IMG_8284、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8287",
+      "title": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8287-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "戦後の農地改革で、小作農の多くはどのような立場に変わったか？",
+          "sampleAnswer": "自作農",
+          "explanation": "地主の農地が買い上げられ、小作農に売り渡された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8287-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1949年に緊縮財政や1ドル360円の単一為替レート設定などを進めた経済安定政策は？",
+          "sampleAnswer": "ドッジ・ライン",
+          "explanation": "インフレ抑制を図り、当時は深刻な不況も招いた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8287-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1950年に始まった朝鮮戦争の物資・サービスの注文が日本の経済復興を後押ししたことは？",
+          "sampleAnswer": "朝鮮特需",
+          "explanation": "戦争に関連する外部需要が、日本の生産の回復を促した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8287-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1960年に池田勇人内閣が打ち出した成長政策は？",
+          "sampleAnswer": "国民所得倍増計画",
+          "explanation": "所得の倍増を目標に、投資や社会資本整備などを進めた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8287-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本の高度経済成長期が終わる転機になった1973年の出来事は？",
+          "sampleAnswer": "第一次石油危機（第一次オイルショック）",
+          "explanation": "原油価格の上昇で、成長の鈍化と物価高が重なった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8287-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1985年、ドル高を是正するための先進5か国の合意は？",
+          "sampleAnswer": "プラザ合意",
+          "explanation": "円高・ドル安が進み、日本では円高不況への金融緩和も行われた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8287-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "バブル崩壊で株価や地価が下がると、金融機関にはどのような債権が積み上がったか？",
+          "sampleAnswer": "不良債権",
+          "explanation": "担保の価値が下がり、借り手の返済が滞ると融資の回収が難しくなる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-1 戦後経済の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8287、126–127ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8288",
+      "title": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8288-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "小泉純一郎内閣が構造改革の柱とした郵便事業などの改革は？",
+          "sampleAnswer": "郵政民営化",
+          "explanation": "市場競争を重視する「小さな政府」の路線と結びつく。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+            "originalSource": "自作（提供された教材の写真 IMG_8288、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8288-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2008年、米国の大手投資銀行の破綻をきっかけに世界に広がった金融危機は？",
+          "sampleAnswer": "リーマン・ショック",
+          "explanation": "海外の需要減少などを通じて日本経済にも波及した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+            "originalSource": "自作（提供された教材の写真 IMG_8288、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8288-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アベノミクスの「三本の矢」は？",
+          "sampleAnswer": "大胆な金融緩和・機動的な財政政策・民間投資を喚起する成長戦略",
+          "explanation": "金融、財政、成長戦略の政策を組み合わせた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+            "originalSource": "自作（提供された教材の写真 IMG_8288、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8288-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "所得分配の不平等を0から1の範囲で示す指標は？",
+          "sampleAnswer": "ジニ係数",
+          "explanation": "一般に1に近いほど所得分配の偏りが大きい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+            "originalSource": "自作（提供された教材の写真 IMG_8288、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8288-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "世帯を所得の低い順に並べ、世帯の累積割合に対する所得の累積割合を描く曲線は？",
+          "sampleAnswer": "ローレンツ曲線",
+          "explanation": "完全に均等なら45度線に重なる。下方へのずれが大きいほど不平等が大きい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+            "originalSource": "自作（提供された教材の写真 IMG_8288、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8288-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "税や社会保障による再分配の後のジニ係数が再分配前より小さい場合、何が分かるか？",
+          "sampleAnswer": "所得格差が縮小している",
+          "explanation": "係数の低下は、所得分配が完全平等に近づいたことを示す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-2 21世紀の日本経済",
+            "originalSource": "自作（提供された教材の写真 IMG_8288、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8289",
+      "title": "日本経済の今と、これから｜7-3 中小企業と農業",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8289-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大企業と中小企業の間に、生産性や賃金、労働条件などで格差がみられる構造は？",
+          "sampleAnswer": "経済の二重構造",
+          "explanation": "企業数の差ではなく、企業規模に伴う経済条件の格差が要点。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-3 中小企業と農業",
+            "originalSource": "自作（提供された教材の写真 IMG_8289、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8289-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大市場では対応しにくい、比較的小規模で独特な需要のある市場は？",
+          "sampleAnswer": "ニッチ市場",
+          "explanation": "特定の顧客の細かな需要に合わせた商品やサービスで差別化できる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-3 中小企業と農業",
+            "originalSource": "自作（提供された教材の写真 IMG_8289、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8289-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "米の過剰生産を抑えるため、米の作付面積を減らして転作を促した日本の政策は？",
+          "sampleAnswer": "減反政策",
+          "explanation": "戦後農地改革の土地所有の見直しとは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-3 中小企業と農業",
+            "originalSource": "自作（提供された教材の写真 IMG_8289、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8289-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国内で供給される食料のうち、国内生産で賄われる割合は？",
+          "sampleAnswer": "食料自給率",
+          "explanation": "供給熱量で比較するカロリーベースと、金額で比較する生産額ベースがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-3 中小企業と農業",
+            "originalSource": "自作（提供された教材の写真 IMG_8289、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8289-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "誰もが十分で安全な食料を安定して入手できる状態を保障する考え方は？",
+          "sampleAnswer": "食料安全保障",
+          "explanation": "国内生産の割合だけでなく、安定供給や購入できることも重要。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-3 中小企業と農業",
+            "originalSource": "自作（提供された教材の写真 IMG_8289、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8289-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "農林漁業者が生産だけでなく、加工・販売にも取り組んで付加価値を高めることは？",
+          "sampleAnswer": "6次産業化",
+          "explanation": "第1次産業の生産、第2次産業の加工、第3次産業の流通・販売を結びつける。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-3 中小企業と農業",
+            "originalSource": "自作（提供された教材の写真 IMG_8289、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8290",
+      "title": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8290-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "水俣病とイタイイタイ病の原因物質はそれぞれ何か？",
+          "sampleAnswer": "有機水銀（メチル水銀）とカドミウム",
+          "explanation": "四日市ぜんそくは、これらとは異なり硫黄酸化物などによる大気汚染。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8290-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公害の防止や被害の補償のための費用を、汚染を発生させた側が負担する原則は？",
+          "sampleAnswer": "汚染者負担の原則（PPP）",
+          "explanation": "費用を被害者や社会一般に負わせず、汚染した側に負担させる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8290-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "製品の廃棄やリサイクルまで生産者の責任を広げる考え方は？",
+          "sampleAnswer": "拡大生産者責任（EPR）",
+          "explanation": "製品を販売した後の段階にも責任を及ぼす。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8290-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "製品の欠陥で被害を受けた人が、製造業者などの過失を立証せずに損害賠償を求められる法律は？",
+          "sampleAnswer": "製造物責任法（PL法）",
+          "explanation": "何も立証しなくてよいわけではなく、欠陥や損害、因果関係が問題となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8290-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "訪問販売など一定の取引で、期間内なら理由を示さず契約を解除できる制度は？",
+          "sampleAnswer": "クーリング・オフ",
+          "explanation": "すべての取引が対象ではない。例えば通信販売には原則としてこの制度はない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8290-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "事業者の不当な勧誘による契約の取消しなどを定める法律は？",
+          "sampleAnswer": "消費者契約法",
+          "explanation": "クーリング・オフなど特定の取引類型を定める特定商取引法とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8290-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "環境や人権、地域社会への影響を考えて商品やサービスを選ぶことは？",
+          "sampleAnswer": "エシカル消費（倫理的消費）",
+          "explanation": "価格や品質だけでなく、生産や廃棄に伴う社会的な影響も考える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本経済の今と、これから｜7-4 公害・環境・消費者問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8290、132–133ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8291",
+      "title": "国際政治と国際社会｜1-1 国際社会と国際法",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8291-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "三十年戦争を終結させ、近代の主権国家体制の出発点とされる1648年の条約は？",
+          "sampleAnswer": "ウェストファリア条約",
+          "explanation": "国家が領域を持ち、互いの内政に干渉しないという考え方と結びつく。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8291-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国際法を体系的に論じ、「国際法の父」と呼ばれる思想家は？",
+          "sampleAnswer": "グロティウス",
+          "explanation": "『戦争と平和の法』の著者。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8291-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "領海は原則として、海岸の基線から最大何海里まで設定できるか？",
+          "sampleAnswer": "12海里",
+          "explanation": "EEZは最大200海里。範囲だけでなく、認められる権利の内容も異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8291-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "沿岸国に資源の探査・開発などに関する権利が認められる、基線から最大200海里までの水域は？",
+          "sampleAnswer": "排他的経済水域（EEZ）",
+          "explanation": "領海ではなく、他国には航行などの自由が認められる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8291-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国際法に基づいて国家間の紛争を裁く、国連の主要な司法機関は？",
+          "sampleAnswer": "国際司法裁判所（ICJ）",
+          "explanation": "原則として当事国が裁判権に同意することが必要。個人の刑事責任を問うICCとは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8291-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ジェノサイドなどの重大な国際犯罪について、個人の刑事責任を問う裁判所は？",
+          "sampleAnswer": "国際刑事裁判所（ICC）",
+          "explanation": "国家間の争いを扱うICJと、裁判の相手が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8291-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1948年に国連総会で採択され、基本的人権を普遍的な権利として示した宣言は？",
+          "sampleAnswer": "世界人権宣言",
+          "explanation": "宣言の内容を条約として具体化した国際人権規約は1966年採択。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際政治と国際社会｜1-1 国際社会と国際法",
+            "originalSource": "自作（提供された教材の写真 IMG_8291、144–145ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
