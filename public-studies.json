@@ -21007,6 +21007,926 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8314",
+      "title": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8314-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "全生徒が集まって直接話し合い、投票で決める生徒総会は、どの民主制に近いか？",
+          "sampleAnswer": "直接民主制",
+          "explanation": "選出された代表だけが決める仕組みは間接民主制。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
+            "originalSource": "自作（提供された教材の写真 IMG_8314、30–31ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8314-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "クラスや部の代表者が集まる評議会で、生徒に代わって決める仕組みは？",
+          "sampleAnswer": "間接民主制（代表制）",
+          "explanation": "代表者が誰の意見をどのように反映するかが重要。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
+            "originalSource": "自作（提供された教材の写真 IMG_8314、30–31ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8314-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人数の違う二つの部から代表者を1人ずつ選び、同じ1票を与えると、どんな問題が起こりうるか？",
+          "sampleAnswer": "部員1人当たりの代表への影響力に差が出る",
+          "explanation": "選挙区ごとの人口差による一票の格差と似た問題。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
+            "originalSource": "自作（提供された教材の写真 IMG_8314、30–31ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8314-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "多数決が少数者の権利を侵害しないようにするには、多数決の前後に何が必要か？",
+          "sampleAnswer": "少数意見を聴くことと、決定権限をルールで制限すること",
+          "explanation": "多数が賛成したというだけで、どんな決定も正当化されるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
+            "originalSource": "自作（提供された教材の写真 IMG_8314、30–31ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8315",
+      "title": "公共の基本原理｜3 民主政治と人権の歴史",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8315-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "古代アテネで、市民が民会に集まり政治を直接決めた制度は？",
+          "sampleAnswer": "直接民主制",
+          "explanation": "当時の市民には女性や奴隷などは含まれなかった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜3 民主政治と人権の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8315、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8315-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人が国家から与えられるのではなく、生まれながら持つとされる権利は？",
+          "sampleAnswer": "自然権",
+          "explanation": "生命・自由などが例。社会契約説では国家はこうした権利の保障と結びつけて考えられる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜3 民主政治と人権の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8315、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8315-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "名誉革命後の1689年、国王が議会の同意なく法律を停止することなどを禁じた文書は？",
+          "sampleAnswer": "権利章典",
+          "explanation": "イギリスで議会の権限を明確にした。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜3 民主政治と人権の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8315、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8315-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1776年のアメリカ独立宣言や1789年のフランス人権宣言が基礎とした、人が生まれながらに持つ権利の考えは？",
+          "sampleAnswer": "自然権の思想",
+          "explanation": "自由・平等や、政府は権利を守るためにあるという考えにつながる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜3 民主政治と人権の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8315、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8315-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1919年にドイツで制定され、生存権など社会権を明記した憲法は？",
+          "sampleAnswer": "ワイマール憲法",
+          "explanation": "国家からの干渉を排除する自由権に加え、人間らしい生活条件の保障を示した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜3 民主政治と人権の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8315、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8315-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国際人権規約A規約とB規約は、それぞれ主に何に関するか？",
+          "sampleAnswer": "Aは経済的・社会的・文化的権利、Bは市民的・政治的権利",
+          "explanation": "Aは社会権規約、Bは自由権規約とも呼ばれる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜3 民主政治と人権の歴史",
+            "originalSource": "自作（提供された教材の写真 IMG_8315、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8316",
+      "title": "公共の基本原理｜4 世界の政治体制",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8316-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "議院内閣制で政権が存立するために、とくに必要なものは？",
+          "sampleAnswer": "議会の信任",
+          "explanation": "内閣と議会の多数派の結びつきが強い。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜4 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8316、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8316-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "イギリスで最大野党が政権担当に備えて編成する体制は？",
+          "sampleAnswer": "影の内閣（シャドー・キャビネット）",
+          "explanation": "政府の各分野に対応する野党側の担当者を置く。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜4 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8316、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8316-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アメリカで大統領は、対立する連邦議会を解散できるか？",
+          "sampleAnswer": "できない",
+          "explanation": "大統領と議会の任期や正統性が分かれ、議院内閣制とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜4 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8316、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8316-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大統領と首相がともに存在し、行政権を分担するフランスなどの制度は？",
+          "sampleAnswer": "半大統領制",
+          "explanation": "大統領だけが存在するかどうかではなく、首相との権限分担を見る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜4 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8316、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8316-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中国の全国人民代表大会の閉会中に、その権限の一部を担う常設機関は？",
+          "sampleAnswer": "全国人民代表大会常務委員会",
+          "explanation": "全国人民代表大会の組織内にある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜4 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8316、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8317",
+      "title": "公共の基本原理｜5-1 日本国憲法の3つの原理",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8317-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "君主が制定する憲法を何といい、大日本帝国憲法はこれに当たるか？",
+          "sampleAnswer": "欽定憲法。当たる",
+          "explanation": "国民の意思を基礎とする民定憲法と対比する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-1 日本国憲法の3つの原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8317、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8317-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法の公布日と施行日は？",
+          "sampleAnswer": "1946年11月3日公布、1947年5月3日施行",
+          "explanation": "公布と施行の順序・年を区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-1 日本国憲法の3つの原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8317、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8317-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法の三つの基本原理は？",
+          "sampleAnswer": "国民主権・基本的人権の尊重・平和主義",
+          "explanation": "大日本帝国憲法の天皇主権とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-1 日本国憲法の3つの原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8317、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8317-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法99条が、天皇や国務大臣・国会議員・裁判官などの公務員に課す義務は？",
+          "sampleAnswer": "憲法尊重擁護義務",
+          "explanation": "立憲主義では国家権力を担う側が憲法によって拘束される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-1 日本国憲法の3つの原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8317、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8317-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法に反する法律・命令は、憲法98条によればどのような効力を持つか？",
+          "sampleAnswer": "効力を有しない",
+          "explanation": "憲法が国の最高法規とされることの帰結。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-1 日本国憲法の3つの原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8317、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8318",
+      "title": "公共の基本原理｜5-2 基本的人権の尊重 平等権・自由権",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8318-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法13条は、国民がどのような存在として尊重されると定めるか？",
+          "sampleAnswer": "個人として尊重される",
+          "explanation": "人の価値を所属する集団だけで決めないという原理。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-2 基本的人権の尊重 平等権・自由権",
+            "originalSource": "自作（提供された教材の写真 IMG_8318、38–39ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8318-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国家からの不当な干渉を受けずに行動できる自由権は、消極的自由と積極的自由のどちらか？",
+          "sampleAnswer": "消極的自由",
+          "explanation": "国に積極的な施策を求める社会権との対比。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-2 基本的人権の尊重 平等権・自由権",
+            "originalSource": "自作（提供された教材の写真 IMG_8318、38–39ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8318-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行為をした後に制定された法律によって、その行為をさかのぼって処罰することを禁じる原則は？",
+          "sampleAnswer": "遡及処罰の禁止",
+          "explanation": "何が犯罪かを行為前に法律で明らかにする罪刑法定主義と関連する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-2 基本的人権の尊重 平等権・自由権",
+            "originalSource": "自作（提供された教材の写真 IMG_8318、38–39ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8318-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "愛媛玉串料訴訟で、最高裁が公金からの支出について違反を認めた原則は？",
+          "sampleAnswer": "政教分離の原則",
+          "explanation": "自治体の神社への支出が特定の宗教との関わりを持つことが問題になった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-2 基本的人権の尊重 平等権・自由権",
+            "originalSource": "自作（提供された教材の写真 IMG_8318、38–39ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8318-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "薬事法距離制限訴訟で、薬局の開設場所の制限について争われた憲法上の自由は？",
+          "sampleAnswer": "職業選択の自由（営業の自由）",
+          "explanation": "薬局の営業機会を制約する規制の合理性が審査された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-2 基本的人権の尊重 平等権・自由権",
+            "originalSource": "自作（提供された教材の写真 IMG_8318、38–39ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8319",
+      "title": "公共の基本原理｜5-3 社会権・参政権 新しい人権",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8319-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人間らしい生活条件を整えるため、国に積極的な施策を求めることができる権利の総称は？",
+          "sampleAnswer": "社会権",
+          "explanation": "生存権、教育を受ける権利、労働基本権など。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-3 社会権・参政権 新しい人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8319、40–41ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8319-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "選挙や最高裁判所裁判官の国民審査などを通して政治に関わる権利の総称は？",
+          "sampleAnswer": "参政権",
+          "explanation": "救済のため裁判などを求める請求権と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-3 社会権・参政権 新しい人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8319、40–41ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8319-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行政が保有する文書の開示請求によって、具体化される新しい人権は？",
+          "sampleAnswer": "知る権利",
+          "explanation": "政治的判断に必要な情報を受け取る側の権利として重視される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-3 社会権・参政権 新しい人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8319、40–41ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8319-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "医療の内容やリスクについて説明を受け、納得したうえで同意することは？",
+          "sampleAnswer": "インフォームド・コンセント",
+          "explanation": "患者が自ら治療を選ぶ自己決定権と関わる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-3 社会権・参政権 新しい人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8319、40–41ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8319-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "『石に泳ぐ魚』訴訟で、実在の人物をモデルとした小説の出版について、表現の自由と衝突した権利は？",
+          "sampleAnswer": "プライバシー権などの人格権",
+          "explanation": "公表される情報の性質や、本人への重大な不利益が問題になった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜5-3 社会権・参政権 新しい人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8319、40–41ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8320",
+      "title": "公共の基本原理｜6 多様な性と人権",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8320-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "性的指向と性自認を合わせた略称は？",
+          "sampleAnswer": "SOGI",
+          "explanation": "性的指向は恋愛や性愛の対象に関わり、性自認は自分の性別の認識に関わる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜6 多様な性と人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8320、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8320-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "本人の同意を得ずに、その人の性的指向や性自認を他人に明かすことは？",
+          "sampleAnswer": "アウティング",
+          "explanation": "本人が自ら伝えるカミングアウトとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜6 多様な性と人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8320、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8320-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "出生時に割り当てられた性別と性自認が一致する人を指す語は？",
+          "sampleAnswer": "シスジェンダー",
+          "explanation": "どの性別の人に惹かれるかという性的指向とは別の概念。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜6 多様な性と人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8320、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8320-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自治体が二人の関係を登録・証明するパートナーシップ宣誓制度は、法律婚と同じ効力を持つか？",
+          "sampleAnswer": "持たない",
+          "explanation": "制度によって使えるサービスは異なり、婚姻と同じ法的な権利が一律に生じるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜6 多様な性と人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8320、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8320-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2023年、戸籍上の性別変更に生殖能力を失わせる要件を課すことを最高裁が違憲とした際、関係した憲法の条文は？",
+          "sampleAnswer": "憲法13条",
+          "explanation": "本人の意思に反して身体への侵襲を受けない自由との関係が問題となった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜6 多様な性と人権",
+            "originalSource": "自作（提供された教材の写真 IMG_8320、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8321",
+      "title": "公共の基本原理｜7 大学入試と男女差別",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8321-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "これまで機会を得にくかった集団に、格差の是正を目的として積極的に機会を提供する措置は？",
+          "sampleAnswer": "積極的差別是正措置（アファーマティブ・アクション）",
+          "explanation": "全員を一律に扱う形式的平等だけでは解消しにくい格差を対象とする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜7 大学入試と男女差別",
+            "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8321-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "出産・育児期に女性の就業率が下がり、その後上がるとき、年齢別就業率の形を何というか？",
+          "sampleAnswer": "M字カーブ",
+          "explanation": "グラフの形の名称。時代や国によって谷の深さは変わりうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜7 大学入試と男女差別",
+            "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8321-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "医師が不足する地域で将来働くことなどを条件に設ける医学部の選抜枠は？",
+          "sampleAnswer": "地域枠入試",
+          "explanation": "地域の医療人材確保が目的であり、性別だけで得点を変えることとは目的・基準が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜7 大学入試と男女差別",
+            "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8321-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "長時間労働や育児との両立困難が離職につながる場合、入試時の選抜とは別に何を改善する必要があるか？",
+          "sampleAnswer": "医師の労働環境と育児支援",
+          "explanation": "採用や選抜の条件を変えるだけでは、働き続けにくい原因は残る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜7 大学入試と男女差別",
+            "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8322",
+      "title": "法と社会｜1 法と社会",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8322-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法が道徳やマナーと異なる点として、違反に対して何がありうるか？",
+          "sampleAnswer": "国家による強制執行や制裁",
+          "explanation": "法も社会規範の一つだが、公権力による実現手段を持つ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "法と社会｜1 法と社会",
+            "originalSource": "自作（提供された教材の写真 IMG_8322、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8322-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人間の本性や理性から普遍的に妥当すると考えられる法は？",
+          "sampleAnswer": "自然法",
+          "explanation": "現に人がつくり、法として適用される実定法と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "法と社会｜1 法と社会",
+            "originalSource": "自作（提供された教材の写真 IMG_8322、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8322-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "判例法や法的拘束力を認められた慣習法は、成文法と不文法のどちらに分類されるか？",
+          "sampleAnswer": "不文法",
+          "explanation": "成文法は、立法などにより条文の形で定められた法。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "法と社会｜1 法と社会",
+            "originalSource": "自作（提供された教材の写真 IMG_8322、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8322-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法・法律・命令のうち、日本で最上位の法規は？",
+          "sampleAnswer": "憲法",
+          "explanation": "法律や命令は、上位にある憲法に違反できない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "法と社会｜1 法と社会",
+            "originalSource": "自作（提供された教材の写真 IMG_8322、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8322-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働基準法や生活保護法のように、実質的な平等や公共の利益を守る法の分類は？",
+          "sampleAnswer": "社会法",
+          "explanation": "私人の関係を主に扱う私法や、国家のしくみを定める公法とは着目点が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "法と社会｜1 法と社会",
+            "originalSource": "自作（提供された教材の写真 IMG_8322、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8323",
+      "title": "契約と消費｜2-1 多様な契約",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8323-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日常の売買では、原則として商品を受け取ったときではなく、どの時点で契約が成立するか？",
+          "sampleAnswer": "申込みと承諾の意思が一致したとき",
+          "explanation": "原則として書面や代金の支払いは契約成立の必須要件ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-1 多様な契約",
+            "originalSource": "自作（提供された教材の写真 IMG_8323、54–55ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8323-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "売買で、買い手が売り手に商品の引渡しを求められる権利は、債権と債務のどちらか？",
+          "sampleAnswer": "債権",
+          "explanation": "売り手にとっては商品の引渡しが債務。代金の支払いでは立場が逆になる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-1 多様な契約",
+            "originalSource": "自作（提供された教材の写真 IMG_8323、54–55ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8323-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公の秩序や善良な風俗に反する契約は、民法上どう扱われるか？",
+          "sampleAnswer": "無効になる",
+          "explanation": "契約自由の原則にも限界がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-1 多様な契約",
+            "originalSource": "自作（提供された教材の写真 IMG_8323、54–55ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8323-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法定代理人の同意なしに未成年者が結んだ契約は、例外を除きどうできるか？",
+          "sampleAnswer": "取り消せる",
+          "explanation": "初めから当然に無効という扱いではなく、取消権を行使できる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-1 多様な契約",
+            "originalSource": "自作（提供された教材の写真 IMG_8323、54–55ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8323-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本の民法上の成年年齢は、2022年4月に何歳になったか？",
+          "sampleAnswer": "18歳",
+          "explanation": "成年になると原則として親の同意なしで契約できる。飲酒などには別に20歳の年齢制限がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-1 多様な契約",
+            "originalSource": "自作（提供された教材の写真 IMG_8323、54–55ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8323-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "裁判によらず、専門家など中立的な第三者の関与により紛争の解決を図る手続は？",
+          "sampleAnswer": "裁判外紛争解決手続（ADR）",
+          "explanation": "裁判官が判決を出して解決する訴訟とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-1 多様な契約",
+            "originalSource": "自作（提供された教材の写真 IMG_8323、54–55ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
