@@ -20060,20 +20060,20 @@
           }
         },
         {
-          "id": "s-photoquiz-261207-8304-q4",
+          "id": "s-photoquiz-261207-8304-q4-v2",
           "number": 4,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "自由民権運動期に、現在の東京都あきる野市の地域でつくられた私擬憲法は？",
-          "sampleAnswer": "五日市憲法草案",
-          "explanation": "国の制定した憲法ではなく、地域の人々が人権や自由について議論して構想した。",
+          "prompt": "代表者の賛否を数えるだけでなく、互いに理由や根拠を出し、考え直しながら結論を探る過程は？",
+          "sampleAnswer": "熟議",
+          "explanation": "多数決は票を集計する方法、熟議は選択肢やその理由を検討する過程。熟議の後に多数決を行うこともできる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共と人｜3 対話からうまれる公共",
             "originalSource": "自作（提供された教材の写真 IMG_8304、10–11ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
@@ -20939,71 +20939,71 @@
       "collection": "教科書",
       "questions": [
         {
-          "id": "s-photoquiz-261207-8313-q1",
+          "id": "s-photoquiz-261207-8313-q1-v2",
           "number": 1,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "予算を部員数に比例して配る基準が見落としやすいのは、どのような部か？",
-          "sampleAnswer": "人数は少ないが、活動に一定の固定費がかかる部",
-          "explanation": "一人当たりを同額にしても、どの部も活動できるとは限らない。",
+          "prompt": "避難所に毛布を1人1枚ずつ配る原則と、乳幼児や高齢者に優先して多く配る原則を、それぞれ何に着目した分配という？",
+          "sampleAnswer": "平等な分配と、必要に応じた分配",
+          "explanation": "同じ量を与える基準と、異なる事情に応じて必要を満たす基準の違い。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
             "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8313-q2",
+          "id": "s-photoquiz-261207-8313-q2-v2",
           "number": 2,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "経済的な理由による活動断念を防ぐために自己負担の大きい部を支援する案は、人数比例より何を重視するか？",
-          "sampleAnswer": "負担への配慮（必要に応じた分配）",
-          "explanation": "同じ金額を配ることと、参加機会を確保することは別の公平の基準。",
+          "prompt": "災害時、同じ額を給付する案では生活再建が難しい世帯がいる。被害の大きさに応じて給付額を変える案は、何を重視する？",
+          "sampleAnswer": "必要に応じた分配",
+          "explanation": "一律に扱うのでなく、再建に必要な支援の大きさに着目している。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
             "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8313-q3",
+          "id": "s-photoquiz-261207-8313-q3-v2",
           "number": 3,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "共通予算を廃止して自己負担に任せると、部活動への参加にどのような格差が生じうるか？",
-          "sampleAnswer": "家庭の経済力によって参加できる活動が異なる",
-          "explanation": "払える人だけが参加でき、実質的に選択肢が狭まるおそれがある。",
+          "prompt": "誰もが同じ授業を受けられるよう一律の教材を配る案に加え、見えにくい生徒には拡大版も配る案がある。後者が重視するのは、形式的平等と実質的平等のどちら？",
+          "sampleAnswer": "実質的平等",
+          "explanation": "同じ教材を配るだけでは生じる利用の差を、必要な対応によって縮める。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
             "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8313-q4",
+          "id": "s-photoquiz-261207-8313-q4-v2",
           "number": 4,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "異なる分配案から公正な決定を目指すとき、少数意見にはどう対応するか？",
-          "sampleAnswer": "意見を排除せず根拠を聞き、案の利点と問題点を検討する",
-          "explanation": "誰もが発言できる手続と、誰にどんな影響があるかの吟味が大切。",
+          "prompt": "全利用者の満足度の合計を最大にする案と、最も不利な立場の人の状況が改善する案。ロールズの格差原理が重視するのはどちら？",
+          "sampleAnswer": "最も不利な立場の人の状況が改善する案",
+          "explanation": "総利益の最大化は功利主義に近い。格差原理は、最も不遇な人々にとっての利益を基準に格差を評価する。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
             "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         }
       ]
@@ -21048,37 +21048,37 @@
           }
         },
         {
-          "id": "s-photoquiz-261207-8314-q3",
+          "id": "s-photoquiz-261207-8314-q3-v2",
           "number": 3,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "人数の違う二つの部から代表者を1人ずつ選び、同じ1票を与えると、どんな問題が起こりうるか？",
-          "sampleAnswer": "部員1人当たりの代表への影響力に差が出る",
-          "explanation": "選挙区ごとの人口差による一票の格差と似た問題。",
+          "prompt": "有権者1万人の地域も5万人の地域も同数の議員を選ぶ場合、1人の票が議席に与える影響力の差を何という？",
+          "sampleAnswer": "一票の格差",
+          "explanation": "議員1人当たりの有権者数が地域によって異なり、投票の価値が均等でなくなる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
             "originalSource": "自作（提供された教材の写真 IMG_8314、30–31ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8314-q4",
+          "id": "s-photoquiz-261207-8314-q4-v2",
           "number": 4,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "多数決が少数者の権利を侵害しないようにするには、多数決の前後に何が必要か？",
-          "sampleAnswer": "少数意見を聴くことと、決定権限をルールで制限すること",
-          "explanation": "多数が賛成したというだけで、どんな決定も正当化されるわけではない。",
+          "prompt": "多数派が賛成しても政府が基本的人権を自由には制限できないよう、憲法で権力を縛る考え方は？",
+          "sampleAnswer": "立憲主義",
+          "explanation": "多数決を否定するのではなく、決定できる権限と範囲を憲法で限る。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜2 意見が分かれたときにどう決めるか",
             "originalSource": "自作（提供された教材の写真 IMG_8314、30–31ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         }
       ]
@@ -21675,54 +21675,54 @@
           }
         },
         {
-          "id": "s-photoquiz-261207-8321-q2",
+          "id": "s-photoquiz-261207-8321-q2-v2",
           "number": 2,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "出産・育児期に女性の就業率が下がり、その後上がるとき、年齢別就業率の形を何というか？",
+          "prompt": "女性の年齢別労働力率が、出産・育児期に下がりその後に上がる場合のグラフの形は？",
           "sampleAnswer": "M字カーブ",
-          "explanation": "グラフの形の名称。時代や国によって谷の深さは変わりうる。",
+          "explanation": "労働力人口には就業者だけでなく、仕事を探している完全失業者も含まれる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜7 大学入試と男女差別",
             "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8321-q3",
+          "id": "s-photoquiz-261207-8321-q3-v2",
           "number": 3,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "医師が不足する地域で将来働くことなどを条件に設ける医学部の選抜枠は？",
-          "sampleAnswer": "地域枠入試",
-          "explanation": "地域の医療人材確保が目的であり、性別だけで得点を変えることとは目的・基準が異なる。",
+          "prompt": "全受験者に同じ基準を適用する考え方と、社会的障壁で受験機会が不利になっている人に支援を加える考え方の違いは？",
+          "sampleAnswer": "形式的平等と実質的平等の違い",
+          "explanation": "同一のルールと、実際に利用できる機会の平等は同じとは限らない。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜7 大学入試と男女差別",
             "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8321-q4",
+          "id": "s-photoquiz-261207-8321-q4-v2",
           "number": 4,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "長時間労働や育児との両立困難が離職につながる場合、入試時の選抜とは別に何を改善する必要があるか？",
-          "sampleAnswer": "医師の労働環境と育児支援",
-          "explanation": "採用や選抜の条件を変えるだけでは、働き続けにくい原因は残る。",
+          "prompt": "同じ試験で受験者の性別だけを理由に一方の点数を一律に下げるとき、最も直接に問題となる憲法上の原則は？",
+          "sampleAnswer": "法の下の平等（憲法14条）",
+          "explanation": "単に異なる取扱いかどうかではなく、その区別を正当化する合理的な理由があるかが重要。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "公共の基本原理｜7 大学入試と男女差別",
             "originalSource": "自作（提供された教材の写真 IMG_8321、44–45ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         }
       ]
@@ -24724,37 +24724,37 @@
           }
         },
         {
-          "id": "s-photoquiz-261207-8351-q2",
+          "id": "s-photoquiz-261207-8351-q2-v2",
           "number": 2,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "高浜高校の介護の事例で、学校以外に協働を支えた地元の二つの主体は？",
-          "sampleAnswer": "行政（市役所）と公益法人",
-          "explanation": "学校だけではつくりにくい外国人介護士との交流や相談の窓口を、地域の協力でつくった。",
+          "prompt": "施設側が本人の希望を聞かず『危険だから』と外出を一律禁止するとき、安全性と衝突している倫理上の原則は？",
+          "sampleAnswer": "本人の自己決定（自律の尊重）",
+          "explanation": "安全の確保と、本人が自分の生活について選ぶ権利の調整が必要になる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜1 外国人労働者と考えるケアの現場",
             "originalSource": "自作（提供された教材の写真 IMG_8351、180–181ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8351-q3",
+          "id": "s-photoquiz-261207-8351-q3-v2",
           "number": 3,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "介護の接し方を国や文化で比較するとき、手順や言葉の違いに加えて、誰が介護を担うかという点で何を比べるとよい？",
-          "sampleAnswer": "家族と、施設・専門職など社会の役割分担",
-          "explanation": "介護を主に家族が担う社会と、公的・専門的なサービスが広く担う社会では、親しさや距離感の捉え方も異なりうる。",
+          "prompt": "高齢者の介護費用を個々の家庭だけで負うのでなく、保険料や公費を通じて社会で分担する例は、社会保障の四つの柱のどれ？",
+          "sampleAnswer": "社会保険",
+          "explanation": "介護保険は、介護が必要になるリスクを社会で分かち合う仕組み。生活保護を含む公的扶助とは異なる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜1 外国人労働者と考えるケアの現場",
             "originalSource": "自作（提供された教材の写真 IMG_8351、180–181ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         }
       ]
@@ -24765,54 +24765,54 @@
       "collection": "教科書",
       "questions": [
         {
-          "id": "s-photoquiz-261207-8352-q1",
+          "id": "s-photoquiz-261207-8352-q1-v2",
           "number": 1,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "アジアの高校生が集まり、地域課題を国際混成のチームで検討する教材事例の催しは？",
-          "sampleAnswer": "Asian Youth Forum（AYF）",
-          "explanation": "各国の事情を共有し、ポスター発表などを通じて共同で解決策を考える。",
+          "prompt": "大気汚染が国境を越えると、一国の規制だけでは改善しにくい。共同の削減目標を決めるのはなぜ？",
+          "sampleAnswer": "汚染が国外にも及び、各国が単独で対策しても十分な効果を得にくいから",
+          "explanation": "負担や削減状況を共有することで、対策しない国だけが利益を得る問題も抑えられる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜2 国際協働で解決力を育む",
             "originalSource": "自作（提供された教材の写真 IMG_8352、182–183ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8352-q2",
+          "id": "s-photoquiz-261207-8352-q2-v2",
           "number": 2,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "2023年のAYFで取り上げた、SDGsの目標11に関わるテーマは？",
-          "sampleAnswer": "持続可能な都市とコミュニティ",
-          "explanation": "災害対策、都市化、交通、再生可能エネルギーなど、国によって異なる課題を比べた。",
+          "prompt": "SDGsの目標11「住み続けられるまちづくりを」に対応する施策は、都市部の既存鉄道を廃止して自家用車だけに頼る案と、安全で利用しやすい公共交通を整える案のどちら？",
+          "sampleAnswer": "安全で利用しやすい公共交通を整える案",
+          "explanation": "SDGsの目標11には、移動手段へのアクセスや災害に強い都市づくりが含まれる。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜2 国際協働で解決力を育む",
             "originalSource": "自作（提供された教材の写真 IMG_8352、182–183ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8352-q3",
+          "id": "s-photoquiz-261207-8352-q3-v2",
           "number": 3,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "大気汚染対策としてバイクの規制を考える際、教材事例で指摘された通学上の制約は？",
-          "sampleAnswer": "学校が遠く、徒歩で通えず、バイクに頼る生徒がいること",
-          "explanation": "同じ規制でも地域によって不利益が違うため、代替の移動手段まで考える必要がある。",
+          "prompt": "大気汚染対策として古いバイクを一律禁止すると、公共交通のない地域の人だけ通学や通勤が難しくなる。このとき、排出削減量以外に何を検討すべき？",
+          "sampleAnswer": "負担の偏りと、代替の移動手段があるか",
+          "explanation": "同じ規則でも、人や地域が置かれた条件によって負担が偏る。環境効果と公正さの両方を評価する。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜2 国際協働で解決力を育む",
             "originalSource": "自作（提供された教材の写真 IMG_8352、182–183ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         }
       ]
@@ -24823,112 +24823,54 @@
       "collection": "教科書",
       "questions": [
         {
-          "id": "s-photoquiz-261207-8353-q1",
+          "id": "s-photoquiz-261207-8353-q1-v2",
           "number": 1,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "飯野高校の事例で、生徒が観光列車を企画して活性化しようとした鉄道路線は？",
-          "sampleAnswer": "JR吉都線",
-          "explanation": "利用者の減少に対し、地域の魅力を伝えながら路線の利用を促す企画だった。",
+          "prompt": "地域のバス路線を維持するか判断する際、運賃収入には表れない地域への便益の例を一つ挙げよ。",
+          "sampleAnswer": "通院や通学、買い物の手段を確保できること",
+          "explanation": "事業の採算と、住民の生活や地域全体への便益は同じではない。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜3 地域の課題に参画する",
             "originalSource": "自作（提供された教材の写真 IMG_8353、184–185ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8353-q2",
+          "id": "s-photoquiz-261207-8353-q2-v2",
           "number": 2,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "観光列車の企画で、学校と行政だけでは不足した資金や運営面を支えるため、生徒はどのような主体と連携した？",
-          "sampleAnswer": "民間企業（旅行会社）",
-          "explanation": "学校内で考えるだけでなく、行政や企業を巻き込むことで実行に近づけた。",
+          "prompt": "行政が交通の採算だけでは確保しにくい路線を支え、民間事業者が運行ノウハウを提供するように、異なる主体が役割を分担する取組を何という？",
+          "sampleAnswer": "官民連携",
+          "explanation": "行政が公共上の目標に責任を持ちつつ、民間の技術や運営能力を活用する。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜3 地域の課題に参画する",
             "originalSource": "自作（提供された教材の写真 IMG_8353、184–185ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         },
         {
-          "id": "s-photoquiz-261207-8353-q3",
+          "id": "s-photoquiz-261207-8353-q3-v2",
           "number": 3,
           "kind": "written-self-graded",
           "language": "ja",
-          "prompt": "飯野高校の探究活動が毎年一からのやり直しにならないよう、どんな引継ぎをしている？",
-          "sampleAnswer": "下級生が上級生の活動に参加し、学んだ方法を次の企画に生かす",
-          "explanation": "作業や運営を一緒に経験することで、先輩のノウハウを次の代に渡せる。",
+          "prompt": "自治体の交通計画について、住民が案を読んで意見を提出し、行政がそれを考慮する手続は何と呼ばれる？",
+          "sampleAnswer": "パブリックコメント（意見公募）",
+          "explanation": "住民が投票で賛否を示す住民投票ではなく、計画案への意見を募集する手続。",
           "instruction": "自分で答えてから、模範解答で確認してください。",
           "provenance": {
             "category": "公共",
             "chapter": "持続可能な社会へ｜3 地域の課題に参画する",
             "originalSource": "自作（提供された教材の写真 IMG_8353、184–185ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
-          }
-        }
-      ]
-    },
-    {
-      "id": "s-photoquiz-261207-8354",
-      "title": "持続可能な社会へ｜4 生徒会の公共的役割",
-      "collection": "教科書",
-      "questions": [
-        {
-          "id": "s-photoquiz-261207-8354-q1",
-          "number": 1,
-          "kind": "written-self-graded",
-          "language": "ja",
-          "prompt": "生徒会の決定に反対意見があるとき、投票の前に互いの理由を聞き合い、考えを練り直す過程は？",
-          "sampleAnswer": "熟議",
-          "explanation": "多数決は意見を集約する手段で、熟議は決定の前に選択肢や理由を検討する過程。",
-          "instruction": "自分で答えてから、模範解答で確認してください。",
-          "provenance": {
-            "category": "公共",
-            "chapter": "持続可能な社会へ｜4 生徒会の公共的役割",
-            "originalSource": "自作（提供された教材の写真 IMG_8354、186–187ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
-          }
-        },
-        {
-          "id": "s-photoquiz-261207-8354-q2",
-          "number": 2,
-          "kind": "written-self-graded",
-          "language": "ja",
-          "prompt": "教材の通信制高校の事例で、生徒会が意見を出すだけでなく企画を実行できたのは、学校から何を任されたから？",
-          "sampleAnswer": "予算の使途などを決める権限",
-          "explanation": "代表の選出だけでなく、実際に意思決定し、結果に責任を持つ点が自治の学習になる。",
-          "instruction": "自分で答えてから、模範解答で確認してください。",
-          "provenance": {
-            "category": "公共",
-            "chapter": "持続可能な社会へ｜4 生徒会の公共的役割",
-            "originalSource": "自作（提供された教材の写真 IMG_8354、186–187ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
-          }
-        },
-        {
-          "id": "s-photoquiz-261207-8354-q3",
-          "number": 3,
-          "kind": "written-self-graded",
-          "language": "ja",
-          "prompt": "全国の生徒を代表する生徒会が、オンライン会議に加え対面の合宿も行った目的は？",
-          "sampleAnswer": "互いを知り、意見が対立する重要な課題を議論するため",
-          "explanation": "オンラインだけでは築きにくい関係や、率直に意見を聞き合える土台をつくった。",
-          "instruction": "自分で答えてから、模範解答で確認してください。",
-          "provenance": {
-            "category": "公共",
-            "chapter": "持続可能な社会へ｜4 生徒会の公共的役割",
-            "originalSource": "自作（提供された教材の写真 IMG_8354、186–187ページを参照）",
-            "creationNote": "共通テストに向けた基礎知識の確認",
-            "verificationStatus": "写真と照合"
+            "creationNote": "教科書のテーマと共通テスト本試・追試の出題形式を踏まえた自作問題。教材固有の事実ではなく知識の適用を確認。",
+            "verificationStatus": "教科書のテーマと共通テストの出題形式を照合"
           }
         }
       ]
