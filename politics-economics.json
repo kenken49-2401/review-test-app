@@ -63204,6 +63204,544 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8256",
+      "title": "議院内閣制と行政機構（IMG_8256）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8256-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "内閣が議会の信任を基礎に成り立ち、議会に対して責任を負う制度は？",
+          "sampleAnswer": "議院内閣制",
+          "explanation": "大統領制では一般に、行政トップと議会が互いの信任を前提としない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本で内閣総理大臣を指名する機関と、任命する者はそれぞれ誰か？",
+          "sampleAnswer": "国会が指名し、天皇が任命する",
+          "explanation": "天皇の任命は国事行為で、候補を独自に選ぶわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "内閣総理大臣以外の国務大臣を任命するのは誰か？",
+          "sampleAnswer": "内閣総理大臣",
+          "explanation": "国務大臣の過半数は国会議員から選ばなければならない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院で内閣不信任案が可決された場合、内閣が総辞職を避けるには10日以内に何をするか？",
+          "sampleAnswer": "衆議院を解散する",
+          "explanation": "参議院の問責決議には、この憲法上の効果はない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律を実施するために、内閣が制定する命令は？",
+          "sampleAnswer": "政令",
+          "explanation": "各省大臣が発する省令、国会の議決による法律と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "内閣の重要事項を首相と国務大臣が合議する会議は？",
+          "sampleAnswer": "閣議",
+          "explanation": "教科書で押さえる慣行は全会一致。国会の会議ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公正取引委員会など、専門的事項を扱い、一定の独立性をもつ合議制の行政機関の総称は？",
+          "sampleAnswer": "行政委員会",
+          "explanation": "機関によっては審判や規則制定などの機能も持つ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8256-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "予算案を作成して国会に提出する機関は？",
+          "sampleAnswer": "内閣",
+          "explanation": "予算案を審議し議決するのは国会。先議権は衆議院にある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "議院内閣制と行政機構",
+            "originalSource": "自作（提供された教材の写真 IMG_8256、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8259",
+      "title": "国会の種類と審議（IMG_8259）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8259-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "毎年1回召集され、予算審議が中心となる国会は？",
+          "sampleAnswer": "常会（通常国会）",
+          "explanation": "国会法上の会期は原則150日。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8259-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "内閣が必要に応じて召集を決め、いずれかの議院の総議員の4分の1以上からの要求でも召集される国会は？",
+          "sampleAnswer": "臨時会（臨時国会）",
+          "explanation": "毎年の常会、解散後の選挙を受ける特別会と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8259-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院解散後の総選挙から30日以内に召集され、首相指名などを行う国会は？",
+          "sampleAnswer": "特別会（特別国会）",
+          "explanation": "30日は解散日ではなく、総選挙の日から数える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8259-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院の解散中、緊急の必要があるときに内閣が求められる参議院の会議は？",
+          "sampleAnswer": "参議院の緊急集会",
+          "explanation": "ここでの措置は臨時のもので、次の国会開会後に衆議院の同意が必要。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8259-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法案や予算について専門家や利害関係者の意見を聴くため、委員会が開く会は？",
+          "sampleAnswer": "公聴会",
+          "explanation": "すべての議員が集まって最終的に議決する本会議とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8259-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "議員が所属政党の決定に沿って投票するよう求められることは？",
+          "sampleAnswer": "党議拘束",
+          "explanation": "政党の公約を実行しやすくなる一方、議員個人の判断を制約することがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8259-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "首相と野党党首が国政上の課題を直接議論する制度は？",
+          "sampleAnswer": "党首討論",
+          "explanation": "政府と野党の主張の違いを国民に示す機会でもある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国会の種類と審議",
+            "originalSource": "自作（提供された教材の写真 IMG_8259、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8260",
+      "title": "戦後の政党政治（IMG_8260）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8260-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1955年の保守合同で成立した政党と、同年に左右両派が統一した政党は？",
+          "sampleAnswer": "自由民主党と日本社会党",
+          "explanation": "両党の対立を軸に自民党が優位を保った体制が55年体制。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8260-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "55年体制の政権運営を、二大政党が交互に政権を担ったと説明するのは正しいか？",
+          "sampleAnswer": "誤り",
+          "explanation": "自民党の長期政権が続き、日本社会党は主に最大野党だった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8260-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "単独で議会の過半数を得にくいとき、複数の政党が協力してつくる政権は？",
+          "sampleAnswer": "連立政権",
+          "explanation": "多党制では、協力と政策調整が政権運営に重要になる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8260-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "同じ政党の中で複数の議員集団が形成され、党内人事や政策に影響する政治のあり方は？",
+          "sampleAnswer": "派閥政治",
+          "explanation": "政党どうしの競争とは異なり、一つの政党内で起きる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8260-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自民党が下野し、非自民の細川連立政権が成立したのは何年か？",
+          "sampleAnswer": "1993年",
+          "explanation": "55年体制の崩壊を示す節目。民主党への政権交代は2009年。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8260-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2009年の衆議院総選挙後、民主党を中心とした政権で首相になった人物は？",
+          "sampleAnswer": "鳩山由紀夫",
+          "explanation": "1993年の細川護熙、2012年に政権復帰した安倍晋三と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8260-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院と参議院で多数を占める勢力が異なる状態を何というか？",
+          "sampleAnswer": "ねじれ国会",
+          "explanation": "例えば政府・与党が衆議院で多数でも、参議院では野党が多数となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "戦後の政党政治",
+            "originalSource": "自作（提供された教材の写真 IMG_8260、32–33ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8268",
+      "title": "司法権と国民の司法参加（IMG_8268）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8268-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法76条3項によると、裁判官は良心に従って独立し、何にのみ拘束されるか？",
+          "sampleAnswer": "憲法と法律",
+          "explanation": "行政機関や個々の政治家の指図で判断するものではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "最高裁判所長官を指名する機関と、任命する者は？",
+          "sampleAnswer": "内閣が指名し、天皇が任命する",
+          "explanation": "最高裁長官以外の最高裁裁判官は内閣が任命する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "第一審の判決を不服として第二審の審理を求めることは？",
+          "sampleAnswer": "控訴",
+          "explanation": "第二審の判決に対する不服申立ては上告。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "確定判決の後、重大な証拠など法律所定の理由がある場合に裁判をやり直すしくみは？",
+          "sampleAnswer": "再審制度",
+          "explanation": "確定前の判決に上級裁判所の判断を求める控訴・上告とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律や命令などが憲法に適合するかを裁判で判断する権限は？",
+          "sampleAnswer": "違憲審査権",
+          "explanation": "下級裁判所にも審査権があり、最高裁はその終審裁判所。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "高度に政治的な問題について、裁判所が司法判断を控える考え方は？",
+          "sampleAnswer": "統治行為論",
+          "explanation": "政治性を理由に司法審査を抑制する考え方であり、すべての政治問題で審査をしないという意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "選ばれた市民が裁判官とともに重大な刑事事件の有罪・無罪や量刑を判断する制度は？",
+          "sampleAnswer": "裁判員制度",
+          "explanation": "対象は一定の重大刑事事件の第一審。民事事件には適用されない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8268-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "検察官が起訴しなかった判断を、市民が審査する機関は？",
+          "sampleAnswer": "検察審査会",
+          "explanation": "裁判員は起訴後の裁判に参加するが、検察審査会は不起訴判断を審査する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "司法権と国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8268、52–53ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }

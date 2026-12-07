@@ -18742,6 +18742,578 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8255",
+      "title": "住民参加と地方財政（IMG_8255）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8255-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "住民が署名を集めて条例の制定・改廃を求める手法は、イニシアティブ・リコールのどちらか？",
+          "sampleAnswer": "イニシアティブ",
+          "explanation": "リコールは、首長・議員の解職や議会の解散を求める制度を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "原発建設や自治体合併などの地域の重要問題について、住民の意思を投票で示す方法は？",
+          "sampleAnswer": "住民投票（レファレンダム）",
+          "explanation": "条例による諮問型では、投票結果が直ちに法的決定になるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自治体の財政力の差をならして、各地で一定の行政サービスを提供できるよう国が配る一般財源は？",
+          "sampleAnswer": "地方交付税交付金",
+          "explanation": "特定事業に使途を絞った国庫支出金とは目的も使途も異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国が地方自治体の特定の事業や施策の経費を負担・補助するために支出する資金は？",
+          "sampleAnswer": "国庫支出金",
+          "explanation": "地方交付税交付金とは異なり、使途が特定される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方税と国庫支出金のうち、自主財源の代表例はどちらか？",
+          "sampleAnswer": "地方税",
+          "explanation": "自主か依存かは、何に使えるかではなく、自治体自ら調達するかで考える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2000年代に行われた三位一体の改革は、地方への税源移譲、国庫支出金の削減と、何の見直しを組み合わせたか？",
+          "sampleAnswer": "地方交付税",
+          "explanation": "地方財政の自立性を高めることがねらい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1999年に成立し、国と地方の関係を対等・協力の方向へ見直した法律は？",
+          "sampleAnswer": "地方分権一括法",
+          "explanation": "従来の機関委任事務制度の廃止につながった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8255-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行政サービスへの住民の苦情を独立した立場で調べ、是正を勧告する仕組みは？",
+          "sampleAnswer": "オンブズマン制度",
+          "explanation": "裁判として行政に判決を出す制度ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "住民参加と地方財政",
+            "originalSource": "自作（提供された教材の写真 IMG_8255、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8266",
+      "title": "社会権・労働三権・請求権（IMG_8266）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8266-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "健康で文化的な最低限度の生活を営む権利は？",
+          "sampleAnswer": "生存権",
+          "explanation": "憲法25条1項。2項は社会福祉・社会保障・公衆衛生の向上に努めることを国に求める。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法25条は国の政策上の指針を示し、条文だけから個人に具体的な給付請求権を与えないとみる学説は？",
+          "sampleAnswer": "プログラム規定説",
+          "explanation": "生存権を法的権利ととらえる法的権利説と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "生活保護の水準が生存権の保障にかなうかが争われた代表的な訴訟は？",
+          "sampleAnswer": "朝日訴訟",
+          "explanation": "訴訟自体は本人の死亡で終了したが、最高裁は25条の性格についても見解を示した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法26条が、教育を受ける権利とともに義務教育について定めていることは？",
+          "sampleAnswer": "義務教育の無償",
+          "explanation": "普通教育を受けさせる義務を負うのは保護者。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法28条の労働三権は？",
+          "sampleAnswer": "団結権・団体交渉権・団体行動権",
+          "explanation": "組合をつくる、使用者と交渉する、争議行為をするという流れで整理できる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働三法は、労働基準法、労働組合法と、もう一つは？",
+          "sampleAnswer": "労働関係調整法",
+          "explanation": "労働三権は権利の名称、労働三法は具体的な法律の名称。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公務員の不法行為で損害を受け、国や公共団体に賠償を求める権利は？",
+          "sampleAnswer": "国家賠償請求権",
+          "explanation": "根拠は憲法17条。無罪判決後に拘禁の補償を求める刑事補償請求権とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8266-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "刑事手続で身体を拘束された後に無罪の裁判を受けた人が、国に補償を求める権利は？",
+          "sampleAnswer": "刑事補償請求権",
+          "explanation": "憲法40条。公務員の違法行為を理由とする賠償とは要件が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会権・労働三権・請求権",
+            "originalSource": "自作（提供された教材の写真 IMG_8266、48–49ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8267",
+      "title": "新しい人権と公共の福祉（IMG_8267）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8267-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "良好な自然環境や生活環境を享受する権利は？",
+          "sampleAnswer": "環境権",
+          "explanation": "憲法に名称は明記されておらず、生存権や幸福追求権を根拠に主張される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大規模な開発事業の環境への影響を着工前に調べ、評価する手続は？",
+          "sampleAnswer": "環境影響評価（環境アセスメント）",
+          "explanation": "事後の補償ではなく、計画の段階で影響を把握する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "情報を受け取る側の自由として、憲法21条の表現の自由から導かれる権利は？",
+          "sampleAnswer": "知る権利",
+          "explanation": "行政文書の開示請求などが具体化の一例。ただし外交・個人情報など不開示の例外がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "報道で名誉などを傷つけられた人が、その媒体に反論を載せるよう求める権利は？",
+          "sampleAnswer": "反論権",
+          "explanation": "メディアを利用して意見を述べるアクセス権の一つとして議論される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "私生活をみだりに公開されないことや、自己の個人情報を適切に管理できることに関わる権利は？",
+          "sampleAnswer": "プライバシー権",
+          "explanation": "憲法13条の個人の尊重・幸福追求権との関係で論じられる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "治療の選択など、自分の身体や生活の重要事項について本人が決める権利は？",
+          "sampleAnswer": "自己決定権",
+          "explanation": "他人への情報公開を拒むという問題だけでなく、本人が選択することに着目する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "権利どうしが衝突するとき、それぞれを保障できるよう調整する憲法上の原理は？",
+          "sampleAnswer": "公共の福祉",
+          "explanation": "国が便利だからというだけで人権を自由に制限できるという意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8267-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法に定められている国民の三大義務は？",
+          "sampleAnswer": "子女に普通教育を受けさせる義務・勤労の義務・納税の義務",
+          "explanation": "教育の義務は、子ども本人が教育を受ける義務という言い方ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "新しい人権と公共の福祉",
+            "originalSource": "自作（提供された教材の写真 IMG_8267、50–51ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8269",
+      "title": "社会契約説と民主政治の原理（IMG_8269）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8269-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国家を構成する三つの基本要素は？",
+          "sampleAnswer": "国民・領域・主権",
+          "explanation": "領域には領土・領海・領空が含まれる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "治安や国防など最小限の機能に国家の役割を限る考え方は？",
+          "sampleAnswer": "夜警国家",
+          "explanation": "教育・社会保障なども担う福祉国家と対比される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国王の権力は神から授かったと説明する考え方は？",
+          "sampleAnswer": "王権神授説",
+          "explanation": "政治権力の根拠を人々の合意に求める社会契約説とは対照的。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自由で平等な人々の合意に基づいて国家や政治権力が成立すると考える学説は？",
+          "sampleAnswer": "社会契約説",
+          "explanation": "ホッブズ・ロック・ルソーでは、自然状態と契約後の政治の捉え方が違う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自然状態を「万人の万人に対する闘争」と捉え、『リヴァイアサン』を著した人物は？",
+          "sampleAnswer": "トマス・ホッブズ",
+          "explanation": "安全と秩序のために強い主権者を設けると論じた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政府が生命・自由・財産を守らず信託に反したとき、人民の抵抗権を認めた思想家は？",
+          "sampleAnswer": "ジョン・ロック",
+          "explanation": "『統治二論』。主権者への強い服従を説くホッブズと区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "共同体全体の利益を志向する一般意志を重視し、『社会契約論』を著した人物は？",
+          "sampleAnswer": "ジャン＝ジャック・ルソー",
+          "explanation": "一般意志は、個々人の私的利益を求める意志の単なる合計とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8269-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "立法・行政・司法が互いを抑制して権力集中を防ぐ三権分立を説いた啓蒙思想家は？",
+          "sampleAnswer": "モンテスキュー",
+          "explanation": "国民主権は権力の由来、三権分立は権力をどう配分するかの原理。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会契約説と民主政治の原理",
+            "originalSource": "自作（提供された教材の写真 IMG_8269、58–59ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
