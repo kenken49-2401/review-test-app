@@ -852,8 +852,8 @@ function selfGradedAnswerForm(question, position, submit) {
   const form = el('form', null, 'stack');
   const fieldset = el('fieldset', null, 'exam-fields');
   const label = el('label', '解答');
-  const input = el('textarea');
-  input.rows = 4;
+  const input = el('input');
+  input.type = 'text';
   input.value = session.drafts.get(position) ?? '';
   label.append(input);
   const check = el('button', question.workbook ? '解答・解説を見る' : '模範解答を見る', 'primary');
