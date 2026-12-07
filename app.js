@@ -856,13 +856,15 @@ function selfGradedAnswerForm(question, position, submit) {
   input.type = 'text';
   input.value = session.drafts.get(position) ?? '';
   label.append(input);
-  const check = el('button', question.workbook ? '解答・解説を見る' : '模範解答を見る', 'primary');
+  const hasExplanation = Boolean(question.explanation) && activeSubject !== 'english';
+  const check = el('button', question.workbook ? '解答・解説を見る' : hasExplanation ? '模範解答・解説を見る' : '模範解答を見る', 'primary');
   check.type = 'submit';
   fieldset.append(el('legend', '記述式・自己採点'), label, check);
   const example = el('section', null, 'explanation stack');
   example.hidden = true;
   if (question.workbook) showWorkbookExplanation(example, question);
   else example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
+  if (hasExplanation) example.append(el('h3', '解説'), el('p', question.explanation));
   if (question.provenance) {
     const p = question.provenance;
     const detail = el('details', null, 'stack');
@@ -1404,7 +1406,7 @@ function showQuiz(moveFocus) {
     const result = selfGraded ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
-    feedback.textContent = question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
+    feedback.textContent = !selfGraded && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question)] : []));
