@@ -18,7 +18,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); }
 a { color: var(--accent-dark); }
-button, input, select { font: inherit; }
+button, input, select, textarea { font: inherit; }
+input, select, textarea { font-size: 16px; }
 button, select, nav a { min-height: 44px; }
 button { cursor: pointer; }
 button:disabled { cursor: default; }
@@ -151,7 +152,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .exam-fields { display: grid; gap: 14px; min-width: 0; margin: 0; padding: 0; border: 0; }
 .exam-fields legend { padding: 0 0 7px; font-weight: 700; }
 .exam-fields :is(input, textarea) { width: 100%; min-height: 44px; padding: 8px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); }
-.exam-fields textarea { font: inherit; resize: vertical; }
+.exam-fields textarea { resize: vertical; }
 .sample-answer { white-space: pre-line; overflow-wrap: anywhere; }
 .exam-fields .set-choice { align-items: center; cursor: pointer; }
 .exam-fields .set-choice input { flex: none; width: 1.2rem; min-height: 0; height: 1.2rem; margin: 0; accent-color: var(--accent); }
