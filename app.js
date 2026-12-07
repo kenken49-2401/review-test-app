@@ -33,14 +33,14 @@ let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=8',
-    collections: ['東工大・東京科学大 化学', '東大化学', '復習テスト', '暗記・想起マスターリスト'],
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=9',
+    collections: ['東工大・東京科学大 化学', '東大化学', '復習テスト', '暗記・想起マスターリスト', '赤×復習'],
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=13' },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=8' },
+  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=14' },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=9' },
 ];
 const sectionsBySubject = new Map();
 const themeSectionsBySubject = new Map();
@@ -1438,7 +1438,7 @@ function showQuiz(moveFocus) {
 
   const choices = (question.choices ?? []).map((choice, index) => {
     const pick = button(null, () => submit(index), 'choice');
-    const letter = el('span', String.fromCharCode(65 + index), 'choice-letter');
+    const letter = el('span', question.choiceLabels?.[index] ?? String.fromCharCode(65 + index), 'choice-letter');
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';

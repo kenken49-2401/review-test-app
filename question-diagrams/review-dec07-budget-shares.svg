@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 390" role="img" aria-labelledby="title">
+  <title id="title">一般会計歳出に占める主要経費の割合</title>
+  <rect width="545" height="390" rx="10" fill="#f6fbfd"/>
+  <g font-family="system-ui, sans-serif" fill="#17324a">
+    <text x="270" y="24" font-size="18" text-anchor="middle" font-weight="700">一般会計歳出に占める主要経費の割合</text>
+    <text x="18" y="48" font-size="14" text-anchor="start">1970年度　7兆9,500億円</text>
+    <text x="18" y="68" font-size="14" text-anchor="start">2026年度　122兆3,000億円</text>
+    <rect x="20" y="83" width="15" height="13" fill="#356378"/>
+    <text x="41" y="94" font-size="13" text-anchor="start">1970年度</text>
+    <rect x="125" y="83" width="15" height="13" fill="#eff7fb" stroke="#356378"/>
+    <text x="146" y="94" font-size="13" text-anchor="start">2026年度</text>
+    <text x="20" y="122" font-size="12" text-anchor="middle">％</text>
+    <text x="32" y="314.0" font-size="12" text-anchor="middle">0</text>
+    <path d="M47 310.0L530 310.0" stroke="#cfdde3"/>
+    <text x="32" y="291.5" font-size="12" text-anchor="middle">5</text>
+    <path d="M47 287.5L530 287.5" stroke="#cfdde3"/>
+    <text x="32" y="269.0" font-size="12" text-anchor="middle">10</text>
+    <path d="M47 265.0L530 265.0" stroke="#cfdde3"/>
+    <text x="32" y="246.5" font-size="12" text-anchor="middle">15</text>
+    <path d="M47 242.5L530 242.5" stroke="#cfdde3"/>
+    <text x="32" y="224.0" font-size="12" text-anchor="middle">20</text>
+    <path d="M47 220.0L530 220.0" stroke="#cfdde3"/>
+    <text x="32" y="201.5" font-size="12" text-anchor="middle">25</text>
+    <path d="M47 197.5L530 197.5" stroke="#cfdde3"/>
+    <text x="32" y="179.0" font-size="12" text-anchor="middle">30</text>
+    <path d="M47 175.0L530 175.0" stroke="#cfdde3"/>
+    <text x="32" y="156.5" font-size="12" text-anchor="middle">35</text>
+    <path d="M47 152.5L530 152.5" stroke="#cfdde3"/>
+    <text x="32" y="134.0" font-size="12" text-anchor="middle">40</text>
+    <path d="M47 130.0L530 130.0" stroke="#cfdde3"/>
+    <rect x="62" y="246.1" width="22" height="63.900000000000006" fill="#356378" stroke="#356378"/>
+    <text x="73" y="241.1" font-size="12" text-anchor="middle">14.2</text>
+    <rect x="90" y="166.45000000000002" width="22" height="143.54999999999998" fill="#eff7fb" stroke="#356378"/>
+    <text x="101" y="161.45000000000002" font-size="12" text-anchor="middle">31.9</text>
+    <text x="87" y="331" font-size="13" text-anchor="middle" font-weight="700">社会保障</text>
+    <text x="87" y="349" font-size="13" text-anchor="middle" font-weight="700">関係費</text>
+    <rect x="142" y="293.8" width="22" height="16.19999999999999" fill="#356378" stroke="#356378"/>
+    <text x="153" y="288.8" font-size="12" text-anchor="middle">3.6</text>
+    <rect x="170" y="194.8" width="22" height="115.19999999999999" fill="#eff7fb" stroke="#356378"/>
+    <text x="181" y="189.8" font-size="12" text-anchor="middle">25.6</text>
+    <text x="167" y="331" font-size="13" text-anchor="middle" font-weight="700">［ア］</text>
+    <rect x="222" y="223.14999999999998" width="22" height="86.85000000000002" fill="#356378" stroke="#356378"/>
+    <text x="233" y="218.14999999999998" font-size="12" text-anchor="middle">19.3</text>
+    <rect x="250" y="233.05" width="22" height="76.94999999999999" fill="#eff7fb" stroke="#356378"/>
+    <text x="261" y="228.05" font-size="12" text-anchor="middle">17.1</text>
+    <text x="247" y="331" font-size="13" text-anchor="middle" font-weight="700">地方交付税</text>
+    <text x="247" y="349" font-size="13" text-anchor="middle" font-weight="700">交付金等</text>
+    <rect x="302" y="229.45" width="22" height="80.55000000000001" fill="#356378" stroke="#356378"/>
+    <text x="313" y="224.45" font-size="12" text-anchor="middle">17.9</text>
+    <rect x="330" y="287.5" width="22" height="22.5" fill="#eff7fb" stroke="#356378"/>
+    <text x="341" y="282.5" font-size="12" text-anchor="middle">5.0</text>
+    <text x="327" y="331" font-size="13" text-anchor="middle" font-weight="700">［イ］</text>
+    <rect x="382" y="256.45" width="22" height="53.55000000000001" fill="#356378" stroke="#356378"/>
+    <text x="393" y="251.45" font-size="12" text-anchor="middle">11.9</text>
+    <rect x="410" y="287.95" width="22" height="22.05000000000001" fill="#eff7fb" stroke="#356378"/>
+    <text x="421" y="282.95" font-size="12" text-anchor="middle">4.9</text>
+    <text x="407" y="331" font-size="13" text-anchor="middle" font-weight="700">文教及び</text>
+    <text x="407" y="349" font-size="13" text-anchor="middle" font-weight="700">科学振興費</text>
+    <rect x="462" y="277.6" width="22" height="32.39999999999998" fill="#356378" stroke="#356378"/>
+    <text x="473" y="272.6" font-size="12" text-anchor="middle">7.2</text>
+    <rect x="490" y="277.15" width="22" height="32.85000000000002" fill="#eff7fb" stroke="#356378"/>
+    <text x="501" y="272.15" font-size="12" text-anchor="middle">7.3</text>
+    <text x="487" y="331" font-size="13" text-anchor="middle" font-weight="700">［ウ］</text>
+    <text x="16" y="376" font-size="13" text-anchor="start">1970・2026年度はいずれも当初予算ベース。出所：財務省資料。</text>
+  </g>
+</svg>

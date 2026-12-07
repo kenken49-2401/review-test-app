@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 305" role="img" aria-labelledby="title">
+  <title id="title">反応の進行度とエネルギーの関係</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="4.5" refY="2.5" orient="auto-start-reverse">
+      <path d="M0 0 5 2.5 0 5z" fill="#25495d"/>
+    </marker>
+  </defs>
+  <rect width="460" height="305" rx="12" fill="#f6fbfd"/>
+  <g font-family="system-ui, sans-serif" fill="#17324a" text-anchor="middle">
+    <text x="230" y="28" font-size="18" font-weight="700">H₂（気）＋ I₂（気） ⇌ 2HI（気）</text>
+    <text x="230" y="289" font-size="15">反応の進行度</text>
+    <text transform="translate(24 151) rotate(-90)" font-size="15">エネルギー</text>
+    <text x="239" y="62" font-size="15">遷移状態</text>
+    <text x="144" y="204" font-size="16">H₂（気）＋ I₂（気）</text>
+    <text x="360" y="245" font-size="16">2HI（気）</text>
+    <text x="277" y="137" font-size="16">174 kJ</text>
+    <text x="293" y="210" font-size="16">ΔH ＝ −10 kJ</text>
+  </g>
+  <g fill="none" stroke="#25495d" stroke-width="1.6">
+    <path d="M48 262V68M48 262H428" marker-end="url(#arrow)"/>
+    <path d="M48 262V68" marker-end="url(#arrow)"/>
+    <path d="M173 70H302M141 185H278M197 226H330" stroke-dasharray="4 3"/>
+    <path d="M239 75V181M239 190V222" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <path d="M61 185H112C175 185 186 70 239 70S295 226 371 226H417" stroke="#17665e" stroke-width="3"/>
+  </g>
+</svg>

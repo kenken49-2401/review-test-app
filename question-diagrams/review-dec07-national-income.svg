@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 307" role="img" aria-labelledby="title">
+  <title id="title">日本の国民所得</title>
+  <rect width="510" height="307" rx="10" fill="#f6fbfd"/>
+  <g font-family="system-ui, sans-serif" fill="#17324a">
+    <text x="18" y="27" font-size="18" text-anchor="start" font-weight="700">日本の国民所得</text>
+    <text x="491" y="27" font-size="14" text-anchor="end">単位：10億円</text>
+    <rect x="10" y="40" width="490" height="35" fill="#e1f0f6"/>
+    <text x="292" y="62" font-size="16" text-anchor="middle" font-weight="700">2014年度</text>
+    <text x="430" y="62" font-size="16" text-anchor="middle" font-weight="700">2024年度</text>
+    <rect x="10" y="75" width="490" height="33" fill="#fff"/>
+    <path d="M10 75L500 75" stroke="#cfdde3"/>
+    <text x="19" y="97" font-size="15" text-anchor="start">1. ［ア］</text>
+    <text x="345" y="97" font-size="15" text-anchor="end">259,724.9</text>
+    <text x="484" y="97" font-size="15" text-anchor="end">314,173.2</text>
+    <path d="M10 108L500 108" stroke="#cfdde3"/>
+    <text x="19" y="130" font-size="15" text-anchor="start">2. 財産所得（非企業部門）</text>
+    <text x="345" y="130" font-size="15" text-anchor="end">21,372.0</text>
+    <text x="484" y="130" font-size="15" text-anchor="end">36,258.1</text>
+    <rect x="10" y="141" width="490" height="33" fill="#fff"/>
+    <path d="M10 141L500 141" stroke="#cfdde3"/>
+    <text x="19" y="163" font-size="15" text-anchor="start">　 受け取り</text>
+    <text x="345" y="163" font-size="15" text-anchor="end">32,014.7</text>
+    <text x="484" y="163" font-size="15" text-anchor="end">45,378.7</text>
+    <path d="M10 174L500 174" stroke="#cfdde3"/>
+    <text x="19" y="196" font-size="15" text-anchor="start">　 支払い</text>
+    <text x="345" y="196" font-size="15" text-anchor="end">10,642.7</text>
+    <text x="484" y="196" font-size="15" text-anchor="end">9,120.6</text>
+    <rect x="10" y="207" width="490" height="33" fill="#fff"/>
+    <path d="M10 207L500 207" stroke="#cfdde3"/>
+    <text x="19" y="229" font-size="15" text-anchor="start">3. ［イ］</text>
+    <text x="345" y="229" font-size="15" text-anchor="end">98,009.7</text>
+    <text x="484" y="229" font-size="15" text-anchor="end">101,587.9</text>
+    <path d="M10 240L500 240" stroke="#cfdde3"/>
+    <text x="19" y="262" font-size="15" text-anchor="start">4. 国民所得（1＋2＋3）</text>
+    <text x="345" y="262" font-size="15" text-anchor="end">379,106.7</text>
+    <text x="484" y="262" font-size="15" text-anchor="end">452,019.3</text>
+    <path d="M10 40L10 273" stroke="#cfdde3"/>
+    <path d="M223 40L223 273" stroke="#cfdde3"/>
+    <path d="M362 40L362 273" stroke="#cfdde3"/>
+    <path d="M500 40L500 273" stroke="#cfdde3"/>
+    <path d="M10 40L500 40" stroke="#cfdde3"/>
+    <path d="M10 273L500 273" stroke="#cfdde3"/>
+    <text x="10" y="294" font-size="13" text-anchor="start">各数値は小数第2位を四捨五入。出所：内閣府資料。</text>
+  </g>
+</svg>
