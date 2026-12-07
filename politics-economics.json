@@ -63742,6 +63742,1031 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8272",
+      "title": "経済とはなにか？｜1-1 市場とはなにか",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8272-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人々の欲求に対して、それを満たすために使える資源が限られていることを何というか？",
+          "sampleAnswer": "希少性",
+          "explanation": "単に珍しいことではなく、欲求との比較で資源が限られていること。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8272-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ある選択をしたためにあきらめた、次善の選択肢の利益は？",
+          "sampleAnswer": "機会費用",
+          "explanation": "捨てたすべての選択肢の利益を合計するわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8272-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "一方を得るために他方を犠牲にしなければならない関係は？",
+          "sampleAnswer": "トレードオフ",
+          "explanation": "機会費用は、そのとき失う次善の選択肢の価値。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8272-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "価格や報酬など、人が特定の行動をとる動機となる要因は？",
+          "sampleAnswer": "インセンティブ",
+          "explanation": "価格上昇は、売り手に供給を増やす動機を与えうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8272-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "需要量と供給量が一致する価格は？",
+          "sampleAnswer": "均衡価格",
+          "explanation": "需要曲線と供給曲線の交点に対応する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8272-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "市場価格が均衡価格より高い場合、通常は超過需要と超過供給のどちらが生じるか？",
+          "sampleAnswer": "超過供給（売れ残り）",
+          "explanation": "買い手の需要量を売り手の供給量が上回る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8272-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "価格そのものではなく、商品の人気が高まったとき、通常、需要曲線はどちらに動くか？",
+          "sampleAnswer": "右に移動する",
+          "explanation": "同じ価格でも需要量が増える。価格だけの変化は元の需要曲線上の移動。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-1 市場とはなにか",
+            "originalSource": "自作（提供された教材の写真 IMG_8272、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8273",
+      "title": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8273-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "個人の利益追求が市場を通じ社会全体の利益にもつながることを「見えざる手」で説明した人物は？",
+          "sampleAnswer": "アダム・スミス",
+          "explanation": "政府の介入をできるだけ抑える自由放任の考えに結びつく。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8273-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "資本主義による労働者の搾取を批判し、『資本論』を著した思想家は？",
+          "sampleAnswer": "カール・マルクス",
+          "explanation": "生産手段の私有を軸とする資本主義を批判した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8273-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "世界恐慌後、フランクリン・ローズベルト政権が進めた公共事業などの政策は？",
+          "sampleAnswer": "ニューディール政策",
+          "explanation": "不況対策として政府が積極的な役割を果たした。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8273-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "不況時に公共投資などで有効需要をつくり、経済を回復させることを重視した経済学者は？",
+          "sampleAnswer": "ジョン・メイナード・ケインズ",
+          "explanation": "市場に任せるだけでは不況や失業が長引くと考えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8273-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "市場の働きを基本にしながら、安定や公平のため政府も介入する経済のしくみは？",
+          "sampleAnswer": "混合経済",
+          "explanation": "市場経済と政府による調整を組み合わせる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8273-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1978年以降、中国が市場の仕組みや外国資本の導入を進めた政策は？",
+          "sampleAnswer": "改革開放政策",
+          "explanation": "戦前や毛沢東時代の大躍進政策と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8273-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "規制緩和や民営化を重視し、「小さな政府」を掲げる考え方は？",
+          "sampleAnswer": "新自由主義",
+          "explanation": "市場競争を重視し、積極的な政府介入を説くケインズ主義と対比される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-2 資本主義の歴史と変容",
+            "originalSource": "自作（提供された教材の写真 IMG_8273、74–75ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8274",
+      "title": "経済とはなにか？｜1-3 市場経済の限界",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8274-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "市場に任せても効率的な資源配分が実現しないことは？",
+          "sampleAnswer": "市場の失敗",
+          "explanation": "外部性、公共財、情報の非対称性などが原因となりうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8274-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "競争を避けるため、独立した企業どうしが価格や生産量を取り決めることは？",
+          "sampleAnswer": "カルテル",
+          "explanation": "企業が合併するトラストとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8274-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本で独占禁止法の運用を担い、カルテルなどを取り締まる機関は？",
+          "sampleAnswer": "公正取引委員会",
+          "explanation": "公正で自由な競争を促進する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8274-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "工場の排煙が近隣住民の健康を害し、その損失が取引価格に反映されない現象は？",
+          "sampleAnswer": "外部不経済（負の外部性）",
+          "explanation": "市場取引の外で第三者に費用が及ぶ。反対は外部経済。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8274-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中古車の状態などについて売り手と買い手の持つ情報に差がある状況は？",
+          "sampleAnswer": "情報の非対称性",
+          "explanation": "情報の少ない側が品質を判別できず、取引がうまくいかないことがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8274-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公共財の二つの基本的な性質は？",
+          "sampleAnswer": "非競合性と非排除性",
+          "explanation": "ある人が利用しても他人の利用を妨げにくく、対価を払わない人も排除しにくい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8274-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "消費者の支払ってもよい額と、実際に払った価格との差は？",
+          "sampleAnswer": "消費者余剰",
+          "explanation": "生産者余剰は、受け取った価格と供給してもよい最低額との差。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "経済とはなにか？｜1-3 市場経済の限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8274、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8275",
+      "title": "金融のしくみと企業｜2-1 金融のしくみ",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8275-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業が株式や社債を発行し、投資者から資金を調達する方法は？",
+          "sampleAnswer": "直接金融",
+          "explanation": "証券会社が発行や売買を仲介しても、証券を通して企業が投資者から調達するので直接金融。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8275-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "家計が預けた資金を銀行が企業に貸し出すような金融の形態は？",
+          "sampleAnswer": "間接金融",
+          "explanation": "預金者は銀行に預け、企業は銀行から借りる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8275-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "元金に対する利子の割合は？",
+          "sampleAnswer": "金利（利子率）",
+          "explanation": "利子は金額、金利はその元金に対する割合。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8275-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "受取利子や満期償還額が同じ債券を、より安く買えると利回りはどうなるか？",
+          "sampleAnswer": "上昇する",
+          "explanation": "購入額が減り、購入額に対する収益の割合が大きくなる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8275-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "銀行の三大業務は？",
+          "sampleAnswer": "預金業務・貸出業務・為替業務",
+          "explanation": "銀行の為替業務には、振込など離れた相手との資金決済も含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8275-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "銀行が資金の一部を準備に残し、貸出と預金受入れを繰り返して預金通貨を増やす仕組みは？",
+          "sampleAnswer": "信用創造",
+          "explanation": "貸した資金が別の銀行の預金となり、そこからまた一部が貸し出される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8275-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ある企業の株式が証券取引所で売買されるようになることは？",
+          "sampleAnswer": "上場",
+          "explanation": "上場すると取引所を通じて株式を売買できる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-1 金融のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8275、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8276",
+      "title": "金融のしくみと企業｜2-2 企業の役割と責任",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8276-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "機械や建物などの取得費を、使用する期間にわたって費用として配分する会計処理は？",
+          "sampleAnswer": "減価償却",
+          "explanation": "設備を購入したときの全額をその年の費用とするのではなく、使用期間に配分する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8276-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "株式会社で、出資者である株主と日常の経営を担う経営者が分かれる現象は？",
+          "sampleAnswer": "所有と経営の分離",
+          "explanation": "株主は株主総会で取締役の選任などを通じて関与する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8276-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "会社が倒産しても、株式会社の株主は原則どこまでの責任を負うか？",
+          "sampleAnswer": "出資額の範囲まで（有限責任）",
+          "explanation": "会社の債務を自分の財産から追加で負担する義務は原則ない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8276-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "経営者を監督し、企業の意思決定を適切にする仕組みを何というか？",
+          "sampleAnswer": "企業統治（コーポレート・ガバナンス）",
+          "explanation": "企業情報の開示は、経営の透明性を高める手段の一つ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8276-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業が利益だけでなく、環境や従業員、消費者、地域社会への責任を果たすという考えは？",
+          "sampleAnswer": "企業の社会的責任（CSR）",
+          "explanation": "CSRは企業の行動、ESG投資は投資家が企業を選ぶ観点。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8276-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "環境・社会・企業統治を考慮して投資先を選ぶことは？",
+          "sampleAnswer": "ESG投資",
+          "explanation": "Eは環境、Sは社会、Gは企業統治。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8276-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業のある時点の資産・負債・純資産を示す書類は？",
+          "sampleAnswer": "貸借対照表（バランスシート）",
+          "explanation": "一定期間の収益・費用や利益を示す書類は損益計算書。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "金融のしくみと企業｜2-2 企業の役割と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8276、84–85ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8277",
+      "title": "労働市場｜3-1 労働市場と労働組合",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8277-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働者が働きたい量と、企業が雇いたい量のうち、労働力の需要はどちらか？",
+          "sampleAnswer": "企業が雇いたい量",
+          "explanation": "労働者が提供する労働力は供給。賃金は労働力の価格に当たる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8277-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働者がまとまって使用者と交渉するためにつくる組織は？",
+          "sampleAnswer": "労働組合",
+          "explanation": "個人では弱い立場になりやすい労働者の交渉力を補う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8277-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働時間・休日・賃金など、労働条件の最低基準を定める法律は？",
+          "sampleAnswer": "労働基準法",
+          "explanation": "最低賃金額を定める仕組みは最低賃金法が担う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8277-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働組合と使用者との間で、労働条件などについて結ぶ書面による合意を何というか？",
+          "sampleAnswer": "労働協約",
+          "explanation": "労働者個人と使用者との労働契約とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8277-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "組合に入ったことを理由とする解雇や、正当な理由のない団体交渉拒否を何というか？",
+          "sampleAnswer": "不当労働行為",
+          "explanation": "労働組合法で禁止される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8277-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働関係調整法に基づき、労働争議についてあっせん・調停・仲裁を行う行政委員会は？",
+          "sampleAnswer": "労働委員会",
+          "explanation": "個別の労働紛争を裁判所で扱う労働審判と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8277-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政府・労働者・使用者の三者が参加し、国際労働基準をつくる組織は？",
+          "sampleAnswer": "国際労働機関（ILO）",
+          "explanation": "1919年設立。労働条件の改善や労働者の権利保護に取り組む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-1 労働市場と労働組合",
+            "originalSource": "自作（提供された教材の写真 IMG_8277、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8278",
+      "title": "労働市場｜3-2 日本の雇用問題",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8278-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "職務を限定せず、入社後の配置転換などを通じて企業内で人材を育てる雇用の形を何というか？",
+          "sampleAnswer": "メンバーシップ型雇用",
+          "explanation": "職務を先に定め、それに合う人を採用するジョブ型雇用と対照的。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8278-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "長期雇用・年功序列型賃金とともに、日本の雇用慣行を構成してきた労働組合の形は？",
+          "sampleAnswer": "企業別労働組合",
+          "explanation": "産業や職種ではなく、勤務先企業を単位として組織される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8278-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働者が企業で直接雇用されるのではなく、派遣元と雇用契約を結んで派遣先で働く形は？",
+          "sampleAnswer": "派遣労働",
+          "explanation": "雇うのは派遣元、日常の業務指示をするのは派遣先。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8278-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "仕事と家庭・地域生活などの調和を表す用語は？",
+          "sampleAnswer": "ワーク・ライフ・バランス",
+          "explanation": "育児や介護と仕事の両立も含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8278-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "正規・非正規の違いだけで不合理な待遇差を設けないことに関わる考え方は？",
+          "sampleAnswer": "同一労働同一賃金",
+          "explanation": "あらゆる従業員の賃金を同額にするという意味ではなく、職務などを踏まえて待遇差の合理性を問う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8278-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "働く人の権利や生活の安定が保障され、働きがいも得られる仕事を何というか？",
+          "sampleAnswer": "ディーセント・ワーク",
+          "explanation": "労働の量だけでなく、雇用の質に注目する概念。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8278-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "バブル崩壊後の深刻な採用難の時期に学校を卒業し、就職活動をした人々を何というか？",
+          "sampleAnswer": "就職氷河期世代",
+          "explanation": "新卒採用の縮小により、安定した雇用に就きにくかった世代を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "労働市場｜3-2 日本の雇用問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8278、92–93ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8279",
+      "title": "国民経済と経済成長｜4-1 GDPと経済成長",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8279-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "GDPと国富のうち、一定期間の流れを表すフローはどちらか？",
+          "sampleAnswer": "GDP",
+          "explanation": "国富はある時点までの蓄積を表すストック。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "GDPを計算するとき、原材料などの中間投入を売上から差し引くのはなぜか？",
+          "sampleAnswer": "同じ生産価値の二重計上を避けるため",
+          "explanation": "各段階で新たに生まれた付加価値を合計する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "GDPに海外から受け取った所得と海外へ支払った所得の差を加えると何になるか？",
+          "sampleAnswer": "GNI（国民総所得）",
+          "explanation": "国内で生んだ付加価値を測るGDPから、居住者が受け取る所得を測る指標へ切り替える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "GNIから固定資本減耗を差し引いた指標は？",
+          "sampleAnswer": "NNP（国民純生産）",
+          "explanation": "機械や建物などの生産に伴う価値の減少を控除した「純」の指標。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "生産・分配・支出の各面から測った国民所得が一致する原則は？",
+          "sampleAnswer": "三面等価の原則",
+          "explanation": "同じ経済活動を、生み出す・受け取る・使うという別の面から見ている。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "物価変動の影響を取り除いたGDPは？",
+          "sampleAnswer": "実質GDP",
+          "explanation": "価格の上昇だけで名目GDPが増えても、生産量が変わらなければ実質GDPは増えない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "名目GDPを実質GDPで割って求める物価指標は？",
+          "sampleAnswer": "GDPデフレーター",
+          "explanation": "指数で表すときは通常、名目GDP÷実質GDP×100。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8279-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "健康・教育・所得を組み合わせて人々の生活を評価する指標は？",
+          "sampleAnswer": "人間開発指数（HDI）",
+          "explanation": "GDPだけではとらえにくい、寿命や教育の側面も含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国民経済と経済成長｜4-1 GDPと経済成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8279、98–99ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }

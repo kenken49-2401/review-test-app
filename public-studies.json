@@ -19314,6 +19314,258 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8270",
+      "title": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8270-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国民だけでなく、統治者も法に従わなければならないという原理は？",
+          "sampleAnswer": "法の支配",
+          "explanation": "統治者の意思が法に優先する「人の支配」とは逆。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8270-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1215年にイングランドで王権を制約した文書は？",
+          "sampleAnswer": "マグナ・カルタ（大憲章）",
+          "explanation": "1689年の権利章典より前の文書。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8270-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法を基準に国家権力を制限し、個人の権利や自由を守る考え方は？",
+          "sampleAnswer": "立憲主義",
+          "explanation": "憲法を持つだけでなく、それによって権力を縛ることが要点。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8270-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "明文として定められた法と、法的拘束力が認められた慣習とは、それぞれ何というか？",
+          "sampleAnswer": "制定法と慣習法",
+          "explanation": "どちらも実定法として扱われる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8270-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "民法や商法のように、私人どうしの法律関係を定める法の分類は？",
+          "sampleAnswer": "私法",
+          "explanation": "国家の組織や公権力の作用を定める公法と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8270-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "契約するかどうかや契約条件を、原則として当事者の自由な意思で決めるという原則は？",
+          "sampleAnswer": "私的自治の原則",
+          "explanation": "公序良俗に反する契約まで有効になるわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8270-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "他人に損害を生じさせた場合に、原則として故意や過失を責任の要件とする考え方は？",
+          "sampleAnswer": "過失責任の原則",
+          "explanation": "特別法などで、過失を立証しなくても責任を問える場合とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-2 法の支配と立憲主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8270、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8271",
+      "title": "民主政治とはなにか？｜4-3 世界の政治体制",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8271-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国民が選んだ代表が議会で意思決定する政治方式は？",
+          "sampleAnswer": "間接民主制（代表民主制）",
+          "explanation": "国民自身が直接個々の政策を決める直接民主制と異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8271-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "イギリスで内閣の存立の前提となるのは、主に議会のどちらの院の信任か？",
+          "sampleAnswer": "下院（庶民院）",
+          "explanation": "内閣が議会の信任を基礎とする点が議院内閣制の要点。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8271-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アメリカ大統領選挙で、有権者が投票によって選ぶのは大統領本人ではなく誰か？",
+          "sampleAnswer": "大統領選挙人",
+          "explanation": "選挙人が大統領を選ぶため、制度上は間接選挙。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8271-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アメリカ大統領が連邦議会の可決した法案の成立を拒む権限は？",
+          "sampleAnswer": "法案拒否権",
+          "explanation": "議会の解散権ではない。議会は一定の多数で拒否を覆せる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8271-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大統領と首相が存在し、行政権が二元化するフランスなどの政治体制は？",
+          "sampleAnswer": "半大統領制",
+          "explanation": "大統領が行政の中心となる大統領制、議会の信任に基づく内閣が中心の議院内閣制と比較する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8271-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中国で憲法上、最高国家権力機関とされる組織は？",
+          "sampleAnswer": "全国人民代表大会（全人代）",
+          "explanation": "国務院は行政機関であり、全国人民代表大会とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8271-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "一党支配や軍事政権による強い統治の下で、経済開発を優先する体制を何というか？",
+          "sampleAnswer": "開発独裁",
+          "explanation": "経済成長と政治的自由が自動的に両立するという意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "民主政治とはなにか？｜4-3 世界の政治体制",
+            "originalSource": "自作（提供された教材の写真 IMG_8271、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
