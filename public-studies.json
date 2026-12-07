@@ -18439,6 +18439,309 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8264",
+      "title": "個人の尊重と平等権（IMG_8264）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8264-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法13条が個人の尊重とともに定める、生命・自由と並ぶ権利は？",
+          "sampleAnswer": "幸福追求権",
+          "explanation": "同条は、公共の福祉に反しない限り、生命・自由・幸福追求に対する権利を立法その他の国政で最大限尊重するよう求めている。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法14条1項で、人種・信条・性別などによる差別を禁じる原則は？",
+          "sampleAnswer": "法の下の平等",
+          "explanation": "個人の尊重と幸福追求を定める13条とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "すべての人に同じ条件で同じルールを適用することを重視する平等は？",
+          "sampleAnswer": "形式的平等",
+          "explanation": "同じ扱いでも実際の格差が解消されないことがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "不利な立場の人への支援などを通じて、現実の格差を是正しようとする平等は？",
+          "sampleAnswer": "実質的平等",
+          "explanation": "一律に同じ扱いをすることを重視する形式的平等とは着目点が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "障害のある人が社会生活上の障壁を取り除けるよう、個別の事情に応じて必要な調整を行うことは？",
+          "sampleAnswer": "合理的配慮",
+          "explanation": "例えば、情報を伝える手段を本人の必要に応じて調整する。過重な負担とならない範囲が前提。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "募集・採用や配置など、雇用の分野で性別による差別をなくすための法律は？",
+          "sampleAnswer": "男女雇用機会均等法",
+          "explanation": "社会全般での参画を目指す男女共同参画社会基本法と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2019年、アイヌを先住民族と明示して施策の推進を定めた法律の通称は？",
+          "sampleAnswer": "アイヌ施策推進法",
+          "explanation": "1997年のアイヌ文化振興法と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8264-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "基本的人権の分類で、生存権と労働基本権は何に含まれるか？",
+          "sampleAnswer": "社会権",
+          "explanation": "国家の不当な干渉を排除する自由権とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "個人の尊重と平等権",
+            "originalSource": "自作（提供された教材の写真 IMG_8264、44–45ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8265",
+      "title": "自由権と刑事手続（IMG_8265）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8265-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自由権を大きく三つに分けると、精神の自由、身体の自由と、もう一つは？",
+          "sampleAnswer": "経済活動の自由（経済の自由）",
+          "explanation": "職業選択の自由や財産権の保障がこの分野に当たる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法19条が保障する、心の中の考えや信念についての自由は？",
+          "sampleAnswer": "思想・良心の自由",
+          "explanation": "言論・出版など、考えを外へ示す表現の自由とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国が特定の宗教を優遇したり宗教的活動を行ったりしないという憲法上の原則は？",
+          "sampleAnswer": "政教分離の原則",
+          "explanation": "個人が信仰を選ぶ自由の保障とは区別して押さえる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "言論・出版に加え、集会・結社の自由を保障し、検閲を禁止する憲法の条文は？",
+          "sampleAnswer": "21条",
+          "explanation": "21条は表現の自由に関わる。思想・良心の自由は19条。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "憲法23条で保障される、研究・研究成果の発表・教授に関わる自由は？",
+          "sampleAnswer": "学問の自由",
+          "explanation": "憲法は、学問が権力の不当な介入を受けないよう保障する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "逮捕や捜索には、現行犯逮捕などの例外を除き、原則として裁判官の令状が必要だという原則は？",
+          "sampleAnswer": "令状主義",
+          "explanation": "捜査機関だけで判断せず、裁判官の事前審査を介する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "被疑者・被告人が自己に不利益な供述を強制されない権利を何というか？",
+          "sampleAnswer": "黙秘権（自己負罪拒否権）",
+          "explanation": "憲法38条1項。弁護人を依頼できる権利とは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "どの行為が犯罪でどの刑罰が科されるかを、あらかじめ法律で定めておく原則は？",
+          "sampleAnswer": "罪刑法定主義",
+          "explanation": "後から制定した法律で過去の行為を処罰しないこととも関係する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8265-q9",
+          "number": 9,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "私人の土地などを公共のために用いる場合、憲法29条3項が求めるものは？",
+          "sampleAnswer": "正当な補償",
+          "explanation": "合法な公共目的の収用に伴う損失への補償。違法行為への損害賠償とは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "自由権と刑事手続",
+            "originalSource": "自作（提供された教材の写真 IMG_8265、46–47ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
