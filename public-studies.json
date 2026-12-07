@@ -19784,6 +19784,224 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8301",
+      "title": "公共と人｜1 人は一人では生きられない",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8301-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人間の欲求を生理的欲求から自己実現の欲求までの階層で説明した心理学者は？",
+          "sampleAnswer": "マズロー",
+          "explanation": "低い段階には生理・安全の欲求、高い段階には承認・自己実現などがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜1 人は一人では生きられない",
+            "originalSource": "自作（提供された教材の写真 IMG_8301、6–7ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8301-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "マズローの欲求階層説で、家族や集団に受け入れられたい気持ちは何の欲求に当たるか？",
+          "sampleAnswer": "所属と愛情の欲求",
+          "explanation": "名声や自信に関わる承認の欲求とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜1 人は一人では生きられない",
+            "originalSource": "自作（提供された教材の写真 IMG_8301、6–7ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8301-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "青年期を「第二の誕生」と表現した思想家は？",
+          "sampleAnswer": "ルソー",
+          "explanation": "青年期に自分や他者についての意識が発達することに着目した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜1 人は一人では生きられない",
+            "originalSource": "自作（提供された教材の写真 IMG_8301、6–7ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8301-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "エリクソンが青年期の発達課題と考えたものは？",
+          "sampleAnswer": "アイデンティティの確立（自我同一性の確立）",
+          "explanation": "自分が何者かを模索し、時間や場面を越えて自分らしさを見いだす。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜1 人は一人では生きられない",
+            "originalSource": "自作（提供された教材の写真 IMG_8301、6–7ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8301-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人間の活動を労働・仕事・活動の三つに分け、他者と語り合う場を公共的領域と捉えた思想家は？",
+          "sampleAnswer": "ハンナ・アーレント",
+          "explanation": "多様な人が言葉や行為で公共の場に参加することを重視した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜1 人は一人では生きられない",
+            "originalSource": "自作（提供された教材の写真 IMG_8301、6–7ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8301-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アーレントのいう公共的領域では、人の考え方の違いは消すべきか、認め合うべきか？",
+          "sampleAnswer": "違いを認め合うべき",
+          "explanation": "全員を同質にするのではなく、多様な人々が対等に語り合う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜1 人は一人では生きられない",
+            "originalSource": "自作（提供された教材の写真 IMG_8301、6–7ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8303",
+      "title": "公共と人｜2 人はどのようにつながるのか",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8303-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "フランスの人類学者モースは、人を結びつけるどのような交換を『贈与論』で論じたか？",
+          "sampleAnswer": "贈与交換",
+          "explanation": "物を渡すだけでなく、受け取ることや返礼を通じて関係がつくられる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜2 人はどのようにつながるのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8303、8–9ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8303-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "助けてもらった相手を将来助け返すなど、互いに行為を返し合う原理は？",
+          "sampleAnswer": "互酬性",
+          "explanation": "その場で価格相当分を精算する市場交換とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜2 人はどのようにつながるのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8303、8–9ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8303-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "グレーバーが、見返りを細かく計算せず、できる人が必要な人を助ける日常の関係を何と呼んだか？",
+          "sampleAnswer": "基礎的コミュニズム",
+          "explanation": "国家の政治・経済制度ではなく、家族や身近な人々の協力関係を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜2 人はどのようにつながるのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8303、8–9ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8303-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国家が税を集め、社会保障などを通じて必要とする人に給付することは？",
+          "sampleAnswer": "再分配",
+          "explanation": "国家などが一度資源を集めたうえで配り直す点が、個人間の贈与との違い。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜2 人はどのようにつながるのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8303、8–9ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8303-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "福祉や環境などの課題解決を主な目的としつつ、収益を得て事業を続ける取り組みは？",
+          "sampleAnswer": "ソーシャルビジネス（社会的企業）",
+          "explanation": "社会課題の解決を目的としながら、持続的な事業として運営する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜2 人はどのようにつながるのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8303、8–9ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8303-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "車や空間、技能などを、インターネットを介して個人間で共有・利用する経済の仕組みは？",
+          "sampleAnswer": "シェアリング経済",
+          "explanation": "各利用者が資産を単独で所有せずに使う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜2 人はどのようにつながるのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8303、8–9ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }

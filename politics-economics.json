@@ -66647,6 +66647,384 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8298",
+      "title": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8298-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "戦後、金と米ドルの交換を軸に、各国通貨とドルの交換比率を固定した国際通貨体制は？",
+          "sampleAnswer": "ブレトン・ウッズ体制",
+          "explanation": "IMFは通貨・為替の安定を支え、世界銀行は復興や開発を支援した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8298-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "IMFが加盟国の外貨準備を補うために創設した国際準備資産は？",
+          "sampleAnswer": "特別引出権（SDR）",
+          "explanation": "SDR自体は通常の通貨ではなく、加盟国が利用可能な通貨と交換できる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8298-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "米国が金とドルの交換停止を発表した1971年の出来事は？",
+          "sampleAnswer": "ニクソン・ショック",
+          "explanation": "米ドルと金の固定交換を前提とした国際通貨体制を揺るがした。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8298-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "GATTを引き継ぐ形で1995年に発足した、国際貿易のルールを扱う組織は？",
+          "sampleAnswer": "世界貿易機関（WTO）",
+          "explanation": "モノだけでなく、サービス貿易や知的財産権に関するルールも扱う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8298-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ある加盟国に認めた貿易上の優遇を、原則として他の加盟国にも適用するWTOの原則は？",
+          "sampleAnswer": "最恵国待遇",
+          "explanation": "外国産品を国内産品と比べ差別しない内国民待遇とは別。FTAなどの例外がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8298-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "FTAの貿易自由化に加え、投資や人の移動、経済協力なども扱う包括的な協定は？",
+          "sampleAnswer": "経済連携協定（EPA）",
+          "explanation": "FTAとEPAの区分は協定によって実際の項目に重なりがあるが、EPAはより広い連携を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8298-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "欧州共同体（EC）から欧州連合（EU）への発展を定めた条約は？",
+          "sampleAnswer": "マーストリヒト条約",
+          "explanation": "1993年に発効し、経済だけでなく政治面の統合も進めた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-2 国際経済の変遷と地域統合の動向",
+            "originalSource": "自作（提供された教材の写真 IMG_8298、166–167ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8299",
+      "title": "国際経済｜3-3 南北問題と新興国の成長",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8299-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "先進国と発展途上国の間にある経済格差や不均衡は？",
+          "sampleAnswer": "南北問題",
+          "explanation": "地理的な南北を厳密に指すのではなく、国際経済上の格差を表す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8299-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "少数の一次産品の生産・輸出に大きく依存する経済は？",
+          "sampleAnswer": "モノカルチャー経済",
+          "explanation": "国際価格の下落が雇用や外貨収入に大きく響きやすい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8299-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1974年、発展途上国が資源に対する主権や貿易条件の改善を求めた国際経済秩序の構想は？",
+          "sampleAnswer": "新国際経済秩序（NIEO）",
+          "explanation": "南北間の格差を既存の国際ルールの見直しによって是正しようとした。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8299-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政府開発援助の報告や共通基準づくりなどを担うOECDの委員会は？",
+          "sampleAnswer": "開発援助委員会（DAC）",
+          "explanation": "援助に関する政策や統計の国際的な調整を行う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8299-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1970年代以降、急速に工業化した国・地域を指す略称は？",
+          "sampleAnswer": "NIEs（新興工業経済地域）",
+          "explanation": "アジアでは韓国・台湾・香港・シンガポールが代表例。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8299-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1997年、タイの通貨の急落をきっかけにアジア各国に広がった危機は？",
+          "sampleAnswer": "アジア通貨危機",
+          "explanation": "1980年代の中南米の債務危機とは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8299-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中国がアジア・欧州・アフリカなどとの経済的なつながりを強める広域構想は？",
+          "sampleAnswer": "一帯一路",
+          "explanation": "陸上と海上の経済圏を構想し、インフラ整備などを進める。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-3 南北問題と新興国の成長",
+            "originalSource": "自作（提供された教材の写真 IMG_8299、168–169ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8300",
+      "title": "国際経済｜3-4 地球環境とエネルギー問題",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8300-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1972年にストックホルムで開かれ、国連環境計画の設立につながった会議は？",
+          "sampleAnswer": "国連人間環境会議",
+          "explanation": "1992年にリオで開かれた地球サミットより前。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8300-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "フロンなどオゾン層破壊物質を国際的に規制する1987年の議定書は？",
+          "sampleAnswer": "モントリオール議定書",
+          "explanation": "気候変動対策の京都議定書と混同しない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8300-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1992年にリオで、気候変動枠組条約や生物多様性条約の署名が始まった会議は？",
+          "sampleAnswer": "国連環境開発会議（地球サミット）",
+          "explanation": "持続可能な開発を進める行動計画アジェンダ21も採択。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8300-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "温室効果ガス削減について、京都議定書とパリ協定では主な対象国がどう異なるか？",
+          "sampleAnswer": "京都議定書は主に先進国、パリ協定は途上国を含む全ての締約国",
+          "explanation": "パリ協定では各国が自国で定める貢献を提出・更新する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8300-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "温室効果ガスの排出量から吸収・除去量を差し引き、実質ゼロにする考え方は？",
+          "sampleAnswer": "カーボンニュートラル",
+          "explanation": "排出そのものを完全にゼロにする場合に限らない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8300-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "再生可能エネルギーで発電した電気を、定めた価格で一定期間買い取る仕組みは？",
+          "sampleAnswer": "固定価格買取制度（FIT）",
+          "explanation": "売電価格の見通しを立てやすくし、導入を後押しする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8300-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "電力の供給と需要を情報通信技術で把握・調整する次世代の電力網は？",
+          "sampleAnswer": "スマートグリッド",
+          "explanation": "発電量が天候などで変動する電源を組み込みやすくする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "国際経済｜3-4 地球環境とエネルギー問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8300、170–171ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
