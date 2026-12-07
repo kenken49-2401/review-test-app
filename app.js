@@ -33,7 +33,7 @@ let sections = [];
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=7',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=8',
     collections: ['東工大・東京科学大 化学', '東大化学', '復習テスト', '暗記・想起マスターリスト'],
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
@@ -629,9 +629,17 @@ function openSection(section) {
   dialog.showModal();
 }
 
+function practiceQuestion(question) {
+  const base = question.originalQuestion ?? question;
+  const variant = base.practiceVariant;
+  if (!variant || Math.random() >= (variant.quotedClaim ? 0.35 : 0.5)) return base;
+  const { prompt, answer, explanation } = variant;
+  return { ...base, prompt, answer, explanation, originalQuestion: base };
+}
+
 function openQuiz(questions, title) {
   session = {
-    questions, title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
+    questions: questions.map(practiceQuestion), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
     elapsedMilliseconds: 0, activeSince: null,
   };
   if (location.hash === '#quiz') route(true);
@@ -1451,7 +1459,9 @@ function showQuiz(moveFocus) {
   if (answers.has(position)) showAnswer(answers.get(position));
   const card = panel(context, progress);
   card.classList.add('quiz-card');
-  const instruction = question.instruction ?? instructions[question.kind];
+  const instruction = question.practiceVariant
+    ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
+    : question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (!imageOnly) card.append(prompt);
   if (question.workbook) {
@@ -1475,7 +1485,10 @@ function showQuiz(moveFocus) {
   if (question.source) card.append(questionImage(question, imageOnly));
   if (question.booklet) card.append(bookletReader(question));
   if (question.reference) {
-    const reference = el('a', question.reference.label, 'muted');
+    const referenceLabel = question.practiceVariant
+      ? question.reference.label.replace(/^出典/, '題材の出典')
+      : question.reference.label;
+    const reference = el('a', referenceLabel, 'muted');
     reference.href = question.reference.url;
     reference.target = '_blank';
     reference.rel = 'noopener noreferrer';
@@ -1987,7 +2000,7 @@ async function initialize() {
     await Promise.all(subjectBanks.map(async bank => {
       const response = await fetch(bank.url);
       if (!response.ok) throw new Error('HTTP ' + response.status);
-      const { sections: loaded, booklets: documents, themeSections } = await response.json();
+      const { sections: loaded, booklets: documents, themeSections, practiceVariants } = await response.json();
       if (!loaded?.length) throw new Error('No questions');
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
@@ -1998,7 +2011,10 @@ async function initialize() {
         })).filter(section => section.questions.length));
       }
       for (const section of loaded) {
-        for (const question of section.questions) titlesByQuestion.set(question.id, section.title);
+        for (const question of section.questions) {
+          titlesByQuestion.set(question.id, section.title);
+          if (practiceVariants?.[question.id]) question.practiceVariant = practiceVariants[question.id];
+        }
       }
     }));
     sections = sectionsBySubject.get(activeSubject);
