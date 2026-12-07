@@ -63027,6 +63027,183 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8261",
+      "title": "日本の選挙制度（IMG_8261）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8261-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "財産や納税額などで選挙権を制限しない選挙の原則は？",
+          "sampleAnswer": "普通選挙",
+          "explanation": "一人一票など投票の価値の平等を求める原則は平等選挙。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "誰に投票したかを他人に知られないようにする原則は？",
+          "sampleAnswer": "秘密選挙",
+          "explanation": "投票内容を知られることによる圧力や不利益を防ぐ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "一つの選挙区から一人を選ぶ制度は？",
+          "sampleAnswer": "小選挙区制",
+          "explanation": "議会多数を形成しやすい一方、落選候補に投じられた票が議席に結びつかない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政党の得票数をおおむね反映する形で議席を配分する制度は？",
+          "sampleAnswer": "比例代表制",
+          "explanation": "少数意見が議席に反映されやすい一方、小党が分立することもある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院選挙で小選挙区と比例代表の議席を別々に配分する制度の名称は？",
+          "sampleAnswer": "小選挙区比例代表並立制",
+          "explanation": "比例代表で選挙区の結果を補正する併用制とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院選挙で同一候補が小選挙区と比例代表の両方に立候補することを何というか？",
+          "sampleAnswer": "重複立候補",
+          "explanation": "一定の要件のもと、小選挙区で落選しても比例代表で当選することがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "参議院の比例代表で、政党名に加えて候補者名でも投票できる方式は？",
+          "sampleAnswer": "非拘束名簿式比例代表制",
+          "explanation": "原則として個人票の多い候補から当選するが、特定枠の候補は優先される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "選挙区ごとに議員一人当たりの有権者数が異なり、投票の影響力に差が生じる問題は？",
+          "sampleAnswer": "一票の格差",
+          "explanation": "単に投票率が選挙区によって違うという意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q9",
+          "number": 9,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "各党の得票を1、2、3…で割り、その商の大きい順に議席を配る方式は？",
+          "sampleAnswer": "ドント式",
+          "explanation": "それぞれの商が1つの議席に対応する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8261-q10",
+          "number": 10,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "選挙運動のルールや選挙手続を定める法律は？",
+          "sampleAnswer": "公職選挙法",
+          "explanation": "政治資金の収支公開などを定める政治資金規正法とは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "日本の選挙制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8261、34–35ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }

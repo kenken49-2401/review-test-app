@@ -18136,6 +18136,309 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8262",
+      "title": "メディアと政治参加（IMG_8262）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8262-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公共の問題について社会に形成される意見を何というか？",
+          "sampleAnswer": "世論",
+          "explanation": "単一の意見ではなく、世論調査などを通じて把握される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "立法・行政・司法を監視する影響力から、マスメディアは何と呼ばれることがあるか？",
+          "sampleAnswer": "第四の権力",
+          "explanation": "正式な国家機関という意味ではなく、情報発信による社会的な影響力を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "情報の出所や意図を確かめ、批判的に読み取り活用する力は？",
+          "sampleAnswer": "メディア・リテラシー",
+          "explanation": "複数の情報源を照合し、共有前に正確さを確かめることも含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "新聞・テレビと比べ、SNSで受け手と送り手の関係はどう変わるか？",
+          "sampleAnswer": "受け手も発信者・拡散者になれる",
+          "explanation": "情報の流れが多方向になり、誤情報も広がりやすい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "営利分配を目的とせず、福祉・環境などの公益活動を行う組織の総称は？",
+          "sampleAnswer": "NPO（非営利団体／非営利組織）",
+          "explanation": "収入を得てはいけないという意味ではなく、利益の分配を目的としない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国や地方公共団体に、要望などを正式に申し出る憲法上の権利は？",
+          "sampleAnswer": "請願権",
+          "explanation": "憲法16条。選挙で票を投じる方法とは別の政治参加。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行政が新しい命令などの案を公表し、決定前に広く意見を募集する手続は？",
+          "sampleAnswer": "パブリックコメント（意見公募手続）",
+          "explanation": "個別の要望を提出する請願とは違い、案の策定側が事前に意見を募る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8262-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政党への支持が特定の党に固定していない有権者層を何というか？",
+          "sampleAnswer": "無党派層",
+          "explanation": "無党派であることと、政治に無関心であることは同じではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "メディアと政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8262、36–37ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8263",
+      "title": "日本国憲法の基本原理と改正（IMG_8263）",
+      "collection": "写真別・共通テスト一問一答（12月7日）",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8263-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法の三大基本原理は？",
+          "sampleAnswer": "国民主権・基本的人権の尊重・平和主義",
+          "explanation": "明治憲法の天皇主権と区別して覚える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大日本帝国憲法の「臣民の権利」は、どの範囲内で保障されたか？",
+          "sampleAnswer": "法律の範囲内",
+          "explanation": "「法律の留保」と呼ぶ。日本国憲法の基本的人権の保障とは考え方が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法の下で、天皇は何の象徴とされるか？",
+          "sampleAnswer": "日本国および日本国民統合の象徴",
+          "explanation": "地位は主権者である国民の総意に基づく。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "天皇の国事行為には、どの機関の助言と承認が必要か？",
+          "sampleAnswer": "内閣",
+          "explanation": "天皇に国政に関する権能はなく、内閣が国事行為の責任を負う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法11条は基本的人権をどのような権利と位置づけるか？",
+          "sampleAnswer": "侵すことのできない永久の権利",
+          "explanation": "国家から一時的に与えられる恩恵ではなく、憲法が保障する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法9条2項では、戦力の不保持に加えて、何を認めないとしているか？",
+          "sampleAnswer": "国の交戦権",
+          "explanation": "9条1項の戦争放棄と、2項の戦力不保持・交戦権否認を区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "普通の法律よりも厳格な改正手続を定めた憲法は？",
+          "sampleAnswer": "硬性憲法",
+          "explanation": "日本国憲法の改正には国会の発議と国民の承認が必要。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q8",
+          "number": 8,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法の改正を国会が発議するには、各議院でどれだけの賛成が必要か？",
+          "sampleAnswer": "各議院の総議員の3分の2以上",
+          "explanation": "出席議員ではない。衆議院だけで発議することもできない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8263-q9",
+          "number": 9,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国会が発議した憲法改正案が承認されるために、国民投票で必要な賛成割合は？",
+          "sampleAnswer": "過半数",
+          "explanation": "国民投票法上、賛成票と反対票の合計を基準にする。国会での発議要件は3分の2以上。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "日本国憲法の基本原理と改正",
+            "originalSource": "自作（提供された教材の写真 IMG_8263、42–43ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
