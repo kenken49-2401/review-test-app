@@ -23954,6 +23954,984 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8344",
+      "title": "金融｜4-2 日本銀行と金融政策",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8344-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本銀行の三つの代表的な役割は？",
+          "sampleAnswer": "発券銀行・銀行の銀行・政府の銀行",
+          "explanation": "日銀券の発行、金融機関との取引、国庫金の管理などを担う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-2 日本銀行と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8344、138–139ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8344-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中央銀行が市場で国債などを売買して、資金の量や金利に働きかける政策手段は？",
+          "sampleAnswer": "公開市場操作（オペレーション）",
+          "explanation": "中央銀行が買えば市場に資金を供給し、売れば資金を吸収する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-2 日本銀行と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8344、138–139ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8344-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日銀が供給する現金通貨と日銀当座預金の合計を何という？",
+          "sampleAnswer": "マネタリーベース",
+          "explanation": "家計・企業などが保有する通貨の総量を測るマネーストックとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-2 日本銀行と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8344、138–139ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8344-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "戦後の日本で、行政が金融機関の競争を制限し、経営の弱い機関も保護した方式は？",
+          "sampleAnswer": "護送船団方式",
+          "explanation": "安定を重視した一方、競争や金融業務の自由度が制限された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-2 日本銀行と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8344、138–139ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8344-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1990年代後半に日本で始まった、金融市場の自由化・透明化・国際化を進める改革は？",
+          "sampleAnswer": "金融ビッグバン",
+          "explanation": "フリー、フェア、グローバルが改革の標語だった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-2 日本銀行と金融政策",
+            "originalSource": "自作（提供された教材の写真 IMG_8344、138–139ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8345",
+      "title": "社会保障｜5 少子化と社会保障",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8345-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本の社会保障制度の四つの柱は？",
+          "sampleAnswer": "社会保険・公的扶助・社会福祉・公衆衛生",
+          "explanation": "年金や医療保険は社会保険、生活保護は公的扶助、感染症予防は公衆衛生に当たる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会保障｜5 少子化と社会保障",
+            "originalSource": "自作（提供された教材の写真 IMG_8345、148–149ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8345-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "生活に困窮する人に最低限度の生活を保障する生活保護は、社会保障のどの柱？",
+          "sampleAnswer": "公的扶助",
+          "explanation": "保険料拠出に伴う給付を基本とする社会保険とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会保障｜5 少子化と社会保障",
+            "originalSource": "自作（提供された教材の写真 IMG_8345、148–149ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8345-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "現役世代が納める保険料などで、その時点の高齢者の年金を支える方式は？",
+          "sampleAnswer": "賦課方式",
+          "explanation": "自分の将来の分を積み立てる積立方式とは、世代間の資金の流れが異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会保障｜5 少子化と社会保障",
+            "originalSource": "自作（提供された教材の写真 IMG_8345、148–149ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8345-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "平均余命の伸びや年金制度を支える人数の変化を踏まえ、年金額の伸びを調整する仕組みは？",
+          "sampleAnswer": "マクロ経済スライド",
+          "explanation": "財源とのバランスを取り、年金制度の持続性を確保するための調整。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会保障｜5 少子化と社会保障",
+            "originalSource": "自作（提供された教材の写真 IMG_8345、148–149ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8345-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本の公的年金の基本的な二階建てで、一階・二階はそれぞれ何？",
+          "sampleAnswer": "一階は国民年金（基礎年金）、二階は厚生年金",
+          "explanation": "会社員・公務員などには基礎年金に厚生年金が上乗せされる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会保障｜5 少子化と社会保障",
+            "originalSource": "自作（提供された教材の写真 IMG_8345、148–149ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8345-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "戦後のイギリスの包括的な社会保障構想につながった1942年の報告は？",
+          "sampleAnswer": "ベヴァリッジ報告",
+          "explanation": "社会保険を中心に、国民の生活を広く支える構想を示した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "社会保障｜5 少子化と社会保障",
+            "originalSource": "自作（提供された教材の写真 IMG_8345、148–149ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8346",
+      "title": "財政と税｜6-1 財政の役割",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8346-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "財政の三つの役割は？",
+          "sampleAnswer": "資源配分・所得の再分配・景気の安定化",
+          "explanation": "公共財の供給、累進課税と給付、不況・過熱への対応がそれぞれの例。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-1 財政の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8346、152–153ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8346-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "累進課税や失業給付が、新しい政策決定なしで景気変動を和らげる働きは？",
+          "sampleAnswer": "自動安定化装置（ビルトイン・スタビライザー）",
+          "explanation": "不況では税負担が減り給付が増え、家計所得の落ち込みを抑える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-1 財政の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8346、152–153ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8346-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "政府が不況時に意図的に公共事業を増やしたり減税したりするのは、どの政策？",
+          "sampleAnswer": "裁量的財政政策（フィスカル・ポリシー）",
+          "explanation": "制度が自動的に働く場合と異なり、政府が支出や税制を変更する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-1 財政の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8346、152–153ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8346-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "年金など特定の事業の収支を、国の一般会計と分けて管理する会計は？",
+          "sampleAnswer": "特別会計",
+          "explanation": "事業ごとに資金の流れや運用状況を明確にする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-1 財政の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8346、152–153ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8346-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国が調達した資金を使い、公共性の高い事業に投資や融資を行う仕組みは？",
+          "sampleAnswer": "財政投融資",
+          "explanation": "一般会計からの補助金と異なり、融資などで資金を供給する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-1 財政の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8346、152–153ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8346-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "当初予算の成立後、災害対応などで追加の支出が必要になったときに組む予算は？",
+          "sampleAnswer": "補正予算",
+          "explanation": "当初の見積もりを年度途中で修正する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-1 財政の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8346、152–153ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8347",
+      "title": "財政と税｜6-2 租税のしくみと国債",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8347-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "税を納める人と税を実質的に負担する人が異なることを予定した税は？",
+          "sampleAnswer": "間接税",
+          "explanation": "消費税では事業者が納付し、一般に消費者が価格を通じて負担する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-2 租税のしくみと国債",
+            "originalSource": "自作（提供された教材の写真 IMG_8347、154–155ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8347-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "同じ担税力の人に同じ税負担を求める公平さは？",
+          "sampleAnswer": "水平的公平",
+          "explanation": "担税力の高い人により大きな負担を求める垂直的公平とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-2 租税のしくみと国債",
+            "originalSource": "自作（提供された教材の写真 IMG_8347、154–155ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8347-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "消費税の負担が、所得に占める割合で見ると低所得層ほど重くなりやすい性質は？",
+          "sampleAnswer": "逆進性",
+          "explanation": "同じ税率でも、所得のうち消費に回す割合が高いと負担率が高くなる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-2 租税のしくみと国債",
+            "originalSource": "自作（提供された教材の写真 IMG_8347、154–155ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8347-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公共事業などの財源となる国債と、一般的な歳入不足を補う国債をそれぞれ何という？",
+          "sampleAnswer": "建設国債と特例国債（赤字国債）",
+          "explanation": "建設国債は対象となる使途があるのに対し、特例国債は特例法を根拠とする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-2 租税のしくみと国債",
+            "originalSource": "自作（提供された教材の写真 IMG_8347、154–155ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8347-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "税収などの借金によらない歳入から、国債の元利払いを除いた支出を差し引いた財政指標は？",
+          "sampleAnswer": "基礎的財政収支（プライマリーバランス）",
+          "explanation": "現在の政策に必要な費用を借入れ以外の歳入でどれだけ賄えているかを見る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "財政と税｜6-2 租税のしくみと国債",
+            "originalSource": "自作（提供された教材の写真 IMG_8347、154–155ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8348",
+      "title": "国際経済｜7-1 貿易と為替",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8348-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "他国より生産性が低い品目も含め、機会費用が相対的に低い品目に特化すると利益が得られるという考え方は？",
+          "sampleAnswer": "比較優位（比較生産費説）",
+          "explanation": "リカードが説明した考え方で、絶対的な生産性が両品目で劣っても比較優位はありうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8348-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国際的に自由貿易を進めたGATTの仕組みを引き継いで1995年に発足した国際機関は？",
+          "sampleAnswer": "世界貿易機関（WTO）",
+          "explanation": "IMFは通貨・国際収支の安定を主に扱う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8348-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "海外への投資から受け取った利子や配当は、経常収支のどこに入る？",
+          "sampleAnswer": "第一次所得収支",
+          "explanation": "海外への経常的な無償送金などは第二次所得収支。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8348-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "資本移転等収支と第二次所得収支を分けるとき、設備の建設に充てる無償の資金移転はどちら？",
+          "sampleAnswer": "資本移転等収支",
+          "explanation": "固定資産の形成を目的とする移転は、経常的な援助や送金と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8348-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ドルと金の交換停止をアメリカが発表した1971年の出来事は？",
+          "sampleAnswer": "ニクソン・ショック",
+          "explanation": "ブレトンウッズ体制が揺らぎ、その後の主要通貨の変動相場制への移行につながった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8348-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ドル高是正のため、1985年に主要5か国が協調した合意は？",
+          "sampleAnswer": "プラザ合意",
+          "explanation": "協調介入などでドル高が是正され、日本では円高が進んだ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8348-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1ドル120円が1ドル100円になったとき、円とドルの価値はそれぞれどう動いた？",
+          "sampleAnswer": "円高・ドル安",
+          "explanation": "同じ1ドルを少ない円で買えるので、円の対ドル価値は上がった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-1 貿易と為替",
+            "originalSource": "自作（提供された教材の写真 IMG_8348、158–159ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8349",
+      "title": "国際経済｜7-2 グローバル化と経済統合",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8349-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業が海外に工場を建てたり、現地企業の経営に関与する目的で出資したりする投資は？",
+          "sampleAnswer": "対外直接投資",
+          "explanation": "単に値上がりや利回りを狙う証券投資とは、事業・経営への関与で区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-2 グローバル化と経済統合",
+            "originalSource": "自作（提供された教材の写真 IMG_8349、160–161ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8349-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "G7以外の新興国も参加し、世界経済の主要課題を協議する首脳会議は？",
+          "sampleAnswer": "G20サミット",
+          "explanation": "金融危機への対応など、先進国だけでは対応しにくい問題を扱う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-2 グローバル化と経済統合",
+            "originalSource": "自作（提供された教材の写真 IMG_8349、160–161ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8349-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "北米のNAFTAに代わった米国・メキシコ・カナダの貿易協定は？",
+          "sampleAnswer": "米国・メキシコ・カナダ協定（USMCA）",
+          "explanation": "EUとは異なり、加盟国が政治統合や共通通貨を導入する仕組みではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-2 グローバル化と経済統合",
+            "originalSource": "自作（提供された教材の写真 IMG_8349、160–161ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8349-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "関税や貿易障壁の削減を主眼とするFTAに対し、人の移動や投資など幅広い連携を含める協定を、日本では何と呼ぶ？",
+          "sampleAnswer": "経済連携協定（EPA）",
+          "explanation": "FTAよりも幅広い分野の協力を含む協定を指す日本での呼び方。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-2 グローバル化と経済統合",
+            "originalSource": "自作（提供された教材の写真 IMG_8349、160–161ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8349-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1978年以降、中国が市場の仕組みを導入し、外資の受入れを進めた政策は？",
+          "sampleAnswer": "改革開放政策",
+          "explanation": "鄧小平のもとで始まり、中国の工業化と国際分業への参加を後押しした。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-2 グローバル化と経済統合",
+            "originalSource": "自作（提供された教材の写真 IMG_8349、160–161ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8349-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中国が陸路・海路のインフラ整備を通じて他国との経済関係を強める構想は？",
+          "sampleAnswer": "一帯一路",
+          "explanation": "AIIBはインフラ整備に融資などを行う国際機関で、構想名そのものとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-2 グローバル化と経済統合",
+            "originalSource": "自作（提供された教材の写真 IMG_8349、160–161ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8350",
+      "title": "国際経済｜7-3 格差是正と多文化主義",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8350-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "先進国と発展途上国との間の経済格差に関する問題は？",
+          "sampleAnswer": "南北問題",
+          "explanation": "途上国相互の格差は南南問題として区別される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-3 格差是正と多文化主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8350、162–163ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8350-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "輸出が少数の農産物や鉱産物に依存する経済構造は？",
+          "sampleAnswer": "モノカルチャー経済",
+          "explanation": "主力商品の国際価格が下がると、輸出収入が大きく落ち込みやすい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-3 格差是正と多文化主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8350、162–163ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8350-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "途上国の貿易と開発の課題を扱うため、1964年に設けられた国連機関は？",
+          "sampleAnswer": "国連貿易開発会議（UNCTAD）",
+          "explanation": "OECDの開発援助委員会（DAC）は、援助国間の調整などを担う別の組織。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-3 格差是正と多文化主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8350、162–163ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8350-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1974年、途上国が資源に対する主権や公平な国際経済関係を求めた国連宣言は？",
+          "sampleAnswer": "新国際経済秩序（NIEO）樹立宣言",
+          "explanation": "先進国に有利とされた国際経済の仕組みの見直しを求めた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-3 格差是正と多文化主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8350、162–163ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8350-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "途上国の生産者と、適正な価格や労働条件に配慮して取引する取り組みは？",
+          "sampleAnswer": "フェアトレード",
+          "explanation": "単なる寄付ではなく、継続的な取引を通じて生産者の生活改善を目指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-3 格差是正と多文化主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8350、162–163ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8350-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "少数派を含む異なる文化を同化させるのでなく、違いを尊重しながら共生する考え方は？",
+          "sampleAnswer": "多文化主義（マルチカルチュラリズム）",
+          "explanation": "自分の民族・文化を基準に他者を評価する自民族中心主義と対照的。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際経済｜7-3 格差是正と多文化主義",
+            "originalSource": "自作（提供された教材の写真 IMG_8350、162–163ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8351",
+      "title": "持続可能な社会へ｜1 外国人労働者と考えるケアの現場",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8351-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "介護で、本人ができることまで介助者が代わりにせず、本人の意思や能力を生かす考え方は？",
+          "sampleAnswer": "自立支援",
+          "explanation": "支援をなくすのではなく、本人が自分らしく生活できるように支える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜1 外国人労働者と考えるケアの現場",
+            "originalSource": "自作（提供された教材の写真 IMG_8351、180–181ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8351-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "高浜高校の介護の事例で、学校以外に協働を支えた地元の二つの主体は？",
+          "sampleAnswer": "行政（市役所）と公益法人",
+          "explanation": "学校だけではつくりにくい外国人介護士との交流や相談の窓口を、地域の協力でつくった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜1 外国人労働者と考えるケアの現場",
+            "originalSource": "自作（提供された教材の写真 IMG_8351、180–181ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8351-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "介護の接し方を国や文化で比較するとき、手順や言葉の違いに加えて、誰が介護を担うかという点で何を比べるとよい？",
+          "sampleAnswer": "家族と、施設・専門職など社会の役割分担",
+          "explanation": "介護を主に家族が担う社会と、公的・専門的なサービスが広く担う社会では、親しさや距離感の捉え方も異なりうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜1 外国人労働者と考えるケアの現場",
+            "originalSource": "自作（提供された教材の写真 IMG_8351、180–181ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8352",
+      "title": "持続可能な社会へ｜2 国際協働で解決力を育む",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8352-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アジアの高校生が集まり、地域課題を国際混成のチームで検討する教材事例の催しは？",
+          "sampleAnswer": "Asian Youth Forum（AYF）",
+          "explanation": "各国の事情を共有し、ポスター発表などを通じて共同で解決策を考える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜2 国際協働で解決力を育む",
+            "originalSource": "自作（提供された教材の写真 IMG_8352、182–183ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8352-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2023年のAYFで取り上げた、SDGsの目標11に関わるテーマは？",
+          "sampleAnswer": "持続可能な都市とコミュニティ",
+          "explanation": "災害対策、都市化、交通、再生可能エネルギーなど、国によって異なる課題を比べた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜2 国際協働で解決力を育む",
+            "originalSource": "自作（提供された教材の写真 IMG_8352、182–183ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8352-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "大気汚染対策としてバイクの規制を考える際、教材事例で指摘された通学上の制約は？",
+          "sampleAnswer": "学校が遠く、徒歩で通えず、バイクに頼る生徒がいること",
+          "explanation": "同じ規制でも地域によって不利益が違うため、代替の移動手段まで考える必要がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜2 国際協働で解決力を育む",
+            "originalSource": "自作（提供された教材の写真 IMG_8352、182–183ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8353",
+      "title": "持続可能な社会へ｜3 地域の課題に参画する",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8353-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "飯野高校の事例で、生徒が観光列車を企画して活性化しようとした鉄道路線は？",
+          "sampleAnswer": "JR吉都線",
+          "explanation": "利用者の減少に対し、地域の魅力を伝えながら路線の利用を促す企画だった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜3 地域の課題に参画する",
+            "originalSource": "自作（提供された教材の写真 IMG_8353、184–185ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8353-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "観光列車の企画で、学校と行政だけでは不足した資金や運営面を支えるため、生徒はどのような主体と連携した？",
+          "sampleAnswer": "民間企業（旅行会社）",
+          "explanation": "学校内で考えるだけでなく、行政や企業を巻き込むことで実行に近づけた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜3 地域の課題に参画する",
+            "originalSource": "自作（提供された教材の写真 IMG_8353、184–185ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8353-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "飯野高校の探究活動が毎年一からのやり直しにならないよう、どんな引継ぎをしている？",
+          "sampleAnswer": "下級生が上級生の活動に参加し、学んだ方法を次の企画に生かす",
+          "explanation": "作業や運営を一緒に経験することで、先輩のノウハウを次の代に渡せる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜3 地域の課題に参画する",
+            "originalSource": "自作（提供された教材の写真 IMG_8353、184–185ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8354",
+      "title": "持続可能な社会へ｜4 生徒会の公共的役割",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8354-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "生徒会の決定に反対意見があるとき、投票の前に互いの理由を聞き合い、考えを練り直す過程は？",
+          "sampleAnswer": "熟議",
+          "explanation": "多数決は意見を集約する手段で、熟議は決定の前に選択肢や理由を検討する過程。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜4 生徒会の公共的役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8354、186–187ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8354-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "教材の通信制高校の事例で、生徒会が意見を出すだけでなく企画を実行できたのは、学校から何を任されたから？",
+          "sampleAnswer": "予算の使途などを決める権限",
+          "explanation": "代表の選出だけでなく、実際に意思決定し、結果に責任を持つ点が自治の学習になる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜4 生徒会の公共的役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8354、186–187ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8354-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "全国の生徒を代表する生徒会が、オンライン会議に加え対面の合宿も行った目的は？",
+          "sampleAnswer": "互いを知り、意見が対立する重要な課題を議論するため",
+          "explanation": "オンラインだけでは築きにくい関係や、率直に意見を聞き合える土台をつくった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "持続可能な社会へ｜4 生徒会の公共的役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8354、186–187ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
