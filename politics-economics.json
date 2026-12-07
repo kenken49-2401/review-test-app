@@ -989,6 +989,1041 @@
   ],
   "sections": [
     {
+      "id": "s-textbook-261207-disarmament-1",
+      "title": "核軍縮① 基礎・条約の目的",
+      "collection": "共通テスト対策・一問一答（自作）",
+      "questions": [
+        {
+          "id": "s-textbook-261207-disarmament-1-q1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "冷戦期の核抑止論で、相手の先制攻撃を抑えるために重視された能力は？",
+          "choices": [
+            "報復攻撃能力",
+            "核実験の監視能力",
+            "通常兵器の共同管理能力",
+            "核物質の民間供給能力"
+          ],
+          "answer": 0,
+          "explanation": "攻撃を受けても報復できると相手に認識させ、攻撃を思いとどまらせる。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-1",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q2",
+          "number": 2,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "核抑止を重視した米ソの戦略がもたらした問題は？",
+          "choices": [
+            "核保有国の即時消滅",
+            "核軍備競争の激化",
+            "核兵器の国連への一括移管",
+            "通常兵器の全面廃棄"
+          ],
+          "answer": 1,
+          "explanation": "双方が相手の軍事力に対抗して軍備を増強し、核軍拡競争が進んだ。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-2",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1963年のPTBTが原則禁止しなかった核実験の場所は？",
+          "choices": [
+            "水中",
+            "大気圏内",
+            "地下",
+            "宇宙空間"
+          ],
+          "answer": 2,
+          "explanation": "大気圏内・宇宙空間・水中の核実験は禁止されたが、地下実験は原則対象外だった。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-3",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q4",
+          "number": 4,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1968年成立のNPT上の核兵器国の組合せは？",
+          "choices": [
+            "米・英・ソ・仏・印",
+            "米・英・ソ・中・独",
+            "米・ソ・中・印・パキスタン",
+            "米・英・ソ・仏・中"
+          ],
+          "answer": 3,
+          "explanation": "この5か国が条約上の核兵器国。ソ連の地位はロシアが継承した。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-4",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q5",
+          "number": 5,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "核兵器のさらなる拡散を防ぐことを主目的とする1968年の条約は？",
+          "choices": [
+            "NPT",
+            "CTBT",
+            "PTBT",
+            "STARTⅠ"
+          ],
+          "answer": 0,
+          "explanation": "NPTは核拡散防止条約。核不拡散と平和利用、核軍縮に関わる。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-5",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q6",
+          "number": 6,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "平和利用のための原子力が軍事目的に転用されないよう監視する国際機関は？",
+          "choices": [
+            "ICJ",
+            "IAEA",
+            "ICC",
+            "UNHCR"
+          ],
+          "answer": 1,
+          "explanation": "国際原子力機関（IAEA）が保障措置などを通じて平和利用を検証する。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-6",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q7",
+          "number": 7,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1987年のINF全廃条約で全廃の対象になったのは？",
+          "choices": [
+            "戦略核弾頭すべて",
+            "核実験施設",
+            "米ソの地上発射型中距離ミサイル",
+            "弾道ミサイル防衛システム"
+          ],
+          "answer": 2,
+          "explanation": "INF条約は米ソの地上発射型中距離ミサイルの廃棄に関する合意だった。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-7",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q8",
+          "number": 8,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1991年に米ソが締結し、戦略核兵器の大幅削減を進めた条約は？",
+          "choices": [
+            "SALTⅠ",
+            "ABM条約",
+            "CTBT",
+            "STARTⅠ"
+          ],
+          "answer": 3,
+          "explanation": "第一次戦略兵器削減条約（STARTⅠ）が1991年に締結された。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-8",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q9",
+          "number": 9,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1996年に採択された核実験の包括的禁止を目指す条約は？",
+          "choices": [
+            "CTBT",
+            "NPT",
+            "INF",
+            "新START"
+          ],
+          "answer": 0,
+          "explanation": "CTBTは包括的核実験禁止条約で、核爆発を伴う実験の禁止を目指す。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-9",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-1-q10",
+          "number": 10,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "2017年採択の核兵器禁止条約で禁止対象となる行為の組合せは？",
+          "choices": [
+            "核兵器の使用だけ",
+            "開発・製造・保有・使用など",
+            "核実験だけ",
+            "核兵器の他国への移転だけ"
+          ],
+          "answer": 1,
+          "explanation": "核兵器禁止条約は開発、実験、製造、保有、使用、移譲など幅広い行為を禁止する。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-1-10",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-textbook-261207-disarmament-2",
+      "title": "核軍縮② 年代・軍備管理の比較",
+      "collection": "共通テスト対策・一問一答（自作）",
+      "questions": [
+        {
+          "id": "s-textbook-261207-disarmament-2-q1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "PTBT、NPT、SALTⅠを古い順に並べたものは？",
+          "choices": [
+            "NPT→PTBT→SALTⅠ",
+            "SALTⅠ→NPT→PTBT",
+            "PTBT→NPT→SALTⅠ",
+            "PTBT→SALTⅠ→NPT"
+          ],
+          "answer": 2,
+          "explanation": "PTBTは1963年、NPTは1968年、SALTⅠは1972年。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-1",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q2",
+          "number": 2,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1972年の第一次戦略兵器制限交渉の略称は？",
+          "choices": [
+            "STARTⅠ",
+            "INF",
+            "CTBT",
+            "SALTⅠ"
+          ],
+          "answer": 3,
+          "explanation": "SALTⅠは第一次戦略兵器制限交渉。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-2",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "SALTⅠと同じ1972年に米ソ間で締結された条約は？",
+          "choices": [
+            "ABM条約",
+            "INF全廃条約",
+            "STARTⅡ",
+            "オタワ条約"
+          ],
+          "answer": 0,
+          "explanation": "反弾道ミサイル条約（ABM条約）がSALTⅠと同時期に締結された。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-3",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q4",
+          "number": 4,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "SALTとSTARTの名称が示す目的の違いは？",
+          "choices": [
+            "SALTは核実験禁止、STARTは核不拡散",
+            "SALTは戦略兵器の制限、STARTは戦略兵器の削減",
+            "SALTは通常兵器規制、STARTは核実験禁止",
+            "SALTは核兵器廃絶、STARTは平和利用"
+          ],
+          "answer": 1,
+          "explanation": "SALTは制限交渉、STARTは削減条約という違いに注目する。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-4",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q5",
+          "number": 5,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "INF、STARTⅠ、STARTⅡの締結順は？",
+          "choices": [
+            "STARTⅠ→INF→STARTⅡ",
+            "STARTⅡ→INF→STARTⅠ",
+            "INF→STARTⅠ→STARTⅡ",
+            "INF→STARTⅡ→STARTⅠ"
+          ],
+          "answer": 2,
+          "explanation": "1987年、1991年、1993年の順。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-5",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q6",
+          "number": 6,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1993年の第二次戦略兵器削減条約の略称は？",
+          "choices": [
+            "SALTⅡ",
+            "新START",
+            "INF",
+            "STARTⅡ"
+          ],
+          "answer": 3,
+          "explanation": "STARTⅡはさらなる戦略核兵器削減を目指した。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-6",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q7",
+          "number": 7,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "2009年にプラハで「核兵器のない世界」を目指す演説をした米大統領は？",
+          "choices": [
+            "オバマ",
+            "レーガン",
+            "クリントン",
+            "ジョージ・W・ブッシュ"
+          ],
+          "answer": 0,
+          "explanation": "2009年のプラハ演説はオバマ大統領による。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-7",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q8",
+          "number": 8,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "2010年に調印された新STARTの当事国は？",
+          "choices": [
+            "米国と中国",
+            "米国とロシア",
+            "英国とロシア",
+            "米国とフランス"
+          ],
+          "answer": 1,
+          "explanation": "新STARTは米露間の戦略核兵器のさらなる削減を目指した。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-8",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q9",
+          "number": 9,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "CTBT、オタワ条約、新STARTの成立・採択・調印順は？",
+          "choices": [
+            "オタワ条約→CTBT→新START",
+            "新START→CTBT→オタワ条約",
+            "CTBT→オタワ条約→新START",
+            "CTBT→新START→オタワ条約"
+          ],
+          "answer": 2,
+          "explanation": "CTBTは1996年、オタワ条約は1997年、新STARTは2010年。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-9",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-2-q10",
+          "number": 10,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "クラスター爆弾禁止条約、プラハ演説、新START、核兵器禁止条約の順で正しいものは？",
+          "choices": [
+            "プラハ演説→クラスター爆弾禁止条約→新START→核兵器禁止条約",
+            "新START→プラハ演説→クラスター爆弾禁止条約→核兵器禁止条約",
+            "核兵器禁止条約→新START→プラハ演説→クラスター爆弾禁止条約",
+            "クラスター爆弾禁止条約→プラハ演説→新START→核兵器禁止条約"
+          ],
+          "answer": 3,
+          "explanation": "2008年、2009年、2010年、2017年の順。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-2-10",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-textbook-261207-disarmament-3",
+      "title": "核軍縮③ 正誤・通常兵器・現代の課題",
+      "collection": "共通テスト対策・一問一答（自作）",
+      "questions": [
+        {
+          "id": "s-textbook-261207-disarmament-3-q1",
+          "number": 1,
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "核実験を規制する条約が成立すれば、核兵器の保有そのものも必ず禁止される。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 1,
+          "explanation": "核実験の禁止と核兵器の保有禁止は別の規制である。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-1",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "正誤",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q2",
+          "number": 2,
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "教科書ではCTBTが採択されても発効に至らない理由として、必要な国の未批准を挙げている。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "採択と発効は異なり、必要な批准がそろっていないことが理由とされる。教科書の記述に基づく。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-2",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "正誤",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "核兵器禁止条約の実効性に関して教科書が指摘する課題は？",
+          "choices": [
+            "核保有国やその同盟国の反対",
+            "核実験だけを規制すること",
+            "米露二国間のみの条約であること",
+            "通常兵器だけを対象とすること"
+          ],
+          "answer": 0,
+          "explanation": "核保有国や同盟国の反対が、全面禁止の実効性を制約していると教科書は説明する。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-3",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q4",
+          "number": 4,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "1997年のオタワ条約が対象とする兵器は？",
+          "choices": [
+            "クラスター爆弾",
+            "対人地雷",
+            "戦略核兵器",
+            "中距離ミサイル"
+          ],
+          "answer": 1,
+          "explanation": "オタワ条約は対人地雷の使用・貯蔵・生産・移譲などを禁止する。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-4",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q5",
+          "number": 5,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "2008年のクラスター爆弾禁止条約とオタワ条約に共通する主な目的は？",
+          "choices": [
+            "核軍縮交渉の促進",
+            "原子力の平和利用",
+            "非人道的な通常兵器による民間人被害の抑制",
+            "弾道ミサイル防衛の制限"
+          ],
+          "answer": 2,
+          "explanation": "両条約は民間人への被害を抑えるため、非人道的な通常兵器を規制する。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-5",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q6",
+          "number": 6,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "教科書で新技術に伴う安全保障上の脅威として挙げられた組合せは？",
+          "choices": [
+            "核査察・平和利用・核軍縮",
+            "地雷除去・核実験監視・条約批准",
+            "核不拡散・軍縮交渉・原子力発電",
+            "サイバー攻撃・AIの軍事利用・無人ドローン"
+          ],
+          "answer": 3,
+          "explanation": "新技術に対応する新たな国際的枠組みが課題とされる。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-6",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q7",
+          "number": 7,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "新たな軍事技術の登場に対し、教科書が必要だと指摘する取り組みは？",
+          "choices": [
+            "対応する国際的な枠組みの構築",
+            "既存の軍縮条約の一律廃止",
+            "平和利用の国際監視の停止",
+            "核兵器国の追加認定"
+          ],
+          "answer": 0,
+          "explanation": "従来とは異なる安全保障上の脅威に対処するための国際的な枠組みが必要とされる。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-7",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q8",
+          "number": 8,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "2022年のウクライナ侵攻後、ロシアによる占拠が教科書で取り上げられた原子力発電所は？",
+          "choices": [
+            "チェルノブイリ原発",
+            "ザポリージャ原発",
+            "福島第一原発",
+            "スリーマイル島原発"
+          ],
+          "answer": 1,
+          "explanation": "コラムではウクライナ最大のザポリージャ原発を取り上げている。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-8",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q9",
+          "number": 9,
+          "kind": "multiple",
+          "language": "ja",
+          "prompt": "2024年3月時点の教科書コラムによると、原発周辺の戦闘によって懸念された危険は？",
+          "choices": [
+            "原子力の平和利用の全面禁止",
+            "核兵器禁止条約の自動失効",
+            "放射能汚染",
+            "核兵器国としての新規認定"
+          ],
+          "answer": 2,
+          "explanation": "戦闘が続くことで放射能汚染の危険が懸念され、IAEAが安全確保を支援した。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-9",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "選択式",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-textbook-261207-disarmament-3-q10",
+          "number": 10,
+          "kind": "true-false",
+          "language": "ja",
+          "prompt": "教科書のウクライナ戦争コラムは、核兵器による威嚇だけでなく、原子力施設の安全も国際的な課題としている。",
+          "choices": [
+            "正しい",
+            "誤り"
+          ],
+          "answer": 0,
+          "explanation": "核兵器使用の示唆と、原発の占拠・周辺での戦闘による安全上の問題を区別して説明している。",
+          "instruction": "該当する選択肢を一つ選んでください。",
+          "provenance": {
+            "originalId": "P151-3-10",
+            "category": "国際政治",
+            "chapter": "核軍縮と国際安全保障",
+            "type": "正誤",
+            "originalSource": "自作（ユーザー提供の教科書151ページを参照。書名・出版社不明）",
+            "creationNote": "本文・年表・コラムに基づく共通テスト対策。コラムの時点は2024年3月。",
+            "verificationStatus": "添付写真と照合",
+            "references": [
+              {
+                "label": "作成時の参照資料",
+                "name": "ユーザー提供教科書",
+                "locator": "151ページ 本文・年表・コラム",
+                "relationship": "問題作成時の直接参照",
+                "verifiedBy": "添付写真"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "s-photo-261207-politics-economics",
       "title": "12月7日 赤×の問題",
       "collection": "赤×復習",
