@@ -22881,6 +22881,1079 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8334",
+      "title": "安全保障｜4-2 21世紀の世界情勢",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8334-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2011年前後に北アフリカ・中東の各地で広がった民主化運動を何という？",
+          "sampleAnswer": "アラブの春",
+          "explanation": "チュニジアやエジプトなどに広がったが、すべての国が安定した民主化に移行したわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-2 21世紀の世界情勢",
+            "originalSource": "自作（提供された教材の写真 IMG_8334、96–97ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8334-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人種や宗教などを理由に迫害されるおそれがあり、国外に逃れた人の保護を定める条約は？",
+          "sampleAnswer": "難民の地位に関する条約（難民条約）",
+          "explanation": "国内避難民は国境を越えていない点が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-2 21世紀の世界情勢",
+            "originalSource": "自作（提供された教材の写真 IMG_8334、96–97ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8334-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "難民の保護、援助、自立支援を担う国連機関は？",
+          "sampleAnswer": "国連難民高等弁務官事務所（UNHCR）",
+          "explanation": "人道支援を行い、帰還や受入国での定住なども支援する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-2 21世紀の世界情勢",
+            "originalSource": "自作（提供された教材の写真 IMG_8334、96–97ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8334-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "加盟国への武力攻撃に対して共同で対処する、北米と欧州を中心とする同盟は？",
+          "sampleAnswer": "北大西洋条約機構（NATO）",
+          "explanation": "北大西洋条約第5条は加盟国の集団防衛を定める。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-2 21世紀の世界情勢",
+            "originalSource": "自作（提供された教材の写真 IMG_8334、96–97ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8334-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ウクライナでの戦争で一部の地域からの供給が滞ったとき、国際価格に影響が及んだ二つの品目群は？",
+          "sampleAnswer": "エネルギーと食料",
+          "explanation": "当事国以外も、貿易を通じて供給減や価格上昇の影響を受ける。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-2 21世紀の世界情勢",
+            "originalSource": "自作（提供された教材の写真 IMG_8334、96–97ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8335",
+      "title": "国際社会と日本｜5-1 国際連合の役割",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8335-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "加盟国全体で侵略に対抗して平和を守る仕組みを、勢力均衡と区別して何という？",
+          "sampleAnswer": "集団安全保障",
+          "explanation": "勢力均衡は各国・陣営の力の釣り合いで戦争を抑える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8335-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国際連盟が十分に機能しなかった制度上・参加上の要因を二つ挙げよ。",
+          "sampleAnswer": "全会一致の原則とアメリカの不参加",
+          "explanation": "意思決定の難しさに加え、有力国の不参加で実効性が弱まった。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8335-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国連で国際の平和と安全の維持に主要な責任を負う機関は？",
+          "sampleAnswer": "安全保障理事会",
+          "explanation": "全加盟国が一国一票を持つ総会とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8335-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "安保理の実質事項の決議を、常任理事国の反対票で阻止できる権限は？",
+          "sampleAnswer": "拒否権",
+          "explanation": "賛成票が必要数あっても、常任理事国の反対があれば採択されない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8335-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "安保理が機能しない場合、国連総会が集団的措置を勧告するための1950年の決議は？",
+          "sampleAnswer": "平和のための結集決議",
+          "explanation": "総会の勧告と安保理の拘束力ある決定は区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8335-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "停戦監視や選挙支援などを行う国連の活動は？",
+          "sampleAnswer": "国連平和維持活動（PKO）",
+          "explanation": "PKFは活動に参加する部隊を指し、PKOは活動全体を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8335-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2015年に国連で採択された17の国際目標の総称は？",
+          "sampleAnswer": "持続可能な開発目標（SDGs）",
+          "explanation": "貧困、教育、環境などを扱い、途上国だけでなくすべての国が対象となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-1 国際連合の役割",
+            "originalSource": "自作（提供された教材の写真 IMG_8335、102–103ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8336",
+      "title": "国際社会と日本｜5-2 国際社会と日本",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8336-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "戦後の日本が連合国との講和を進め、主権を回復する根拠となった条約は？",
+          "sampleAnswer": "サンフランシスコ平和条約",
+          "explanation": "1951年に署名され、1952年に発効した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8336-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1956年に日本がソ連との国交を回復する根拠になった文書は？",
+          "sampleAnswer": "日ソ共同宣言",
+          "explanation": "ソ連はサンフランシスコ平和条約に署名していない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8336-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本と中国が国交を正常化した1972年の文書は？",
+          "sampleAnswer": "日中共同声明",
+          "explanation": "1978年の日中平和友好条約とは別の文書。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8336-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "開発途上国の開発を支えるために政府や政府機関が行う援助は？",
+          "sampleAnswer": "政府開発援助（ODA）",
+          "explanation": "資金の供与・貸付に加え、技術協力も含まれる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8336-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国ではなく個人の生存・生活・尊厳に焦点を置く安全保障の考え方は？",
+          "sampleAnswer": "人間の安全保障",
+          "explanation": "貧困、災害、感染症など、軍事以外の脅威にも目を向ける。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8336-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "核不拡散・核軍縮・原子力の平和利用を柱とする条約は？",
+          "sampleAnswer": "核兵器不拡散条約（NPT）",
+          "explanation": "包括的核実験禁止条約（CTBT）は核爆発実験を対象とし、守備範囲が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8336-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "原子力の平和利用を促進し、核物質の軍事転用を防ぐために保障措置を実施する国際機関は？",
+          "sampleAnswer": "国際原子力機関（IAEA）",
+          "explanation": "NPTは条約、IAEAは査察などを担う機関。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国際社会と日本｜5-2 国際社会と日本",
+            "originalSource": "自作（提供された教材の写真 IMG_8336、104–105ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8337",
+      "title": "職業選択｜1-1 職業選択",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8337-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "仕事と、家庭・余暇など仕事以外の生活との調和を何という？",
+          "sampleAnswer": "ワーク・ライフ・バランス",
+          "explanation": "仕事を減らすこと自体ではなく、働き方と生活の両立に着目する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-1 職業選択",
+            "originalSource": "自作（提供された教材の写真 IMG_8337、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8337-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "学生が企業などで一定期間、学びや職業選択のために就業を体験する仕組みは？",
+          "sampleAnswer": "インターンシップ",
+          "explanation": "主な目的は就業体験と学習で、単に収入を得るためのアルバイトとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-1 職業選択",
+            "originalSource": "自作（提供された教材の写真 IMG_8337、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8337-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "経済活動の中で有形の製品の生産に比べてサービス提供の比重が高まることは？",
+          "sampleAnswer": "経済のサービス化",
+          "explanation": "第三次産業の比重が高まる一因となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-1 職業選択",
+            "originalSource": "自作（提供された教材の写真 IMG_8337、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8337-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "技術や事業の新しい組合せが古い産業のあり方を置き換える過程をシュンペーターは何と呼んだ？",
+          "sampleAnswer": "創造的破壊",
+          "explanation": "既存のしくみの衰退と、新しい価値の創出を一体としてとらえる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-1 職業選択",
+            "originalSource": "自作（提供された教材の写真 IMG_8337、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8337-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "独自の技術やアイデアをもとに新しい事業を展開する新興企業を何という？",
+          "sampleAnswer": "ベンチャー企業",
+          "explanation": "単に規模が小さいことではなく、新しい事業への挑戦が特徴。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-1 職業選択",
+            "originalSource": "自作（提供された教材の写真 IMG_8337、110–111ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8338",
+      "title": "職業選択｜1-2 現代の企業",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8338-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "株式会社で、株主が原則として出資額を超えて会社の債務を負担しないことは？",
+          "sampleAnswer": "有限責任",
+          "explanation": "会社が倒産しても、株主は出資を失う範囲を超えて会社債務を直接負担しないのが原則。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-2 現代の企業",
+            "originalSource": "自作（提供された教材の写真 IMG_8338、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8338-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "株主が会社の持ち主で、実際の経営は選任された経営者が行うことを何という？",
+          "sampleAnswer": "所有と経営の分離",
+          "explanation": "株主は株主総会で取締役の選任などに関与する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-2 現代の企業",
+            "originalSource": "自作（提供された教材の写真 IMG_8338、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8338-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業が利益追求だけでなく、人権や環境への影響にも責任を持つという考え方は？",
+          "sampleAnswer": "企業の社会的責任（CSR）",
+          "explanation": "企業自身の責任を指し、投資家の行動を指すSRIと区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-2 現代の企業",
+            "originalSource": "自作（提供された教材の写真 IMG_8338、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8338-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ESGの三つの要素は？",
+          "sampleAnswer": "環境・社会・企業統治",
+          "explanation": "企業の持続可能性を財務数字だけでなく、この三つの側面から見る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-2 現代の企業",
+            "originalSource": "自作（提供された教材の写真 IMG_8338、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8338-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "経営を監督し、不正を防ぎ、経営者の説明責任を確保する仕組みは？",
+          "sampleAnswer": "コーポレート・ガバナンス（企業統治）",
+          "explanation": "社外取締役による監督などはその手段となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-2 現代の企業",
+            "originalSource": "自作（提供された教材の写真 IMG_8338、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8338-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業のある時点の資産・負債・純資産を示す財務諸表は？",
+          "sampleAnswer": "貸借対照表（バランスシート）",
+          "explanation": "一定期間の収益・費用・利益を示すのは損益計算書。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "職業選択｜1-2 現代の企業",
+            "originalSource": "自作（提供された教材の写真 IMG_8338、112–113ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8339",
+      "title": "労働問題｜2-1 雇用と労働",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8339-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "戦後の日本型雇用を代表する三つの慣行は？",
+          "sampleAnswer": "終身雇用・年功序列型賃金・企業別労働組合",
+          "explanation": "長期雇用、勤続に応じた処遇、企業単位の組合という三つの側面。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-1 雇用と労働",
+            "originalSource": "自作（提供された教材の写真 IMG_8339、118–119ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8339-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "勤続年数より働いた成果や能力で処遇を決める考え方は？",
+          "sampleAnswer": "成果主義・能力主義",
+          "explanation": "勤続年数や年齢を重視する年功序列型賃金と対照的。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-1 雇用と労働",
+            "originalSource": "自作（提供された教材の写真 IMG_8339、118–119ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8339-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "派遣労働者は、実際に働く会社と派遣会社のどちらと雇用契約を結ぶ？",
+          "sampleAnswer": "派遣会社（派遣元）",
+          "explanation": "仕事の指揮命令は実際の就業先である派遣先から受ける。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-1 雇用と労働",
+            "originalSource": "自作（提供された教材の写真 IMG_8339、118–119ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8339-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "仕事の内容などが同じ場合に、雇用形態だけを理由とする不合理な待遇差をなくす考え方は？",
+          "sampleAnswer": "同一労働同一賃金",
+          "explanation": "正規・非正規の待遇差が合理的かを、仕事内容などに照らしてみる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-1 雇用と労働",
+            "originalSource": "自作（提供された教材の写真 IMG_8339、118–119ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8339-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "女性の年齢別労働力率が、出産・育児期に低下することで描いてきた形を何という？",
+          "sampleAnswer": "M字カーブ",
+          "explanation": "若年期と子育てが落ち着いた時期が山になり、間に谷ができる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-1 雇用と労働",
+            "originalSource": "自作（提供された教材の写真 IMG_8339、118–119ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8340",
+      "title": "労働問題｜2-2 労働者の権利",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8340-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本国憲法第28条が保障する労働三権をすべて挙げよ。",
+          "sampleAnswer": "団結権・団体交渉権・団体行動権",
+          "explanation": "組合を作る権利、まとまって交渉する権利、争議行為などを行う権利。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-2 労働者の権利",
+            "originalSource": "自作（提供された教材の写真 IMG_8340、120–121ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8340-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働三法をすべて挙げよ。",
+          "sampleAnswer": "労働基準法・労働組合法・労働関係調整法",
+          "explanation": "順に労働条件の最低基準、労働組合の保護、労働争議の調整が主な役割。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-2 労働者の権利",
+            "originalSource": "自作（提供された教材の写真 IMG_8340、120–121ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8340-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働組合の加入を理由にした不利益取扱いや、正当な理由のない団体交渉拒否は何に当たる？",
+          "sampleAnswer": "不当労働行為",
+          "explanation": "労働組合法が使用者のこうした行為を禁じている。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-2 労働者の権利",
+            "originalSource": "自作（提供された教材の写真 IMG_8340、120–121ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8340-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "労働基準法などに違反していないか、事業場を監督する行政機関は？",
+          "sampleAnswer": "労働基準監督署",
+          "explanation": "労働争議の調整や不当労働行為の救済を担う労働委員会とは役割が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-2 労働者の権利",
+            "originalSource": "自作（提供された教材の写真 IMG_8340、120–121ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8340-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "求人票の基本給と手取り額が一致しない主な理由は？",
+          "sampleAnswer": "税や社会保険料が差し引かれるから",
+          "explanation": "支給額は手当でも変わるため、基本給だけで実際の受取額は分からない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "労働問題｜2-2 労働者の権利",
+            "originalSource": "自作（提供された教材の写真 IMG_8340、120–121ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8341",
+      "title": "市場経済｜3-1 市場経済の役割と限界",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8341-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "需要量と供給量が一致するときの価格は？",
+          "sampleAnswer": "均衡価格",
+          "explanation": "需要曲線と供給曲線の交点で決まる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8341-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "供給曲線が変わらないとき、需要曲線が右に移動すると均衡価格と均衡取引量はどうなる？",
+          "sampleAnswer": "どちらも上がる（取引量は増える）",
+          "explanation": "従来の価格では需要超過が生じ、より高い価格・多い数量で均衡する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8341-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "アダム・スミスが、個人の利益追求が市場を通じて社会全体の資源配分につながる働きを表した語は？",
+          "sampleAnswer": "見えざる手",
+          "explanation": "市場の価格調整機能を指す。市場がいつも望ましい結果を生むという意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8341-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "複数企業が価格や生産量を申し合わせて競争を制限することは？",
+          "sampleAnswer": "カルテル",
+          "explanation": "企業同士が合併して一体になることとは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8341-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本で独占禁止法を運用する行政機関は？",
+          "sampleAnswer": "公正取引委員会",
+          "explanation": "カルテルや不公正な取引方法などを取り締まる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8341-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "中古車の事故歴を売り手だけがよく知っているように、当事者間で持つ情報に偏りがある状態は？",
+          "sampleAnswer": "情報の非対称性",
+          "explanation": "買い手が品質を判断しにくく、市場がうまく機能しない原因になりうる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8341-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "工場の排煙で周辺住民が被害を受け、その費用が取引価格に反映されないことは？",
+          "sampleAnswer": "外部不経済",
+          "explanation": "取引に参加していない第三者が負担を受ける。正の影響なら外部経済。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-1 市場経済の役割と限界",
+            "originalSource": "自作（提供された教材の写真 IMG_8341、128–129ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8342",
+      "title": "市場経済｜3-2 経済成長と景気変動",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8342-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ある時点の資産残高と、一年間の所得はそれぞれストックとフローのどちら？",
+          "sampleAnswer": "資産残高はストック、年間所得はフロー",
+          "explanation": "時点で測るか、一定期間の動きで測るかが違う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-2 経済成長と景気変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8342、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8342-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "一定期間に国内で新たに生み出された付加価値の合計は？",
+          "sampleAnswer": "国内総生産（GDP）",
+          "explanation": "中間投入を差し引くので、同じ原材料分の重複計上を避けられる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-2 経済成長と景気変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8342、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8342-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "GDPに海外との第一次所得の受取から支払を引いた純額を加えた指標は？",
+          "sampleAnswer": "国民総所得（GNI）",
+          "explanation": "GDPが国内の生産に着目するのに対し、GNIは居住者に帰属する所得に着目する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-2 経済成長と景気変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8342、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8342-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "生産・分配・支出の三つの側面から測った経済活動の総額が等しいという原則は？",
+          "sampleAnswer": "三面等価の原則",
+          "explanation": "同じ付加価値を、作る・受け取る・使うという別の側面から数えている。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-2 経済成長と景気変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8342、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8342-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "物価変動の影響を取り除いて測った経済成長率は？",
+          "sampleAnswer": "実質経済成長率",
+          "explanation": "名目値が増えても、単なる値上がりなら生産量の増加とは限らない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-2 経済成長と景気変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8342、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8342-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "物価下落→消費・投資の抑制→さらに物価下落という連鎖を何という？",
+          "sampleAnswer": "デフレスパイラル",
+          "explanation": "デフレの進行が需要のさらなる縮小を招く悪循環。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "市場経済｜3-2 経済成長と景気変動",
+            "originalSource": "自作（提供された教材の写真 IMG_8342、130–131ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8343",
+      "title": "金融｜4-1 金融のはたらき",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8343-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業が株式や社債を発行して投資家から資金を得る方法は？",
+          "sampleAnswer": "直接金融",
+          "explanation": "証券会社が売買を仲介しても、資金の出し手が企業の株式・社債を持つので直接金融。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-1 金融のはたらき",
+            "originalSource": "自作（提供された教材の写真 IMG_8343、136–137ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8343-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "銀行が預金を集め、それを企業に貸し出す方式は？",
+          "sampleAnswer": "間接金融",
+          "explanation": "預金者は銀行に対する預金を持ち、借り手企業に対する直接の債権を持つわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-1 金融のはたらき",
+            "originalSource": "自作（提供された教材の写真 IMG_8343、136–137ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8343-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "銀行など金融機関同士が短期資金を融通する市場は？",
+          "sampleAnswer": "コール市場",
+          "explanation": "そこで成立する金利をコールレートという。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-1 金融のはたらき",
+            "originalSource": "自作（提供された教材の写真 IMG_8343、136–137ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8343-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "受け取った利息も元本に加え、次の利息の計算に含める方式は？",
+          "sampleAnswer": "複利",
+          "explanation": "元の元本にだけ利息がつくのが単利。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-1 金融のはたらき",
+            "originalSource": "自作（提供された教材の写真 IMG_8343、136–137ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8343-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "銀行の貸出金が支払いを経て再び銀行に預けられ、預金全体が増える仕組みは？",
+          "sampleAnswer": "信用創造",
+          "explanation": "個々の銀行が受け入れた預金の一部を準備に回し、残りを貸し出すモデルで理解できる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-1 金融のはたらき",
+            "originalSource": "自作（提供された教材の写真 IMG_8343、136–137ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8343-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "個人や企業などの通貨保有主体が持つ通貨の総量を表す指標は？",
+          "sampleAnswer": "マネーストック",
+          "explanation": "現金だけでなく、指標の定義に応じて預金なども含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "金融｜4-1 金融のはたらき",
+            "originalSource": "自作（提供された教材の写真 IMG_8343、136–137ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
