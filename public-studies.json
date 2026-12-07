@@ -21927,6 +21927,960 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8324",
+      "title": "契約と消費｜2-2 消費者の権利と責任",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8324-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1962年、消費者の四つの権利を示した米国大統領は？",
+          "sampleAnswer": "ジョン・F・ケネディ",
+          "explanation": "その考え方は各国の消費者行政に影響を与えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-2 消費者の権利と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8324、56–57ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8324-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ケネディが示した消費者の四つの権利は？",
+          "sampleAnswer": "安全である権利・知らされる権利・選択する権利・意見を聴かれる権利",
+          "explanation": "消費者が情報を得て主体的に選び、問題があれば声を届けるという考え。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-2 消費者の権利と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8324、56–57ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8324-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "消費者の権利の尊重と、消費者の自立の支援を基本理念とする法律は？",
+          "sampleAnswer": "消費者基本法",
+          "explanation": "個別契約の取消しなどを扱う消費者契約法とは役割が違う。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-2 消費者の権利と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8324、56–57ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8324-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本で2009年に設置された、消費者行政の司令塔となる行政機関は？",
+          "sampleAnswer": "消費者庁",
+          "explanation": "地域での相談窓口である消費生活センターとは役割が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-2 消費者の権利と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8324、56–57ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8324-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "企業の広告などが人々の欲望をつくり、需要が生産者側に左右される現象は？",
+          "sampleAnswer": "依存効果",
+          "explanation": "他の消費者をまねて欲しくなるのはデモンストレーション効果。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-2 消費者の権利と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8324、56–57ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8324-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "家電などの鉱工業製品やサービスに関する日本産業規格の略称は？",
+          "sampleAnswer": "JIS",
+          "explanation": "JASは農林物資などに関する日本農林規格。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "契約と消費｜2-2 消費者の権利と責任",
+            "originalSource": "自作（提供された教材の写真 IMG_8324、56–57ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8325",
+      "title": "司法と裁判｜3-1 日本の司法制度",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8325-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "裁判所と裁判官が国会や内閣の圧力を受けずに裁判する原則は？",
+          "sampleAnswer": "司法権の独立",
+          "explanation": "裁判官は良心に従い、憲法と法律にのみ拘束される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-1 日本の司法制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8325、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8325-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "私人間の紛争を解決する裁判と、犯罪の成否・刑罰を判断する裁判はそれぞれ何か？",
+          "sampleAnswer": "民事裁判と刑事裁判",
+          "explanation": "民事裁判の主な当事者は原告と被告、刑事裁判では検察官と被告人。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-1 日本の司法制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8325、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8325-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "裁判の誤りを正すため、原則として上級裁判所に二度まで不服申立てができる仕組みは？",
+          "sampleAnswer": "三審制",
+          "explanation": "一審に対する控訴、二審に対する上告が基本。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-1 日本の司法制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8325、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8325-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本の違憲審査は、原則として具体的な事件が存在しなくても行えるか？",
+          "sampleAnswer": "行えない",
+          "explanation": "具体的な訴訟を処理する中で、適用する法律などの合憲性を判断する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-1 日本の司法制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8325、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8325-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "資力の乏しい被疑者・被告人などに、一定の要件のもと国費で弁護人を付ける制度は？",
+          "sampleAnswer": "国選弁護制度",
+          "explanation": "本人が自ら選んで契約する私選弁護人とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-1 日本の司法制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8325、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8325-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律相談窓口の案内や、経済的に余裕のない人への法律扶助などを行う組織は？",
+          "sampleAnswer": "日本司法支援センター（法テラス）",
+          "explanation": "裁判所そのものではなく、法的支援を受けられるようにする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-1 日本の司法制度",
+            "originalSource": "自作（提供された教材の写真 IMG_8325、60–61ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8326",
+      "title": "司法と裁判｜3-2 国民の司法参加",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8326-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "最高裁判所裁判官を罷免するかどうか、有権者が投票で審査する制度は？",
+          "sampleAnswer": "国民審査",
+          "explanation": "原則、任命後最初の衆議院議員総選挙の際に行われる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-2 国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8326、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8326-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "対象となる刑事事件で、被害者や遺族などが裁判所の許可を得て質問や意見陳述などを行える制度は？",
+          "sampleAnswer": "被害者参加制度",
+          "explanation": "選ばれた一般市民が有罪・無罪などを判断する裁判員制度とは別。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-2 国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8326、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8326-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "検察審査会が主に見直すのは、裁判所の無罪判決か、検察官の不起訴処分か？",
+          "sampleAnswer": "検察官の不起訴処分",
+          "explanation": "刑事裁判で判決が出る前の、起訴しない判断を対象とする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-2 国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8326、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8326-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "同じ犯罪について、無罪判決の確定後に再び刑事責任を問わないなどの憲法上の原則は？",
+          "sampleAnswer": "二重処罰の禁止（一事不再理）",
+          "explanation": "国家が同じ行為で繰り返し刑事責任を問うことを防ぐ。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-2 国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8326、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8326-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "刑罰を、犯罪行為に見合った報いだと考える理論は？",
+          "sampleAnswer": "応報刑論",
+          "explanation": "犯罪の抑止や犯罪者の更生など将来への効果を重視する目的刑論と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜3-2 国民の司法参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8326、62–63ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8327",
+      "title": "司法と裁判｜刑事手続と刑事裁判・裁判員制度のしくみ",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8327-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "犯罪の疑いを受ける人は、検察官による起訴の前と後でそれぞれ何と呼ばれるか？",
+          "sampleAnswer": "起訴前は被疑者、起訴後は被告人",
+          "explanation": "まだ有罪と決まったことを意味しない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜刑事手続と刑事裁判・裁判員制度のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8327、66–67ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8327-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "刑事事件で、捜査を踏まえて裁判所に起訴するのは原則として誰か？",
+          "sampleAnswer": "検察官",
+          "explanation": "警察は主に捜査を担い、裁判所は提出された証拠に基づき判断する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜刑事手続と刑事裁判・裁判員制度のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8327、66–67ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8327-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "刑事裁判で、被告人の有罪を立証する責任は原則誰にあるか？",
+          "sampleAnswer": "検察官",
+          "explanation": "被告人が自ら無罪を証明しなければならないわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜刑事手続と刑事裁判・裁判員制度のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8327、66–67ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8327-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "有罪が確定するまでは被告人を無罪として扱う原則は？",
+          "sampleAnswer": "無罪推定の原則",
+          "explanation": "合理的な疑いを残す場合には有罪としない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜刑事手続と刑事裁判・裁判員制度のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8327、66–67ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8327-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "裁判員が裁判官とともに判断するのは、有罪・無罪だけか？",
+          "sampleAnswer": "有罪・無罪に加え、有罪の場合は量刑も判断する",
+          "explanation": "一定の重大な刑事事件の第一審に参加する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "司法と裁判｜刑事手続と刑事裁判・裁判員制度のしくみ",
+            "originalSource": "自作（提供された教材の写真 IMG_8327、66–67ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8328",
+      "title": "政治参加｜1-1 選挙と政治参加",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8328-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "有権者の一票を他の人の一票と同じ価値で扱うべきだとする原則は？",
+          "sampleAnswer": "平等選挙",
+          "explanation": "財産などで選挙権を制限しない普通選挙とは別の原則。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-1 選挙と政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8328、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8328-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "落選した候補に投じられ、議席の獲得に結びつかなかった票は？",
+          "sampleAnswer": "死票",
+          "explanation": "小選挙区制では、候補者が1議席を争うため多くなりやすい。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-1 選挙と政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8328、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8328-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院の比例代表選挙で、あらかじめ政党が候補者の当選順位を示す方式を何というか？",
+          "sampleAnswer": "拘束名簿式比例代表制",
+          "explanation": "重複立候補の候補者に同順位を付けた場合などには、惜敗率による順位決定がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-1 選挙と政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8328、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8328-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "候補者本人が関与しなくても、選挙運動の一定の責任者の重大な選挙違反などにより当選が無効となりうる制度は？",
+          "sampleAnswer": "連座制",
+          "explanation": "組織的な選挙違反を防ぎ、公正を確保する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-1 選挙と政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8328、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8328-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "選挙当日に投票所へ行けない見込みの有権者が、選挙期日前に投票できる制度は？",
+          "sampleAnswer": "期日前投票",
+          "explanation": "一般の期日前投票と、指定施設などで行う不在者投票は区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-1 選挙と政治参加",
+            "originalSource": "自作（提供された教材の写真 IMG_8328、72–73ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8329",
+      "title": "政治参加｜1-2 公正な世論の形成",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8329-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "共通の政治目標や政策を実現しようとする人々がつくる組織は？",
+          "sampleAnswer": "政党",
+          "explanation": "支持を募り、議席を得て政策を実現しようとする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-2 公正な世論の形成",
+            "originalSource": "自作（提供された教材の写真 IMG_8329、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8329-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "一定の要件を満たす政党に、国が税を財源として交付する資金は？",
+          "sampleAnswer": "政党交付金",
+          "explanation": "政党助成制度にもとづき、政党の活動に公的資金を配る。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-2 公正な世論の形成",
+            "originalSource": "自作（提供された教材の写真 IMG_8329、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8329-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国政について行政文書の公開を求める制度を定めた法律は？",
+          "sampleAnswer": "情報公開法",
+          "explanation": "自治体では情報公開条例が根拠となる場合がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-2 公正な世論の形成",
+            "originalSource": "自作（提供された教材の写真 IMG_8329、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8329-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "特定の利益や目的の実現のため、政府・政党・議会に働きかける団体は？",
+          "sampleAnswer": "圧力団体（利益団体）",
+          "explanation": "政党のように政権の獲得を直接の目的とするとは限らない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-2 公正な世論の形成",
+            "originalSource": "自作（提供された教材の写真 IMG_8329、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8329-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人々の支持を得ることを優先し、複雑な課題を単純化したり少数意見を軽視したりすることもある政治手法は？",
+          "sampleAnswer": "ポピュリズム",
+          "explanation": "国民の意見を聴くこと自体と、短期の人気を最優先することは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "政治参加｜1-2 公正な世論の形成",
+            "originalSource": "自作（提供された教材の写真 IMG_8329、76–77ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8330",
+      "title": "国政と地方自治｜2-1 国会と内閣",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8330-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律案の提出は国会議員しかできないか？",
+          "sampleAnswer": "いいえ。内閣も提出できる",
+          "explanation": "法律を制定する立法機関は国会だが、法案の提出主体は国会議員だけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-1 国会と内閣",
+            "originalSource": "自作（提供された教材の写真 IMG_8330、80–81ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8330-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "衆議院と参議院の議決が一致しない場合に、両院の代表者が一致を図る会議は？",
+          "sampleAnswer": "両院協議会",
+          "explanation": "予算・条約・首相指名など、分野によって衆議院の優越の要件が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-1 国会と内閣",
+            "originalSource": "自作（提供された教材の写真 IMG_8330、80–81ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8330-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国会の各議院が証人の出頭や記録の提出を求め、行政などを調査できる権限は？",
+          "sampleAnswer": "国政調査権",
+          "explanation": "国の機関の活動をチェックするため、衆参各議院に与えられる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-1 国会と内閣",
+            "originalSource": "自作（提供された教材の写真 IMG_8330、80–81ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8330-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行政機関が、法律の委任を受けて具体的な運用ルールを定めることは？",
+          "sampleAnswer": "委任立法",
+          "explanation": "法律の趣旨・委任の範囲に従う必要がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-1 国会と内閣",
+            "originalSource": "自作（提供された教材の写真 IMG_8330、80–81ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8330-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "法律・予算の執行などで、選挙で選ばれていない官僚が大きな影響力を持つ政治のあり方は？",
+          "sampleAnswer": "官僚政治",
+          "explanation": "専門的知識を活用できる一方、政治家による民主的統制が課題となる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-1 国会と内閣",
+            "originalSource": "自作（提供された教材の写真 IMG_8330、80–81ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8331",
+      "title": "国政と地方自治｜2-2 地方自治",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8331-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方議会と首長を住民が直接選ぶ制度は？",
+          "sampleAnswer": "二元代表制",
+          "explanation": "二つの機関がそれぞれ住民から信任を受け、相互にけん制する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-2 地方自治",
+            "originalSource": "自作（提供された教材の写真 IMG_8331、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8331-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国の事務を自治体の機関に委ね、国が指揮監督していた制度で、地方分権一括法によって廃止されたのは？",
+          "sampleAnswer": "機関委任事務制度",
+          "explanation": "廃止後は地方公共団体の事務が自治事務と法定受託事務に整理された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-2 地方自治",
+            "originalSource": "自作（提供された教材の写真 IMG_8331、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8331-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地方自治体の財政で自主財源の比率が低く、国の財源に頼る状態を示す言葉は？",
+          "sampleAnswer": "三割自治",
+          "explanation": "すべての自治体で自主財源が正確に3割という意味ではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-2 地方自治",
+            "originalSource": "自作（提供された教材の写真 IMG_8331、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8331-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "住民が条例の制定・改廃を直接請求した場合、首長が行うのは条例の即時制定か、議会への付議か？",
+          "sampleAnswer": "議会への付議",
+          "explanation": "請求そのものによって条例が直ちに成立するわけではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-2 地方自治",
+            "originalSource": "自作（提供された教材の写真 IMG_8331、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8331-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "特定の自治体だけに適用される特別法を国会が制定するとき、憲法95条は何を求めるか？",
+          "sampleAnswer": "その自治体の住民投票で過半数の同意",
+          "explanation": "条例にもとづき政策方針を問う諮問型の住民投票とは法的な位置づけが異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国政と地方自治｜2-2 地方自治",
+            "originalSource": "自作（提供された教材の写真 IMG_8331、82–83ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8332",
+      "title": "国家主権と領土問題｜3 国家主権と領土問題",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8332-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国家が自国の内政・外交について他国に従属せず決定できる権利は？",
+          "sampleAnswer": "主権",
+          "explanation": "国家を構成する三要素の一つ。他は国民と領域。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国家主権と領土問題｜3 国家主権と領土問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8332、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8332-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国家どうしの実行の積み重ねが、法として従うべきものと認められた国際法の形態は？",
+          "sampleAnswer": "慣習国際法",
+          "explanation": "文書にして国どうしが合意する条約とは成立の形が異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国家主権と領土問題｜3 国家主権と領土問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8332、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8332-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国の領域を構成する三つの部分は？",
+          "sampleAnswer": "領土・領海・領空",
+          "explanation": "排他的経済水域（EEZ）は資源などに関する権利を認める水域で、領海とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国家主権と領土問題｜3 国家主権と領土問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8332、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8332-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日本政府が北方領土として挙げる四つの島・島群は？",
+          "sampleAnswer": "歯舞群島・色丹島・国後島・択捉島",
+          "explanation": "1956年の日ソ共同宣言では、平和条約締結後の歯舞群島と色丹島の引渡しが明記された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国家主権と領土問題｜3 国家主権と領土問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8332、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8332-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "国家の枠を越えて人権や環境保護などに取り組む、政府から独立した民間団体の総称は？",
+          "sampleAnswer": "NGO（非政府組織）",
+          "explanation": "国家間の合意によって作られる政府間機関とは区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "国家主権と領土問題｜3 国家主権と領土問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8332、90–91ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8333",
+      "title": "安全保障｜4-1 安全保障と防衛",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8333-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "攻撃を受けた場合にはじめて防衛力を行使し、その行使を必要最小限にとどめる防衛方針は？",
+          "sampleAnswer": "専守防衛",
+          "explanation": "政府が日本の防衛政策の基本方針として掲げてきた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-1 安全保障と防衛",
+            "originalSource": "自作（提供された教材の写真 IMG_8333、94–95ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8333-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "日米安全保障条約の現行条約が締結された年は？",
+          "sampleAnswer": "1960年",
+          "explanation": "旧条約は1951年に署名された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-1 安全保障と防衛",
+            "originalSource": "自作（提供された教材の写真 IMG_8333、94–95ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8333-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "在日米軍の駐留経費の一部を日本が負担するための予算の通称は？",
+          "sampleAnswer": "思いやり予算",
+          "explanation": "米軍の法的地位などを定める日米地位協定とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-1 安全保障と防衛",
+            "originalSource": "自作（提供された教材の写真 IMG_8333、94–95ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8333-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2013年、防衛・外交政策を政府全体で審議・調整するために設置された会議は？",
+          "sampleAnswer": "国家安全保障会議（NSC）",
+          "explanation": "日米の防衛協力を定めるガイドラインそのものではない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-1 安全保障と防衛",
+            "originalSource": "自作（提供された教材の写真 IMG_8333、94–95ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8333-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2014年の閣議決定による憲法解釈の変更を受け、2015年に成立した関連法の総称は？",
+          "sampleAnswer": "安全保障関連法（平和安全法制）",
+          "explanation": "日本が直接攻撃されていない場合でも、一定の要件のもとで集団的自衛権の限定的行使を可能にした。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "安全保障｜4-1 安全保障と防衛",
+            "originalSource": "自作（提供された教材の写真 IMG_8333、94–95ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
