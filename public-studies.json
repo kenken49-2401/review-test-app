@@ -20002,6 +20002,1011 @@
           }
         }
       ]
+    },
+    {
+      "id": "s-photoquiz-261207-8304",
+      "title": "公共と人｜3 対話からうまれる公共",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8304-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "コーヒーハウスなどで市民が自由に議論する場に注目し、『公共性の構造転換』を著した思想家は？",
+          "sampleAnswer": "ユルゲン・ハーバーマス",
+          "explanation": "交流の場から、社会や政治について議論する市民的公共圏が発展したと考えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜3 対話からうまれる公共",
+            "originalSource": "自作（提供された教材の写真 IMG_8304、10–11ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8304-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人々が権力や身分関係にとらわれず公共の問題を議論する空間は？",
+          "sampleAnswer": "公共圏（市民的公共圏）",
+          "explanation": "物理的な場所だけでなく、意見を交わし世論を形成する関係を指す。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜3 対話からうまれる公共",
+            "originalSource": "自作（提供された教材の写真 IMG_8304、10–11ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8304-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ハーバーマスが、言葉を交わして互いに理解し、合意を目指すときに働くと考えた理性は？",
+          "sampleAnswer": "対話的理性（コミュニケーション的理性）",
+          "explanation": "あらかじめ定めた目的に最適な手段を選ぶだけの理性とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜3 対話からうまれる公共",
+            "originalSource": "自作（提供された教材の写真 IMG_8304、10–11ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8304-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自由民権運動期に、現在の東京都あきる野市の地域でつくられた私擬憲法は？",
+          "sampleAnswer": "五日市憲法草案",
+          "explanation": "国の制定した憲法ではなく、地域の人々が人権や自由について議論して構想した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜3 対話からうまれる公共",
+            "originalSource": "自作（提供された教材の写真 IMG_8304、10–11ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8304-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "異なる立場の当事者が、意見の根拠を吟味し合いながら公共の判断をつくる話し合いは？",
+          "sampleAnswer": "熟議",
+          "explanation": "単に多数決にかけるのではなく、互いの立場を理解する過程にも意味がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜3 対話からうまれる公共",
+            "originalSource": "自作（提供された教材の写真 IMG_8304、10–11ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8305",
+      "title": "公共と人｜4 社会はどのようにうまれたのか",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8305-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "社会契約説で、政府や法律を持つ政治社会の成立以前に想定される状態は？",
+          "sampleAnswer": "自然状態",
+          "explanation": "現実の歴史をそのまま描いたものではなく、政治権力の根拠を考える仮定。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜4 社会はどのようにうまれたのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8305、12–13ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8305-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ホッブズが社会契約によって強力な主権者を設けるべきだと考えたのは、何を確保するためか？",
+          "sampleAnswer": "安全と社会の秩序",
+          "explanation": "自然状態のままでは互いに襲われる不安があり、平和な生活を保てないと考えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜4 社会はどのようにうまれたのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8305、12–13ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8305-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ロックは、自然にある土地や物を自分のものにする根拠として何を重視したか？",
+          "sampleAnswer": "自分の労働を加えること",
+          "explanation": "土地を耕すなど、自然物と自分の労働を結びつけることから所有が生じると考えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜4 社会はどのようにうまれたのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8305、12–13ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8305-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ロックによると政府が人民の権利を侵害して正当性を失ったとき、人民が行使できる権利は？",
+          "sampleAnswer": "抵抗権（革命権）",
+          "explanation": "政府の権力は無条件ではなく、人々の権利を守るために信託されたもの。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜4 社会はどのようにうまれたのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8305、12–13ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8305-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ルソーによる「一般意志」は何を目指す意志か？",
+          "sampleAnswer": "共同体全体の公共の利益",
+          "explanation": "私的な利害を足し合わせた全体意志とは違い、多数決の結果と必ずしも一致しない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜4 社会はどのようにうまれたのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8305、12–13ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8305-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "個人の自由と所有を重んじ、政府の介入を最小限に抑える立場は？",
+          "sampleAnswer": "リバタリアニズム（自由至上主義）",
+          "explanation": "公正な分配のための制度も重視する現代のリベラリズムと区別される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜4 社会はどのようにうまれたのか",
+            "originalSource": "自作（提供された教材の写真 IMG_8305、12–13ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8306",
+      "title": "公共と人｜5 自由と正義の実現を目指して",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8306-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "『正義論』で、公正に社会の基本ルールを選ぶための思考実験を提示した思想家は？",
+          "sampleAnswer": "ジョン・ロールズ",
+          "explanation": "社会契約説を受け継ぎ、平等な自由と公正な分配の両立を考えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜5 自由と正義の実現を目指して",
+            "originalSource": "自作（提供された教材の写真 IMG_8306、14–15ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8306-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "自分の階層・才能・性別などを知らない状態で制度を選ぶというロールズの仮定は？",
+          "sampleAnswer": "無知のヴェール",
+          "explanation": "自分の立場にだけ有利なルールを選べないようにする。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜5 自由と正義の実現を目指して",
+            "originalSource": "自作（提供された教材の写真 IMG_8306、14–15ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8306-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "各選択肢のうち最悪の場合の結果を比較して、その結果が最もましなものを選ぶ基準は？",
+          "sampleAnswer": "マクシミン原理",
+          "explanation": "最小の結果を最大にする。結果の平均を最大にする基準とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜5 自由と正義の実現を目指して",
+            "originalSource": "自作（提供された教材の写真 IMG_8306、14–15ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8306-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ロールズが、社会的・経済的不平等を認めるにあたり、最も恵まれない人々の利益を求めた原理は？",
+          "sampleAnswer": "格差原理",
+          "explanation": "不平等を無条件に認めない。公正な機会均等も必要と考えた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜5 自由と正義の実現を目指して",
+            "originalSource": "自作（提供された教材の写真 IMG_8306、14–15ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8306-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "所得や財の保有量だけでなく、実際にどんな生活を選べるかを重視した経済学者は？",
+          "sampleAnswer": "アマルティア・セン",
+          "explanation": "同じ所得でも、健康や社会環境の違いにより選択の幅は異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜5 自由と正義の実現を目指して",
+            "originalSource": "自作（提供された教材の写真 IMG_8306、14–15ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8306-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "センの理論で、本人が実現可能な生き方や行動の選択の幅は？",
+          "sampleAnswer": "潜在能力（ケイパビリティ）",
+          "explanation": "本人が実際に選んだ状態と、選ぶことのできた複数の可能性とを区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜5 自由と正義の実現を目指して",
+            "originalSource": "自作（提供された教材の写真 IMG_8306、14–15ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8307",
+      "title": "公共と人｜6 日本の公共思想",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8307-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "君主が徳を身につけ、民の生活を安定させる政治を何というか？",
+          "sampleAnswer": "徳治",
+          "explanation": "刑罰や権力だけで支配するのではなく、君主の徳を重視する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜6 日本の公共思想",
+            "originalSource": "自作（提供された教材の写真 IMG_8307、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8307-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "民を苦しめる王は天命を失い、別の姓の者が王となりうると孟子が説いた考え方は？",
+          "sampleAnswer": "易姓革命",
+          "explanation": "支配の正当性は王の血筋だけでなく、天命と民への政治に関わる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜6 日本の公共思想",
+            "originalSource": "自作（提供された教材の写真 IMG_8307、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8307-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "広く会議を開き、世論を基に政治を行う方針を冒頭に掲げた明治政府の文書は？",
+          "sampleAnswer": "五箇条の御誓文",
+          "explanation": "1868年。議論と公論を重視する方針が示された。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜6 日本の公共思想",
+            "originalSource": "自作（提供された教材の写真 IMG_8307、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8307-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1874年、民撰議院設立建白書を提出し、自由民権運動を主導した人物は？",
+          "sampleAnswer": "板垣退助",
+          "explanation": "国会開設など、国民の政治参加を求めた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜6 日本の公共思想",
+            "originalSource": "自作（提供された教材の写真 IMG_8307、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8307-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "足尾銅山鉱毒事件で被害を訴え、住民とともに活動した政治家は？",
+          "sampleAnswer": "田中正造",
+          "explanation": "経済発展の陰で被害を受けた住民の生活や権利に着目した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜6 日本の公共思想",
+            "originalSource": "自作（提供された教材の写真 IMG_8307、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8307-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "公益を目的として適切な人材と資本を集める「合本主義」を唱えた実業家は？",
+          "sampleAnswer": "渋沢栄一",
+          "explanation": "『論語と算盤』では、道徳と経済活動の両立が重視される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と人｜6 日本の公共思想",
+            "originalSource": "自作（提供された教材の写真 IMG_8307、16–17ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8308",
+      "title": "Seminar｜日本の伝統思想と外来思想の受容",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8308-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "『論語』『孟子』などの古典に直接立ち返る古義学を唱えた江戸時代の儒学者は？",
+          "sampleAnswer": "伊藤仁斎",
+          "explanation": "人の情を重んじた。荻生徂徠の古文辞学と区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8308-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "『古事記伝』を著し、日本の古典に見いだされる「もののあはれ」を重視した人物は？",
+          "sampleAnswer": "本居宣長",
+          "explanation": "国学を大成した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8308-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "『善の研究』で、主観と客観の区別に先立つ「純粋経験」を論じた哲学者は？",
+          "sampleAnswer": "西田幾多郎",
+          "explanation": "和辻哲郎は人間の「間柄」に注目した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8308-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "人間を個人と社会の関係の中で捉え、「間柄的存在」と述べた思想家は？",
+          "sampleAnswer": "和辻哲郎",
+          "explanation": "『風土』『倫理学』などで、人間の関係性を重視した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8308-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "仏教の教えで、すべてのものが変化し続けることを何というか？",
+          "sampleAnswer": "諸行無常",
+          "explanation": "固定的な自我がないとする諸法無我などと合わせて押さえる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8308-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "キリスト教で、神の無差別な愛を表すギリシャ語は？",
+          "sampleAnswer": "アガペー",
+          "explanation": "イエスの隣人愛の教えと関係する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8308-q7",
+          "number": 7,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ムハンマドが受けたとされる神の啓示を記した、イスラームの聖典は？",
+          "sampleAnswer": "クルアーン（コーラン）",
+          "explanation": "キリスト教の新約聖書、ユダヤ教の旧約聖書などと区別する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "Seminar｜日本の伝統思想と外来思想の受容",
+            "originalSource": "自作（提供された教材の写真 IMG_8308、18–19ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8309",
+      "title": "公共と倫理｜1 功利主義と義務論",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8309-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "「最大多数の最大幸福」を原理とし、快楽や苦痛の量を比較する功利主義を唱えた思想家は？",
+          "sampleAnswer": "ジェレミー・ベンサム",
+          "explanation": "行為の結果が社会全体にもたらす幸福を重視する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜1 功利主義と義務論",
+            "originalSource": "自作（提供された教材の写真 IMG_8309、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8309-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "ベンサムを継承し、幸福や快楽は量だけでなく質も異なると考えた思想家は？",
+          "sampleAnswer": "J・S・ミル",
+          "explanation": "質的功利主義。精神的・知的な快楽の質を重視した。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜1 功利主義と義務論",
+            "originalSource": "自作（提供された教材の写真 IMG_8309、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8309-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "行為の結果よりも、理性に基づく道徳的義務に従うことを重視した哲学者は？",
+          "sampleAnswer": "イマヌエル・カント",
+          "explanation": "義務論は結果にもとづく功利主義と対比される。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜1 功利主義と義務論",
+            "originalSource": "自作（提供された教材の写真 IMG_8309、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8309-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "「もし目的Aを達成したいならBをせよ」のように、条件付きで命じる命法は？",
+          "sampleAnswer": "仮言命法",
+          "explanation": "目的を欲するかどうかと無関係に命じるものは定言命法。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜1 功利主義と義務論",
+            "originalSource": "自作（提供された教材の写真 IMG_8309、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8309-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "カントが、人を単なる手段ではなく同時に何として扱えと説いたか？",
+          "sampleAnswer": "目的それ自体",
+          "explanation": "他者を自分の利益のための道具としてだけ扱わないという意味。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜1 功利主義と義務論",
+            "originalSource": "自作（提供された教材の写真 IMG_8309、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8309-q6",
+          "number": 6,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "結果として救われる人数を重視する立場と、人を犠牲の手段にしてはならないと考える立場は、それぞれ何か？",
+          "sampleAnswer": "功利主義と義務論",
+          "explanation": "トロッコ問題は、結果と人を扱う原則が対立する場合を考える教材。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜1 功利主義と義務論",
+            "originalSource": "自作（提供された教材の写真 IMG_8309、20–21ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8310",
+      "title": "公共と倫理｜2 水俣病を考える",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8310-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "熊本の水俣病で原因となった、工場排水に含まれる有機水銀は？",
+          "sampleAnswer": "メチル水銀",
+          "explanation": "メチル水銀で汚染された魚介類を継続して食べることで健康被害が起きた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜2 水俣病を考える",
+            "originalSource": "自作（提供された教材の写真 IMG_8310、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8310-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "水中の有害物質が食物連鎖を通じて魚などに高い濃度で蓄積する現象は？",
+          "sampleAnswer": "生物濃縮",
+          "explanation": "食べる・食べられる関係を通じ、上位の生物に有害物質が蓄積する場合がある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜2 水俣病を考える",
+            "originalSource": "自作（提供された教材の写真 IMG_8310、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8310-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "新潟県の阿賀野川流域で発生した有機水銀による公害病は？",
+          "sampleAnswer": "新潟水俣病（第二水俣病）",
+          "explanation": "熊本の水俣病と同様に、工場排水に由来する有機水銀が原因。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜2 水俣病を考える",
+            "originalSource": "自作（提供された教材の写真 IMG_8310、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8310-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "1967年に制定され、公害対策を包括的に定めた法律は？",
+          "sampleAnswer": "公害対策基本法",
+          "explanation": "1993年の環境基本法により、公害だけでなく環境保全を広く扱う枠組みへ移った。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜2 水俣病を考える",
+            "originalSource": "自作（提供された教材の写真 IMG_8310、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8310-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "水俣病を公共の倫理の問題として考えるとき、経済全体の利益だけでは正当化できない何に注目するか？",
+          "sampleAnswer": "被害を引き受けた少数者の生命・健康・尊厳",
+          "explanation": "社会全体の利益の大きさだけで、特定の人の重大な被害を見過ごしてはならない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜2 水俣病を考える",
+            "originalSource": "自作（提供された教材の写真 IMG_8310、22–23ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8311",
+      "title": "公共と倫理｜3 地球温暖化問題",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8311-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "地球から宇宙へ放出される赤外線を吸収し、地表付近を暖める作用を持つ気体の総称は？",
+          "sampleAnswer": "温室効果ガス",
+          "explanation": "二酸化炭素やメタンが含まれる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8311、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8311-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "産業革命以降に大気中の二酸化炭素が増えた主な人為的原因は？",
+          "sampleAnswer": "石炭・石油・天然ガスなどの化石燃料の燃焼",
+          "explanation": "発電や産業、輸送などで利用されてきた。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8311、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8311-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "気候変動枠組条約に参加する国々が、対策を協議する締約国会議は？",
+          "sampleAnswer": "COP",
+          "explanation": "気候変動に限らない略称で、どの条約のCOPかを文脈で確認する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8311、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8311-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "2015年に採択され、世界平均気温の上昇を産業革命前より十分2℃低く保ち、1.5℃に抑える努力を求める協定は？",
+          "sampleAnswer": "パリ協定",
+          "explanation": "先進国だけでなく、途上国を含む締約国が対策に参加する枠組み。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8311、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8311-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "太陽光・風力・地熱など、自然の作用で継続的に補充される資源を使うエネルギーは？",
+          "sampleAnswer": "再生可能エネルギー",
+          "explanation": "採掘した化石燃料を使い切る資源とは異なる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題",
+            "originalSource": "自作（提供された教材の写真 IMG_8311、24–25ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8312",
+      "title": "公共と倫理｜3 地球温暖化問題（続き）",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8312-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "排出の上限を設け、余った排出枠を他の主体に売買できる制度は？",
+          "sampleAnswer": "排出量取引（排出権取引）",
+          "explanation": "排出枠に価格がつき、削減して余った枠を売る動機が生まれる。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題（続き）",
+            "originalSource": "自作（提供された教材の写真 IMG_8312、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8312-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "温暖化対策を功利主義で評価するなら、どの観点を重視するか？",
+          "sampleAnswer": "対策が人々全体にもたらす利益と不利益",
+          "explanation": "行為の結果として得られる幸福や減らせる被害を比較する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題（続き）",
+            "originalSource": "自作（提供された教材の写真 IMG_8312、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8312-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "短期の利益があっても将来世代の権利を侵害してはならない、という議論は、どちらの立場に近いか？",
+          "sampleAnswer": "義務論",
+          "explanation": "結果の総量だけでなく、守るべき義務に注目する。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題（続き）",
+            "originalSource": "自作（提供された教材の写真 IMG_8312、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8312-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "製品を廃棄するまで一方向に使うのではなく、修理・再利用などで資源を循環させる考え方は？",
+          "sampleAnswer": "循環型経済（サーキュラー・エコノミー）",
+          "explanation": "リサイクルだけでなく、長く使える設計や共有も含む。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題（続き）",
+            "originalSource": "自作（提供された教材の写真 IMG_8312、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8312-q5",
+          "number": 5,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "古い製品などに工夫を加え、元より高い価値のあるものとして再利用することは？",
+          "sampleAnswer": "アップサイクル",
+          "explanation": "資源に戻すだけでなく、新たな用途や価値を加える。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共と倫理｜3 地球温暖化問題（続き）",
+            "originalSource": "自作（提供された教材の写真 IMG_8312、26–27ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-photoquiz-261207-8313",
+      "title": "公共の基本原理｜1 生徒会予算をどう分配するか",
+      "collection": "教科書",
+      "questions": [
+        {
+          "id": "s-photoquiz-261207-8313-q1",
+          "number": 1,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "予算を部員数に比例して配る基準が見落としやすいのは、どのような部か？",
+          "sampleAnswer": "人数は少ないが、活動に一定の固定費がかかる部",
+          "explanation": "一人当たりを同額にしても、どの部も活動できるとは限らない。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
+            "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8313-q2",
+          "number": 2,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "経済的な理由による活動断念を防ぐために自己負担の大きい部を支援する案は、人数比例より何を重視するか？",
+          "sampleAnswer": "負担への配慮（必要に応じた分配）",
+          "explanation": "同じ金額を配ることと、参加機会を確保することは別の公平の基準。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
+            "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8313-q3",
+          "number": 3,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "共通予算を廃止して自己負担に任せると、部活動への参加にどのような格差が生じうるか？",
+          "sampleAnswer": "家庭の経済力によって参加できる活動が異なる",
+          "explanation": "払える人だけが参加でき、実質的に選択肢が狭まるおそれがある。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
+            "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        },
+        {
+          "id": "s-photoquiz-261207-8313-q4",
+          "number": 4,
+          "kind": "written-self-graded",
+          "language": "ja",
+          "prompt": "異なる分配案から公正な決定を目指すとき、少数意見にはどう対応するか？",
+          "sampleAnswer": "意見を排除せず根拠を聞き、案の利点と問題点を検討する",
+          "explanation": "誰もが発言できる手続と、誰にどんな影響があるかの吟味が大切。",
+          "instruction": "自分で答えてから、模範解答で確認してください。",
+          "provenance": {
+            "category": "公共",
+            "chapter": "公共の基本原理｜1 生徒会予算をどう分配するか",
+            "originalSource": "自作（提供された教材の写真 IMG_8313、28–29ページを参照）",
+            "creationNote": "共通テストに向けた基礎知識の確認",
+            "verificationStatus": "写真と照合"
+          }
+        }
+      ]
     }
   ]
 }
