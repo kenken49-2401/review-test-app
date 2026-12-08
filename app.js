@@ -1990,6 +1990,14 @@ function route(moveFocus) {
   else showHome(moveFocus);
 }
 
+function withTextbookDisplayTitle(section, subjectId) {
+  if (section.collection !== '教科書' || !['politics-economics', 'public-studies'].includes(subjectId)) return section;
+  const separator = section.title.search(/[|｜]/);
+  if (separator === -1) return section;
+  const title = section.title.slice(separator + 1).trim();
+  return title ? { ...section, title } : section;
+}
+
 async function initialize() {
   try {
     device = currentDevice();
@@ -2002,8 +2010,9 @@ async function initialize() {
     await Promise.all(subjectBanks.map(async bank => {
       const response = await fetch(bank.url);
       if (!response.ok) throw new Error('HTTP ' + response.status);
-      const { sections: loaded, booklets: documents, themeSections, practiceVariants } = await response.json();
-      if (!loaded?.length) throw new Error('No questions');
+      const { sections: bankSections, booklets: documents, themeSections, practiceVariants } = await response.json();
+      if (!bankSections?.length) throw new Error('No questions');
+      const loaded = bankSections.map(section => withTextbookDisplayTitle(section, bank.id));
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
       if (themeSections?.length) {
