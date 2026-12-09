@@ -406,6 +406,25 @@ details[open] summary { margin-bottom: 7px; }
 .integrated-anki .anki-quiz-panel { overflow-wrap: anywhere; }
 .integrated-anki .anki-quiz-side { overflow: auto; }
 .integrated-anki .anki-quiz-side img { max-width: 100%; height: auto; }
+.anki-deck-picker { display: grid; gap: 6px; }
+.anki-deck-picker p { margin-block: 6px 0; font-weight: 700; }
+.anki-deck-picker details.section-group, .anki-deck-picker details.section-topic { margin-block: 0; }
+.anki-deck-picker .section-group { padding-inline: 9px; }
+.anki-deck-picker .section-group[open], .anki-deck-picker .section-topic[open] { padding-bottom: 6px; }
+.anki-deck-children { display: grid; gap: 4px; }
+.anki-deck-children.indented { padding-inline-start: 8px; }
+.anki-deck-choice {
+  width: 100%;
+  text-align: start;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--accent-dark);
+  overflow-wrap: anywhere;
+}
+.anki-deck-choice[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
+.anki-deck-picker > label { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .integrated-anki details { margin-block: 10px; }
 @media (max-width: 480px) {
   .header-inner { flex-wrap: wrap; padding-block: 8px; }

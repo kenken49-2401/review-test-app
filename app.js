@@ -2000,7 +2000,7 @@ function showAnki(moveFocus, stats) {
   const region = el('div', 'Ankiを読み込み中…', 'stack');
   body.append(heading(stats ? '成績 · Anki' : '問題 · Anki'), links, region);
   render(body, moveFocus);
-  void import('../anki-synchronizer/quiz-integration.mjs?v=1').then(({ mountIntegratedAnki }) => {
+  void import('../anki-synchronizer/quiz-integration.mjs?v=2').then(({ mountIntegratedAnki }) => {
     if (!controller.signal.aborted) mountIntegratedAnki(region, stats ? 'stats' : 'practice', controller.signal);
   }).catch(() => {
     if (!controller.signal.aborted) region.textContent = 'Ankiを読み込めませんでした。再読み込みしてください。';
