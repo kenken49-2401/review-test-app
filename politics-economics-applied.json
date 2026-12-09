@@ -1073,6 +1073,692 @@
           "answer": 2
         }
       ]
+    },
+    {
+      "id": "s-pe-applied-261210-procedure",
+      "title": "手続を見分ける：行政改革と刑事司法",
+      "collection": "教科書・共通テスト型演習",
+      "questions": [
+        {
+          "id": "s-pe-applied-261210-procedure-q1",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "被害者が『検察官が容疑者を起訴しないと決めたことを、市民の立場から審査してほしい』と考えた。適切な制度は？",
+          "explanation": "検察審査会は検察官の不起訴処分が妥当だったかを審査する。裁判員は起訴後、一定の重大刑事事件の第一審に参加する。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "手続を見分ける：行政改革と刑事司法",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.courts.go.jp/about/sonota/kensin/q_a/index.html"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "検察審査会",
+            "裁判員制度",
+            "国民審査",
+            "弾劾裁判"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "s-pe-applied-261210-procedure-q2",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "一定の重大な刑事事件の第一審が地方裁判所で開かれ、選ばれた市民が裁判官とともに事実を判断する。この市民の役割として妥当なのは？",
+          "explanation": "裁判員は裁判官とともに、有罪・無罪と、有罪の場合の刑を判断する。起訴前の手続や民事裁判に参加する制度とは区別する。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "手続を見分ける：行政改革と刑事司法",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.courts.go.jp/saibanin/introduction/qa/index.html"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "起訴するかどうかを検察官に代わって決定する",
+            "有罪かどうかを判断し、有罪なら刑を決めることにも加わる",
+            "最高裁判所の裁判官が適任か投票する",
+            "多数決で法令の条文を改正する"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "s-pe-applied-261210-procedure-q3",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "住民が市に一度届け出た情報を、根拠のある行政機関間の連携で再利用し、別の手続では同じ情報を再提出しなくてよくなった。どの改革の考え方か？",
+          "explanation": "一度提出した行政情報を重ねて提出させないのがワンスオンリー。複数の手続を一つの窓口で進めるワンストップとは、着目点が違う。（デジタル庁の行政デジタル3原則）",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "手続を見分ける：行政改革と刑事司法",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.digital.go.jp/resources/user-centered-approach-guidebook/basis"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "財政の単年度主義",
+            "司法の独立",
+            "ワンスオンリー",
+            "議会制民主主義"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "s-pe-applied-261210-procedure-q4",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "裁判官が政府の担当者から、係属中の事件で『こう結論を出してほしい』と求められた。司法権の独立の説明として適切なのは？",
+          "explanation": "裁判官は独立して職権を行い、憲法と法律にのみ拘束される（憲法76条）。独立は『法にとらわれない』ことではなく、外からの指示で裁判しないこと。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "手続を見分ける：行政改革と刑事司法",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "事件の結論は内閣全体の承認を受ける",
+            "下級裁判所では行政機関の指示を優先する",
+            "裁判官はあらゆる法令に拘束されない",
+            "裁判官は憲法・法律に拘束され、事件の判断で行政の指示を受けない"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "s-pe-applied-261210-japan-economy",
+      "title": "年表と産業資料を読む：戦後経済・農業・中小企業",
+      "collection": "教科書・共通テスト型演習",
+      "questions": [
+        {
+          "id": "s-pe-applied-261210-japan-economy-q1",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "次の出来事を、起きた順に並べた組合せを選べ。ア：第1次石油危機　イ：プラザ合意　ウ：日本の高度経済成長期の始まり。",
+          "explanation": "高度成長の始まりは1950年代半ば、第1次石油危機は1973年、プラザ合意は1985年。石油危機と、後の円高・バブル期を分けて整理する。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "年表と産業資料を読む：戦後経済・農業・中小企業",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.esri.cao.go.jp/jp/esri/workshop/forum/220926/data/220926_siryo03.pdf"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "ア→ウ→イ",
+            "ウ→ア→イ",
+            "イ→ア→ウ",
+            "ウ→イ→ア"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "s-pe-applied-261210-japan-economy-q2",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "輸入原油への依存度が高い時期に、原油価格が急騰した。需要が変わらないと仮定すると、企業の生産費と物価にかかる直接の圧力の組合せは？",
+          "explanation": "原材料・エネルギー費の上昇が価格に転嫁される方向に働く。需要の急増からではなく、供給側の費用増から生じる物価上昇。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "年表と産業資料を読む：戦後経済・農業・中小企業",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "生産費が低下／物価に下落圧力",
+            "生産費が低下／物価に上昇圧力",
+            "生産費が上昇／物価に下落圧力",
+            "生産費が上昇／物価に上昇圧力"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "s-pe-applied-261210-japan-economy-q3",
+          "number": 3,
+          "kind": "workbook-answer-fields",
+          "applied": true,
+          "language": "ja",
+          "prompt": "架空の国の食料供給は1人1日2,500キロカロリー、そのうち国産供給熱量は1,000キロカロリーだった。カロリーベースの食料自給率を、%の数字だけで答えよ。",
+          "explanation": "国産供給熱量を総供給熱量で割り、100を掛ける。1,000÷2,500×100＝40%。生産額ベースではなく熱量ベースである。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "年表と産業資料を読む：戦後経済・農業・中小企業",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/011.html"
+              }
+            ]
+          },
+          "instruction": "指定された単位で、数字だけを入力してください。",
+          "answerFields": [
+            {
+              "label": "食料自給率（%）",
+              "answer": "40",
+              "inputMode": "numeric",
+              "format": "numeric"
+            }
+          ]
+        },
+        {
+          "id": "s-pe-applied-261210-japan-economy-q4",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "小さな工場が、特殊な加工技術を磨き、高い品質が必要な少量の部品を複数の会社に納入している。この工場の競争力を最も直接説明しているのは？",
+          "explanation": "少量・高品質に対応する専門性による差別化の例。中小企業の強みが常に規模の経済で説明できるわけではなく、取引相手が複数なら単一顧客への依存も小さくなる。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "年表と産業資料を読む：戦後経済・農業・中小企業",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "狭い市場で専門技術を生かし、大量生産品との差別化を図る",
+            "同一品を大量に作ることだけで平均費用を下げる",
+            "消費者の所得が上がれば製造技術は不要になる",
+            "単一の顧客だけに依存することが将来の受注を保証する"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "s-pe-applied-261210-bop",
+      "title": "取引と数値を分類する：国際収支・地域統合",
+      "collection": "教科書・共通テスト型演習",
+      "questions": [
+        {
+          "id": "s-pe-applied-261210-bop-q1",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "日本の居住者が外国企業の株式を持ち、配当を受け取った。株式そのものの売買は起きていない。配当の受取りが記録されるのはどこ？",
+          "explanation": "外国との株式売買は金融収支だが、保有資産からの配当は第一次所得収支。物品の輸出入、対価を伴わない経常的な移転とも区別する。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "取引と数値を分類する：国際収支・地域統合",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/term.htm"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "貿易収支",
+            "第一次所得収支",
+            "第二次所得収支",
+            "金融収支"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "s-pe-applied-261210-bop-q2",
+          "number": 2,
+          "kind": "workbook-answer-fields",
+          "applied": true,
+          "language": "ja",
+          "prompt": "架空の国の収支（兆円）は、貿易−5、サービス−2、第一次所得＋10、第二次所得−1。この年の経常収支を兆円の数字だけで答えよ。",
+          "explanation": "−5−2＋10−1＝＋2兆円。貿易が赤字でも、第一次所得の黒字などが上回れば経常収支は黒字になりうる。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "取引と数値を分類する：国際収支・地域統合",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/term.htm"
+              }
+            ]
+          },
+          "instruction": "指定された単位で、数字だけを入力してください。",
+          "answerFields": [
+            {
+              "label": "経常収支（兆円）",
+              "answer": "2",
+              "inputMode": "numeric",
+              "format": "numeric"
+            }
+          ]
+        },
+        {
+          "id": "s-pe-applied-261210-bop-q3",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "PとQは、相互の貿易では関税を撤廃したが、域外に対する関税はそれぞれが決める。一方、RとSは域内の関税撤廃に加え、域外への共通関税を採用した。妥当な分類は？",
+          "explanation": "自由貿易地域の域外関税は加盟国ごとに設定できる。関税同盟は域外に対する共通関税も持つ。共通通貨とは別の段階。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "取引と数値を分類する：国際収支・地域統合",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.consilium.europa.eu/en/policies/the-eu-customs-union/"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "P・Qは関税同盟、R・Sは自由貿易地域",
+            "両方とも通貨同盟",
+            "P・Qは自由貿易地域、R・Sは関税同盟",
+            "両方とも関税同盟"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "s-pe-applied-261210-bop-q4",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "経済連携協定の交渉で、2か国は物品の関税引下げに加え、投資ルールや知的財産の保護についても取り決める。この内容の説明として正しいものをすべて選べ。",
+          "explanation": "日本のEPAは貿易自由化に加え、投資や知的財産なども対象とする。共通通貨や共通の域外関税を持つことは条件ではない。（外務省「経済連携協定」）",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "取引と数値を分類する：国際収支・地域統合",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.mofa.go.jp/mofaj/gaiko/fta/"
+              }
+            ]
+          },
+          "instruction": "正しいものをすべて選んでください。",
+          "choiceSet": {
+            "legend": "正しいものをすべて選ぶ",
+            "options": [
+              "関税だけでなく投資などの分野も協力の対象になりうる。",
+              "共通通貨の導入が経済連携協定の必須条件である。",
+              "域外に関税を共通化することが必須である。",
+              "貿易障壁の削減に加え、経済関係を幅広く強化する狙いがある。"
+            ],
+            "answers": [
+              "関税だけでなく投資などの分野も協力の対象になりうる。",
+              "貿易障壁の削減に加え、経済関係を幅広く強化する狙いがある。"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-pe-applied-261210-climate",
+      "title": "政策と仕組みを比較する：環境・資源・エネルギー",
+      "collection": "教科書・共通テスト型演習",
+      "questions": [
+        {
+          "id": "s-pe-applied-261210-climate-q1",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "自治体は、①詰替え販売で容器の発生を減らす、②回収したビンを洗って容器として再び使う、③回収したプラスチックを溶かし別の製品の原料にする、の三つを進める。三つの分類は？",
+          "explanation": "容器をそもそも減らすのが発生抑制。容器のまま使うのが再使用、原料に戻して使うのが再生利用。回収したことだけでリサイクルとは決めない。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "政策と仕組みを比較する：環境・資源・エネルギー",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.meti.go.jp/policy/recycle/index.html"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "①リデュース ②リユース ③リサイクル",
+            "①リユース ②リデュース ③リサイクル",
+            "①リサイクル ②リユース ③リデュース",
+            "①リデュース ②リサイクル ③リユース"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "s-pe-applied-261210-climate-q2",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "政府が温室効果ガスの排出上限を設け、企業同士が排出枠を売買できる制度を導入した。炭素税との違いを説明したものとして最も適切なのは？",
+          "explanation": "上限付き排出量取引は量の枠を定め、排出枠の価格が取引で決まる。炭素税は排出等にかかる負担の単価を決め、排出量の変化は経済主体の反応による。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "政策と仕組みを比較する：環境・資源・エネルギー",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.meti.go.jp/policy/energy_environment/global_warming/ets.html"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "排出量取引には価格がなく、炭素税には税率がない",
+            "排出量取引は汚染とは無関係",
+            "排出量取引では上限の下で排出枠の価格が取引で決まり、炭素税では税率で排出に費用を課す",
+            "炭素税では企業ごとの排出量が必ず同じになる"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "s-pe-applied-261210-climate-q3",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "太陽光発電の比率が高い地域で、晴れた昼は余剰電力が出るが、同じ日の夕方は発電量が低下する。電力を夕方に回すために直接有効な対応は？",
+          "explanation": "蓄電で発電する時間と電力を使う時間のずれを小さくできる。発電設備の容量と、必要な時間帯に得られる電力は別に考える。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "政策と仕組みを比較する：環境・資源・エネルギー",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "余剰電力をすべて捨てる",
+            "蓄電設備に昼の余剰分を貯め、夕方に放電する",
+            "昼の電力需要をすべて夕方へ移す",
+            "昼の発電容量だけで夕方の供給が保証されるとみなす"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "s-pe-applied-261210-climate-q4",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "企業の事業活動による汚染の防止・除去に必要な費用を、その原因をつくった企業に負担させる。直接対応する原則は？",
+          "explanation": "汚染者負担原則は、汚染防止などの費用を原因者が負担するという考え方。社会全体に押しつけられていた費用を、企業の判断に反映させる狙いがある。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "政策と仕組みを比較する：環境・資源・エネルギー",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.env.go.jp/chemi/health_damage/surcharge.html"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "最恵国待遇",
+            "内国民待遇",
+            "予防接種の集団免疫",
+            "汚染者負担原則"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "s-pe-applied-261210-finance",
+      "title": "仕組みから価格を考える：金融と資産",
+      "collection": "教科書・共通テスト型演習",
+      "questions": [
+        {
+          "id": "s-pe-applied-261210-finance-q1",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "ある固定利付債がすでに発行されている。市場金利が上がり、残存期間と信用リスクが同程度で利率の高い新発債が登場したとき、既発債の市場価格はどう動きやすい？",
+          "explanation": "既発債がもらえる利息は変わらない。新発債と比較して買い手が求める利回りを満たすには、既発債の買値が下がる。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "仕組みから価格を考える：金融と資産",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.boj.or.jp/about/education/oshiete/glossary/market/m11.htm"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "上がる",
+            "下がる",
+            "必ず額面どおりになる",
+            "価格は固定されているので変わらない"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "s-pe-applied-261210-finance-q2",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "企業Aは投資家に新株を発行して資金を調達した。企業Bは銀行から借り入れ、その銀行は家計の預金などを資金源にしている。組合せとして正しいものは？",
+          "explanation": "Aでは企業が直接、証券の発行を通じて投資家から資金を得る。Bでは銀行が家計と企業の間に入る。Aの投資家が証券会社を通じて購入しても直接金融。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "仕組みから価格を考える：金融と資産",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "Aは直接金融、Bは間接金融",
+            "Aは間接金融、Bは直接金融",
+            "AもBも直接金融",
+            "AもBも銀行による間接金融"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "s-pe-applied-261210-finance-q3",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "投資家が資産を1社の株式だけでなく、値動きの異なる複数の企業の株式に分散する。妥当な説明は？",
+          "explanation": "値動きが完全には一致しない対象に分けると、個別企業に特有の変動を抑えやすい。ただし市場全体に共通する変動や損失の可能性は消えない。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "仕組みから価格を考える：金融と資産",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "必ず元本が保証される",
+            "株式市場全体の下落でも絶対に損をしない",
+            "投資先を増やせば必ず利回りが上がる",
+            "特定企業の業績悪化への偏りは抑えやすいが、市場全体のリスクは残る"
+          ],
+          "answer": 3
+        },
+        {
+          "id": "s-pe-applied-261210-finance-q4",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "ある会社の株主総会で役員選任を議決し、同時に社債の利息が支払われた。株主と社債権者の立場について適切な記述をすべて選べ。",
+          "explanation": "株主は出資者で、株式の種類によって議決権や配当の扱いが異なる。社債権者は債権者。株主になるわけではなく、契約上の支払いを受ける立場。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "仕組みから価格を考える：金融と資産",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "正しいものをすべて選んでください。",
+          "choiceSet": {
+            "legend": "正しいものをすべて選ぶ",
+            "options": [
+              "議決権のある株式を持つ株主は経営方針に関わる議決に参加できる。",
+              "社債に投資すると、その会社の株主にもなる。",
+              "社債権者は契約に基づき利息や元本の支払いを求める立場にある。",
+              "株式の配当額は常に一定で、会社の業績とは無関係である。"
+            ],
+            "answers": [
+              "議決権のある株式を持つ株主は経営方針に関わる議決に参加できる。",
+              "社債権者は契約に基づき利息や元本の支払いを求める立場にある。"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-pe-applied-261210-diplomacy",
+      "title": "制度の役割を分ける：外交と国際協力",
+      "collection": "教科書・共通テスト型演習",
+      "questions": [
+        {
+          "id": "s-pe-applied-261210-diplomacy-q1",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "日本が国会の承認を要する国際条約を締結することになった。憲法に基づく内閣と国会の役割は？",
+          "explanation": "条約を締結するのは内閣。憲法73条3号に該当する条約については、事前または場合により事後に国会の承認を経る。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "制度の役割を分ける：外交と国際協力",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "国会が条約を締結し、内閣が承認する",
+            "内閣が条約を締結し、国会が承認する",
+            "最高裁判所が条約を締結し、衆議院議長が承認する",
+            "条約の締結は常に国民投票だけで決める"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "s-pe-applied-261210-diplomacy-q2",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "災害後に、政府が相手国と合意して、給水施設整備への無償資金協力と、地方の技術者向けの研修支援を行う。政府開発援助の説明として最も適切なのは？",
+          "explanation": "政府開発援助（ODA）には、無償資金協力、有償資金協力、技術協力などがある。資金を渡すだけでなく、人材育成を支える支援も含まれる。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "制度の役割を分ける：外交と国際協力",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/about/oda/oda_keitai.html"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "政府による開発途上国の開発支援には、資金協力だけでなく技術協力もある",
+            "援助は必ず返済を求める融資である",
+            "政府が関わる支援はすべて民間直接投資である",
+            "技術協力は貿易黒字を増やすためだけに行う"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "s-pe-applied-261210-diplomacy-q3",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "生徒Aは『米国・ソ連が対立していた時期に、どちらの陣営にも属さない立場を掲げる国々があった』、生徒Bは『非同盟運動は、すべての加盟国に軍事同盟への加盟を義務づけた』と述べた。妥当なのは？",
+          "explanation": "非同盟運動の基本は東西いずれの陣営にも従属しない立場。米ソ両陣営の外に独自の立場を取ろうとした動きで、同盟への加盟を義務づけるものではない。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "制度の役割を分ける：外交と国際協力",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）"
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "A・Bとも正しい",
+            "Bだけ正しい",
+            "Aだけ正しい",
+            "A・Bとも誤り"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "s-pe-applied-261210-diplomacy-q4",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "一つの学習資料に、①外貨支払いが難しくなった国への国際収支面の支援と、②低・中所得国の長期インフラ整備を支援する開発融資が挙げられている。主な担当機関の組合せは？",
+          "explanation": "IMFは国際収支の問題を抱える加盟国への金融支援を行う。世界銀行は、長期の経済・社会開発の事業や制度を支援する。『融資する』だけでなく、何を助けるかに注目する。",
+          "provenance": {
+            "category": "政治・経済",
+            "chapter": "制度の役割を分ける：外交と国際協力",
+            "originalSource": "自作（教科書の学習事項に対応。資料・数値は問題用に作成）",
+            "references": [
+              {
+                "label": "制度・用語の確認資料",
+                "url": "https://www.imf.org/en/about/factsheets/sheets/2022/imf-world-bank-new"
+              }
+            ]
+          },
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "choices": [
+            "①世界銀行 ②世界銀行",
+            "①世界銀行 ②IMF",
+            "①WTO ②IMF",
+            "①IMF ②世界銀行"
+          ],
+          "answer": 3
+        }
+      ]
     }
   ]
 }

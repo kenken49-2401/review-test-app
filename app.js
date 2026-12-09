@@ -42,7 +42,7 @@ const subjectBanks = [
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
   {
     id: 'politics-economics', title: '政治・経済', collection: 'センター試験',
-    url: './politics-economics.json?v=30', supplementaryUrl: './politics-economics-applied.json?v=2',
+    url: './politics-economics.json?v=30', supplementaryUrl: './politics-economics-applied.json?v=3',
   },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=25' },
 ];
