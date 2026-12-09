@@ -601,14 +601,10 @@ function syncSettingsPanel() {
 
 function openSection(section) {
   const { questions, title } = section;
-  if (!questions.some(question => count(question).attempts > 0)) {
-    openQuiz(questions, title);
-    return;
-  }
-
-  const review = questions.filter(question => {
+  const lastMissed = questions.filter(question => count(question).lastCorrect === false);
+  const everMissed = questions.filter(question => {
     const { attempts, correct } = count(question);
-    return attempts === 0 || correct < attempts;
+    return attempts > correct;
   });
   const dialog = el('dialog', null, 'panel stack section-start');
   const heading = el('h2', title + ' の練習方法');
@@ -618,13 +614,17 @@ function openSection(section) {
     dialog.close();
     openQuiz(picks, label);
   }
-  const practice = button('誤答・未回答のみ（' + review.length + '問）',
-    () => begin(review, title + '・誤答と未回答'));
-  practice.disabled = review.length === 0;
-  const restart = button('最初から全問（' + questions.length + '問）', () => begin(questions, title), 'secondary');
-  dialog.append(heading);
-  if (!review.length) dialog.append(el('p', '誤答・未回答の問題はありません。', 'muted'));
-  dialog.append(practice, restart, button('戻る', () => dialog.close(), 'secondary'));
+  function practiceOption(label, picks, style) {
+    const control = button(label + '（' + picks.length + '問）',
+      () => begin(picks, picks === questions ? title : title + '・' + label), style);
+    control.disabled = picks.length === 0;
+    return control;
+  }
+  dialog.append(heading,
+    practiceOption('前回不正解', lastMissed, lastMissed.length ? 'primary' : 'secondary'),
+    practiceOption('一度でも不正解', everMissed, 'secondary'),
+    practiceOption('すべて', questions, lastMissed.length ? 'secondary' : 'primary'),
+    button('戻る', () => dialog.close(), 'secondary'));
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
   app.append(dialog);
   dialog.showModal();
