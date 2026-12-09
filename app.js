@@ -484,7 +484,7 @@ function showHome(moveFocus) {
     link.href = 'https://kenken49-2401.github.io/anki-synchronizer/' + path;
     related.append(link);
   }
-  body.append(heading('一問一答クイズ'), subjectPicker(), studyOverview(all), tools, bySection);
+  body.append(heading('一問一答クイズ'), ankiSourceLink(false), subjectPicker(), studyOverview(all), tools, bySection);
   if (activeSubject === 'english') body.append(related);
   render(body, moveFocus);
 }
@@ -492,7 +492,7 @@ function showHome(moveFocus) {
 function showStats(moveFocus) {
   const body = el('div', null, 'roomy');
   body.append(heading('成績', '全体とセクションの正答率は、全問題のうち一度でも正解した問題の割合です。'));
-  body.append(subjectPicker());
+  body.append(ankiSourceLink(true), subjectPicker());
   body.append(studyOverview(sections.flatMap(section => section.questions)));
   body.append(syncSettingsPanel());
   const groups = sectionGroups();
@@ -1981,29 +1981,44 @@ async function showStudyNotes(page, moveFocus) {
   }
 }
 
-function showAnki(moveFocus) {
-  const frame = el('iframe', null, 'anki-frame');
-  frame.src = '../anki-synchronizer/?embed=quiz#quiz';
-  frame.title = 'Anki Atlasの一問一答';
-  frame.referrerPolicy = 'no-referrer';
-  const direct = el('a', 'Anki Atlasで開く');
-  direct.href = frame.src;
-  const body = el('div', null, 'roomy anki-page');
-  body.append(heading('Anki'), direct, frame);
+let ankiView;
+const isAnkiPage = (hash) => ['#anki', '#home-anki', '#stats-anki'].includes(hash);
+function ankiSourceLink(stats) {
+  const link = el('a', stats ? 'Ankiの成績' : 'Ankiのデッキ');
+  link.href = stats ? '#stats-anki' : '#home-anki';
+  return link;
+}
+
+function showAnki(moveFocus, stats) {
+  const controller = new AbortController();
+  ankiView = controller;
+  const body = el('div', null, 'roomy integrated-anki');
+  const links = el('div', null, 'integrated-anki-controls');
+  const back = el('a', stats ? '通常クイズの成績' : '通常の問題集');
+  back.href = stats ? '#stats' : '#home';
+  links.append(back, ankiSourceLink(!stats));
+  const region = el('div', 'Ankiを読み込み中…', 'stack');
+  body.append(heading(stats ? '成績 · Anki' : '問題 · Anki'), links, region);
   render(body, moveFocus);
+  void import('../anki-synchronizer/quiz-integration.mjs?v=1').then(({ mountIntegratedAnki }) => {
+    if (!controller.signal.aborted) mountIntegratedAnki(region, stats ? 'stats' : 'practice', controller.signal);
+  }).catch(() => {
+    if (!controller.signal.aborted) region.textContent = 'Ankiを読み込めませんでした。再読み込みしてください。';
+  });
 }
 
 function route(moveFocus) {
   noteEditing?.abort();
+  ankiView?.abort();
   const page = location.hash.slice(1);
   const isNotes = page === 'notes' || /^notes-\d{2}$/.test(page);
-  const navPage = isNotes ? 'notes' : ['anki', 'stats'].includes(page) ? page : 'home';
-  for (const name of ['home', 'notes', 'stats', 'anki']) {
+  const navPage = isNotes ? 'notes' : ['stats', 'stats-anki'].includes(page) ? 'stats' : 'home';
+  for (const name of ['home', 'notes', 'stats']) {
     const nav = document.querySelector('#nav-' + name);
     if (name === navPage) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
   }
-  if (page === 'anki') showAnki(moveFocus);
+  if (isAnkiPage(location.hash)) showAnki(moveFocus, page === 'stats-anki');
   else if (banksStatus === 'loading') render(el('p', '問題を読み込み中…'), moveFocus);
   else if (banksStatus === 'failed') render(panel(heading('問題を読み込めませんでした'), button('再読み込み', () => location.reload())), moveFocus);
   else if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
@@ -2057,9 +2072,9 @@ async function initialize() {
       if (response.ok) explanations = await response.json();
     } catch {}
     banksStatus = 'ready';
-    if (location.hash !== '#anki') route(false);
+    if (!isAnkiPage(location.hash)) route(false);
     if (syncSettings()) void requestSync().then(success => {
-      if (success && !['#quiz', '#anki'].includes(location.hash) && !location.hash.startsWith('#notes')) route(false);
+      if (success && location.hash !== '#quiz' && !isAnkiPage(location.hash) && !location.hash.startsWith('#notes')) route(false);
     });
     window.addEventListener('online', () => { void requestSync(); });
     document.addEventListener('visibilitychange', updateQuizTimer);
@@ -2069,7 +2084,7 @@ async function initialize() {
       if (event.key !== storageKey || storageFailed) return;
       try {
         updateHistory(readHistory());
-        if (!['#quiz', '#anki'].includes(location.hash) && !location.hash.startsWith('#notes')) route(false);
+        if (location.hash !== '#quiz' && !isAnkiPage(location.hash) && !location.hash.startsWith('#notes')) route(false);
       } catch {
         storageFailed = true;
         document.querySelector('#storage-warning').hidden = false;
@@ -2077,7 +2092,7 @@ async function initialize() {
     });
   } catch {
     banksStatus = 'failed';
-    if (location.hash !== '#anki') route(false);
+    if (!isAnkiPage(location.hash)) route(false);
   }
 }
 
@@ -2085,5 +2100,5 @@ window.addEventListener('hashchange', () => {
   route(true);
   window.scrollTo(0, 0);
 });
-if (location.hash === '#anki') route(false);
+if (isAnkiPage(location.hash)) route(false);
 initialize();

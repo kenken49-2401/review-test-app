@@ -397,14 +397,16 @@ details[open] summary { margin-bottom: 7px; }
   .header-inner nav a { font-size: .875rem; }
 }
 
-.anki-frame {
-  display: block;
-  width: 100%;
-  height: max(30rem, calc(100dvh - 12rem));
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--white);
+.integrated-anki-controls, .integrated-anki .anki-quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
 }
+.integrated-anki .anki-quiz-panel { overflow-wrap: anywhere; }
+.integrated-anki .anki-quiz-side { overflow: auto; }
+.integrated-anki .anki-quiz-side img { max-width: 100%; height: auto; }
+.integrated-anki details { margin-block: 10px; }
 @media (max-width: 480px) {
   .header-inner { flex-wrap: wrap; padding-block: 8px; }
   .header-inner nav { flex: 1 0 100%; }
