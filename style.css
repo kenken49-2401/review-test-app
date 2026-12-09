@@ -193,6 +193,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .feedback { padding: 11px 13px; border-radius: 10px; overflow-wrap: anywhere; font-weight: 700; scroll-margin-bottom: 90px; }
 .feedback[data-result="correct"] { color: var(--green); background: var(--wash); }
 .feedback[data-result="wrong"] { color: var(--red); background: #fcebec; }
+.answer-actions { display: flex; gap: 8px; }
 .unknown { justify-self: start; }
 .unknown.is-wrong { border-color: var(--red); background: #fcebec; }
 .explanation { border-top: 1px solid var(--line); padding-top: 16px; }

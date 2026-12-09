@@ -848,7 +848,7 @@ function showWorkbookExplanation(container, question) {
   if (!noScan) container.append(workbookReference(question, 'answer', !answerText));
 }
 
-function selfGradedAnswerForm(question, position, submit) {
+function selfGradedAnswerForm(question, position, submit, unknown) {
   const form = el('form', null, 'stack');
   const fieldset = el('fieldset', null, 'exam-fields');
   const label = el('label', '解答');
@@ -857,9 +857,11 @@ function selfGradedAnswerForm(question, position, submit) {
   input.value = session.drafts.get(position) ?? '';
   label.append(input);
   const hasExplanation = Boolean(question.explanation) && activeSubject !== 'english';
-  const check = el('button', question.workbook ? '解答・解説を見る' : hasExplanation ? '模範解答・解説を見る' : '模範解答を見る', 'primary');
+  const check = el('button', '解答を表示', 'primary');
   check.type = 'submit';
-  fieldset.append(el('legend', '記述式・自己採点'), label, check);
+  const answerActions = el('div', null, 'answer-actions');
+  answerActions.append(check, unknown);
+  fieldset.append(el('legend', '記述式・自己採点'), label, answerActions);
   const example = el('section', null, 'explanation stack');
   example.hidden = true;
   if (question.workbook) showWorkbookExplanation(example, question);
@@ -889,7 +891,9 @@ function selfGradedAnswerForm(question, position, submit) {
   input.addEventListener('input', () => session.drafts.set(position, input.value));
   form.addEventListener('submit', event => {
     event.preventDefault();
-    fieldset.disabled = true;
+    if (check.disabled) return;
+    input.disabled = true;
+    check.disabled = true;
     grades.hidden = false;
     example.hidden = false;
     example.scrollIntoView({ block: 'nearest' });
@@ -1448,14 +1452,14 @@ function showQuiz(moveFocus) {
     pick.append(choiceText);
     return pick;
   });
+  const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   const written = selfGraded
-    ? selfGradedAnswerForm(question, position, submit)
+    ? selfGradedAnswerForm(question, position, submit, unknown)
     : choiceSet
     ? choiceSetForm(choiceSet, position, submit)
     : question.markSymbols
       ? markSheetForm(answerFields, question.markSymbols, position, submit)
     : answerFields && examAnswerForm(answerFields, position, submit);
-  const unknown = button('分からない', () => submit(-1), 'secondary unknown');
   options.append(...choices);
   feedback.hidden = true;
   if (answers.has(position)) showAnswer(answers.get(position));
@@ -1497,7 +1501,9 @@ function showQuiz(moveFocus) {
     const originalExam = question.kind === 'exam-mark' || question.kind === 'exam-written';
     card.append(originalExam ? examPassage(question.reference, question.prompt, reference) : reference);
   }
-  card.append(written ? written.form : options, unknown, feedback, review, explanation);
+  card.append(written ? written.form : options);
+  if (!selfGraded) card.append(unknown);
+  card.append(feedback, review, explanation);
   body.append(heading(title), card, actions);
   render(body, moveFocus);
 }
