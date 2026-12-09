@@ -396,3 +396,17 @@ details[open] summary { margin-bottom: 7px; }
   .header-inner .brand-mark { width: 28px; height: 28px; }
   .header-inner nav a { font-size: .875rem; }
 }
+
+.anki-frame {
+  display: block;
+  width: 100%;
+  height: max(30rem, calc(100dvh - 12rem));
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+}
+@media (max-width: 480px) {
+  .header-inner { flex-wrap: wrap; padding-block: 8px; }
+  .header-inner nav { flex: 1 0 100%; }
+  .header-inner nav a { flex: 1; }
+}

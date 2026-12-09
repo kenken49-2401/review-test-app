@@ -17,6 +17,12 @@
 
 GitHub Pages は `main` ブランチのルートを配信します。ローカルでは `python3 -m http.server 8000` を実行して確認できます。
 
+## Anki
+
+上部の「Anki」は同じ GitHub Pages サイトの Anki Atlas を開きます。Anki Atlas の閲覧パスワードでログインし、送信する場合は Atlas の「接続・設定」で、このリポジトリとは別に `anki-synchronizer` の回答送信を設定してください。クイズの回答は端末に暗号化して保存し、同期候補を確認して確定した分が AnkiWeb への定期処理に入ります。
+
+この入口を公開する前に、連携する Anki Atlas のクイズ画面を公開してください。両サイトをローカルで確認する場合も、同じ HTTP サーバー上の兄弟ディレクトリ `/review-test-app/` と `/anki-synchronizer/` に配置します。
+
 問題データは教科別で、英語は `questions.json`、化学は `chemistry.json`、物理は `physics.json`、数学は `mathematics.json`、政治・経済は `politics-economics.json`、公共は `public-studies.json` にあります。教科を追加するには、同じ `sections` 形式の JSON を用意し、`app.js` の `subjectBanks` に教科 ID、表示名、URL を登録します。`answer` は選択肢の先頭を 0 とした番号です。問題 ID は教科間で重複しないようにし、GitHub 同期の対象 ID は `s` で始めてください。成績を引き継ぐには既存の問題 ID を維持してください。
 
 東大英語の原題は、問題画面にある出典の埋め込み表示から読めます。「原題を開く」で別タブにも表示できます。PDFが画面内で開かない場合は「ブラウザ表示に切り替える」でGoogleの閲覧画面を使えます。ほかの問題は問題文と選択肢をアプリで表示します。写真から文字にした問題は、練習画面の「原文の写真を確認」から `question-pages/` の加工画像を開いて拡大できます。
