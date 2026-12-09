@@ -40,7 +40,10 @@ const subjectBanks = [
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
-  { id: 'politics-economics', title: '政治・経済', collection: 'センター試験', url: './politics-economics.json?v=30' },
+  {
+    id: 'politics-economics', title: '政治・経済', collection: 'センター試験',
+    url: './politics-economics.json?v=30', supplementaryUrl: './politics-economics-applied.json?v=1',
+  },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=25' },
 ];
 const sectionsBySubject = new Map();
@@ -903,7 +906,7 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
   return { form, fieldset, showResult() { example.hidden = false; grades.hidden = true; } };
 }
 
-function choiceSetForm({ options }, position, submit) {
+function choiceSetForm({ options, legend }, position, submit) {
   const form = el('form');
   const fieldset = el('fieldset', null, 'exam-fields');
   const entries = el('div', null, 'stack');
@@ -932,7 +935,7 @@ function choiceSetForm({ options }, position, submit) {
     const response = selected();
     if (response.length) submit(response);
   });
-  fieldset.append(el('legend', '該当する構造をすべて選ぶ'), entries, check);
+  fieldset.append(el('legend', legend ?? '該当する構造をすべて選ぶ'), entries, check);
   form.append(fieldset);
   return { form, fieldset };
 }
@@ -1411,7 +1414,7 @@ function showQuiz(moveFocus) {
     const result = selfGraded ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
-    feedback.textContent = !selfGraded && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
+    feedback.textContent = !selfGraded && !question.applied && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question)] : []));
@@ -1422,6 +1425,10 @@ function showQuiz(moveFocus) {
         explanation.hidden = false;
       }
     } else if (question.booklet) showBookletExplanation(explanation, question);
+    else if (question.applied && question.explanation) {
+      explanation.replaceChildren(el('h3', '解説'), el('p', question.explanation));
+      explanation.hidden = false;
+    }
     else if (!question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
     next.hidden = false;
@@ -2051,6 +2058,20 @@ async function initialize() {
       const { sections: bankSections, booklets: documents, themeSections, practiceVariants } = await response.json();
       if (!bankSections?.length) throw new Error('No questions');
       const loaded = bankSections.map(section => withTextbookDisplayTitle(section, bank.id));
+      if (bank.supplementaryUrl) {
+        try {
+          const extra = await fetch(bank.supplementaryUrl);
+          if (extra.ok) {
+            const { sections: additional } = await extra.json();
+            if (Array.isArray(additional) && additional.every(section => section.id && Array.isArray(section.questions))) {
+              const afterTextbook = loaded.findLastIndex(section => section.collection === '教科書');
+              loaded.splice(afterTextbook < 0 ? loaded.length : afterTextbook + 1, 0, ...additional);
+            }
+          }
+        } catch {
+          // The original bank is usable even if the supplementary file is unavailable.
+        }
+      }
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
       if (themeSections?.length) {
