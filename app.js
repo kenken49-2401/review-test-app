@@ -30,6 +30,7 @@ const instructions = {
   stress: '最も強く発音する音節を選んでください。',
 };
 let sections = [];
+let banksStatus = 'loading';
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
@@ -1980,16 +1981,32 @@ async function showStudyNotes(page, moveFocus) {
   }
 }
 
+function showAnki(moveFocus) {
+  const frame = el('iframe', null, 'anki-frame');
+  frame.src = '../anki-synchronizer/?embed=quiz#quiz';
+  frame.title = 'Anki Atlasの一問一答';
+  frame.referrerPolicy = 'no-referrer';
+  const direct = el('a', 'Anki Atlasで開く');
+  direct.href = frame.src;
+  const body = el('div', null, 'roomy anki-page');
+  body.append(heading('Anki'), direct, frame);
+  render(body, moveFocus);
+}
+
 function route(moveFocus) {
   noteEditing?.abort();
   const page = location.hash.slice(1);
   const isNotes = page === 'notes' || /^notes-\d{2}$/.test(page);
-  for (const name of ['home', 'notes', 'stats']) {
+  const navPage = isNotes ? 'notes' : ['anki', 'stats'].includes(page) ? page : 'home';
+  for (const name of ['home', 'notes', 'stats', 'anki']) {
     const nav = document.querySelector('#nav-' + name);
-    if (name === (isNotes ? 'notes' : page === 'stats' ? 'stats' : 'home')) nav.setAttribute('aria-current', 'page');
+    if (name === navPage) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
   }
-  if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
+  if (page === 'anki') showAnki(moveFocus);
+  else if (banksStatus === 'loading') render(el('p', '問題を読み込み中…'), moveFocus);
+  else if (banksStatus === 'failed') render(panel(heading('問題を読み込めませんでした'), button('再読み込み', () => location.reload())), moveFocus);
+  else if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
   else if (isNotes) void showStudyNotes(page, moveFocus);
   else if (page === 'stats') showStats(moveFocus);
   else if (page === 'quiz' && session) showQuiz(moveFocus);
@@ -2039,31 +2056,34 @@ async function initialize() {
       const response = await fetch('./explanations.json?v=6');
       if (response.ok) explanations = await response.json();
     } catch {}
-    route(false);
+    banksStatus = 'ready';
+    if (location.hash !== '#anki') route(false);
     if (syncSettings()) void requestSync().then(success => {
-      if (success && location.hash !== '#quiz' && !location.hash.startsWith('#notes')) route(false);
+      if (success && !['#quiz', '#anki'].includes(location.hash) && !location.hash.startsWith('#notes')) route(false);
     });
     window.addEventListener('online', () => { void requestSync(); });
     document.addEventListener('visibilitychange', updateQuizTimer);
     window.addEventListener('blur', updateQuizTimer);
     window.addEventListener('focus', updateQuizTimer);
-    window.addEventListener('hashchange', () => {
-      route(true);
-      window.scrollTo(0, 0);
-    });
     window.addEventListener('storage', event => {
       if (event.key !== storageKey || storageFailed) return;
       try {
         updateHistory(readHistory());
-        if (location.hash !== '#quiz' && !location.hash.startsWith('#notes')) route(false);
+        if (!['#quiz', '#anki'].includes(location.hash) && !location.hash.startsWith('#notes')) route(false);
       } catch {
         storageFailed = true;
         document.querySelector('#storage-warning').hidden = false;
       }
     });
   } catch {
-    render(panel(heading('問題を読み込めませんでした'), button('再読み込み', () => location.reload())));
+    banksStatus = 'failed';
+    if (location.hash !== '#anki') route(false);
   }
 }
 
+window.addEventListener('hashchange', () => {
+  route(true);
+  window.scrollTo(0, 0);
+});
+if (location.hash === '#anki') route(false);
 initialize();
