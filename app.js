@@ -750,7 +750,7 @@ function practiceQuestion(question) {
 function openQuiz(questions, title) {
   session = {
     questions: questions.map(practiceQuestion), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
-    elapsedMilliseconds: 0, activeSince: null,
+    outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
   };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
@@ -825,6 +825,26 @@ function moveQuiz(offset) {
   session.position += offset;
   showQuiz(true);
   window.scrollTo(0, 0);
+}
+
+function openResultQuestion(index) {
+  if (!session.answers.has(index)) return;
+  session.reviewFromResults = true;
+  session.position = index;
+  showQuiz(true);
+  window.scrollTo(0, 0);
+}
+
+function returnToResults() {
+  const index = session.position;
+  session.reviewFromResults = false;
+  session.position = session.questions.length;
+  showSummary(false);
+  const opener = document.getElementById('result-review-' + index);
+  if (opener) {
+    opener.focus({ preventScroll: true });
+    opener.scrollIntoView({ block: 'nearest' });
+  }
 }
 
 function normalizeAnswer(value, format) {
@@ -1340,6 +1360,7 @@ const diagrams = {
 
 function recordQuizAnswer(question, position, response, correct) {
   session.answers.set(position, response);
+  session.outcomes.set(position, correct);
   if (session.answers.size === session.questions.length) updateQuizTimer();
   record(question, correct);
   session.correct += Number(correct);
@@ -1404,6 +1425,7 @@ function showDiagramQuiz(question, moveFocus) {
     results.append(result);
     for (const [index, item] of group.entries()) {
       const detail = el('details');
+      if (session.reviewFromResults && first + index === position) detail.open = true;
       const mark = answers.get(first + index) === item.answer ? '正解' : '不正解';
       detail.append(el('summary', item.number + '　' + mark + ' · ' + symbols[item.answer] + '. ' + item.choices[item.answer]));
       const explanation = el('section', null, 'explanation stack');
@@ -1438,10 +1460,13 @@ function showDiagramQuiz(question, moveFocus) {
   card.classList.add('quiz-card');
   if (question.source) card.append(questionImage(question, false));
   const actions = el('div', null, 'quiz-actions');
-  if (first > 0) actions.append(button('前の問題', () => moveQuiz(first - position - 1), 'secondary'));
-  if (graded) {
-    const next = end === questions.length ? '結果を見る' : '次の問題';
-    actions.append(button(next, () => moveQuiz(end - position)));
+  if (session.reviewFromResults) actions.append(button('結果一覧に戻る', returnToResults, 'secondary'));
+  else {
+    if (first > 0) actions.append(button('前の問題', () => moveQuiz(first - position - 1), 'secondary'));
+    if (graded) {
+      const next = end === questions.length ? '結果を見る' : '次の問題';
+      actions.append(button(next, () => moveQuiz(end - position)));
+    }
   }
   actions.hidden = !actions.childElementCount;
   body.classList.toggle('has-quiz-actions', !actions.hidden);
@@ -1618,13 +1643,14 @@ function showQuiz(moveFocus) {
   card.append(written ? written.form : options);
   if (!selfGraded) card.append(unknown);
   card.append(feedback, review, explanation);
+  if (session.reviewFromResults) actions.replaceChildren(button('結果一覧に戻る', returnToResults, 'secondary'));
   body.append(heading(title), card, actions);
   render(body, moveFocus);
 }
 
 function showSummary(moveFocus) {
   const body = el('div', null, 'roomy');
-  const { correct, missed, questions, title } = session;
+  const { correct, missed, questions, title, outcomes } = session;
   const stats = { correct, attempts: questions.length };
   const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'),
     el('p', '所要時間 ' + formatQuizDuration(elapsedQuizSeconds())));
@@ -1632,9 +1658,26 @@ function showSummary(moveFocus) {
   if (missed.length) {
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
   }
-  summary.append(button('前の問題', () => moveQuiz(-1), 'secondary'));
   summary.append(button('問題一覧に戻る', () => { location.hash = 'home'; }, 'secondary'));
-  body.append(heading('練習結果', title), summary);
+  const list = el('ol', null, 'results quiz-result-list');
+  for (const [index, question] of questions.entries()) {
+    const row = el('li', null, 'quiz-result-row');
+    const outcome = outcomes.get(index);
+    const state = outcome === true ? 'correct' : outcome === false ? 'wrong' : 'unanswered';
+    const label = el('span', outcome === true ? '○ 正解' : outcome === false ? '× 不正解' : '未回答', 'quiz-result-mark');
+    label.dataset.result = state;
+    const caption = el('div', null, 'quiz-result-caption');
+    const prompt = question.label || question.prompt || titlesByQuestion.get(question.id) || '';
+    const number = String(index + 1);
+    caption.append(el('strong', number + '問目'), label, el('span', prompt, 'quiz-result-prompt'));
+    const view = button('問題を見る', () => openResultQuestion(index), 'secondary quiz-result-review');
+    view.id = 'result-review-' + index;
+    view.setAttribute('aria-label', number + '問目の問題を見る');
+    view.disabled = state === 'unanswered';
+    row.append(caption, view);
+    list.append(row);
+  }
+  body.append(heading('練習結果', title), summary, panel(el('h2', '問題ごとの結果'), list));
   render(body, moveFocus);
 }
 

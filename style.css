@@ -447,3 +447,18 @@ details[open] summary { margin-bottom: 7px; }
 .scope-choice small { margin-inline-start: auto; white-space: nowrap; font-weight: 500; }
 .scope-choice input { width: 18px; height: 18px; flex: 0 0 18px; margin: 0; accent-color: var(--accent); }
 .scope-head .scope-choice { color: var(--accent-dark); }
+
+.quiz-result-list { gap: 0; }
+.quiz-result-row {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center;
+  border-top: 1px solid var(--line); padding-block: 9px;
+}
+.quiz-result-caption { display: flex; gap: 3px 8px; align-items: baseline; flex-wrap: wrap; min-width: 0; }
+.quiz-result-mark { font-size: .85rem; font-weight: 700; color: var(--muted); }
+.quiz-result-mark[data-result="correct"] { color: var(--green); }
+.quiz-result-mark[data-result="wrong"] { color: var(--red); }
+.quiz-result-prompt {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  flex: 0 0 100%; color: var(--muted); font-size: .875rem; overflow-wrap: anywhere;
+}
+.quiz-result-review { font-size: .875rem; padding-inline: 9px; white-space: nowrap; }
