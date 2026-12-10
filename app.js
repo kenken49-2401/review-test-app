@@ -69,7 +69,9 @@ let explanations = {};
 let storageFailed = false;
 let session = null;
 let quizTimerInterval = null;
-let scope = 'all';
+// null is the default: every section in the current subject.
+let practiceScope = null;
+const practiceTreeStates = new Map();
 let filter = 'all';
 let threshold = 80;
 
@@ -127,17 +129,15 @@ function currentThemeSections() {
   return themeSectionsBySubject.get(activeSubject) ?? [];
 }
 
-function sectionInScope() {
-  return sections.find(section => section.id === scope)
-    ?? currentThemeSections().find(section => section.id === scope);
-}
-
 function sectionGroups(includeThemes = false) {
   const bank = subjectBanks.find(bank => bank.id === activeSubject);
   const groups = new Map([bank.collection, ...(bank.collections ?? [])].map(name => [name, []]));
   const visibleSections = includeThemes ? [...currentThemeSections(), ...sections] : sections;
   for (const section of visibleSections) {
-    const collection = bank.collectionAliases?.[section.collection] ?? section.collection ?? bank.collection;
+    const source = section.collection;
+    const collection = source === '12月4日 原文の問題' ? '集中講義　一問一答'
+      : centerExamSubgroup(source) ? 'センター試験'
+      : bank.collectionAliases?.[source] ?? source ?? bank.collection;
     if (!groups.has(collection)) groups.set(collection, []);
     groups.get(collection).push(section);
   }
@@ -271,8 +271,8 @@ function reviewButton(question) {
   return toggle;
 }
 
-function filteredQuestions() {
-  return questionsInScope().filter(question => {
+function filteredQuestions(questions) {
+  return questions.filter(question => {
     const stats = count(question);
     switch (filter) {
       case 'missed': return stats.lastCorrect === false;
@@ -285,12 +285,6 @@ function filteredQuestions() {
   });
 }
 
-function questionsInScope() {
-  return scope === 'all'
-    ? sections.flatMap(section => section.questions)
-    : sectionInScope()?.questions ?? [];
-}
-
 function subjectPicker() {
   const [label, field] = select('教科', subjectBanks.map(bank => [bank.id, bank.title]), activeSubject);
   label.classList.add('subject-picker');
@@ -298,7 +292,7 @@ function subjectPicker() {
   field.addEventListener('change', () => {
     activeSubject = field.value;
     sections = sectionsBySubject.get(activeSubject);
-    scope = 'all';
+    practiceScope = null;
     route(false);
     document.querySelector('#subject-select').focus();
   });
@@ -382,20 +376,30 @@ function sectionSubgroup(title, items, key, defaultOpen) {
   return group;
 }
 
-function chapterGroups(items, collectionKey) {
+function centerExamSubgroup(collection) {
+  return collection === 'センター試験 本試験' ? '本試験'
+    : collection === 'センター試験 追・再試験' ? '追・再試験' : null;
+}
+
+function sectionsByChapter(items, forScope = false) {
   const chapters = new Map();
   for (const section of items) {
-    const chapter = section.chapter;
+    const chapter = centerExamSubgroup(section.collection) ?? section.chapter ?? (forScope ? section.scopeChapter : null);
     if (!chapters.has(chapter)) chapters.set(chapter, []);
     chapters.get(chapter).push(section);
   }
-  return [...chapters].map(([title, sections]) => title
-    ? sectionSubgroup(title, sections, collectionKey + ':' + title, chapters.size === 1)
-    : sectionList(sections));
+  return [...chapters];
 }
 
-function chemistryTopicGroups(items, collectionKey) {
-  const groups = chemistryTopics.map(([topic, title]) => {
+function chapterGroups(items, collectionKey) {
+  const chapters = sectionsByChapter(items);
+  return chapters.map(([title, items]) => title
+    ? sectionSubgroup(title, items, collectionKey + ':' + title, chapters.length === 1)
+    : sectionList(items));
+}
+
+function sectionsByChemistryTopic(items) {
+  return chemistryTopics.map(([topic, title]) => {
     const matching = items.flatMap(section => {
       const questions = section.questions.filter(question => (question.topic ?? section.topic ?? 'lab') === topic);
       if (!questions.length) return [];
@@ -404,8 +408,112 @@ function chemistryTopicGroups(items, collectionKey) {
     });
     return [topic, title, matching];
   }).filter(([, , matching]) => matching.length > 0);
+}
+
+function chemistryTopicGroups(items, collectionKey) {
+  const groups = sectionsByChemistryTopic(items);
   return groups.map(([topic, title, matching]) =>
     sectionSubgroup(title, matching, collectionKey + ':' + topic, groups.length === 1));
+}
+
+function practiceScopeTree(groups, onChange) {
+  const tree = el('details', null, 'practice-scope');
+  const summary = el('summary');
+  const selection = el('span', null, 'muted');
+  summary.append(el('strong', '範囲'), selection);
+  tree.append(summary);
+  const list = el('ul', null, 'scope-list');
+  const leaves = new Map();
+  const controls = [];
+  let selected = new Set(practiceScope ?? []);
+  let all = practiceScope === null;
+  let questionPool = [];
+  let title = '全セクション';
+  function checkbox(label, keys) {
+    const wrapper = el('label', null, 'scope-choice');
+    const box = el('input');
+    box.type = 'checkbox';
+    box.addEventListener('change', () => {
+      for (const key of keys) {
+        if (box.checked) selected.add(key);
+        else selected.delete(key);
+      }
+      refresh();
+      onChange();
+    });
+    wrapper.append(box, el('span', label));
+    controls.push({ box, keys });
+    return wrapper;
+  }
+  function leaf(section, path) {
+    const key = JSON.stringify([...path, section.id]);
+    leaves.set(key, section);
+    const row = el('li');
+    const label = checkbox(section.title, [key]);
+    label.append(el('small', section.questions.length + '問', 'muted'));
+    row.append(label);
+    return { row, keys: [key] };
+  }
+  function group(label, nodes, path) {
+    const key = JSON.stringify([activeSubject, ...path]);
+    const keys = nodes.flatMap(node => node.keys);
+    const row = el('li', null, 'scope-group');
+    const head = el('div', null, 'scope-head');
+    const children = el('ul', null, 'scope-list');
+    children.id = 'practice-group-' + controls.length;
+    const toggle = button(null, () => setOpen(children.hidden), 'scope-chevron');
+    toggle.setAttribute('aria-controls', children.id);
+    function setOpen(open) {
+      children.hidden = !open;
+      toggle.textContent = open ? '▾' : '▸';
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', label + (open ? 'を折りたたむ' : 'を展開'));
+      practiceTreeStates.set(key, open);
+    }
+    setOpen(practiceTreeStates.get(key) ?? false);
+    head.append(toggle, checkbox(label, keys));
+    children.append(...nodes.map(node => node.row));
+    row.append(head, children);
+    return { row, keys };
+  }
+  for (const [name, items] of groups) {
+    const branches = activeSubject === 'chemistry'
+      ? sectionsByChemistryTopic(items).map(([topic, label, subset]) => [topic, label, subset])
+      : sectionsByChapter(items, true).map(([chapter, subset]) => [chapter, chapter, subset]);
+    const rows = branches.flatMap(([id, label, subset]) => {
+      const path = [name, id ?? null];
+      const nodes = subset.map(section => leaf(section, path));
+      return label ? [group(label, nodes, path)] : nodes;
+    });
+    if (rows.length) list.append(group(name, rows, [name]).row);
+  }
+  function refresh() {
+    all = selected.size === leaves.size;
+    practiceScope = all ? null : new Set(selected);
+    for (const { box, keys } of controls) {
+      const n = keys.filter(key => selected.has(key)).length;
+      box.checked = n === keys.length;
+      box.indeterminate = n > 0 && n < keys.length;
+    }
+    const picked = [...leaves].filter(([key]) => selected.has(key)).map(([, section]) => section);
+    const included = new Map();
+    for (const section of (all ? sections : picked)) {
+      for (const question of section.questions) included.set(question.id, question);
+    }
+    questionPool = [...included.values()];
+    title = all ? '全セクション' : picked.length === 1 ? picked[0].title : picked.length + 'セクション';
+    selection.textContent = all ? title : picked.length ? picked.length + 'セクションを選択中' : '未選択';
+  }
+  const actions = el('div', null, 'scope-actions');
+  actions.append(
+    button('全選択', () => { selected = new Set(leaves.keys()); refresh(); onChange(); }, 'secondary'),
+    button('選択をクリア', () => { selected.clear(); refresh(); onChange(); }, 'secondary'));
+  tree.open = practiceTreeStates.get(activeSubject) ?? false;
+  tree.addEventListener('toggle', () => practiceTreeStates.set(activeSubject, tree.open));
+  tree.append(actions, list);
+  if (all) selected = new Set(leaves.keys());
+  refresh();
+  return { tree, questions: () => questionPool, title: () => title };
 }
 
 function showHome(moveFocus) {
@@ -414,10 +522,11 @@ function showHome(moveFocus) {
   const groups = sectionGroups(true);
   const tools = el('div', null, 'stack');
   const controls = el('div', null, 'controls');
-  const [sectionLabel, sectionField] = select('範囲', [['all', '全セクション'], ...sectionScopeOptions(groups)], scope);
+  const scopePicker = practiceScopeTree(groups, update);
+  const matchingQuestions = () => filteredQuestions(scopePicker.questions());
   const [filterLabel, filterField] = select('出題条件', filters, filter);
   const [thresholdLabel, thresholdField] = select('正答率がこの値未満', [50, 60, 70, 80, 90, 100].map(value => [value, value + '%']), String(threshold));
-  controls.append(sectionLabel, filterLabel, thresholdLabel);
+  controls.append(filterLabel, thresholdLabel);
   const match = el('p', null, 'muted');
   match.setAttribute('role', 'status');
   const preview = el('details');
@@ -427,7 +536,7 @@ function showHome(moveFocus) {
   function populatePreview() {
     if (!preview.open) return;
     previewList.replaceChildren();
-    for (const question of filteredQuestions()) {
+    for (const question of matchingQuestions()) {
       const row = el('li', null, 'row result-row');
       row.append(el('span', question.label || question.prompt, 'stat-name'),
         el('span', rate(count(question)), 'muted'));
@@ -436,11 +545,9 @@ function showHome(moveFocus) {
   }
   preview.addEventListener('toggle', populatePreview);
   const start = button('練習を始める', () => {
-    const questions = filteredQuestions();
+    const questions = matchingQuestions();
     if (!questions.length) return;
-    const section = sectionInScope();
-    if (section && filter === 'all') return openSection(section);
-    const title = section?.title ?? '全セクション';
+    const title = scopePicker.title();
     openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
   });
   const quickFilters = el('div', null, 'quick-filters');
@@ -454,23 +561,22 @@ function showHome(moveFocus) {
     return [id, item];
   });
   function update() {
-    scope = sectionField.value;
     filter = filterField.value;
     threshold = Number(thresholdField.value);
     thresholdLabel.hidden = filter !== 'low';
-    const size = filteredQuestions().length;
+    const size = matchingQuestions().length;
     match.textContent = size ? size + '問が対象です' : '条件に合う問題はありません';
     start.disabled = !size;
-    preview.hidden = filter === 'all' || !size;
+    preview.hidden = !size;
     if (preview.hidden) preview.open = false;
     populatePreview();
     for (const [id, item] of shortcuts) item.setAttribute('aria-pressed', String(id === filter));
   }
-  for (const field of [sectionField, filterField, thresholdField]) field.addEventListener('change', update);
+  for (const field of [filterField, thresholdField]) field.addEventListener('change', update);
   update();
   const actions = el('div', null, 'practice-actions');
   actions.append(match, start);
-  tools.append(panel(el('h2', '絞り込み練習'), quickFilters, controls, actions, preview));
+  tools.append(panel(el('h2', '絞り込み練習'), scopePicker.tree, quickFilters, controls, actions, preview));
 
   const bySection = el('section', null, 'stack');
   bySection.append(el('h2', 'セクションから始める'));
@@ -2040,7 +2146,7 @@ function withTextbookDisplayTitle(section, subjectId) {
   const separator = section.title.search(/[|｜]/);
   if (separator === -1) return section;
   const title = section.title.slice(separator + 1).trim();
-  return title ? { ...section, title } : section;
+  return title ? { ...section, title, scopeChapter: section.title.slice(0, separator).trim() } : section;
 }
 
 async function initialize() {
@@ -2057,7 +2163,9 @@ async function initialize() {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       const { sections: bankSections, booklets: documents, themeSections, practiceVariants } = await response.json();
       if (!bankSections?.length) throw new Error('No questions');
-      const loaded = bankSections.map(section => withTextbookDisplayTitle(section, bank.id));
+      // Keep the bank and saved history intact, but retire this duplicate collection from practice.
+      const loaded = bankSections.filter(section => section.collection !== '12月4日 写真教材')
+        .map(section => withTextbookDisplayTitle(section, bank.id));
       if (bank.supplementaryUrl) {
         try {
           const extra = await fetch(bank.supplementaryUrl);

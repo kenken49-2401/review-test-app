@@ -431,3 +431,19 @@ details[open] summary { margin-bottom: 7px; }
   .header-inner nav { flex: 1 0 100%; }
   .header-inner nav a { flex: 1; }
 }
+
+.practice-scope { border: 1px solid var(--line); border-radius: 11px; padding: 0 10px; }
+.practice-scope > summary { min-height: 44px; color: var(--accent-dark); align-content: center; cursor: pointer; }
+.practice-scope > summary .muted { margin-inline-start: .6em; }
+.scope-actions { display: flex; flex-wrap: wrap; gap: 6px; padding-block: 4px 8px; }
+.scope-actions button { font-size: .875rem; }
+.scope-list { list-style: none; padding: 0; margin: 0; }
+.scope-list .scope-list { margin-inline-start: 12px; padding-inline-start: 6px; border-inline-start: 1px solid var(--line); }
+.scope-head { display: grid; grid-template-columns: 44px minmax(0, 1fr); }
+.scope-group { border-top: 1px solid var(--line); }
+.scope-chevron { border: 0; background: transparent; color: var(--accent-dark); }
+.scope-choice { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; padding: 4px 0; }
+.scope-choice span { overflow-wrap: anywhere; }
+.scope-choice small { margin-inline-start: auto; white-space: nowrap; font-weight: 500; }
+.scope-choice input { width: 18px; height: 18px; flex: 0 0 18px; margin: 0; accent-color: var(--accent); }
+.scope-head .scope-choice { color: var(--accent-dark); }
