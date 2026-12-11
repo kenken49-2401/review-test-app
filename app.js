@@ -2233,12 +2233,30 @@ function route(moveFocus) {
   else showHome(moveFocus);
 }
 
+// Match the chapter numbers in the 教育図書 textbook outlines, not the item prefixes (which restart).
+const textbookChapters = {
+  'politics-economics': [
+    ["地方自治と国政","選挙と政治参加","日本国憲法と人権","民主政治とはなにか？"],
+    ["経済とはなにか？","金融のしくみと企業","労働市場","国民経済と経済成長","財政金融政策","社会保障と福祉","日本経済の今と、これから"],
+    ["国際政治と国際社会","国際情勢と日本の安全保障","国際経済"],
+  ],
+  'public-studies': [
+    ["公共と人","Seminar","公共と倫理","公共の基本原理"],
+    ["法と社会","契約と消費","司法と裁判","政治参加","国政と地方自治","国家主権と領土問題","安全保障","国際社会と日本","職業選択","労働問題","市場経済","金融","社会保障","財政と税","国際経済"],
+    ["持続可能な社会へ"],
+  ],
+};
+
 function withTextbookDisplayTitle(section, subjectId) {
   if (section.collection !== '教科書' || !['politics-economics', 'public-studies'].includes(subjectId)) return section;
   const separator = section.title.search(/[|｜]/);
   if (separator === -1) return section;
   const title = section.title.slice(separator + 1).trim();
-  return title ? { ...section, title, scopeChapter: section.title.slice(0, separator).trim() } : section;
+  if (!title) return section;
+  const topic = section.title.slice(0, separator).trim();
+  const chapter = textbookChapters[subjectId]?.findIndex(topics => topics.includes(topic)) ?? -1;
+  const scopeChapter = chapter < 0 ? topic : `第${chapter + 1}章　${topic}`;
+  return { ...section, title, scopeChapter };
 }
 
 async function initialize() {
