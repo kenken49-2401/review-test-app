@@ -34,7 +34,7 @@ let banksStatus = 'loading';
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=9',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=10',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
