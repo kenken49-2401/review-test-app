@@ -62,7 +62,7 @@ with sync_playwright() as pw:
             if subject == "mathematics":
                 assert home[:2] == ["共通テスト 数学Ⅰ・A","共通テスト 数学Ⅱ・B・C"]
         assert not errors, errors
-        assert p.locator("script[src='./app.js?v=98']").count() == 1
+        assert p.locator("script[type=module][src^='./app.js?v=']").count() == 1
         p.close()
     browser.close()
 print("PASS: six subjects; identical heading order; printed-page order, selection and stats on mobile and desktop")

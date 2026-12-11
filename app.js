@@ -390,12 +390,32 @@ function studyOverview(questions) {
   return overview;
 }
 
-function sectionGroup(title, countLabel, key, defaultOpen, className) {
-  const group = el('details', null, className);
+function catalogProgress(questions, title) {
+  const unique = [...new Map(questions.map(question => [question.id, question])).values()];
+  const { correct } = aggregate(unique);
+  const result = el('small', null, 'catalog-progress');
+  const bar = progressBar(correct, Math.max(unique.length, 1), title + ' の正解済み問題数');
+  if (!unique.length) bar.hidden = true;
+  result.append('正解済み ' + correct + ' / ' + unique.length + ' 問', bar);
+  return result;
+}
+
+function printedSectionNumbers(items) {
+  return [...new Set(items.map(section => section.printedSectionNumber).filter(Boolean))];
+}
+
+function sectionNumbersLabel(numbers) {
+  return el('small', numbers.join('・'), 'printed-section-numbers');
+}
+
+function sectionGroup(title, items, key, defaultOpen, className, showSectionNumbers = false) {
+  const group = el('details', null, className + ' catalog-group');
   group.open = sectionGroupStates.get(key) ?? defaultOpen;
   group.addEventListener('toggle', () => sectionGroupStates.set(key, group.open));
   const summary = el('summary', title);
-  summary.append(el('span', countLabel, 'muted'));
+  const numbers = showSectionNumbers ? printedSectionNumbers(items) : [];
+  if (numbers.length) summary.append(sectionNumbersLabel(numbers));
+  summary.append(catalogProgress(items.flatMap(section => section.questions), title));
   group.append(summary);
   return group;
 }
@@ -405,11 +425,9 @@ function sectionList(items) {
   for (const section of items) {
     const item = el('li');
     const link = button(null, () => openSection(section), 'section-link');
-    const stats = aggregate(section.questions);
-    const top = el('span', null, 'row section-title');
-    top.append(el('strong', section.title), el('span', stats.percent + '%', 'section-rate'));
-    link.append(top, el('span', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-      sectionAccuracyBar(stats.percent, section.title));
+    const title = el('span', null, 'section-title');
+    title.append(el('strong', section.title));
+    link.append(title, catalogProgress(section.questions, section.title));
     item.append(link);
     list.append(item);
   }
@@ -417,8 +435,7 @@ function sectionList(items) {
 }
 
 function sectionSubgroup(title, items, key, defaultOpen) {
-  const count = items.reduce((total, section) => total + section.questions.length, 0);
-  const group = sectionGroup(title, count + '問', key, defaultOpen, 'section-topic');
+  const group = sectionGroup(title, items, key, defaultOpen, 'section-topic', true);
   group.append(sectionList(items));
   return group;
 }
@@ -498,7 +515,7 @@ function practiceScopeTree(groups, onChange) {
     leaves.set(key, section);
     const row = el('li');
     const label = checkbox(section.title, [key]);
-    label.append(el('small', section.questions.length + '問', 'muted'));
+    label.append(catalogProgress(section.questions, section.title));
     row.append(label);
     return { row, keys: [key] };
   }
@@ -519,7 +536,14 @@ function practiceScopeTree(groups, onChange) {
       practiceTreeStates.set(key, open);
     }
     setOpen(practiceTreeStates.get(key) ?? false);
-    head.append(toggle, checkbox(label, keys));
+    const sections = keys.map(key => leaves.get(key));
+    const choice = checkbox(label, keys);
+    if (path.length > 1) {
+      const numbers = printedSectionNumbers(sections);
+      if (numbers.length) choice.append(sectionNumbersLabel(numbers));
+    }
+    choice.append(catalogProgress(sections.flatMap(section => section.questions), label));
+    head.append(toggle, choice);
     children.append(...nodes.map(node => node.row));
     row.append(head, children);
     return { row, keys };
@@ -630,7 +654,7 @@ function showHome(moveFocus) {
   bySection.append(el('h2', 'セクションから始める'));
   for (const [name, items] of groups) {
     const key = activeSubject + ':' + name;
-    const group = sectionGroup(name, items.length + 'セクション', key, groups.length === 1, 'section-group');
+    const group = sectionGroup(name, items, key, groups.length === 1, 'section-group');
     group.append(...(activeSubject === 'chemistry' ? chemistryTopicGroups(items, key) : chapterGroups(items, key)));
     bySection.append(group);
   }
@@ -2256,7 +2280,8 @@ function withTextbookDisplayTitle(section, subjectId) {
   const topic = section.title.slice(0, separator).trim();
   const chapter = textbookChapters[subjectId]?.findIndex(topics => topics.includes(topic)) ?? -1;
   const scopeChapter = chapter < 0 ? topic : `第${chapter + 1}章　${topic}`;
-  return { ...section, title, scopeChapter };
+  const printedSectionNumber = title.match(/^(\d+(?:-\d+)*)\s/u)?.[1];
+  return { ...section, title, scopeChapter, printedSectionNumber };
 }
 
 async function initialize() {
