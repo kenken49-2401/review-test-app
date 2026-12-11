@@ -35,7 +35,6 @@ const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
     id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=9',
-    collections: ['東工大・東京科学大 化学', '東大化学', '復習テスト', '暗記・想起マスターリスト', '赤×復習'],
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
@@ -50,11 +49,26 @@ const sectionsBySubject = new Map();
 const themeSectionsBySubject = new Map();
 const sectionGroupStates = new Map();
 const chemistryTopics = [
-  ['organic', '有機'],
-  ['inorganic', '無機'],
   ['theory', '理論'],
+  ['inorganic', '無機'],
+  ['organic', '有機'],
   ['lab', '実験・その他'],
 ];
+// Explicit navigation order. Unlisted collections follow in their original order.
+const civicsCollections = ['教科書', '教科書・共通テスト型演習', '集中講義　一問一答',
+  '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
+const collectionOrder = {
+  english: ['鉄壁', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
+  chemistry: ['暗記・想起マスターリスト', '復習テスト', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
+  mathematics: ['共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
+    '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
+    '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
+  'politics-economics': civicsCollections,
+  'public-studies': civicsCollections,
+};
+const appliedTextbookOrder = ['local', 'parliament', 'procedure', 'elections', 'rights', 'democracy',
+  'externalities', 'finance', 'economics', 'welfare', 'gdp', 'japan-economy', 'consumer',
+  'diplomacy', 'international', 'bop', 'climate'];
 const booklets = new Map();
 let activeSubject = 'english';
 const titlesByQuestion = new Map();
@@ -131,7 +145,7 @@ function currentThemeSections() {
 
 function sectionGroups(includeThemes = false) {
   const bank = subjectBanks.find(bank => bank.id === activeSubject);
-  const groups = new Map([bank.collection, ...(bank.collections ?? [])].map(name => [name, []]));
+  const groups = new Map((collectionOrder[bank.id] ?? [bank.collection]).map(name => [name, []]));
   const visibleSections = includeThemes ? [...currentThemeSections(), ...sections] : sections;
   for (const section of visibleSections) {
     const source = section.collection;
@@ -141,11 +155,44 @@ function sectionGroups(includeThemes = false) {
     if (!groups.has(collection)) groups.set(collection, []);
     groups.get(collection).push(section);
   }
-  return [...groups].filter(([, items]) => items.length > 0);
+  return [...groups].filter(([, items]) => items.length > 0)
+    .map(([name, items]) => [name, orderedCollection(name, items)]);
+}
+
+function rank(value, order) {
+  const index = order.indexOf(value);
+  return index < 0 ? order.length : index;
+}
+
+function orderedCollection(name, items) {
+  // The textbook banks are already in verified printed-page order. Do not
+  // compare section numbers across chapters: each part starts again at 1.
+  if (name === '教科書') return items;
+  if (name === '教科書・共通テスト型演習') {
+    return [...items].sort((a, b) => rank(a.id.split('-').at(-1), appliedTextbookOrder)
+      - rank(b.id.split('-').at(-1), appliedTextbookOrder));
+  }
+  if (name === '復習テスト') {
+    const lesson = ({ id }) => {
+      const [, month, part] = id.match(/-(\d{2})-(\d{2})$/) ?? [];
+      if (month) return Number(month) * 100 + Number(part);
+      const [, term, week] = id.match(/-summer-([ab])(\d+)$/) ?? [];
+      return term ? 800 + (term === 'b' ? 10 : 0) + Number(week) : -1;
+    };
+    return [...items].sort((a, b) => lesson(b) - lesson(a));
+  }
+  if (items.every(({ title }) => /^\d{4}年度/.test(title))) {
+    return [...items].sort((a, b) => Number(b.title.slice(0, 4)) - Number(a.title.slice(0, 4)));
+  }
+  return items;
+}
+
+function orderedCatalogSections(items) {
+  return sectionsByChapter(items).flatMap(([, subset]) => subset);
 }
 
 function sectionScopeOptions(groups) {
-  return groups.map(([name, items]) => [name, items.map(section => [section.id, section.title])]);
+  return groups.map(([name, items]) => [name, orderedCatalogSections(items).map(section => [section.id, section.title])]);
 }
 
 function readHistory() {
@@ -381,14 +428,15 @@ function centerExamSubgroup(collection) {
     : collection === 'センター試験 追・再試験' ? '追・再試験' : null;
 }
 
-function sectionsByChapter(items, forScope = false) {
+function sectionsByChapter(items) {
   const chapters = new Map();
   for (const section of items) {
-    const chapter = centerExamSubgroup(section.collection) ?? section.chapter ?? (forScope ? section.scopeChapter : null);
+    const chapter = centerExamSubgroup(section.collection) ?? section.chapter ?? section.scopeChapter ?? null;
     if (!chapters.has(chapter)) chapters.set(chapter, []);
     chapters.get(chapter).push(section);
   }
-  return [...chapters];
+  const order = ['本試験', '追・再試験'];
+  return [...chapters].sort(([a], [b]) => rank(a, order) - rank(b, order));
 }
 
 function chapterGroups(items, collectionKey) {
@@ -479,7 +527,7 @@ function practiceScopeTree(groups, onChange) {
   for (const [name, items] of groups) {
     const branches = activeSubject === 'chemistry'
       ? sectionsByChemistryTopic(items).map(([topic, label, subset]) => [topic, label, subset])
-      : sectionsByChapter(items, true).map(([chapter, subset]) => [chapter, chapter, subset]);
+      : sectionsByChapter(items).map(([chapter, subset]) => [chapter, chapter, subset]);
     const rows = branches.flatMap(([id, label, subset]) => {
       const path = [name, id ?? null];
       const nodes = subset.map(section => leaf(section, path));
@@ -609,7 +657,8 @@ function showStats(moveFocus) {
   const list = el('div', null, 'roomy stats-list');
   function showSections() {
     list.replaceChildren();
-    for (const section of sections.filter(section => range.value === 'all' || section.id === range.value)) {
+    for (const section of groups.flatMap(([, items]) => orderedCatalogSections(items))) {
+      if (range.value !== 'all' && section.id !== range.value) continue;
       const stats = aggregate(section.questions);
       const caption = el('div', null, 'row');
       caption.append(el('h2', section.title), el('strong', stats.percent + '%'));
