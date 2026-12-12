@@ -1,8 +1,9 @@
+import { schoolChemistry } from './school-chemistry.mjs?v=1';
 import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=1';
 let integrals;
 import { vocabularyTests } from './vocabulary-tests.mjs?v=2';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
-import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
+import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=2';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=3';
 import structureSets from './structure-sets.mjs?v=1';
@@ -43,7 +44,7 @@ let toshinUnavailable = false;
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=11',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=12',
     supplementaryUrl: './chemistry-toshin.json?v=1',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
@@ -70,7 +71,7 @@ const civicsCollections = ['教科書', '教科書・共通テスト型演習', 
   '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
 const collectionOrder = {
   english: ['鉄壁', '鉄壁 確認テスト', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
-  chemistry: ['暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
+  chemistry: ['学校の化学', '暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
   mathematics: [integralTitle, '共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
     '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
@@ -1029,9 +1030,9 @@ function practiceQuestion(question) {
   const base = question.originalQuestion ?? question;
   const variant = base.practiceVariant;
   if (base.shuffleChoices || variant?.inorganic) return drawInorganic(base);
-  if (!variant || Math.random() >= (variant.quotedClaim ? 0.35 : 0.5)) return base;
+  if (!variant || Math.random() >= (variant.frequency ?? 0.5)) return base;
   const { prompt, answer, explanation } = variant;
-  return { ...base, prompt, answer, explanation, originalQuestion: base };
+  return { ...base, prompt, label: prompt, answer, explanation, originalQuestion: base };
 }
 
 function saveIntegralDraft() {
@@ -2372,6 +2373,7 @@ async function initialize() {
         for (const section of loaded) {
           for (const q of section.questions) q.difficulty = chemistryLevels[q.id];
         }
+        loaded.push(...schoolChemistry);
         try {
           const response = await fetch('./chemistry-toshin-qa.json?v=3');
           if (!response.ok) throw new Error('HTTP ' + response.status);
