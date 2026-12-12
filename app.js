@@ -843,7 +843,22 @@ function openSection(section) {
     control.disabled = picks.length === 0;
     return control;
   }
-  dialog.append(heading,
+  dialog.append(heading);
+  if (activeSubject === 'chemistry') {
+    const levels = el('div', null, 'section-levels');
+    levels.setAttribute('role', 'group');
+    levels.setAttribute('aria-label', 'この範囲を難易度別に練習');
+    for (const level of [1, 2, 3]) {
+      const picks = questions.filter(question => question.difficulty === level);
+      const option = button('★' + level, () => begin(picks, title + '・★' + level), 'secondary');
+      option.append(el('span', picks.length + '問'));
+      option.title = levelNames[level];
+      option.disabled = !picks.length;
+      levels.append(option);
+    }
+    dialog.append(levels);
+  }
+  dialog.append(
     practiceOption('前回不正解・未回答・要復習', lastMissed, lastMissed.length ? 'primary' : 'secondary'),
     practiceOption('一度以上不正解・未回答・要復習', everMissed, 'secondary'),
     practiceOption('すべて', questions, lastMissed.length ? 'secondary' : 'primary'),

@@ -92,6 +92,11 @@ input[type="password"] { width: 100%; min-height: 44px; border: 1px solid var(--
 .primary:disabled { opacity: .55; }
 .secondary { color: var(--accent-dark); border-color: var(--line); background: var(--white); }
 .section-start { width: min(calc(100% - 32px), 420px); color: var(--ink); }
+.section-levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.section-levels button { padding: 6px 2px; }
+.section-levels button:enabled:hover { background: var(--accent-fill); }
+.section-levels button:disabled { opacity: .48; }
+.section-levels span { display: block; font-size: .85rem; font-weight: 500; }
 .section-start:not([open]) { display: none; }
 .section-start::backdrop { background: #17324a66; }
 .quick-filters { display: flex; flex-wrap: wrap; gap: 8px; }
