@@ -1,4 +1,5 @@
-// Section numbers match the existing 鉄壁 bank. All examples are original.
+import { chapterPractice } from './chapter-practice.mjs?v=1';
+// Section numbers match the existing 鉄壁 bank. The first three examples in each chapter are original.
 const notes = [
   "emphasize は他動詞。結果を表す consequence はここでは複数形にし、原因を of で続ける。",
   "It was evident that ... の it は仮主語。明らかだった内容を that 節で示す。",
@@ -124,6 +125,7 @@ export const vocabularyTests = rows.map((line, index) => {
         instruction: '並べ替え｜日本語に合うように語句をタップ。選んだ語句を押すと取り消せます。',
         prompt: cue, chunks, answerFields: [{ label: '英文', answer: chunks.join(' ') }],
         explanation: '完成文　' + chunks.join(' ') + '.' },
+      ...chapterPractice(index, id),
     ],
   };
 });

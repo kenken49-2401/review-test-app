@@ -7,11 +7,21 @@ with sync_playwright() as pw:
         p = b.new_page(viewport=dict(width=width,height=800),color_scheme=mode)
         p.set_default_timeout(8000)
         p.goto(sys.argv[1])
+        chapters = p.evaluate("async () => (await import('./vocabulary-tests.mjs?v=2')).vocabularyTests")
+        assert len(chapters)==50
+        assert len({q['id'] for c in chapters for q in c['questions']})==1000
+        for c in chapters:
+            qs=c['questions']
+            assert [q['number'] for q in qs]==list(range(1,21))
+            assert all(q['explanation'] and q['prompt'] for q in qs)
+            assert sum(q['kind']=='translation' for q in qs)==8
+            assert sum(q['kind']=='phrase' for q in qs)==11
+            assert len({q['prompt'] for q in qs})==20
         g = p.locator('.section-group').filter(has_text='鉄壁 確認テスト')
         if not g.evaluate('e=>e.open'): g.locator('summary').first.click()
         expect(g.locator('.section-link')).to_have_count(50)
         g.locator('.section-link').first.click()
-        p.get_by_role('button', name='すべて（3問）').click()
+        p.get_by_role('button', name='すべて（20問）').click()
         p.locator('.exam-fields input').fill('練習')
         p.get_by_role('button',name='解答を表示').click()
         expect(p.locator('.sample-answer')).to_contain_text('泉')
@@ -26,8 +36,19 @@ with sync_playwright() as pw:
         p.get_by_role('button',name='採点する').click()
         expect(p.locator('.feedback')).to_have_attribute('data-result','correct')
         assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        for q in chapters[0]['questions'][3:]:
+            p.get_by_role('button',name='次の問題').click()
+            if q['kind']=='translation':
+                p.get_by_role('button',name='解答を表示').click()
+                expect(p.locator('.sample-answer')).to_have_text(q['sampleAnswer'])
+                p.get_by_role('button',name='正解として記録',exact=True).click()
+            else:
+                p.locator('.exam-fields input').fill(q['answerFields'][0]['answer'])
+                p.get_by_role('button',name='採点する').click()
+            expect(p.locator('.feedback')).to_have_attribute('data-result','correct')
+            assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
         p.get_by_role('button',name='結果を見る').click()
-        expect(p.locator('.quiz-result-row')).to_have_count(3)
+        expect(p.locator('.quiz-result-row')).to_have_count(20)
         print('PASS vocabulary',width,flush=True)
         p.close()
     b.close()

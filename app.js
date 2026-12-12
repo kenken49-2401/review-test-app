@@ -1,6 +1,6 @@
 import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=1';
 let integrals;
-import { vocabularyTests } from './vocabulary-tests.mjs?v=1';
+import { vocabularyTests } from './vocabulary-tests.mjs?v=2';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
