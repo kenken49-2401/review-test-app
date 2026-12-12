@@ -13,7 +13,27 @@
   --green: #176442;
   --wash: #e8f4ea;
   --red: #982e34;
+  --wrong-wash: #fcebec;
   font: 16px/1.55 system-ui, -apple-system, "Hiragino Sans", Meiryo, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #14191f;
+    --white: #1e252e;
+    --ink: #ecf0f5;
+    --muted: #b2bfce;
+    --line: #3d4a59;
+    --accent: #83b9ec;
+    --accent-dark: #b1d7ff;
+    --accent-soft: #27394b;
+    --accent-fill: #305373;
+    --accent-fill-hover: #395f80;
+    --green: #91dfb2;
+    --wash: #1b3a30;
+    --red: #ffadb1;
+    --wrong-wash: #42282f;
+  }
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); }
@@ -174,7 +194,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .diagram-rows label { display: grid; grid-template-columns: 2ch minmax(0, 1fr); align-items: center; gap: 7px; font-variant-numeric: tabular-nums; }
 .diagram-rows select { width: 100%; min-height: 44px; padding-inline: 7px; }
 .diagram-rows label[data-result="correct"] select { border-color: var(--green); background: var(--wash); }
-.diagram-rows label[data-result="wrong"] select { border-color: var(--red); background: #fcebec; }
+.diagram-rows label[data-result="wrong"] select { border-color: var(--red); background: var(--wrong-wash); }
 .diagram-rows select:disabled { opacity: 1; }
 .diagram-results:empty { display: none; }
 .diagram-results .explanation { margin-block-start: 8px; }
@@ -190,13 +210,13 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 5px; }
 .source-question:has(.source-excerpt) + .choices .choice { justify-content: center; }
 .prompt strong { color: var(--accent-dark); font-weight: 800; }
 .choice.is-correct { border-color: var(--green); background: var(--wash); }
-.choice.is-wrong { border-color: var(--red); background: #fcebec; }
+.choice.is-wrong { border-color: var(--red); background: var(--wrong-wash); }
 .feedback { padding: 11px 13px; border-radius: 10px; overflow-wrap: anywhere; font-weight: 700; scroll-margin-bottom: 90px; }
 .feedback[data-result="correct"] { color: var(--green); background: var(--wash); }
-.feedback[data-result="wrong"] { color: var(--red); background: #fcebec; }
+.feedback[data-result="wrong"] { color: var(--red); background: var(--wrong-wash); }
 .answer-actions { display: flex; gap: 8px; }
 .unknown { justify-self: start; }
-.unknown.is-wrong { border-color: var(--red); background: #fcebec; }
+.unknown.is-wrong { border-color: var(--red); background: var(--wrong-wash); }
 .explanation { border-top: 1px solid var(--line); padding-top: 16px; }
 .explanation h3, .explanation ul, .explanation dl { margin: 0; }
 .explanation-notice { color: var(--muted); font-size: .8rem; }
@@ -447,22 +467,6 @@ details[open] summary { margin-bottom: 7px; }
 .scope-choice span { overflow-wrap: anywhere; }
 .scope-choice:has(.catalog-progress) { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 3px 8px; }
 .scope-choice :is(.catalog-progress, .printed-section-numbers) { grid-column: 2; }
-@media (prefers-color-scheme: dark) {
-  .section-group.catalog-group, .practice-scope, .practice-actions {
-    color-scheme: dark;
-    --paper: #223745;
-    --white: #192b37;
-    --ink: #e4eff8;
-    --muted: #bed0df;
-    --line: #395164;
-    --accent: #78bbeb;
-    --accent-dark: #acd9f9;
-    --accent-fill: #214f6c;
-    --accent-fill-hover: #295f80;
-    background: var(--white);
-    color: var(--ink);
-  }
-}
 .scope-choice input { width: 18px; height: 18px; flex: 0 0 18px; margin: 0; accent-color: var(--accent); }
 .scope-head .scope-choice { color: var(--accent-dark); }
 
@@ -504,4 +508,24 @@ details[open] summary { margin-bottom: 7px; }
 }
 @media (max-width: 580px) {
   .practice-actions button, .quiz-actions button { padding-inline: 9px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .primary { color: var(--ink); }
+  .reason-list .reason-correct { background: var(--wash); border-color: var(--green); }
+  .math-lesson-body .color_aka { color: var(--red); }
+  .math-lesson-body .color_midori { color: var(--green); }
+  .math-lesson-body .color_sora { color: var(--accent-dark); }
+  .math-lesson-body .color_daidai { color: #ffc18c; }
+  .math-lesson-body .color_murasaki { color: #d9b6ff; }
+  .study-note {
+    --note-accent: #92d8cb;
+    --note-tint: #203b39;
+    color: var(--ink);
+  }
+  .study-note h2, .note-table th { color: var(--note-accent); }
+  .study-note h3, .note-table :is(th, td), .note-sheet { border-color: var(--line); }
+  .note-sheet-state, .note-sheet[aria-checked="true"], .note-spoiler[aria-expanded="true"] {
+    background: var(--wrong-wash);
+  }
 }

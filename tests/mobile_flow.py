@@ -28,8 +28,8 @@ def exercise(page, width, scheme):
         return page.get_by_role('button', name=name, exact=True)
 
     def shot(name):
-        if os.getenv('SHOTS') and width == 360 and scheme == 'light':
-            page.screenshot(path=f"{os.environ['SHOTS']}/{name}.png")
+        if os.getenv('SHOTS') and width == 360:
+            page.screenshot(path=f"{os.environ['SHOTS']}/{scheme}/{name}.png")
         assert page.evaluate('document.documentElement.scrollWidth <= screen.width')
 
     page.route('**/politics-economics.json?*', lambda route: route.fulfill(json=bank))
@@ -52,6 +52,10 @@ def exercise(page, width, scheme):
     start = button('練習を始める')
     row.evaluate("el => el.scrollIntoView({block:'center'})")
     print(width, scheme, 'start y', start.bounding_box()['y'], flush=True)
+    for selector in ('body', '.practice-scope', '.practice-actions', '.filter-chip', '#subject-select'):
+        expect(page.locator(selector).first).to_have_css('color-scheme', scheme)
+    surfaces = page.locator('.practice-actions, .practice-actions .secondary, #subject-select, .scope-actions button')
+    assert len(set(surfaces.evaluate_all('els => els.map(el => getComputedStyle(el).backgroundColor)'))) == 1
     shot('selection')
     expect(start).to_be_in_viewport(ratio=1)
     assert start.bounding_box()['y'] + start.bounding_box()['height'] <= 760
