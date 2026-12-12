@@ -1,0 +1,33 @@
+import os, sys
+from playwright.sync_api import sync_playwright, expect
+assert sys.argv[1].startswith(('http://127.0.0.1:', 'http://localhost:'))
+with sync_playwright() as pw:
+    b = pw.chromium.launch(executable_path=os.environ['CHROMIUM'], args=['--no-sandbox'])
+    for width, mode in [(360,'dark'), (1280,'light')]:
+        p = b.new_page(viewport=dict(width=width,height=800),color_scheme=mode)
+        p.set_default_timeout(8000)
+        p.goto(sys.argv[1])
+        g = p.locator('.section-group').filter(has_text='鉄壁 確認テスト')
+        if not g.evaluate('e=>e.open'): g.locator('summary').first.click()
+        expect(g.locator('.section-link')).to_have_count(50)
+        g.locator('.section-link').first.click()
+        p.get_by_role('button', name='すべて（3問）').click()
+        p.locator('.exam-fields input').fill('練習')
+        p.get_by_role('button',name='解答を表示').click()
+        expect(p.locator('.sample-answer')).to_contain_text('泉')
+        p.get_by_role('button',name='正解として記録',exact=True).click()
+        p.get_by_role('button',name='次の問題').click()
+        p.locator('.exam-fields input').fill('emphasized  the consequences of')
+        p.get_by_role('button',name='採点する').click()
+        expect(p.locator('.feedback')).to_have_attribute('data-result','correct')
+        p.get_by_role('button',name='次の問題').click()
+        for phrase in ['The doctors','attempted','to revive','the patient']:
+            p.get_by_role('button',name=phrase,exact=True).click()
+        p.get_by_role('button',name='採点する').click()
+        expect(p.locator('.feedback')).to_have_attribute('data-result','correct')
+        assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        p.get_by_role('button',name='結果を見る').click()
+        expect(p.locator('.quiz-result-row')).to_have_count(3)
+        print('PASS vocabulary',width,flush=True)
+        p.close()
+    b.close()

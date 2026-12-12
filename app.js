@@ -1,3 +1,4 @@
+import { vocabularyTests } from './vocabulary-tests.mjs?v=1';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
@@ -66,7 +67,7 @@ const chemistryTopics = [
 const civicsCollections = ['教科書', '教科書・共通テスト型演習', '集中講義　一問一答',
   '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
 const collectionOrder = {
-  english: ['鉄壁', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
+  english: ['鉄壁', '鉄壁 確認テスト', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
   chemistry: ['暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
   mathematics: ['共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
@@ -1143,6 +1144,7 @@ function returnToResults() {
 
 function normalizeAnswer(value, format) {
   const text = value.normalize('NFKC').replace(/−/g, '-');
+  if (format === 'phrase') return text.toLowerCase().trim().replace(/\s+/g, ' ').replace(/[.。,]+$/, '');
   if (format === 'formula') {
     return text.replace(/[\s^]/g, '').replace(/->/g, '→').replace(/[。.,]+$/, '');
   }
@@ -1168,6 +1170,48 @@ function matchesAnswerFields(response, expected, unordered, fields) {
     const { aliases, format } = fields[index];
     return aliases?.some(value => actual[index] === normalizeAnswer(value, format)) ?? false;
   });
+}
+
+function reorderForm(question, position, submit) {
+  const form = el('form');
+  const fieldset = el('fieldset', null, 'exam-fields');
+  const selected = el('div', null, 'order-line order-selected');
+  const pool = el('div', null, 'order-line');
+  const check = el('button', '採点する', 'primary');
+  check.type = 'submit';
+  const chunks = question.chunks;
+  const picked = session.drafts.get(position)?.slice() ?? [];
+  const order = chunks.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  if (order.every((v, i) => v === i)) order.push(order.shift());
+  function paint() {
+    selected.replaceChildren();
+    pool.replaceChildren();
+    if (!picked.length) selected.append(el('span', 'ここに英文が入ります', 'muted'));
+    for (const i of [...picked, ...order.filter(i => !picked.includes(i))]) {
+      const used = picked.includes(i);
+      const chip = button(chunks[i], () => {
+        if (used) picked.splice(picked.indexOf(i), 1);
+        else picked.push(i);
+        session.drafts.set(position, picked.slice());
+        paint();
+        (pool.querySelector('button') ?? check).focus({ preventScroll: true });
+      }, used ? 'primary' : 'secondary');
+      (used ? selected : pool).append(chip);
+    }
+    check.disabled = picked.length !== chunks.length;
+  }
+  paint();
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!check.disabled) submit([picked.map(i => chunks[i]).join(' ')]);
+  });
+  fieldset.append(el('legend', '英文'), selected, pool, check);
+  form.append(fieldset);
+  return { form, fieldset };
 }
 
 function examAnswerForm(fields, position, submit) {
@@ -1280,7 +1324,7 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
   input.type = 'text';
   input.value = session.drafts.get(position) ?? '';
   label.append(input);
-  const hasExplanation = Boolean(question.explanation) && activeSubject !== 'english';
+  const hasExplanation = Boolean(question.explanation) && (activeSubject !== 'english' || question.kind === 'translation');
   const check = el('button', '解答を表示', 'primary');
   check.type = 'submit';
   const answerActions = el('div', null, 'answer-actions');
@@ -1859,7 +1903,7 @@ function showQuiz(moveFocus) {
       explanation.hidden = false;
       if (question.structure) explanation.prepend(el('strong', '正解の構造　' + question.compound), solution(question.structure));
     }
-    else if (!question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
+    else if (question.kind !== 'translation' && !question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -1868,7 +1912,7 @@ function showQuiz(moveFocus) {
   function submit(response) {
     if (answers.has(position)) return;
     recordQuizAnswer(question, position, response, isCorrect(response));
-    if (Array.isArray(response)) session.drafts.set(position, response);
+    if (!question.chunks && Array.isArray(response)) session.drafts.set(position, response);
     document.querySelector('#storage-warning').hidden = !storageFailed;
     showAnswer(response);
     const upcoming = questions[position + 1];
@@ -1899,6 +1943,7 @@ function showQuiz(moveFocus) {
     ? choiceSetForm(choiceSet, position, submit)
     : question.markSymbols
       ? markSheetForm(answerFields, question.markSymbols, position, submit)
+    : question.chunks ? reorderForm(question, position, submit)
     : answerFields && examAnswerForm(answerFields, position, submit);
   options.append(...choices);
   feedback.hidden = true;
@@ -2247,6 +2292,7 @@ async function initialize() {
       // Keep the bank and saved history intact, but retire this duplicate collection from practice.
       const loaded = bankSections.filter(section => section.collection !== '12月4日 写真教材')
         .map(section => withTextbookDisplayTitle(section, bank.id));
+      if (bank.id === 'english') loaded.push(...vocabularyTests);
       if (bank.supplementaryUrl) {
         try {
           const extra = await fetch(bank.supplementaryUrl);

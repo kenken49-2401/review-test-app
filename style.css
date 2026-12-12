@@ -477,3 +477,7 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .anki-answer { margin-block:12px; gap:4px; }
 .anki-answer input { background:var(--white); min-width:0; }
 .anki-answer p { padding:8px; border-radius:8px; background:var(--accent-soft); overflow-wrap:anywhere; }
+.order-line { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.order-line button { padding:6px 10px; }
+.order-selected { min-height:60px; background:var(--paper); padding:8px; border-radius:10px; }
+.exam-fields .controls > label:only-child { grid-column:1/-1; }
