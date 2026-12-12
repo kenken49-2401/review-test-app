@@ -1,0 +1,1364 @@
+{
+  "sections": [
+    {
+      "id": "s-kanbun-261212-1-1",
+      "title": "再読文字｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "再読文字",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-1-1-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "百姓多聞其賢，未知其死也",
+          "sampleAnswer": "民衆の多くは扶蘇が賢明だと聞いていたが、まだその死を知らなかった。",
+          "explanation": "「未」は「いまだ〜ず」。扶蘇の死を知るという出来事が、その時点ではまだ起きていない。",
+          "provenance": {
+            "originalSource": "史記・陳涉世家",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.36–37。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・陳涉世家",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-1-1-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "盍各言爾志",
+          "sampleAnswer": "それぞれ自分の志を話したらどうか。",
+          "explanation": "「盍」は「なんぞ〜ざる」。ただ理由を尋ねるのではなく、相手にするよう勧める。",
+          "provenance": {
+            "originalSource": "論語・公冶長",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.36–37。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・公冶長",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-1-1-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "天將以夫子爲木鐸",
+          "sampleAnswer": "天は先生を木鐸の役目につけようとしている。",
+          "explanation": "「将」は「まさに〜んとす」。Aを材料・手段にする「以」と合わせ、孔子を教えを広める役にしようという意味。",
+          "provenance": {
+            "originalSource": "論語・八佾",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.36–37。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・八佾",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-1-2",
+      "title": "再読文字｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "再読文字",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-1-2-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "百姓多聞其賢，未知其死也",
+          "sampleAnswer": "百姓多く其の賢を聞くも、未だ其の死を知らざるなり。",
+          "explanation": "「未」は「いまだ〜ず」。扶蘇の死を知るという出来事が、その時点ではまだ起きていない。",
+          "provenance": {
+            "originalSource": "史記・陳涉世家",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.36–37。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・陳涉世家",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-1-2-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "盍各言爾志",
+          "sampleAnswer": "盍ぞ各おの爾の志を言はざる。",
+          "explanation": "「盍」は「なんぞ〜ざる」。ただ理由を尋ねるのではなく、相手にするよう勧める。",
+          "provenance": {
+            "originalSource": "論語・公冶長",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.36–37。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・公冶長",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-1-2-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "天將以夫子爲木鐸",
+          "sampleAnswer": "天将に夫子を以て木鐸と為さんとす。",
+          "explanation": "「将」は「まさに〜んとす」。Aを材料・手段にする「以」と合わせ、孔子を教えを広める役にしようという意味。",
+          "provenance": {
+            "originalSource": "論語・八佾",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.36–37。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・八佾",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-2-1",
+      "title": "頻出漢字・語彙｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "頻出漢字・語彙",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-2-1-q4",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "學不可以已",
+          "sampleAnswer": "学ぶことはやめてはいけない。",
+          "explanation": "「不可」は「〜べからず」。ここでは能力の不足ではなく、学びを中断してはならないという禁止。「已」はここでは動詞「やむ」。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-1-q5",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "非禮勿視",
+          "sampleAnswer": "礼にかなわないものは見てはならない。",
+          "explanation": "「非」は「〜にあらず」の系統。この文では「礼にあらざれば」と条件を作り、「勿」が禁止を表す。",
+          "provenance": {
+            "originalSource": "論語・顏淵",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・顏淵",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-1-q6",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "莫良於眸子",
+          "sampleAnswer": "（人を見極めるには）瞳より優れたものはない。",
+          "explanation": "「莫…於〜」では、〜より…なものはない。「於」は場所ではなく比較の基準で、人の心を見抜く手がかりについて述べる。",
+          "provenance": {
+            "originalSource": "孟子・離婁上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・離婁上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-1-q7",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "猶魚之有水也",
+          "sampleAnswer": "ちょうど魚に水があるようなものだ。",
+          "explanation": "「猶…」がたとえを導く。「魚之有水」の「之」は目的語「これ」ではなく、魚と水があることを一まとまりにする。",
+          "provenance": {
+            "originalSource": "三國志・蜀書・諸葛亮伝",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "三國志・蜀書・諸葛亮伝",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-1-q8",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "項燕爲楚將，數有功",
+          "sampleAnswer": "項燕は楚の将軍で、たびたび手柄を立てた。",
+          "explanation": "「数（しばしば）」は、項燕が手柄を挙げた頻度を表す。数える動詞ではない。",
+          "provenance": {
+            "originalSource": "史記・陳涉世家",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.60。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・陳涉世家",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-1-q9",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "木受繩則直",
+          "sampleAnswer": "木は墨縄に合わせればまっすぐになる。",
+          "explanation": "「則」は前の条件を受ける「そうすれば」。「即」の時間的な「すぐに」とは区別する。縄は工作の基準線。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.60。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-2-2",
+      "title": "頻出漢字・語彙｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "頻出漢字・語彙",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-2-2-q4",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "學不可以已",
+          "sampleAnswer": "学は以て已むべからず。",
+          "explanation": "「不可」は「〜べからず」。ここでは能力の不足ではなく、学びを中断してはならないという禁止。「已」はここでは動詞「やむ」。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-2-q5",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "非禮勿視",
+          "sampleAnswer": "礼に非ざれば視ること勿かれ。",
+          "explanation": "「非」は「〜にあらず」の系統。この文では「礼にあらざれば」と条件を作り、「勿」が禁止を表す。",
+          "provenance": {
+            "originalSource": "論語・顏淵",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・顏淵",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-2-q6",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "莫良於眸子",
+          "sampleAnswer": "眸子より良きは莫し。",
+          "explanation": "「莫…於〜」では、〜より…なものはない。「於」は場所ではなく比較の基準で、人の心を見抜く手がかりについて述べる。",
+          "provenance": {
+            "originalSource": "孟子・離婁上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・離婁上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-2-q7",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "猶魚之有水也",
+          "sampleAnswer": "猶ほ魚の水有るがごときなり。",
+          "explanation": "「猶…」がたとえを導く。「魚之有水」の「之」は目的語「これ」ではなく、魚と水があることを一まとまりにする。",
+          "provenance": {
+            "originalSource": "三國志・蜀書・諸葛亮伝",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.41–43。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "三國志・蜀書・諸葛亮伝",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-2-q8",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "項燕爲楚將，數有功",
+          "sampleAnswer": "項燕は楚の将たり、数々功有り。",
+          "explanation": "「数（しばしば）」は、項燕が手柄を挙げた頻度を表す。数える動詞ではない。",
+          "provenance": {
+            "originalSource": "史記・陳涉世家",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.60。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・陳涉世家",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-2-2-q9",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "木受繩則直",
+          "sampleAnswer": "木は縄を受くれば則ち直し。",
+          "explanation": "「則」は前の条件を受ける「そうすれば」。「即」の時間的な「すぐに」とは区別する。縄は工作の基準線。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.60。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-3-1",
+      "title": "使役・受身｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "使役・受身",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-3-1-q10",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "天帝使我長百獸",
+          "sampleAnswer": "天帝は私をすべての獣の長にした。",
+          "explanation": "「使A B」は「AをしてBしむ」。行為・状態の主体はAで、それをさせる主体は天帝。",
+          "provenance": {
+            "originalSource": "戰國策・楚策一",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.48。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "戰國策・楚策一",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh-hant/%E6%88%B0%E5%9C%8B%E7%AD%96_(%E9%AE%91%E5%BD%AA%E6%B3%A8,_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-3-1-q11",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "教使之然也",
+          "sampleAnswer": "教育が彼らをそうさせるのだ。",
+          "explanation": "「之」は使役される人々。ここでの「然」は前文の、成長して習俗が異なる状態を指す。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.48。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-3-1-q12",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "治於人者食人",
+          "sampleAnswer": "人に治められる者は、治める側の人々を養う。",
+          "explanation": "「治於人」は「人に治められる」。受身を導く「於」の後ろが動作主。「食」はここでは「やしなふ」と読んで、食べるのでなく食料を供給する意味。",
+          "provenance": {
+            "originalSource": "孟子・滕文公上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.49。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・滕文公上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-3-1-q27",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "百姓之不見保",
+          "sampleAnswer": "民衆が安んじてもらえないのは。",
+          "explanation": "「見」はここでは「見る」ではなく受身のしるし。「不」が全体を否定する。後には、王が恩恵を民衆に及ぼさないからだと続く。",
+          "provenance": {
+            "originalSource": "孟子・梁惠王上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.49。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・梁惠王上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-3-2",
+      "title": "使役・受身｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "使役・受身",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-3-2-q10",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "天帝使我長百獸",
+          "sampleAnswer": "天帝我をして百獣に長たらしむ。",
+          "explanation": "「使A B」は「AをしてBしむ」。行為・状態の主体はAで、それをさせる主体は天帝。",
+          "provenance": {
+            "originalSource": "戰國策・楚策一",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.48。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "戰國策・楚策一",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh-hant/%E6%88%B0%E5%9C%8B%E7%AD%96_(%E9%AE%91%E5%BD%AA%E6%B3%A8,_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-3-2-q11",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "教使之然也",
+          "sampleAnswer": "教へ之をして然らしむるなり。",
+          "explanation": "「之」は使役される人々。ここでの「然」は前文の、成長して習俗が異なる状態を指す。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.48。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-3-2-q12",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "治於人者食人",
+          "sampleAnswer": "人に治めらるる者は人を食ふ。",
+          "explanation": "「治於人」は「人に治められる」。受身を導く「於」の後ろが動作主。「食」はここでは「やしなふ」と読んで、食べるのでなく食料を供給する意味。",
+          "provenance": {
+            "originalSource": "孟子・滕文公上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.49。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・滕文公上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-3-2-q27",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "百姓之不見保",
+          "sampleAnswer": "百姓の保んぜられざるは。",
+          "explanation": "「見」はここでは「見る」ではなく受身のしるし。「不」が全体を否定する。後には、王が恩恵を民衆に及ぼさないからだと続く。",
+          "provenance": {
+            "originalSource": "孟子・梁惠王上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.49。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・梁惠王上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-4-1",
+      "title": "二重否定｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "二重否定",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-4-1-q13",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "於物無不陷也",
+          "sampleAnswer": "どんな物でも突き通せる。",
+          "explanation": "「無不」は「〜しないものはない」。ここでは矛を売る者の言い分で、突き通せない物が一つもない、という全面肯定。",
+          "provenance": {
+            "originalSource": "韓非子・難一",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.50。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "韓非子・難一",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E9%9B%A3%E4%B8%80"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-4-1-q14",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "不爲也，非不能也",
+          "sampleAnswer": "やらないのだ。できないのではない。",
+          "explanation": "「非」が「不能」全体を否定する。「できない」と「実際にやらない」は別で、前後はその区別を述べている。",
+          "provenance": {
+            "originalSource": "孟子・梁惠王上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.50。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・梁惠王上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-4-1-q26",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "天之意不可不順也",
+          "sampleAnswer": "天の意志には従わなければならない。",
+          "explanation": "「不可不〜」は二重否定。「従わないことは許されない」を、肯定の義務「従わなければならない」に言い換える。",
+          "provenance": {
+            "originalSource": "墨子・天志中",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.51。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "墨子・天志中",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%A4%A9%E5%BF%97%E4%B8%AD"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-4-2",
+      "title": "二重否定｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "二重否定",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-4-2-q13",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "於物無不陷也",
+          "sampleAnswer": "物に於いて陥さざるは無きなり。",
+          "explanation": "「無不」は「〜しないものはない」。ここでは矛を売る者の言い分で、突き通せない物が一つもない、という全面肯定。",
+          "provenance": {
+            "originalSource": "韓非子・難一",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.50。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "韓非子・難一",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E9%9B%A3%E4%B8%80"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-4-2-q14",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "不爲也，非不能也",
+          "sampleAnswer": "為さざるなり、能はざるに非ざるなり。",
+          "explanation": "「非」が「不能」全体を否定する。「できない」と「実際にやらない」は別で、前後はその区別を述べている。",
+          "provenance": {
+            "originalSource": "孟子・梁惠王上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.50。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・梁惠王上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-4-2-q26",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "天之意不可不順也",
+          "sampleAnswer": "天の意には順はざるべからざるなり。",
+          "explanation": "「不可不〜」は二重否定。「従わないことは許されない」を、肯定の義務「従わなければならない」に言い換える。",
+          "provenance": {
+            "originalSource": "墨子・天志中",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.51。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "墨子・天志中",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%A4%A9%E5%BF%97%E4%B8%AD"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-5-1",
+      "title": "部分否定｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "部分否定",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-5-1-q15",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "勇者不必有仁",
+          "sampleAnswer": "勇気のある人が必ず仁を備えているわけではない。",
+          "explanation": "「不必」は「必ずしも〜ない」。「仁のある勇者はいない」ではなく、勇者でも仁があるとは限らない。",
+          "provenance": {
+            "originalSource": "論語・憲問",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.52。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・憲問",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-5-1-q16",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "家貧不常得油",
+          "sampleAnswer": "家が貧しく、いつも灯火の油が手に入るわけではなかった。",
+          "explanation": "「不常」は「いつも〜するわけではない」。否定されるのは「常に」であり、一度も手に入らなかったとはいえない。",
+          "provenance": {
+            "originalSource": "晉書・車胤伝",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.52。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "晉書・車胤伝",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E6%99%89%E6%9B%B8/%E5%8D%B7083"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-5-2",
+      "title": "部分否定｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "部分否定",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-5-2-q15",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "勇者不必有仁",
+          "sampleAnswer": "勇者は必ずしも仁有らず。",
+          "explanation": "「不必」は「必ずしも〜ない」。「仁のある勇者はいない」ではなく、勇者でも仁があるとは限らない。",
+          "provenance": {
+            "originalSource": "論語・憲問",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.52。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・憲問",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-5-2-q16",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "家貧不常得油",
+          "sampleAnswer": "家貧しくして常には油を得ず。",
+          "explanation": "「不常」は「いつも〜するわけではない」。否定されるのは「常に」であり、一度も手に入らなかったとはいえない。",
+          "provenance": {
+            "originalSource": "晉書・車胤伝",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.52。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "晉書・車胤伝",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E6%99%89%E6%9B%B8/%E5%8D%B7083"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-6-1",
+      "title": "比況・比較｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "比況・比較",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-6-1-q17",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "其疾如風",
+          "sampleAnswer": "その軍の進むときの速さは風のようだ。",
+          "explanation": "肯定の「如」は「〜のごとし」。風は進み方の速さをたとえる相手で、数値で優劣を比べてはいない。",
+          "provenance": {
+            "originalSource": "孫子・軍争",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.53。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孫子・軍争",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-6-1-q18",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "吾嘗終日而思矣，不如須臾之所學也",
+          "sampleAnswer": "私はかつて一日中考えたことがあるが、ほんの少しの間に学んだことには及ばなかった。",
+          "explanation": "「不如」は「〜にしかず」。終日考えることと短時間学ぶことを比べ、後者が勝ると述べる。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.53。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-6-2",
+      "title": "比況・比較｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "比況・比較",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-6-2-q17",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "其疾如風",
+          "sampleAnswer": "其の疾きこと風の如し。",
+          "explanation": "肯定の「如」は「〜のごとし」。風は進み方の速さをたとえる相手で、数値で優劣を比べてはいない。",
+          "provenance": {
+            "originalSource": "孫子・軍争",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.53。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孫子・軍争",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-6-2-q18",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "吾嘗終日而思矣，不如須臾之所學也",
+          "sampleAnswer": "吾嘗て終日思ふも、須臾の学ぶ所に如かざるなり。",
+          "explanation": "「不如」は「〜にしかず」。終日考えることと短時間学ぶことを比べ、後者が勝ると述べる。",
+          "provenance": {
+            "originalSource": "荀子・勧学",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.53。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "荀子・勧学",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-7-1",
+      "title": "疑問・反語・詠嘆｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "疑問・反語・詠嘆",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-7-1-q19",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "豈無仁義之心哉",
+          "sampleAnswer": "どうして仁義の心がないことがあろうか。いや、誰にもある。",
+          "explanation": "「豈〜哉」はここでは反語。「無い」を問い返す形で否定するので、結論は「ある」。",
+          "provenance": {
+            "originalSource": "孟子・告子上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.54。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・告子上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-1-q20",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "何謂無知",
+          "sampleAnswer": "なぜ、知っている者はいないと言うのか。",
+          "explanation": "「何」はここでは理由を問う。楊震が、誰も知らないという相手の言葉に対して聞き返した場面。",
+          "provenance": {
+            "originalSource": "後漢書・楊震伝",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.55。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "後漢書・楊震伝",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B754"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-1-q21",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "燕雀安知鴻鵠之志哉",
+          "sampleAnswer": "小鳥にどうして大きな鳥の志が分かろうか。いや、分からない。",
+          "explanation": "「安くんぞ〜んや」で反語。燕雀が小人物、鴻鵠が大志を持つ人物のたとえ。",
+          "provenance": {
+            "originalSource": "史記・陳涉世家",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.56。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・陳涉世家",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-1-q22",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "是何楚人之多也",
+          "sampleAnswer": "これはなんと楚の人が多いことか。",
+          "explanation": "「何」によって理由を尋ねるのではなく、数の多さに驚いている（詠嘆）。包囲した軍から楚の歌が聞こえた場面。",
+          "provenance": {
+            "originalSource": "史記・項羽本紀",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.57。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・項羽本紀",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7007"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-1-q23",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "有朋自遠方來，不亦樂乎",
+          "sampleAnswer": "友が遠方から来るとは、なんと楽しいことではないか。",
+          "explanation": "「不亦〜乎」はこの場面では喜びを表す。「楽しくない」という否定の意味にしない。",
+          "provenance": {
+            "originalSource": "論語・学而",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.57。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・学而",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-1-q28",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "以此為治，豈不難哉",
+          "sampleAnswer": "これで国を治めるのは、なんと難しいことだろう。",
+          "explanation": "「豈不〜哉」は、否定を含む問いで強く肯定する。ここでは、時代が変わっても法を変えない問題を、刻舟求剣の話で説明した直後。",
+          "provenance": {
+            "originalSource": "呂氏春秋・察今",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.57。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "呂氏春秋・察今",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E4%BA%94"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-7-2",
+      "title": "疑問・反語・詠嘆｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "疑問・反語・詠嘆",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-7-2-q19",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "豈無仁義之心哉",
+          "sampleAnswer": "豈に仁義の心無からんや。",
+          "explanation": "「豈〜哉」はここでは反語。「無い」を問い返す形で否定するので、結論は「ある」。",
+          "provenance": {
+            "originalSource": "孟子・告子上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.54。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・告子上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8A"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-2-q20",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "何謂無知",
+          "sampleAnswer": "何ぞ知るもの無しと謂ふや。",
+          "explanation": "「何」はここでは理由を問う。楊震が、誰も知らないという相手の言葉に対して聞き返した場面。",
+          "provenance": {
+            "originalSource": "後漢書・楊震伝",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.55。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "後漢書・楊震伝",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B754"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-2-q21",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "燕雀安知鴻鵠之志哉",
+          "sampleAnswer": "燕雀安くんぞ鴻鵠の志を知らんや。",
+          "explanation": "「安くんぞ〜んや」で反語。燕雀が小人物、鴻鵠が大志を持つ人物のたとえ。",
+          "provenance": {
+            "originalSource": "史記・陳涉世家",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.56。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・陳涉世家",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-2-q22",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "是何楚人之多也",
+          "sampleAnswer": "是れ何ぞ楚人の多きや。",
+          "explanation": "「何」によって理由を尋ねるのではなく、数の多さに驚いている（詠嘆）。包囲した軍から楚の歌が聞こえた場面。",
+          "provenance": {
+            "originalSource": "史記・項羽本紀",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.57。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "史記・項羽本紀",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7007"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-2-q23",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "有朋自遠方來，不亦樂乎",
+          "sampleAnswer": "朋有り遠方より来たる、亦た楽しからずや。",
+          "explanation": "「不亦〜乎」はこの場面では喜びを表す。「楽しくない」という否定の意味にしない。",
+          "provenance": {
+            "originalSource": "論語・学而",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.57。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "論語・学而",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-7-2-q28",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "以此為治，豈不難哉",
+          "sampleAnswer": "此を以て治を為す、豈に難からずや。",
+          "explanation": "「豈不〜哉」は、否定を含む問いで強く肯定する。ここでは、時代が変わっても法を変えない問題を、刻舟求剣の話で説明した直後。",
+          "provenance": {
+            "originalSource": "呂氏春秋・察今",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.57。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "呂氏春秋・察今",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E4%BA%94"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-8-1",
+      "title": "抑揚・累加｜現代語訳",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "抑揚・累加",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-8-1-q24",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "死馬且買之，況生者乎",
+          "sampleAnswer": "死んだ馬でさえ買うのだから、まして生きた馬ならなおさら買うだろう。",
+          "explanation": "「且」と「況」の組み合わせ。前半で意外な例を出し、後半では言わずとも当然な方に進む。省略された動詞は「買ふ」。",
+          "provenance": {
+            "originalSource": "資治通鑑・周紀三",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.58。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "資治通鑑・周紀三",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7003"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-8-1-q25",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳しなさい。同じ意味なら表現の違いは可。",
+          "prompt": "非徒無益，而又害之",
+          "sampleAnswer": "役に立たないだけでなく、そのうえ害を与える。",
+          "explanation": "「非徒」は「〜だけではない」。否定がかかるのは限定であり、益がないことに加えて害もある。",
+          "provenance": {
+            "originalSource": "孟子・公孫丑上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.59。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・公孫丑上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-261212-8-2",
+      "title": "抑揚・累加｜書き下し文",
+      "collection": "漢文・古典原文の短文練習",
+      "scopeChapter": "抑揚・累加",
+      "questions": [
+        {
+          "id": "s-kanbun-261212-8-2-q24",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "死馬且買之，況生者乎",
+          "sampleAnswer": "死馬すら且つ之を買ふ、況んや生ける者をや。",
+          "explanation": "「且」と「況」の組み合わせ。前半で意外な例を出し、後半では言わずとも当然な方に進む。省略された動詞は「買ふ」。",
+          "provenance": {
+            "originalSource": "資治通鑑・周紀三",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.58。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "資治通鑑・周紀三",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7003"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s-kanbun-261212-8-2-q25",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。伝統的な仮名遣いを用い、句読点の違いは問いません。",
+          "prompt": "非徒無益，而又害之",
+          "sampleAnswer": "徒に益無きのみに非ず、而して又た之を害す。",
+          "explanation": "「非徒」は「〜だけではない」。否定がかかるのは限定であり、益がないことに加えて害もある。",
+          "provenance": {
+            "originalSource": "孟子・公孫丑上",
+            "creationNote": "問題文は原典から抜粋。学習範囲：資料 p.59。",
+            "verificationStatus": "公開原典本文と照合",
+            "references": [
+              {
+                "name": "孟子・公孫丑上",
+                "label": "原文",
+                "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

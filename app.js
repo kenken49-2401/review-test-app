@@ -49,6 +49,7 @@ const subjectBanks = [
     url: './politics-economics.json?v=30', supplementaryUrl: './politics-economics-applied.json?v=3',
   },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=25' },
+  { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=1', optional: true },
 ];
 const sectionsBySubject = new Map();
 const themeSectionsBySubject = new Map();
@@ -351,7 +352,7 @@ function filteredQuestions(questions) {
 }
 
 function subjectPicker() {
-  const [label, field] = select('教科', subjectBanks.map(bank => [bank.id, bank.title]), activeSubject);
+  const [label, field] = select('教科', subjectBanks.filter(bank => !bank.optional || sectionsBySubject.has(bank.id)).map(bank => [bank.id, bank.title]), activeSubject);
   label.classList.add('subject-picker');
   field.id = 'subject-select';
   field.addEventListener('change', () => {
@@ -1999,10 +2000,20 @@ async function initialize() {
   }
   try {
     await Promise.all(subjectBanks.map(async bank => {
-      const response = await fetch(bank.url);
+      const response = await fetch(bank.url).catch(error => {
+        if (bank.optional) return null;
+        throw error;
+      });
+      if (bank.optional && !response?.ok) return;
       if (!response.ok) throw new Error('HTTP ' + response.status);
-      const { sections: bankSections, booklets: documents, themeSections, practiceVariants } = await response.json();
-      if (!bankSections?.length) throw new Error('No questions');
+      const { sections: bankSections, booklets: documents, themeSections, practiceVariants } = await response.json().catch(error => {
+        if (bank.optional) return {};
+        throw error;
+      });
+      if (!bankSections?.length) {
+        if (bank.optional) return;
+        throw new Error('No questions');
+      }
       // Keep the bank and saved history intact, but retire this duplicate collection from practice.
       const loaded = bankSections.filter(section => section.collection !== '12月4日 写真教材')
         .map(section => withTextbookDisplayTitle(section, bank.id));
