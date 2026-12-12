@@ -1,6 +1,6 @@
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
-import chemistryLevels from './chemistry-levels.mjs?v=1';
+import chemistryLevels from './chemistry-levels.mjs?v=2';
 import structureSets from './structure-sets.mjs?v=1';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
   syncHistory, syncSettings } from './github-sync.mjs?v=4';
@@ -485,6 +485,9 @@ function chapterGroups(items, collectionKey) {
 }
 
 function sectionsByChemistryTopic(items) {
+  if (items.every(section => section.chapter)) {
+    return sectionsByChapter(items).map(([chapter, subset]) => [chapter, chapter, subset]);
+  }
   return chemistryTopics.map(([topic, title]) => {
     const matching = items.flatMap(section => {
       const questions = section.questions.filter(question => (question.topic ?? section.topic ?? 'lab') === topic);
@@ -1636,7 +1639,7 @@ function showQuiz(moveFocus) {
   const body = el('div', null, 'roomy quiz-page');
   const progress = progressBar(position, questions.length, '練習の進捗');
   const number = question.number ? ' · 問題 ' + question.number : '';
-  const sourcePage = question.workbook ? ' · 冊子' + question.workbook.page + 'ページ' : '';
+  const sourcePage = question.sourcePages ? ' · ' + question.sourcePages : question.workbook ? ' · 冊子' + question.workbook.page + 'ページ' : '';
   const context = el('p', titlesByQuestion.get(question.id) + number + sourcePage + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
   const prompt = el('h2', null, 'prompt');
   if (!imageOnly) prompt.lang = question.language ?? (question.kind === 'body' ? 'ja' : 'en');
@@ -2054,7 +2057,7 @@ async function initialize() {
           for (const q of section.questions) q.difficulty = chemistryLevels[q.id];
         }
         try {
-          const response = await fetch('./chemistry-toshin-qa.json?v=2');
+          const response = await fetch('./chemistry-toshin-qa.json?v=3');
           if (!response.ok) throw new Error('HTTP ' + response.status);
           const supplemental = await response.json();
           loaded.push(...supplemental.sections);
