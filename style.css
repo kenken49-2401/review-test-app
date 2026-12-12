@@ -16,24 +16,22 @@
   --wrong-wash: #fcebec;
   font: 16px/1.55 system-ui, -apple-system, "Hiragino Sans", Meiryo, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --paper: #14191f;
-    --white: #1e252e;
-    --ink: #ecf0f5;
-    --muted: #b2bfce;
-    --line: #3d4a59;
-    --accent: #83b9ec;
-    --accent-dark: #b1d7ff;
-    --accent-soft: #27394b;
-    --accent-fill: #305373;
-    --accent-fill-hover: #395f80;
-    --green: #91dfb2;
-    --wash: #1b3a30;
-    --red: #ffadb1;
-    --wrong-wash: #42282f;
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #14191f;
+  --white: #1e252e;
+  --ink: #ecf0f5;
+  --muted: #b2bfce;
+  --line: #3d4a59;
+  --accent: #83b9ec;
+  --accent-dark: #b1d7ff;
+  --accent-soft: #27394b;
+  --accent-fill: #305373;
+  --accent-fill-hover: #395f80;
+  --green: #91dfb2;
+  --wash: #1b3a30;
+  --red: #ffadb1;
+  --wrong-wash: #42282f;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); }
@@ -447,7 +445,13 @@ details[open] summary { margin-bottom: 7px; }
 .anki-deck-choice[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); font-weight: 700; }
 .anki-deck-picker > label { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .integrated-anki details { margin-block: 10px; }
-@media (max-width: 480px) {
+.theme-control { display: flex; align-items: center; gap: 6px; color: var(--muted); white-space: nowrap; }
+.theme-control select { width: auto; }
+@media (min-width: 621px) {
+  .theme-control { order: 1; }
+  .header-inner nav { margin-inline-start: auto; }
+}
+@media (max-width: 620px) {
   .header-inner { flex-wrap: wrap; padding-block: 8px; }
   .header-inner nav { flex: 1 0 100%; }
   .header-inner nav a { flex: 1; }
@@ -510,22 +514,20 @@ details[open] summary { margin-bottom: 7px; }
   .practice-actions button, .quiz-actions button { padding-inline: 9px; }
 }
 
-@media (prefers-color-scheme: dark) {
-  .primary { color: var(--ink); }
-  .reason-list .reason-correct { background: var(--wash); border-color: var(--green); }
-  .math-lesson-body .color_aka { color: var(--red); }
-  .math-lesson-body .color_midori { color: var(--green); }
-  .math-lesson-body .color_sora { color: var(--accent-dark); }
-  .math-lesson-body .color_daidai { color: #ffc18c; }
-  .math-lesson-body .color_murasaki { color: #d9b6ff; }
-  .study-note {
-    --note-accent: #92d8cb;
-    --note-tint: #203b39;
-    color: var(--ink);
-  }
-  .study-note h2, .note-table th { color: var(--note-accent); }
-  .study-note h3, .note-table :is(th, td), .note-sheet { border-color: var(--line); }
-  .note-sheet-state, .note-sheet[aria-checked="true"], .note-spoiler[aria-expanded="true"] {
-    background: var(--wrong-wash);
-  }
+:root[data-theme="dark"] .primary { color: var(--ink); }
+:root[data-theme="dark"] .reason-list .reason-correct { background: var(--wash); border-color: var(--green); }
+:root[data-theme="dark"] .math-lesson-body .color_aka { color: var(--red); }
+:root[data-theme="dark"] .math-lesson-body .color_midori { color: var(--green); }
+:root[data-theme="dark"] .math-lesson-body .color_sora { color: var(--accent-dark); }
+:root[data-theme="dark"] .math-lesson-body .color_daidai { color: #ffc18c; }
+:root[data-theme="dark"] .math-lesson-body .color_murasaki { color: #d9b6ff; }
+:root[data-theme="dark"] .study-note {
+  --note-accent: #92d8cb;
+  --note-tint: #203b39;
+  color: var(--ink);
+}
+:root[data-theme="dark"] :is(.study-note h2, .note-table th) { color: var(--note-accent); }
+:root[data-theme="dark"] :is(.study-note h3, .note-table th, .note-table td, .note-sheet) { border-color: var(--line); }
+:root[data-theme="dark"] :is(.note-sheet-state, .note-sheet[aria-checked="true"], .note-spoiler[aria-expanded="true"]) {
+  background: var(--wrong-wash);
 }

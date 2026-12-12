@@ -3,16 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14191f">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f0faff">
+  <meta name="theme-color" content="#f0faff">
+  <script src="./theme.js?v=1"></script>
   <title>一問一答クイズ</title>
-  <link rel="stylesheet" href="./style.css?v=41">
+  <link rel="stylesheet" href="./style.css?v=42">
   <script type="module" src="./app.js?v=102"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">問</span> 一問一答クイズ</a>
+      <label class="theme-control">配色
+        <select id="theme-picker">
+          <option value="auto">自動</option>
+          <option value="light">ライト</option>
+          <option value="dark">ダーク</option>
+        </select>
+      </label>
       <nav aria-label="メインメニュー">
         <a href="#home" id="nav-home">問題</a>
         <a href="#notes" id="nav-notes">まとめ</a>
