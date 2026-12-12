@@ -1,3 +1,4 @@
+import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=1';
 import structureSets from './structure-sets.mjs?v=1';
@@ -871,6 +872,7 @@ function openSection(section) {
 function practiceQuestion(question) {
   const base = question.originalQuestion ?? question;
   const variant = base.practiceVariant;
+  if (base.shuffleChoices || variant?.inorganic) return drawInorganic(base);
   if (!variant || Math.random() >= (variant.quotedClaim ? 0.35 : 0.5)) return base;
   const { prompt, answer, explanation } = variant;
   return { ...base, prompt, answer, explanation, originalQuestion: base };
@@ -2070,8 +2072,9 @@ async function initialize() {
       }
       for (const section of loaded) {
         for (const question of section.questions) {
-          titlesByQuestion.set(question.id, section.title);
           if (practiceVariants?.[question.id]) question.practiceVariant = practiceVariants[question.id];
+          if (bank.id === 'chemistry') prepareInorganic(question);
+          titlesByQuestion.set(question.id, section.title);
         }
       }
     }));

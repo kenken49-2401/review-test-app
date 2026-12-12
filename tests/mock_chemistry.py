@@ -32,7 +32,16 @@ with sync_playwright() as pw:
         p.locator('.scope-head').filter(has_text=sections[0]['collection']).locator('input').check()
         expect(p.locator('.practice-target strong')).to_have_text('32問')
         p.get_by_role('button', name='練習を始める').click()
+        first_prompt = p.locator('.prompt').inner_text()
         for i, q in enumerate(questions):
+            if q['kind'] == 'true-false' and p.locator('.prompt').inner_text() != q['prompt']:
+                alternate = p.evaluate("""async q => {
+                    const { prepareInorganic } = await import('./inorganic.mjs?v=1');
+                    prepareInorganic(q);
+                    return q.practiceVariant;
+                }""", q)
+                assert alternate and alternate['answer'] != q['answer']
+                q = {**q, **alternate}
             expect(p.locator('.prompt')).to_have_text(q['prompt'])
             choices = p.locator('button.choice')
             expect(choices).to_have_count(len(q['choices']))
@@ -43,7 +52,7 @@ with sync_playwright() as pw:
             assert p.evaluate('document.documentElement.scrollWidth <= innerWidth'), q['id']
             p.get_by_role('button', name='結果を見る' if i == 31 else '次の問題').click()
         p.get_by_role('button', name='誤答を順に見る（1問）').click()
-        expect(p.locator('.prompt')).to_have_text(questions[0]['prompt'])
+        expect(p.locator('.prompt')).to_have_text(first_prompt)
         p.close()
         print('PASS', width, theme, '32 questions, scoring, explanations and review', flush=True)
     browser.close()
