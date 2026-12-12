@@ -797,6 +797,9 @@ function dailyPanel(previous) {
 }
 
 function showStats(moveFocus) {
+  const origin = app.querySelector('.quiz-page') && session?.fromProgress;
+  let restore = origin?.subject === activeSubject ? origin : null;
+  let opener;
   const body = el('div', null, 'score-page');
   const top = el('div', null, 'row');
   top.append(heading('成績'), ankiSourceLink(true));
@@ -806,6 +809,7 @@ function showStats(moveFocus) {
   const fields = el('div', null, 'score-fields');
   const groups = sectionGroups();
   const [rangeLabel, range] = select('範囲', [['all', 'すべて'], ...sectionScopeOptions(groups)], 'all');
+  if (restore) range.value = restore.range;
   fields.append(subjectPicker(), rangeLabel);
   const list = el('div', null, 'stats-list');
   const summary = el('div', null, 'score-overview');
@@ -819,21 +823,32 @@ function showStats(moveFocus) {
   function sectionRow(section) {
     const details = el('details', null, 'score-section');
     details.append(caption(section.title, section.questions, 'h2'));
-    details.addEventListener('toggle', () => {
+    function populate() {
       if (!details.open || details.querySelector('ul')) return;
       const results = el('ul', null, 'results');
       const stats = aggregate(section.questions);
       details.append(el('small', '正解済み ' + stats.percent + '% · 回答済み ' + stats.answered + '問', 'muted'));
       for (const question of section.questions) {
         const current = count(question);
-        const row = el('li', null, 'row result-row');
+        const row = el('li', null, 'result-row');
+        const launch = button(null, () => openQuiz([question], section.title, {
+          subject: activeSubject, range: range.value, section: section.id, question: question.id,
+          date: body.querySelector('.daily input').value, scope: body.querySelector('.daily select').value,
+        }), 'score-launch');
+        if (restore?.section === section.id && restore.question === question.id) opener = launch;
         const name = levelText(question) + (question.label || question.prompt || '問題 ' + question.number);
-        row.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
-          ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
+        launch.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
+          ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'), el('strong', '解く'));
+        row.append(launch);
         results.append(row);
       }
       details.append(results);
-    });
+    }
+    details.addEventListener('toggle', populate);
+    if (restore?.section === section.id) {
+      details.open = true;
+      populate();
+    }
     return details;
   }
   function showSections() {
@@ -847,7 +862,7 @@ function showStats(moveFocus) {
       for (const q of questions) ids.set(q.id, q);
       const group = el('details', null, 'score-group');
       group.append(caption(name, questions, 'strong'), ...selected.map(sectionRow));
-      group.open = filtered;
+      group.open = filtered || selected.some(s => s.id === restore?.section);
       if (filtered) group.querySelector('details').open = true;
       list.append(group);
     }
@@ -858,8 +873,21 @@ function showStats(moveFocus) {
   }
   range.addEventListener('change', showSections);
   showSections();
-  body.append(top, dailyPanel(app.querySelector('.daily')), sync, block);
+  const daily = dailyPanel(app.querySelector('.daily'));
+  if (restore) {
+    daily.querySelector('input').value = restore.date;
+    const field = daily.querySelector('select');
+    field.value = restore.scope;
+    field.dispatchEvent(new Event('change'));
+    restore = null;
+  }
+  body.append(top, daily, sync, block);
   render(body, moveFocus);
+  if (opener) requestAnimationFrame(() => {
+    if (!opener.isConnected) return;
+    opener.focus({ preventScroll: true });
+    opener.scrollIntoView({ block: 'center' });
+  });
 }
 
 function syncStatus() {
@@ -990,10 +1018,11 @@ function practiceQuestion(question) {
   return { ...base, prompt, answer, explanation, originalQuestion: base };
 }
 
-function openQuiz(questions, title) {
+function openQuiz(questions, title, fromProgress = null) {
   session = {
+    fromProgress,
     structure: questions.every(q => q.kind === 'structure'),
-    questions: questions.map(practiceQuestion), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
+    questions: questions.map(q => fromProgress && !q.shuffleChoices ? q : practiceQuestion(q)), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
     solveTime: new Map(), revealed: new Set(), solving: null, outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
   };
   if (location.hash === '#quiz') route(true);
@@ -1070,6 +1099,10 @@ function questionImage(question, showExcerpt) {
   });
   container.append(expanded);
   return container;
+}
+
+function progressReturn() {
+  return button('進捗に戻る', () => { location.hash = 'stats'; });
 }
 
 function moveQuiz(offset) {
@@ -1723,7 +1756,8 @@ function showDiagramQuiz(question, moveFocus) {
   card.classList.add('quiz-card');
   if (question.source) card.append(questionImage(question, false));
   const actions = el('div', null, 'quiz-actions');
-  if (session.reviewFromResults) actions.append(...resultNavigation());
+  if (session.fromProgress) actions.append(progressReturn());
+  else if (session.reviewFromResults) actions.append(...resultNavigation());
   else {
     if (first > 0) actions.append(button('前の問題', () => moveQuiz(first - position - 1), 'secondary'));
     if (graded) {
@@ -1779,12 +1813,12 @@ function showQuiz(moveFocus) {
   const review = el('div');
   review.hidden = true;
   const actions = el('div', null, 'quiz-actions');
-  actions.hidden = position === 0 && !answers.has(position);
+  actions.hidden = !session.fromProgress && position === 0 && !answers.has(position);
   body.classList.toggle('has-quiz-actions', !actions.hidden);
   const previous = button('前の問題', () => moveQuiz(-1), 'secondary');
   previous.hidden = position === 0;
-  const next = button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => moveQuiz(1));
-  next.hidden = !answers.has(position);
+  const next = session.fromProgress ? progressReturn() : button(position + 1 === questions.length ? '結果を見る' : '次の問題', () => moveQuiz(1));
+  next.hidden = !session.fromProgress && !answers.has(position);
   actions.append(previous, next);
   function showAnswer(response) {
     const correct = isCorrect(response);
@@ -1872,7 +1906,7 @@ function showQuiz(moveFocus) {
   if (question.difficulty) context.prepend(chemistryBadge(question));
   const card = panel(context, progress);
   card.classList.add('quiz-card');
-  const instruction = question.practiceVariant
+  const instruction = question.practiceVariant && !session.fromProgress
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
     : question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
@@ -2063,6 +2097,63 @@ function ankiSourceLink(stats) {
   return link;
 }
 
+// Atlas replaces the whole practice panel on reveal. Keep the draft in the
+// current form only and leave grading, media, encryption and sync to Atlas.
+function attachAnkiAnswer(region, signal) {
+  let pending = null;
+  const observe = new MutationObserver(() => {
+    const panel = region.querySelector('.anki-quiz-panel');
+    const card = panel?.querySelector(':scope > .anki-quiz-card');
+    const actions = panel?.querySelector(':scope > .anki-quiz-actions');
+    const draft = pending;
+    pending = null;
+    if (!card || !actions || card.dataset.shortAnswer || signal.aborted) return;
+    const find = text => [...actions.children].find(node => node.textContent === text);
+    const reveal = find('答えを見る');
+    const correct = find('正解');
+    const wrong = find('不正解');
+    if (!reveal && !(correct && wrong)) return;
+    card.dataset.shortAnswer = 'true';
+    const field = el('fieldset', null, 'exam-fields anki-answer');
+    field.append(el('legend', '記述式・自己採点'));
+    if (reveal) {
+      const form = el('form');
+      form.autocomplete = 'off';
+      const label = el('label', '解答');
+      const input = el('input');
+      input.type = 'text';
+      input.enterKeyHint = 'done';
+      input.autocomplete = 'off';
+      input.spellcheck = false;
+      label.append(input);
+      field.append(label);
+      form.append(field);
+      card.after(form);
+      reveal.textContent = '解答を表示';
+      reveal.addEventListener('click', () => { pending = input.value; }, { capture: true });
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!signal.aborted && reveal.isConnected) reveal.click();
+      });
+    } else {
+      const heading = card.querySelector(':scope > h3:last-of-type');
+      if (heading) {
+        heading.textContent = '模範解答';
+        field.append(el('strong', 'あなたの解答'), el('p', draft || '未入力'));
+        heading.before(field);
+      }
+      correct.textContent = '正解として記録';
+      wrong.textContent = '不正解として記録';
+      wrong.classList.add('secondary');
+      field.tabIndex = -1;
+      field.focus({ preventScroll: true });
+      field.scrollIntoView({ block: 'center' });
+    }
+  });
+  observe.observe(region, { childList: true, subtree: true });
+  signal.addEventListener('abort', () => { observe.disconnect(); pending = null; }, { once: true });
+}
+
 function showAnki(moveFocus, stats) {
   const controller = new AbortController();
   ankiView = controller;
@@ -2074,6 +2165,7 @@ function showAnki(moveFocus, stats) {
   const region = el('div', 'Ankiを読み込み中…', 'stack');
   body.append(heading(stats ? '成績 · Anki' : '問題 · Anki'), links, region);
   render(body, moveFocus);
+  if (!stats) attachAnkiAnswer(region, controller.signal);
   void import('../anki-synchronizer/quiz-integration.mjs?v=2').then(({ mountIntegratedAnki }) => {
     if (!controller.signal.aborted) mountIntegratedAnki(region, stats ? 'stats' : 'practice', controller.signal);
   }).catch(() => {

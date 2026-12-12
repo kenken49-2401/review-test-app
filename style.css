@@ -460,9 +460,20 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .stats-list small { color:var(--muted); font-weight:500; }
 .score-section { margin-left:14px; }
 .score-section h2 { font-size:.88rem; font-weight:500; }
-.score-section .result-row { font-size:.84rem; padding:8px 0; }
+.score-section .result-row { font-size:.84rem; padding:0; }
+.score-launch {
+  display:grid; grid-template-columns:minmax(0,1fr) auto auto; align-items:center; gap:8px;
+  width:100%; border:0; border-radius:6px; background:transparent; color:var(--ink);
+  padding:8px 3px; text-align:left;
+}
+.score-launch:hover, .score-launch:focus-visible { background:var(--accent-soft); }
+.score-launch strong { color:var(--accent-dark); white-space:nowrap; }
+.score-launch .muted { font-size:.78rem; text-align:right; }
 .score-section .muted { flex-shrink:0; }
 .date-nav { gap:6px; }
 .date-nav button { min-width:36px; }
 .date-nav [aria-label] { font-size:1.3rem; line-height:1; }
 .score-section .results { gap:0; }
+.anki-answer { margin-block:12px; gap:4px; }
+.anki-answer input { background:var(--white); min-width:0; }
+.anki-answer p { padding:8px; border-radius:8px; background:var(--accent-soft); overflow-wrap:anywhere; }
