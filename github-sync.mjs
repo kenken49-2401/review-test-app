@@ -82,8 +82,8 @@ export function deviceHistory(local, paper) {
   const subtractPaper = paperIncluded(local, paper);
   const results = {};
   for (const [id, entry] of Object.entries(local)) {
-    // Structure questions use their original q-structure IDs in local history.
-    const trackedQuestion = id.startsWith('s') || /^q-structure-\d+-\d+$/.test(id);
+    // Structure and Toshin questions use their original q-prefixed IDs.
+    const trackedQuestion = id.startsWith('s') || /^q-(?:structure|toshin-qa)-\d+-\d+$/.test(id);
     if (!trackedQuestion || !Number.isInteger(entry?.attempts) || entry.attempts < 1) continue;
     const paperEntry = subtractPaper && paper.results[id];
     const attempts = entry.attempts - Number(Boolean(paperEntry));

@@ -418,3 +418,16 @@ button.mol-bond:is(:hover,:focus-visible) { color: var(--accent); }
 button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1px solid var(--line); }
 .mol-atom[data-element="O"] { color: var(--red); }
 .mol-atom[aria-pressed="true"] { border: 2px solid var(--accent); background: var(--accent-soft); }
+
+.chemistry-level { grid-column: 1 / -1; min-width: 0; }
+.difficulty {
+  display: inline-block;
+  margin-inline-end: .45em;
+  padding: .1em .5em;
+  border-radius: 6px;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  font-size: .875rem;
+  font-weight: 750;
+  white-space: nowrap;
+}

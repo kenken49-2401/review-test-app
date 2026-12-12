@@ -1,7 +1,8 @@
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
+import chemistryLevels from './chemistry-levels.mjs?v=1';
 import structureSets from './structure-sets.mjs?v=1';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs?v=3';
+  syncHistory, syncSettings } from './github-sync.mjs?v=4';
 
 import { englishExplanation } from './english-explanation.mjs?v=1';
 
@@ -33,6 +34,7 @@ const instructions = {
 };
 let sections = [];
 let banksStatus = 'loading';
+let toshinUnavailable = false;
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
@@ -62,7 +64,7 @@ const civicsCollections = ['教科書', '教科書・共通テスト型演習', 
   '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
 const collectionOrder = {
   english: ['鉄壁', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
-  chemistry: ['暗記・想起マスターリスト', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
+  chemistry: ['暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
   mathematics: ['共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
     '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
@@ -91,6 +93,19 @@ let practiceScope = null;
 const practiceTreeStates = new Map();
 let filter = 'all';
 let threshold = 80;
+let chemistryLevel = 0;
+const levelNames = ['すべて', '★1 センター・共通テスト', '★2 東大二次 基本〜標準', '★3 発展・難問'];
+
+function levelText(question) {
+  return question.difficulty ? '★' + question.difficulty + '　' : '';
+}
+
+function chemistryBadge(question) {
+  const badge = el('span', '★' + question.difficulty, 'difficulty');
+  badge.title = levelNames[question.difficulty];
+  badge.setAttribute('aria-label', badge.title);
+  return badge;
+}
 
 function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -343,6 +358,7 @@ function subjectPicker() {
     activeSubject = field.value;
     sections = sectionsBySubject.get(activeSubject);
     practiceScope = null;
+    chemistryLevel = 0;
     route(false);
     document.querySelector('#subject-select').focus();
   });
@@ -599,10 +615,21 @@ function showHome(moveFocus) {
   const tools = el('div', null, 'stack');
   const controls = el('div', null, 'controls');
   const scopePicker = practiceScopeTree(groups, update);
-  const matchingQuestions = () => filteredQuestions(scopePicker.questions());
+  const chemistry = activeSubject === 'chemistry';
+  const matchingQuestions = () => {
+    const questions = filteredQuestions(scopePicker.questions());
+    return chemistry && chemistryLevel ? questions.filter(q => q.difficulty === chemistryLevel) : questions;
+  };
   const [filterLabel, filterField] = select('出題条件', filters, filter);
   const [thresholdLabel, thresholdField] = select('正答率がこの値未満', [50, 60, 70, 80, 90, 100].map(value => [value, value + '%']), String(threshold));
   controls.append(filterLabel, thresholdLabel);
+  if (chemistry) {
+    const [label, field] = select('化学の難易度', levelNames.map((title, i) => [String(i), title]), String(chemistryLevel));
+    field.id = 'chemistry-level';
+    field.onchange = () => { chemistryLevel = Number(field.value); update(); };
+    label.classList.add('chemistry-level');
+    controls.append(label);
+  }
   const match = el('div', null, 'practice-target');
   match.setAttribute('role', 'status');
   const preview = el('details');
@@ -614,7 +641,7 @@ function showHome(moveFocus) {
     previewList.replaceChildren();
     for (const question of matchingQuestions()) {
       const row = el('li', null, 'row result-row');
-      row.append(el('span', question.label || question.prompt, 'stat-name'),
+      row.append(el('span', levelText(question) + (question.label || question.prompt), 'stat-name'),
         el('span', rate(count(question)), 'muted'));
       previewList.append(row);
     }
@@ -623,7 +650,7 @@ function showHome(moveFocus) {
   const start = button('練習を始める', () => {
     const questions = matchingQuestions();
     if (!questions.length) return;
-    const title = scopePicker.title();
+    const title = scopePicker.title() + (chemistry && chemistryLevel ? '・★' + chemistryLevel : '');
     openQuiz(questions, filter === 'all' ? title : title + '・' + filters.find(([id]) => id === filter)[1]);
   });
   const quickFilters = el('div', null, 'quick-filters');
@@ -644,7 +671,7 @@ function showHome(moveFocus) {
     const scope = el('span', scopePicker.description(), 'muted');
     scope.title = scope.textContent;
     const condition = filter === 'low' ? '正答率' + threshold + '%未満' : filterField.selectedOptions[0].textContent;
-    match.replaceChildren(scope, el('strong', size + '問'), el('span', condition, 'muted'));
+    match.replaceChildren(scope, el('strong', size + '問'), el('span', (chemistry && chemistryLevel ? '★' + chemistryLevel + ' ' : '') + condition, 'muted'));
     start.disabled = !size;
     preview.hidden = !size;
     if (preview.hidden) preview.open = false;
@@ -659,6 +686,9 @@ function showHome(moveFocus) {
 
   const bySection = el('section', null, 'stack');
   bySection.append(el('h2', 'セクションから始める'));
+  if (chemistry && toshinUnavailable) {
+    bySection.append(el('p', '東進 一問一答を読み込めませんでした。再読み込みしてください。','warning'));
+  }
   for (const [name, items] of groups) {
     const key = activeSubject + ':' + name;
     const group = sectionGroup(name, items, key, groups.length === 1, 'section-group');
@@ -701,7 +731,7 @@ function showStats(moveFocus) {
         for (const question of section.questions) {
           const current = count(question);
           const row = el('li', null, 'row result-row');
-          const name = question.label || question.prompt;
+          const name = levelText(question) + (question.label || question.prompt);
           row.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
             ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
           results.append(row);
@@ -1700,6 +1730,7 @@ function showQuiz(moveFocus) {
   options.append(...choices);
   feedback.hidden = true;
   if (answers.has(position)) showAnswer(answers.get(position));
+  if (question.difficulty) context.prepend(chemistryBadge(question));
   const card = panel(context, progress);
   card.classList.add('quiz-card');
   const instruction = question.practiceVariant
@@ -1770,6 +1801,7 @@ function showSummary(moveFocus) {
     const caption = el('div', null, 'quiz-result-caption');
     const prompt = question.label || question.prompt || titlesByQuestion.get(question.id) || '';
     const number = String(index + 1);
+    if (question.difficulty) caption.append(chemistryBadge(question));
     caption.append(el('strong', number + '問目'), label, el('span', prompt, 'quiz-result-prompt'));
     const view = button('問題を見る', () => openResultQuestion(index), 'secondary quiz-result-review');
     view.id = 'result-review-' + index;
@@ -1871,7 +1903,7 @@ function showStructures(moveFocus) {
       for (const q of questions) {
         const stats = count(q);
         const mark = stats.attempts ? (stats.lastCorrect ? '前回正解' : '前回不正解') : '未回答';
-        group.append(button('問'+q.number+'　'+q.prompt.split('　')[0]+' ・ '+q.level+'難度　'+mark,
+        group.append(button('問'+q.number+'　'+q.prompt.split('　')[0]+' ・ '+levelText(q)+mark,
           () => openQuiz([q],section.title),'section-link'));
       }
       group.append(button('この大学の'+questions.length+'問を練習', () => openQuiz(questions,section.title),'secondary'));
@@ -1988,7 +2020,20 @@ async function initialize() {
           // The original bank is usable even if the supplementary file is unavailable.
         }
       }
-      if (bank.id === 'chemistry') loaded.push(...structureSets);
+      if (bank.id === 'chemistry') {
+        loaded.push(...structureSets);
+        for (const section of loaded) {
+          for (const q of section.questions) q.difficulty = chemistryLevels[q.id];
+        }
+        try {
+          const response = await fetch('./chemistry-toshin-qa.json?v=1');
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          const supplemental = await response.json();
+          loaded.push(...supplemental.sections);
+        } catch {
+          toshinUnavailable = true;
+        }
+      }
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
       if (themeSections?.length) {
