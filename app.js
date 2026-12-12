@@ -574,7 +574,8 @@ function practiceScopeTree(groups, onChange) {
     }
     questionPool = [...included.values()];
     title = all ? '全セクション' : picked.length === 1 ? picked[0].title : picked.length + 'セクション';
-    selection.textContent = all ? title : picked.length ? picked.length + 'セクションを選択中' : '未選択';
+    selection.textContent = all ? title : !picked.length ? '未選択'
+      : picked.length === 1 ? title : title + '（' + picked[0].title + ' ほか）';
   }
   const actions = el('div', null, 'scope-actions');
   actions.append(
@@ -585,7 +586,7 @@ function practiceScopeTree(groups, onChange) {
   tree.append(actions, list);
   if (all) selected = new Set(leaves.keys());
   refresh();
-  return { tree, questions: () => questionPool, title: () => title };
+  return { tree, questions: () => questionPool, title: () => title, description: () => selection.textContent };
 }
 
 function showHome(moveFocus) {
@@ -599,7 +600,7 @@ function showHome(moveFocus) {
   const [filterLabel, filterField] = select('出題条件', filters, filter);
   const [thresholdLabel, thresholdField] = select('正答率がこの値未満', [50, 60, 70, 80, 90, 100].map(value => [value, value + '%']), String(threshold));
   controls.append(filterLabel, thresholdLabel);
-  const match = el('p', null, 'muted');
+  const match = el('div', null, 'practice-target');
   match.setAttribute('role', 'status');
   const preview = el('details');
   preview.append(el('summary', '対象の問題を見る'));
@@ -637,7 +638,10 @@ function showHome(moveFocus) {
     threshold = Number(thresholdField.value);
     thresholdLabel.hidden = filter !== 'low';
     const size = matchingQuestions().length;
-    match.textContent = size ? size + '問が対象です' : '条件に合う問題はありません';
+    const scope = el('span', scopePicker.description(), 'muted');
+    scope.title = scope.textContent;
+    const condition = filter === 'low' ? '正答率' + threshold + '%未満' : filterField.selectedOptions[0].textContent;
+    match.replaceChildren(scope, el('strong', size + '問'), el('span', condition, 'muted'));
     start.disabled = !size;
     preview.hidden = !size;
     if (preview.hidden) preview.open = false;
@@ -898,6 +902,16 @@ function moveQuiz(offset) {
   session.position += offset;
   showQuiz(true);
   window.scrollTo(0, 0);
+}
+
+function nextWrongIndex(after) {
+  return session.questions.findIndex((_, index) => index > after && session.outcomes.get(index) === false);
+}
+
+function resultNavigation() {
+  const back = button('結果一覧に戻る', returnToResults, 'secondary');
+  const next = nextWrongIndex(session.position);
+  return next < 0 ? [back] : [back, button('次の誤答へ', () => openResultQuestion(next))];
 }
 
 function openResultQuestion(index) {
@@ -1533,7 +1547,7 @@ function showDiagramQuiz(question, moveFocus) {
   card.classList.add('quiz-card');
   if (question.source) card.append(questionImage(question, false));
   const actions = el('div', null, 'quiz-actions');
-  if (session.reviewFromResults) actions.append(button('結果一覧に戻る', returnToResults, 'secondary'));
+  if (session.reviewFromResults) actions.append(...resultNavigation());
   else {
     if (first > 0) actions.append(button('前の問題', () => moveQuiz(first - position - 1), 'secondary'));
     if (graded) {
@@ -1716,7 +1730,7 @@ function showQuiz(moveFocus) {
   card.append(written ? written.form : options);
   if (!selfGraded) card.append(unknown);
   card.append(feedback, review, explanation);
-  if (session.reviewFromResults) actions.replaceChildren(button('結果一覧に戻る', returnToResults, 'secondary'));
+  if (session.reviewFromResults) actions.replaceChildren(...resultNavigation());
   body.append(heading(title), card, actions);
   render(body, moveFocus);
 }
@@ -1729,6 +1743,7 @@ function showSummary(moveFocus) {
     el('p', '所要時間 ' + formatQuizDuration(elapsedQuizSeconds())));
   if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
+    summary.append(button('誤答を順に見る（' + missed.length + '問）', () => openResultQuestion(nextWrongIndex(-1)), 'secondary'));
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
   }
   summary.append(button('問題一覧に戻る', () => { location.hash = 'home'; }, 'secondary'));

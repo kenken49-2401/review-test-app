@@ -448,7 +448,7 @@ details[open] summary { margin-bottom: 7px; }
 .scope-choice:has(.catalog-progress) { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 3px 8px; }
 .scope-choice :is(.catalog-progress, .printed-section-numbers) { grid-column: 2; }
 @media (prefers-color-scheme: dark) {
-  .section-group.catalog-group, .practice-scope {
+  .section-group.catalog-group, .practice-scope, .practice-actions {
     color-scheme: dark;
     --paper: #223745;
     --white: #192b37;
@@ -457,6 +457,8 @@ details[open] summary { margin-bottom: 7px; }
     --line: #395164;
     --accent: #78bbeb;
     --accent-dark: #acd9f9;
+    --accent-fill: #214f6c;
+    --accent-fill-hover: #295f80;
     background: var(--white);
     color: var(--ink);
   }
@@ -478,3 +480,28 @@ details[open] summary { margin-bottom: 7px; }
   flex: 0 0 100%; color: var(--muted); font-size: .875rem; overflow-wrap: anywhere;
 }
 .quiz-result-review { font-size: .875rem; padding-inline: 9px; white-space: nowrap; }
+
+.practice-scope > summary { overflow-wrap: anywhere; }
+.practice-actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  background: var(--white);
+  padding-block: 8px calc(8px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+.practice-actions button { flex: none; }
+.practice-target { flex: 1; contain: inline-size; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; }
+.practice-target > :first-child {
+  flex-basis: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.practice-target strong { color: var(--accent-dark); }
+.practice-scope :is(input, button, summary), .practice-scope ~ :is(.controls, .quick-filters) :is(button, select) {
+  scroll-margin-bottom: 105px;
+}
+@media (max-width: 580px) {
+  .practice-actions button, .quiz-actions button { padding-inline: 9px; }
+}
