@@ -1,0 +1,708 @@
+{
+  "sections": [
+    {
+      "id": "s-toshin-2410-cell",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "theory",
+      "title": "2024年10月 第2問｜電極電位と起電力",
+      "questions": [
+        {
+          "id": "q-toshin-2410-cell-1",
+          "number": 1,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "放電中の電池では、外部回路を電子が負極から正極へ移動する。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "負極で酸化反応が起こって電子が放出され、正極で還元反応が起こって電子が消費される。電流の向きは電子の移動と逆。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/nb890a65e1eb8"
+          }
+        },
+        {
+          "id": "q-toshin-2410-cell-2",
+          "number": 2,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "同じ基準で測った二つの還元電位が −0.76 V と ＋0.34 V のとき、電池の起電力は何 V か。",
+          "choices": [
+            "0.42",
+            "1.10",
+            "−0.42",
+            "1.52"
+          ],
+          "answer": 1,
+          "explanation": "電位の高い方が正極。0.34 − (−0.76) ＝ 1.10 V。負の値を引くので加算になる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/nb890a65e1eb8"
+          }
+        },
+        {
+          "id": "q-toshin-2410-cell-3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "25 ℃で、金属イオンの濃度が10倍になるごとに電極電位が 0.030 V 上がる。濃度を 0.0010 mol/L から 0.10 mol/L にすると、電位の変化は？",
+          "choices": [
+            "＋0.0030 V",
+            "＋0.030 V",
+            "＋0.060 V",
+            "＋3.0 V"
+          ],
+          "answer": 2,
+          "explanation": "濃度比は100。10倍を2回繰り返したので 2 × 0.030 V 上がる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/nb890a65e1eb8"
+          }
+        },
+        {
+          "id": "q-toshin-2410-cell-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "正極と負極の還元電位がともに 0.10 V 上がると、起電力は 0.20 V 大きくなる。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "起電力は正極と負極の電位差。両方に同じ値を足しても差は変わらない。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/nb890a65e1eb8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-2406-carbon",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "theory",
+      "title": "2024年6月 第2問｜炭酸の平衡と分圧",
+      "questions": [
+        {
+          "id": "q-toshin-2406-carbon-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "一定温度で水と平衡にある混合気体の全圧を2倍、CO₂のモル分率を半分にした。ヘンリーの法則に従うとき、未電離の溶存CO₂濃度はどうなるか。",
+          "choices": [
+            "半分になる",
+            "変わらない",
+            "2倍になる",
+            "4倍になる"
+          ],
+          "answer": 1,
+          "explanation": "分圧は全圧とモル分率の積。二つの変化が打ち消し合うため、濃度も変わらない。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        },
+        {
+          "id": "q-toshin-2406-carbon-2",
+          "number": 2,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "純水にCO₂を溶かし、第一段階の電離だけを考える。未電離成分の平衡濃度を4倍にすると、水の電離を無視できる場合の水素イオン濃度も4倍になる。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "[H⁺] ＝ [HCO₃⁻] より、[H⁺]² は未電離成分の濃度に比例する。平方根をとると2倍。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        },
+        {
+          "id": "q-toshin-2406-carbon-3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "炭酸ナトリウム 0.10 mol の水溶液に CO₂ を吸収させ、すべて炭酸水素ナトリウムに変えた。生成した塩は何 mol か。",
+          "choices": [
+            "0.050 mol",
+            "0.10 mol",
+            "0.15 mol",
+            "0.20 mol"
+          ],
+          "answer": 3,
+          "explanation": "Na₂CO₃ ＋ CO₂ ＋ H₂O → 2NaHCO₃。ナトリウム原子の数からも係数2を確かめられる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        },
+        {
+          "id": "q-toshin-2406-carbon-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "大きな気相でCO₂分圧を一定に保つと、温度一定の希薄水溶液では、未電離の溶存CO₂濃度が一定でも炭酸水素イオン濃度は変わり得る。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "第一電離の平衡式より、未電離成分の濃度が一定でも [H⁺] が小さくなれば [HCO₃⁻] は大きくなる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-2210-no2",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "theory",
+      "title": "2022年10月 第3問｜二酸化窒素の会合平衡",
+      "questions": [
+        {
+          "id": "q-toshin-2210-no2-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "NO₂ 1.00 mol のうち60%が会合して N₂O₄ になった。気体の合計物質量は？",
+          "choices": [
+            "0.40 mol",
+            "0.60 mol",
+            "0.70 mol",
+            "1.00 mol"
+          ],
+          "answer": 2,
+          "explanation": "2NO₂ ⇄ N₂O₄。残った NO₂ は 0.40 mol、生成した N₂O₄ は 0.60 ÷ 2 ＝ 0.30 mol。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n1899bf516e63"
+          }
+        },
+        {
+          "id": "q-toshin-2210-no2-2",
+          "number": 2,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "2NO₂ ⇄ N₂O₄ が平衡にある。温度を保って体積を半分にした直後、反応が進む前の分圧の比 p(N₂O₄) ÷ p(NO₂)² は元の何倍か。",
+          "choices": [
+            "0.5倍",
+            "1倍",
+            "2倍",
+            "4倍"
+          ],
+          "answer": 0,
+          "explanation": "各分圧は2倍になる。分子は2倍、分母は4倍なので全体は半分。平衡定数そのものは温度一定で変わらない。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n1899bf516e63"
+          }
+        },
+        {
+          "id": "q-toshin-2210-no2-3",
+          "number": 3,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "2NO₂ ⇄ N₂O₄ の平衡混合物に、温度と容器の体積を一定に保ってヘリウムを加えると、会合が進む。理想気体とする。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "全圧は上がるが各反応成分の分圧 nRT/V は変化しない。反応商も変わらず、平衡は移動しない。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n1899bf516e63"
+          }
+        },
+        {
+          "id": "q-toshin-2210-no2-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "NO₂ と N₂O₄ だけの混合気体の平均モル質量が 69 g/mol なら、両成分の物質量は等しい。N＝14、O＝16 とする。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "モル質量は46と92。69は両者のちょうど中間で、物質量による加重平均が69になるのは等モルのとき。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n1899bf516e63"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-1908-gas",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "theory",
+      "title": "2019年8月 第3問｜気柱・燃焼・蒸気圧",
+      "questions": [
+        {
+          "id": "q-toshin-1908-gas-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "水銀柱で圧力を測るとき、柱を短くでき、上部の蒸気の影響も小さくできる性質の組合せは？",
+          "choices": [
+            "密度が小さく蒸気圧が高い",
+            "密度が小さく蒸気圧が低い",
+            "密度が大きく蒸気圧が高い",
+            "密度が大きく蒸気圧が低い"
+          ],
+          "answer": 3,
+          "explanation": "圧力差は密度×重力加速度×高さ。密度が大きいほど必要な高さは小さい。蒸気圧が低いほど上部を真空とみなす近似もよい。",
+          "reference": {
+            "label": "東進の採点基準をもとにした自作問題",
+            "url": "https://www.toshin-moshi.com/files/upload/review_tool/4/70/20200131130229_6_1.pdf"
+          }
+        },
+        {
+          "id": "q-toshin-1908-gas-2",
+          "number": 2,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "エタノールだけを燃料として完全燃焼させ、CO₂ が 7.00 mmol 生じた。消費された酸素は何 mmol か。",
+          "choices": [
+            "3.50 mmol",
+            "7.00 mmol",
+            "10.5 mmol",
+            "21.0 mmol"
+          ],
+          "answer": 2,
+          "explanation": "C₂H₅OH ＋ 3O₂ → 2CO₂ ＋ 3H₂O。CO₂ の物質量に 3/2 を掛ける。",
+          "reference": {
+            "label": "東進の採点基準をもとにした自作問題",
+            "url": "https://www.toshin-moshi.com/files/upload/review_tool/4/70/20200131130229_6_1.pdf"
+          }
+        },
+        {
+          "id": "q-toshin-1908-gas-3",
+          "number": 3,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "液体のエタノールが残る密閉容器で、気相は酸素とエタノールだけである。平衡時の全圧が 50.0 kPa、酸素分圧が 41.7 kPa なら、エタノールの飽和蒸気圧は 8.3 kPa である。理想気体とする。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "全圧から酸素分圧を引くと 8.3 kPa。純液体と気液平衡にあるため、この分圧が飽和蒸気圧になる。",
+          "reference": {
+            "label": "東進の採点基準をもとにした自作問題",
+            "url": "https://www.toshin-moshi.com/files/upload/review_tool/4/70/20200131130229_6_1.pdf"
+          }
+        },
+        {
+          "id": "q-toshin-1908-gas-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "純エタノールの液体と蒸気が平衡にある。温度一定で気相の体積を2倍にすると、液体が残っていても再平衡後の蒸気圧は半分になる。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "液体からさらに蒸発が起こる。純液体が残っていれば飽和蒸気圧は温度で決まり、体積を変えても同じ値に戻る。",
+          "reference": {
+            "label": "東進の採点基準をもとにした自作問題",
+            "url": "https://www.toshin-moshi.com/files/upload/review_tool/4/70/20200131130229_6_1.pdf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-2401-ion",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "inorganic",
+      "title": "2024年1月 第2問｜錯イオンと沈殿の分離",
+      "questions": [
+        {
+          "id": "q-toshin-2401-ion-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "塩化銀の白色沈殿が十分な量のアンモニア水に溶けるとき、銀を含む主なイオンはどれか。",
+          "choices": [
+            "[Ag(NH₃)₂]⁺",
+            "[Ag(NH₃)₂]²⁺",
+            "[AgCl₂]⁻",
+            "Ag²⁺"
+          ],
+          "answer": 0,
+          "explanation": "銀イオンがアンモニア2分子と錯イオンをつくる。遊離の Ag⁺ が減るため、AgCl の溶解が進む。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n56242c3ea8f7"
+          }
+        },
+        {
+          "id": "q-toshin-2401-ion-2",
+          "number": 2,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "塩化銀をアンモニア水で溶かした溶液に硝酸を加えて十分に酸性にすると、再び塩化銀が沈殿する。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "NH₃ が H⁺ を受け取り NH₄⁺ になる。錯イオンから遊離した Ag⁺ は溶液中に残っていた Cl⁻ と沈殿をつくる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n56242c3ea8f7"
+          }
+        },
+        {
+          "id": "q-toshin-2401-ion-3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "Al³⁺ と Fe³⁺ を含む水溶液に過剰の水酸化ナトリウム水溶液を加えた。沈殿として残るのは？",
+          "choices": [
+            "両方の水酸化物",
+            "Al(OH)₃ のみ",
+            "Fe(OH)₃ のみ",
+            "どちらも残らない"
+          ],
+          "answer": 2,
+          "explanation": "両方とも一度は水酸化物になる。両性の Al(OH)₃ は過剰の OH⁻ と反応し [Al(OH)₄]⁻ として溶ける。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n56242c3ea8f7"
+          }
+        },
+        {
+          "id": "q-toshin-2401-ion-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "二酸化ケイ素は共有結合の結晶なので、フッ化水素酸とも反応しない。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "二酸化ケイ素は多くの酸に溶けにくいが、フッ化水素酸とは反応する。ガラスが侵される理由でもある。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n56242c3ea8f7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-2208-redox",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "inorganic",
+      "title": "2022年8月 第2問｜硫黄と塩素の酸化還元",
+      "questions": [
+        {
+          "id": "q-toshin-2208-redox-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "SO₂ と H₂S の反応で両方の硫黄が単体になる。酸化剤として働くのは？",
+          "choices": [
+            "H₂S のみ",
+            "両方",
+            "SO₂ のみ",
+            "どちらでもない"
+          ],
+          "answer": 2,
+          "explanation": "SO₂ の硫黄は ＋4 から 0 へ還元される。一方、H₂S の硫黄は −2 から 0 へ酸化される。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n49486d832aad"
+          }
+        },
+        {
+          "id": "q-toshin-2208-redox-2",
+          "number": 2,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "SO₂ と H₂S が反応して硫黄と水だけを生じるとき、SO₂ 1 mol に対し H₂S は 2 mol 必要である。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "SO₂ ＋ 2H₂S → 3S ＋ 2H₂O。硫黄の酸化数の変化と水素原子の個数の両方で確認できる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n49486d832aad"
+          }
+        },
+        {
+          "id": "q-toshin-2208-redox-3",
+          "number": 3,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "SO₂ が硫酸イオンに変化するとき、SO₂ は電子を受け取る。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "硫黄の酸化数は ＋4 から ＋6 に増える。SO₂ 1分子あたり電子を2個失い、還元剤として働く。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n49486d832aad"
+          }
+        },
+        {
+          "id": "q-toshin-2208-redox-4",
+          "number": 4,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "次亜塩素酸イオン ClO⁻ が Cl⁻ になるとき、ClO⁻ 1 mol が受け取る電子は何 mol か。",
+          "choices": [
+            "1 mol",
+            "2 mol",
+            "3 mol",
+            "4 mol"
+          ],
+          "answer": 1,
+          "explanation": "ClO⁻ では酸素が −2、全体が −1 なので塩素は ＋1。−1 まで下がるには電子が2個必要。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n49486d832aad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-2408-amino",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "organic",
+      "title": "2024年8月 第1問｜アミノ酸と酸塩基平衡",
+      "questions": [
+        {
+          "id": "q-toshin-2408-amino-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "強酸性の水溶液中でグリシンの主成分はどれか。",
+          "choices": [
+            "H₂N–CH₂–COO⁻",
+            "H₃N⁺–CH₂–COO⁻",
+            "H₂N–CH₂–COOH",
+            "H₃N⁺–CH₂–COOH"
+          ],
+          "answer": 3,
+          "explanation": "酸性が強いとカルボキシ基は COOH の形をとり、アミノ基はプロトンを受け取る。全体の電荷は ＋1。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n973ac8b4fa26"
+          }
+        },
+        {
+          "id": "q-toshin-2408-amino-2",
+          "number": 2,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "等電点では、グリシンの陽イオンと陰イオンはどちらも存在しない。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "等電点は平均の電荷が0になる点。双性イオンが主成分だが、正負のイオンも同じ濃度で存在する。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n973ac8b4fa26"
+          }
+        },
+        {
+          "id": "q-toshin-2408-amino-3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "グリシンの等電点を 6.0 とする。pH 9.0 の緩衝液で電気泳動を行うと、グリシンはどちらに移動するか。",
+          "choices": [
+            "陽極側",
+            "陰極側",
+            "移動しない",
+            "両極へ等量ずつ"
+          ],
+          "answer": 0,
+          "explanation": "等電点より高い pH では平均の電荷が負になるため、正に帯電した陽極側へ移動する。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n973ac8b4fa26"
+          }
+        },
+        {
+          "id": "q-toshin-2408-amino-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "グリシンの双性イオンに OH⁻ が作用して陰イオンになるとき、–NH₃⁺ から H⁺ が外れる。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "双性イオンのカルボキシ基は既に COO⁻。–NH₃⁺ が –NH₂ になることで、全体の電荷は 0 から −1 に変わる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n973ac8b4fa26"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-toshin-2406-ozone",
+      "collection": "東大本番レベル模試（再構成）",
+      "topic": "organic",
+      "title": "2024年6月 第1問｜二重結合の切断と構造決定",
+      "questions": [
+        {
+          "id": "q-toshin-2406-ozone-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "2-メチルプロペンの二重結合をオゾン分解し、還元的に処理した。生成物の組合せは？",
+          "choices": [
+            "アセトアルデヒドのみ",
+            "アセトンとホルムアルデヒド",
+            "プロパナールとホルムアルデヒド",
+            "アセトンのみ"
+          ],
+          "answer": 1,
+          "explanation": "構造は (CH₃)₂C＝CH₂。二重結合の両端をそれぞれ C＝O に置き換えると、ケトンと炭素数1のアルデヒドになる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        },
+        {
+          "id": "q-toshin-2406-ozone-2",
+          "number": 2,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "鎖式のモノアルケン1種類をオゾン分解して還元的に処理したところ、アセトアルデヒドだけが得られた。元の物質は cis-2-ブテンに限られる。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 1,
+          "explanation": "二つの CH₃CH＝ をつなぐと 2-ブテンになる。切断によって幾何異性の情報が失われるので trans 体も候補。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        },
+        {
+          "id": "q-toshin-2406-ozone-3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "ja",
+          "applied": true,
+          "instruction": "正しいものを一つ選んでください。",
+          "prompt": "プロペンのオゾン分解後に還元的処理を行った。生成したカルボニル化合物のうち、ヨードホルム反応が陽性になるものは？",
+          "choices": [
+            "両方",
+            "ホルムアルデヒドのみ",
+            "どちらも陰性",
+            "アセトアルデヒドのみ"
+          ],
+          "answer": 3,
+          "explanation": "CH₃CH＝CH₂ から CH₃CHO と HCHO が生じる。前者には CH₃CO– の構造があるが、後者にはない。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        },
+        {
+          "id": "q-toshin-2406-ozone-4",
+          "number": 4,
+          "kind": "true-false",
+          "language": "ja",
+          "applied": true,
+          "instruction": "次の記述の正誤を判定してください。",
+          "prompt": "イソプレン CH₂＝C(CH₃)–CH＝CH₂ の二つの二重結合をともにオゾン分解して還元的に処理すると、イソプレン1 mol からホルムアルデヒドが 2 mol 生じる。",
+          "choices": [
+            "正",
+            "誤"
+          ],
+          "answer": 0,
+          "explanation": "両端に ＝CH₂ が一つずつあり、それぞれから HCHO ができる。中央の断片は CH₃COCHO で、炭素数の合計も5になる。",
+          "reference": {
+            "label": "東進の講評をもとにした自作問題",
+            "url": "https://note.com/toshin_todai_/n/n4fc3abbb00c6"
+          }
+        }
+      ]
+    }
+  ]
+}

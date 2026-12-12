@@ -35,6 +35,7 @@ const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
     id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=10',
+    supplementaryUrl: './chemistry-toshin.json?v=1',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
   { id: 'physics', title: '物理', collection: 'センター試験', url: './physics.json?v=5' },
@@ -59,7 +60,7 @@ const civicsCollections = ['教科書', '教科書・共通テスト型演習', 
   '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
 const collectionOrder = {
   english: ['鉄壁', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
-  chemistry: ['暗記・想起マスターリスト', '復習テスト', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
+  chemistry: ['暗記・想起マスターリスト', '復習テスト', '東大本番レベル模試（再構成）', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
   mathematics: ['共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
     '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
