@@ -1,7 +1,7 @@
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import structureSets from './structure-sets.mjs?v=1';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs?v=2';
+  syncHistory, syncSettings } from './github-sync.mjs?v=3';
 
 import { englishExplanation } from './english-explanation.mjs?v=1';
 
