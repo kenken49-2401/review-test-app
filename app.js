@@ -1,3 +1,5 @@
+import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
+import structureSets from './structure-sets.mjs?v=1';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
   syncHistory, syncSettings } from './github-sync.mjs?v=2';
 
@@ -60,7 +62,7 @@ const civicsCollections = ['教科書', '教科書・共通テスト型演習', 
   '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
 const collectionOrder = {
   english: ['鉄壁', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
-  chemistry: ['暗記・想起マスターリスト', '復習テスト', '東大本番レベル模試（再構成）', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
+  chemistry: ['暗記・想起マスターリスト', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
   mathematics: ['共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
     '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
@@ -827,6 +829,7 @@ function practiceQuestion(question) {
 
 function openQuiz(questions, title) {
   session = {
+    structure: questions.every(q => q.kind === 'structure'),
     questions: questions.map(practiceQuestion), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
     outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
   };
@@ -1571,7 +1574,8 @@ function showQuiz(moveFocus) {
   const { answerFields, choiceSet } = question;
   const selfGraded = question.sampleAnswer || (question.workbook && !question.choices && !answerFields);
   const answerSets = answerFields && [answerFields.map(({ answer }) => answer), ...(question.answerVariants ?? [])];
-  const isCorrect = response => selfGraded ? response === true : choiceSet
+  const isCorrect = response => question.structure ? equivalent(response, question.structure)
+    : selfGraded ? response === true : choiceSet
     ? Array.isArray(response) && response.length === choiceSet.answers.length
       && choiceSet.answers.every(answer => response.includes(answer))
     : answerSets
@@ -1625,7 +1629,7 @@ function showQuiz(moveFocus) {
     const note = question.note ?? explanations[question.id];
     const unordered = question.unorderedFields?.map(index => answerFields[index].label).join('・');
     const orderNote = unordered ? '（' + unordered + 'は順不同）' : question.unorderedAnswers ? '（順不同）' : '';
-    const choice = question.sampleAnswer ?? (choiceSet ? choiceSet.answers.join(' / ') : answerFields
+    const choice = question.compound ?? question.sampleAnswer ?? (choiceSet ? choiceSet.answers.join(' / ') : answerFields
       ? answerSets.map(expected => expected.join(' / ')).join(' または ') + orderNote
       : question.choices?.[question.answer]);
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
@@ -1647,6 +1651,7 @@ function showQuiz(moveFocus) {
     else if (question.applied && question.explanation) {
       explanation.replaceChildren(el('h3', '解説'), el('p', question.explanation));
       explanation.hidden = false;
+      if (question.structure) explanation.prepend(el('strong', '正解の構造　' + question.compound), solution(question.structure));
     }
     else if (!question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
@@ -1680,7 +1685,9 @@ function showQuiz(moveFocus) {
     return pick;
   });
   const unknown = button('分からない', () => submit(-1), 'secondary unknown');
-  const written = selfGraded
+  const written = question.structure
+    ? structureEditor(session.drafts.get(position), graph => session.drafts.set(position, graph), submit)
+    : selfGraded
     ? selfGradedAnswerForm(question, position, submit, unknown)
     : choiceSet
     ? choiceSetForm(choiceSet, position, submit)
@@ -1728,6 +1735,7 @@ function showQuiz(moveFocus) {
     const originalExam = question.kind === 'exam-mark' || question.kind === 'exam-written';
     card.append(originalExam ? examPassage(question.reference, question.prompt, reference) : reference);
   }
+  if (question.structure) card.classList.add('structure-card');
   card.append(written ? written.form : options);
   if (!selfGraded) card.append(unknown);
   card.append(feedback, review, explanation);
@@ -1747,7 +1755,8 @@ function showSummary(moveFocus) {
     summary.append(button('誤答を順に見る（' + missed.length + '問）', () => openResultQuestion(nextWrongIndex(-1)), 'secondary'));
     summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
   }
-  summary.append(button('問題一覧に戻る', () => { location.hash = 'home'; }, 'secondary'));
+  summary.append(button(session.structure ? '構造決定に戻る' : '問題一覧に戻る',
+    () => { location.hash = session.structure ? 'structure' : 'home'; }, 'secondary'));
   const list = el('ol', null, 'results quiz-result-list');
   for (const [index, question] of questions.entries()) {
     const row = el('li', null, 'quiz-result-row');
@@ -1826,404 +1835,50 @@ function showPaperImport(payload, moveFocus) {
     button('成績を見る', () => { location.hash = 'stats'; }, 'secondary')), moveFocus);
 }
 
-let studyNotesRequest;
-let noteEditing;
-const noteEditsByNote = new Map();
-const noteSheetKey = 'review-test-app:note-red-sheet:v1';
-let noteSheetEnabled = true;
-try {
-  noteSheetEnabled = localStorage.getItem(noteSheetKey) !== 'off';
-} catch {
-  // Default to practice mode when storage is unavailable.
-}
-
-function noteLink(label, number) {
-  const link = el('a', label);
-  link.href = number ? '#notes-' + String(number).padStart(2, '0') : '#notes';
-  return link;
-}
-
-function noteSpoiler(answer) {
-  let revealed = false;
-  const mask = '伏字';
-  const blank = el('span', null, 'note-blank');
-  function setRevealed(show) {
-    revealed = show;
-    toggle.textContent = revealed ? answer : mask;
-    toggle.setAttribute('aria-expanded', String(revealed));
-    if (revealed) toggle.removeAttribute('aria-label');
-    else toggle.setAttribute('aria-label', '伏字を表示');
-  }
-  const toggle = button(mask, () => setRevealed(!revealed), 'note-spoiler');
-  blank.append(toggle);
-  const content = el('span');
-  const answerText = el('span', answer, 'note-answer');
-  function setSheet(enabled) {
-    setRevealed(false);
-    content.replaceChildren(enabled ? blank : answerText);
-  }
-  setSheet(noteSheetEnabled);
-  return { content, setSheet };
-}
-
-function appendNoteText(block, text, spoiler, edits, blocks) {
-  const markup = /\|\|([^|\n]+)\|\||\*\*([^*\n]+)\*\*|__([^_\n]+)__/g;
-  const parts = [];
-  let plain = '';
-  function addPart(value, style) {
-    if (!value) return;
-    parts.push({ start: plain.length, end: plain.length + value.length, style });
-    plain += value;
-  }
-  let cursor = 0;
-  for (const match of text.matchAll(markup)) {
-    const [token, answer, bold, underline] = match;
-    addPart(text.slice(cursor, match.index));
-    addPart(answer ?? bold ?? underline, answer !== undefined ? 'red' : underline !== undefined ? 'underline' : 'bold');
-    cursor = match.index + token.length;
-  }
-  addPart(text.slice(cursor));
-
-  const index = blocks.length;
-  const originals = parts.filter(part => part.style === 'red').map(({ start, end }) => ({
-    id: 'original:' + index + ':' + start + ':' + end,
-    block: index, start, end, text: plain.slice(start, end), original: true,
-  }));
-  const masked = [...originals];
-  for (const mask of edits) {
-    if (mask.original) continue;
-    if (mask.block === index && plain.slice(mask.start, mask.end) === mask.text &&
-        !masked.some(other => mask.start < other.end && mask.end > other.start)) {
-      masked.push(mask);
-    }
-  }
-  masked.sort((a, b) => a.start - b.start);
-  const segments = [];
-  blocks.push({ plain, masked, segments, originals });
-  block.dataset.noteBlock = String(index);
-
-  function appendRange(start, end) {
-    for (const part of parts) {
-      const from = Math.max(start, part.start);
-      const to = Math.min(end, part.end);
-      if (from >= to) continue;
-      const node = document.createTextNode(plain.slice(from, to));
-      if (part.style === 'red') {
-        const answer = el('span', null, 'note-answer');
-        answer.append(node);
-        block.append(answer);
-      } else if (part.style) {
-        const strong = el('strong', null, part.style === 'underline' ? 'note-underlined' : undefined);
-        strong.append(node);
-        block.append(strong);
-      } else {
-        block.append(node);
-      }
-      segments.push({ node, start: from });
-    }
-  }
-  cursor = 0;
-  for (const mask of masked) {
-    appendRange(cursor, mask.start);
-    if (mask.original && edits.some(edit => edit.original && edit.id === mask.id && edit.text === mask.text)) {
-      appendRange(mask.start, mask.end);
-    } else {
-      block.append(spoiler(plain.slice(mask.start, mask.end)));
-    }
-    cursor = mask.end;
-  }
-  appendRange(cursor, plain.length);
-}
-
-function noteArticle(note, edits) {
-  const article = el('article', null, 'panel study-note');
-  const spoilers = [];
-  const blocks = [];
-  function spoiler(answer) {
-    const { content, setSheet } = noteSpoiler(answer);
-    spoilers.push(setSheet);
-    return content;
-  }
-  let section = article;
-  let table;
-  for (const line of note.text.split('\n')) {
-    if (line.startsWith('| ') && line.endsWith(' |')) {
-      const head = !table;
-      if (head) {
-        table = el('table', null, 'note-table');
-        section.append(table);
-      }
-      const row = table.insertRow();
-      for (const cell of line.slice(2, -2).split(' | ')) {
-        const column = el(head ? 'th' : 'td');
-        if (head) column.scope = 'col';
-        appendNoteText(column, cell, spoiler, edits, blocks);
-        row.append(column);
-      }
-      continue;
-    }
-    table = undefined;
-    if (!line.trim()) continue;
-    const heading = /^(#{2,3}) (.+)$/.exec(line);
-    if (heading?.[1] === '##') {
-      section = el('section', null, 'note-section');
-      article.append(section);
-    }
-    if (heading) {
-      const title = el('h' + heading[1].length);
-      appendNoteText(title, heading[2], spoiler, edits, blocks);
-      section.append(title);
-      continue;
-    }
-    const block = el('p');
-    if (/^(?:\*\*|__)?(?:[①-㊿●]|[（(][a-z0-9][）)]|[a-zａ-ｚ][)）])/i.test(line)) {
-      block.classList.add('note-item');
-    }
-    appendNoteText(block, line, spoiler, edits, blocks);
-    section.append(block);
-  }
-  return { article, spoilers, blocks };
-}
-
-function noteSheetSwitch(updateSpoilers) {
-  const state = el('span', null, 'note-sheet-state');
-  state.setAttribute('aria-hidden', 'true');
-  const control = button('赤シート', () => {
-    noteSheetEnabled = !noteSheetEnabled;
-    updateSpoilers(noteSheetEnabled);
-    update();
-    try {
-      localStorage.setItem(noteSheetKey, noteSheetEnabled ? 'on' : 'off');
-    } catch {
-      // Keep the chosen mode for navigation within this tab.
-    }
-  }, 'note-sheet');
-  control.setAttribute('role', 'switch');
-  control.append(state);
-  function update() {
-    control.setAttribute('aria-checked', String(noteSheetEnabled));
-    state.textContent = noteSheetEnabled ? 'あり' : 'なし';
-  }
-  update();
-  return control;
-}
-
-function selectedNoteText({ article, blocks }) {
-  const selection = window.getSelection();
-  if (!selection?.rangeCount || selection.isCollapsed) return null;
-  const range = selection.getRangeAt(0);
-  const root = range.commonAncestorContainer;
-  const block = (root instanceof Element ? root : root.parentElement)?.closest('[data-note-block]');
-  if (!block || !article.contains(block)) return null;
-
-  const index = Number(block.dataset.noteBlock);
-  const { plain, masked, segments } = blocks[index];
-  const selected = segments.filter(({ node }) => range.intersectsNode(node));
-  if (!selected.length) return null;
-  const first = selected[0];
-  const last = selected.at(-1);
-  let start = first.start + (range.startContainer === first.node ? range.startOffset : 0);
-  let end = last.start + (range.endContainer === last.node ? range.endOffset : last.node.length);
-  const raw = plain.slice(start, end);
-  const text = raw.trim();
-  if (!text || text !== selection.toString().trim()) return null;
-  start += raw.length - raw.trimStart().length;
-  end = start + text.length;
-  if (masked.some(mask => start < mask.end && end > mask.start)) return null;
-  return { block: index, start, end, text };
-}
-
-function noteView(note) {
-  const storage = 'review-test-app:custom-note-masks:v1:' + note.number;
-  function readMasks() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(storage) ?? '[]');
-      if (Array.isArray(saved)) return saved;
-    } catch {
-      // Keep editing available for the current tab.
-    }
-    return [];
-  }
-  let masks = noteEditsByNote.get(note.number) ?? readMasks();
-  let view = noteArticle(note, masks);
-  let pending = null;
-  const content = el('div', null, 'note-content');
-  content.append(view.article);
-  const controls = el('div', null, 'note-controls');
-  const message = el('p', '本文の語句を選択してください。スマホでは長押しで選択できます。');
-  message.setAttribute('role', 'status');
-  const editor = el('div', null, 'panel note-editor');
-  const list = el('details', null, 'note-custom-list');
-  const rows = el('ul');
-  const listTitle = el('summary');
-  list.append(listTitle, rows);
-  const originalList = el('details', null, 'note-custom-list');
-  const originalTitle = el('summary');
-  const originalRows = el('ul');
-  originalList.append(originalTitle, originalRows);
-  list.hidden = true;
-  originalList.hidden = true;
-  editor.hidden = true;
-
-  function setPending(value, label) {
-    pending = value;
-    add.disabled = !value;
-    message.textContent = label;
-  }
-  function save(next, label) {
-    masks = next;
-    try {
-      localStorage.setItem(storage, JSON.stringify(masks));
-      noteEditsByNote.delete(note.number);
-    } catch {
-      noteEditsByNote.set(note.number, masks);
-      label += ' このタブを開いている間だけ保持します。';
-    }
-    window.getSelection()?.removeAllRanges();
-    view = noteArticle(note, masks);
-    content.replaceChildren(view.article);
-    updateList();
-    setPending(null, label);
-  }
-  function currentMasks() {
-    return noteEditsByNote.get(note.number) ?? readMasks();
-  }
-  function updateList() {
-    const added = masks.filter(mask => !mask.original);
-    listTitle.textContent = '追加した伏字（' + added.length + '件）';
-    rows.replaceChildren();
-    for (const mask of added) {
-      const item = el('li');
-      const remove = button('削除', () => {
-        save(currentMasks().filter(value => value.id !== mask.id), '伏字を削除しました。');
-        listTitle.focus();
-      }, 'secondary');
-      remove.setAttribute('aria-label', '「' + mask.text + '」の伏字を削除');
-      item.append(el('span', mask.text), remove);
-      rows.append(item);
-    }
-    if (!added.length) rows.append(el('li', '追加した伏字はありません。'));
-    updateOriginals();
-  }
-  function updateOriginals() {
-    const originals = view.blocks.flatMap(block => block.originals);
-    originalTitle.textContent = '元からある伏字（' + originals.length + '件）';
-    originalRows.replaceChildren();
-    for (const mask of originals) {
-      const removed = masks.some(edit => edit.original && edit.id === mask.id && edit.text === mask.text);
-      const action = removed ? '戻す' : '外す';
-      const control = button(action, () => {
-        const latest = currentMasks().filter(edit => edit.id !== mask.id);
-        if (!removed) latest.push(mask);
-        save(latest, removed ? '元の伏字に戻しました。' : '元の伏字を外しました。');
-        originalRows.querySelector('[data-original-mask="' + mask.id + '"]')?.focus({ preventScroll: true });
-      }, 'secondary');
-      control.dataset.originalMask = mask.id;
-      control.setAttribute('aria-label', '「' + mask.text + '」の伏字を' + action);
-      const label = el('span', mask.text);
-      if (originals.some(other => other.id !== mask.id && other.text === mask.text)) {
-        const { plain } = view.blocks[mask.block];
-        const excerpt = plain.slice(Math.max(0, mask.start - 10), mask.end + 10);
-        label.append(el('small', excerpt, 'note-mask-context'));
-        control.setAttribute('aria-label', '「' + excerpt + '」の伏字を' + action);
-      }
-      const item = el('li');
-      item.append(label, control);
-      originalRows.append(item);
-    }
-  }
-  const add = button('選択箇所を伏字に', () => {
-    if (!pending) return;
-    const latest = currentMasks();
-    const { block, start, end } = pending;
-    if (latest.some(mask => mask.block === block && start < mask.end && end > mask.start)) {
-      save(latest, 'その箇所にはすでに伏字があります。');
-      return;
-    }
-    save([...latest, { ...pending, id: crypto.randomUUID() }], '伏字を追加しました。');
-  });
-  add.disabled = true;
-  function setEditing(editing) {
-    noteEditing?.abort();
-    editor.hidden = !editing;
-    list.hidden = !editing;
-    originalList.hidden = !editing;
-    edit.setAttribute('aria-expanded', String(editing));
-    content.classList.toggle('note-editing', editing);
-    setPending(null, '本文の語句を選択してください。スマホでは長押しで選択できます。');
-    if (!editing) return;
-    noteEditing = new AbortController();
-    document.addEventListener('selectionchange', () => {
-      // Mobile browsers can collapse the selection as the Add button is tapped.
-      if (window.getSelection()?.isCollapsed) return;
-      const picked = selectedNoteText(view);
-      setPending(picked, picked ? '選択中「' + picked.text + '」' : '元の赤字や追加済みの伏字を含まない、同じ段落内の語句を選択してください。');
-    }, { signal: noteEditing.signal });
-  }
-  const edit = button('自分の伏字を編集', () => setEditing(editor.hidden), 'secondary');
-  edit.setAttribute('aria-expanded', 'false');
-  const close = button('完了', () => {
-    setEditing(false);
-    edit.focus({ preventScroll: true });
-  }, 'secondary');
-  const actions = el('div', null, 'note-edit-actions');
-  actions.append(add, close);
-  editor.append(message, actions);
-  controls.append(noteSheetSwitch(enabled => {
-    for (const setSheet of view.spoilers) setSheet(enabled);
-  }), edit);
-  updateList();
-  return [controls, originalList, list, content, editor];
-}
-
-async function showStudyNotes(page, moveFocus) {
+function showStructures(moveFocus) {
   const body = el('div', null, 'roomy');
-  const status = el('p', 'まとめを読み込み中…', 'muted');
-  status.setAttribute('role', 'status');
-  body.append(status);
-  render(body, moveFocus);
-  try {
-    studyNotesRequest ??= fetch('./study-notes.json?v=6').then(response => {
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-      return response.json();
-    }).catch(error => {
-      studyNotesRequest = undefined;
-      throw error;
+  const all = structureSets.flatMap(s => s.questions);
+  body.append(heading('構造決定', '大学入試の解説を参考にした自作問題。原子のつながりと結合の種類を採点します。'));
+  const list = el('div', null, 'stack');
+  const [label, level] = select('難易度', [['all', 'すべて'], ['中', '中難度'], ['高', '高難度']], 'all');
+  const [filterLabel, field] = select('出題条件', [['all','すべて'], ['missed','前回不正解'], ['ever','一度でも不正解'], ['new','未回答']], 'all');
+  const controls = el('div', null, 'controls');
+  controls.append(label, filterLabel);
+  const status = el('div', null, 'row');
+  status.setAttribute('role','status');
+  function update() {
+    const picks = all.filter(q => {
+      if (level.value !== 'all' && q.level !== level.value) return false;
+      const stats = count(q);
+      return field.value === 'all' || (field.value === 'new' && !stats.attempts)
+        || (field.value === 'missed' && stats.lastCorrect === false)
+        || (field.value === 'ever' && stats.attempts > stats.correct);
     });
-    const notes = await studyNotesRequest;
-    if (location.hash.slice(1) !== page || !body.isConnected) return;
-    const note = notes.find(item => page === 'notes-' + String(item.number).padStart(2, '0'));
-    if (note) {
-      const header = heading(String(note.number).padStart(2, '0') + ' ' + note.title, note.subject + ' · ' + note.chapter);
-      const links = el('div', null, 'note-pagination');
-      const index = notes.indexOf(note);
-      if (index > 0) links.append(noteLink('前のまとめ', notes[index - 1].number));
-      if (index + 1 < notes.length) links.append(noteLink('次のまとめ', notes[index + 1].number));
-      body.replaceChildren(noteLink('まとめ一覧に戻る'), header, ...noteView(note), links);
-      return;
-    }
-    const groups = new Map();
-    for (const item of notes) {
-      const key = item.subject + ' · ' + item.chapter;
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(item);
-    }
-    body.replaceChildren(heading('公共・政治経済のまとめ', '赤シートで赤字を隠せます。伏字をタップすると答えを確認できます。'));
-    for (const [label, items] of groups) {
-      const group = el('details', null, 'panel note-group');
-      group.append(el('summary', label + '（' + items.length + 'テーマ）'));
-      const list = el('ul', null, 'note-links');
-      for (const item of items) {
-        const row = el('li');
-        row.append(noteLink(String(item.number).padStart(2, '0') + ' ' + item.title, item.number));
-        list.append(row);
+    const start = button('まとめて練習', () => openQuiz(picks,'構造決定'));
+    start.disabled = !picks.length;
+    status.replaceChildren(el('strong', picks.length+'問'), start);
+    list.replaceChildren();
+    for (const section of structureSets) {
+      const questions = section.questions.filter(q => picks.includes(q));
+      if (!questions.length) continue;
+      const group = el('details',null,'section-group catalog-group');
+      const head = el('summary');
+      head.append(el('strong',section.title),catalogProgress(questions,section.title));
+      group.append(head);
+      for (const q of questions) {
+        const stats = count(q);
+        const mark = stats.attempts ? (stats.lastCorrect ? '前回正解' : '前回不正解') : '未回答';
+        group.append(button('問'+q.number+'　'+q.prompt.split('　')[0]+' ・ '+q.level+'難度　'+mark,
+          () => openQuiz([q],section.title),'section-link'));
       }
-      group.append(list);
-      body.append(group);
+      group.append(button('この大学の'+questions.length+'問を練習', () => openQuiz(questions,section.title),'secondary'));
+      list.append(group);
     }
-  } catch {
-    if (body.isConnected) status.replaceWith(el('p', 'まとめを読み込めませんでした。'), button('再試行', () => showStudyNotes(page, true)));
   }
+  level.onchange = field.onchange = update;
+  update();
+  body.append(panel(catalogProgress(all,'構造決定'),controls,status),list);
+  render(body,moveFocus);
 }
 
 let ankiView;
@@ -2253,12 +1908,11 @@ function showAnki(moveFocus, stats) {
 }
 
 function route(moveFocus) {
-  noteEditing?.abort();
   ankiView?.abort();
   const page = location.hash.slice(1);
-  const isNotes = page === 'notes' || /^notes-\d{2}$/.test(page);
-  const navPage = isNotes ? 'notes' : ['stats', 'stats-anki'].includes(page) ? 'stats' : 'home';
-  for (const name of ['home', 'notes', 'stats']) {
+  const isStructure = page === 'structure' || (page === 'quiz' && session?.structure);
+  const navPage = isStructure ? 'structure' : ['stats', 'stats-anki'].includes(page) ? 'stats' : 'home';
+  for (const name of ['home', 'structure', 'stats']) {
     const nav = document.querySelector('#nav-' + name);
     if (name === navPage) nav.setAttribute('aria-current', 'page');
     else nav.removeAttribute('aria-current');
@@ -2267,7 +1921,7 @@ function route(moveFocus) {
   else if (banksStatus === 'loading') render(el('p', '問題を読み込み中…'), moveFocus);
   else if (banksStatus === 'failed') render(panel(heading('問題を読み込めませんでした'), button('再読み込み', () => location.reload())), moveFocus);
   else if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
-  else if (isNotes) void showStudyNotes(page, moveFocus);
+  else if (page === 'structure') showStructures(moveFocus);
   else if (page === 'stats') showStats(moveFocus);
   else if (page === 'quiz' && session) showQuiz(moveFocus);
   else showHome(moveFocus);
@@ -2331,6 +1985,7 @@ async function initialize() {
           // The original bank is usable even if the supplementary file is unavailable.
         }
       }
+      if (bank.id === 'chemistry') loaded.push(...structureSets);
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       sectionsBySubject.set(bank.id, loaded);
       if (themeSections?.length) {
@@ -2354,7 +2009,7 @@ async function initialize() {
     banksStatus = 'ready';
     if (!isAnkiPage(location.hash)) route(false);
     if (syncSettings()) void requestSync().then(success => {
-      if (success && location.hash !== '#quiz' && !isAnkiPage(location.hash) && !location.hash.startsWith('#notes')) route(false);
+      if (success && location.hash !== '#quiz' && !isAnkiPage(location.hash)) route(false);
     });
     window.addEventListener('online', () => { void requestSync(); });
     document.addEventListener('visibilitychange', updateQuizTimer);
@@ -2364,7 +2019,7 @@ async function initialize() {
       if (event.key !== storageKey || storageFailed) return;
       try {
         updateHistory(readHistory());
-        if (location.hash !== '#quiz' && !isAnkiPage(location.hash) && !location.hash.startsWith('#notes')) route(false);
+        if (location.hash !== '#quiz' && !isAnkiPage(location.hash)) route(false);
       } catch {
         storageFailed = true;
         document.querySelector('#storage-warning').hidden = false;
