@@ -2037,7 +2037,7 @@ async function initialize() {
           for (const q of section.questions) q.difficulty = chemistryLevels[q.id];
         }
         try {
-          const response = await fetch('./chemistry-toshin-qa.json?v=1');
+          const response = await fetch('./chemistry-toshin-qa.json?v=2');
           if (!response.ok) throw new Error('HTTP ' + response.status);
           const supplemental = await response.json();
           loaded.push(...supplemental.sections);
