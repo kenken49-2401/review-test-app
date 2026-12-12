@@ -118,14 +118,6 @@ input[type="password"] { width: 100%; min-height: 44px; border: 1px solid var(--
 .section-topic[open] { padding-bottom: 10px; }
 .section-link { display: grid; gap: 6px; text-align: left; width: 100%; padding: 13px 14px; border: 1px solid var(--line); border-radius: 13px; background: var(--white); color: var(--ink); }
 .section-link:hover { border-color: var(--accent); }
-.accuracy-bar { display: block; width: 100%; height: 8px; appearance: none; border: 0; border-radius: 5px; background: var(--line); }
-.accuracy-bar[data-band="high"] { --accuracy-fill: #5da628; }
-.accuracy-bar[data-band="middle"] { --accuracy-fill: #d98c08; }
-.accuracy-bar[data-band="low"] { --accuracy-fill: #c03540; }
-meter.accuracy-bar { --accuracy-track: color-mix(in srgb, var(--accuracy-fill) 18%, var(--line)); background: var(--accuracy-track, var(--line)); }
-.accuracy-bar::-webkit-meter-bar { background: var(--accuracy-track, var(--line)); border: 0; border-radius: 5px; }
-.accuracy-bar::-webkit-meter-optimum-value { background: var(--accuracy-fill); border-radius: 5px; }
-.accuracy-bar::-moz-meter-bar { background: var(--accuracy-fill); border-radius: 5px; }
 .section-link strong, .stat-name { overflow-wrap: anywhere; }
 .related-atlases { flex-wrap: wrap; justify-content: center; }
 .related-atlases a { color: var(--accent-dark); font-size: .9rem; text-decoration: underline; text-underline-offset: 3px; }
@@ -436,3 +428,41 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
   font-weight: 750;
   white-space: nowrap;
 }
+
+/* Score dashboard */
+.score-page, .score-progress, .daily { display:grid; gap:12px; grid-template-columns:minmax(0,1fr); }
+.score-page { font-variant-numeric:tabular-nums; }
+.score-page h1 { font-size:1.45rem; }
+.score-page .panel { padding:14px 16px; border-radius:14px; }
+.daily select { width:auto; max-width:52%; }
+.daily input, .daily select, .daily .secondary { min-height:36px; padding:4px 8px; border:1px solid var(--line); border-radius:8px; color:var(--ink); background:var(--white); }
+.daily input { min-width:0; flex:1; }
+.daily .secondary:disabled { color:var(--muted); }
+.day-metrics { display:grid; grid-template-columns:1fr 1.35fr 1fr; text-align:center; }
+.day-metrics > div + div { border-left:1px solid var(--line); }
+.day-metrics strong { display:block; font-size:clamp(1.05rem,4.8vw,1.5rem); color:var(--accent-dark); }
+.day-metrics span, .daily .muted, .daily details, .score-sync > summary { color:var(--muted); font-size:.82rem; }
+.daily .muted { text-align:center; }
+.day-chart { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:2px; }
+.day-bar { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:3px; color:var(--muted); background:transparent; border:0; border-radius:8px; padding:6px 0; font-size:.75rem; }
+.day-bar b { color:var(--ink); }
+.day-bar span:first-of-type { width:44%; border-radius:4px 4px 0 0; min-height:2px; background:var(--accent-fill); }
+.day-bar[aria-pressed=true], .day-bar:hover { background:var(--accent-soft); color:var(--accent-dark); }
+.day-bar[aria-pressed=true] span:first-of-type { background:var(--accent); }
+.daily summary, .score-sync > summary { padding:3px; }
+.score-fields { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:10px; }
+.score-fields label,.score-fields select { min-width:0; max-width:100%; }
+.score-overview { display:grid; gap:5px; font-size:.92rem; }
+.stats-list summary { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:8px; min-height:46px; margin:0; border-top:1px solid var(--line); font-size:.92rem; overflow-wrap:anywhere; }
+.stats-list summary::-webkit-details-marker { display:none; }
+.stats-list summary::before { content:'›'; font-size:1.25rem; color:var(--accent); }
+.stats-list details[open] > summary::before { transform:rotate(90deg); }
+.stats-list small { color:var(--muted); font-weight:500; }
+.score-section { margin-left:14px; }
+.score-section h2 { font-size:.88rem; font-weight:500; }
+.score-section .result-row { font-size:.84rem; padding:8px 0; }
+.score-section .muted { flex-shrink:0; }
+.date-nav { gap:6px; }
+.date-nav button { min-width:36px; }
+.date-nav [aria-label] { font-size:1.3rem; line-height:1; }
+.score-section .results { gap:0; }

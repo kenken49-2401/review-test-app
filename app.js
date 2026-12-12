@@ -1,9 +1,10 @@
+import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=3';
 import structureSets from './structure-sets.mjs?v=1';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs?v=4';
+  syncHistory, syncSettings } from './github-sync.mjs?v=5';
 
 import { englishExplanation } from './english-explanation.mjs?v=1';
 
@@ -280,7 +281,7 @@ function aggregate(questions) {
   return { ...total, percent: accuracy({ correct: total.correct, attempts: questions.length }) ?? 0 };
 }
 
-function record(question, correct) {
+function record(question, correct, ms) {
   let local = localHistory;
   if (!storageFailed) {
     try {
@@ -290,12 +291,16 @@ function record(question, correct) {
     }
   }
   const previous = local[question.id];
+  const now = new Date();
+  const days = { ...previous?.days };
+  addDay(days, dayKey(now), [1, Number(correct), ms]);
   local[question.id] = {
     ...previous,
+    days,
     attempts: (previous?.attempts ?? 0) + 1,
     correct: (previous?.correct ?? 0) + Number(correct),
     lastCorrect: correct,
-    lastAt: Date.now(),
+    lastAt: now.getTime(),
   };
   saveHistory(local);
 }
@@ -381,15 +386,6 @@ function progressBar(value, maximum, label) {
   bar.max = maximum;
   bar.value = value;
   bar.setAttribute('aria-label', label);
-  return bar;
-}
-
-function sectionAccuracyBar(percent, title) {
-  const bar = el('meter', null, 'accuracy-bar');
-  bar.max = 100;
-  bar.value = percent;
-  bar.dataset.band = percent >= 90 ? 'high' : percent >= 80 ? 'middle' : 'low';
-  bar.setAttribute('aria-label', title + ' の正答率');
   return bar;
 }
 
@@ -712,44 +708,157 @@ function showHome(moveFocus) {
   render(body, moveFocus);
 }
 
-function showStats(moveFocus) {
-  const body = el('div', null, 'roomy');
-  body.append(heading('成績', '全体とセクションの正答率は、全問題のうち一度でも正解した問題の割合です。'));
-  body.append(ankiSourceLink(true), subjectPicker());
-  body.append(studyOverview(sections.flatMap(section => section.questions)));
-  body.append(syncSettingsPanel());
-  const groups = sectionGroups();
-  const [rangeLabel, range] = select('セクションを絞り込む', [['all', 'すべて'], ...sectionScopeOptions(groups)], 'all');
-  const list = el('div', null, 'roomy stats-list');
-  function showSections() {
-    list.replaceChildren();
-    for (const section of groups.flatMap(([, items]) => orderedCatalogSections(items))) {
-      if (range.value !== 'all' && section.id !== range.value) continue;
-      const stats = aggregate(section.questions);
-      const caption = el('div', null, 'row');
-      caption.append(el('h2', section.title), el('strong', stats.percent + '%'));
-      const details = el('details');
-      details.append(el('summary', '問題別の成績'));
-      details.addEventListener('toggle', () => {
-        if (!details.open || details.querySelector('ul')) return;
-        const results = el('ul', null, 'results');
-        for (const question of section.questions) {
-          const current = count(question);
-          const row = el('li', null, 'row result-row');
-          const name = levelText(question) + (question.label || question.prompt);
-          row.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
-            ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
-          results.append(row);
-        }
-        details.append(results);
-      });
-      list.append(panel(caption, el('p', '回答済み ' + stats.answered + ' / ' + section.questions.length + '問', 'muted'),
-        sectionAccuracyBar(stats.percent, section.title), details));
+function dailyPanel(previous) {
+  const card = el('section', null, 'panel daily');
+  const head = el('div', null, 'row');
+  const [, scope] = select('', [['all', '全教科'], ...subjectBanks.filter(b => sectionsBySubject.has(b.id))
+    .map(b => [b.id, b.title])], previous?.querySelector('select').value ?? 'all');
+  scope.setAttribute('aria-label', '日別の教科');
+  head.append(el('h2', '日別の記録'), scope);
+  const date = el('input');
+  date.type = 'date';
+  date.setAttribute('aria-label', '記録の日付');
+  date.max = dayKey(new Date());
+  date.value = previous?.querySelector('input').value || date.max;
+  const today = button('今日', () => { date.value = date.max; refresh(); }, 'secondary');
+  const nav = el('div', null, 'row');
+  function shiftWeek(offset, label) {
+    const move = button(offset < 0 ? '‹' : '›', () => {
+      const target = new Date(date.value + 'T12:00:00');
+      target.setDate(target.getDate() + offset);
+      date.value = dayKey(target) > date.max ? date.max : dayKey(target);
+      refresh();
+    }, 'secondary');
+    move.setAttribute('aria-label', label);
+    return move;
+  }
+  const forward = shiftWeek(7, '次の7日間');
+  nav.classList.add('date-nav');
+  nav.append(shiftWeek(-7, '前の7日間'), date, forward, today);
+  const metrics = el('div', null, 'day-metrics');
+  metrics.setAttribute('aria-live', 'polite');
+  const chart = el('div', null, 'day-chart');
+  const detail = el('p', '', 'muted');
+  const note = el('details');
+  note.append(el('summary', '集計方法'), el('p', '計測開始後の通常クイズが対象です。端末の日付で採点日に集計し、解き直しも1回に数えます。解答時間は出題から回答または模範解答の表示まで。画面を離れた時間は除きます。Ankiの記録は別集計です。'));
+  card.append(head, nav, metrics, detail, chart, note);
+  let days;
+  function loadDays() {
+    const entries = scope.value === 'all' ? Object.values(history)
+      : [...new Set(sectionsBySubject.get(scope.value).flatMap(s => s.questions.map(q => q.id)))].map(id => history[id]);
+    days = summarizeDays(entries);
+    refresh();
+  }
+  function refresh(keepWeek = false) {
+    if (!date.value || !date.validity.valid) date.value = date.max;
+    const key = date.value;
+    const d = days[key];
+    today.disabled = key === date.max;
+    forward.disabled = today.disabled;
+    metrics.replaceChildren();
+    for (const [label, value] of [
+      ['解いた問題', (d?.unique ?? 0) + '問'],
+      ['解答時間', d ? formatQuizDuration(Math.round(d.ms / 1000)) : '—'],
+      ['正答率', d ? rate(d) : '—'],
+    ]) {
+      const metric = el('div');
+      metric.append(el('span', label), el('strong', value));
+      metrics.append(metric);
     }
+    detail.textContent = d ? '正解 ' + d.correct + ' / ' + d.attempts + '回（解き直し込み） · 平均 ' +
+      (d.ms / d.attempts / 1000).toFixed(1) + '秒' : 'この日の回答記録はありません';
+    if (!keepWeek) {
+      chart.replaceChildren();
+      const end = new Date(key + 'T12:00:00');
+      const dates = Array.from({length: 7}, (_, i) => {
+        const day = new Date(end);
+        day.setDate(end.getDate() - 6 + i);
+        return day;
+      });
+      const max = Math.max(1, ...dates.map(day => days[dayKey(day)]?.unique ?? 0));
+      for (const day of dates) {
+        const id = dayKey(day);
+        const n = days[id]?.unique ?? 0;
+        const bar = button('', () => { date.value = id; refresh(true); }, 'day-bar');
+        bar.dataset.day = id;
+        bar.setAttribute('aria-label', id + ' ' + n + '問');
+        const fill = el('span');
+        fill.style.height = (n / max * 44) + 'px';
+        bar.append(el('b', String(n)), fill, el('span', (day.getMonth()+1) + '/' + day.getDate()));
+        chart.append(bar);
+      }
+    }
+    for (const bar of chart.children) bar.setAttribute('aria-pressed', String(bar.dataset.day === key));
+  }
+  date.addEventListener('change', () => refresh());
+  scope.addEventListener('change', loadDays);
+  loadDays();
+  return card;
+}
+
+function showStats(moveFocus) {
+  const body = el('div', null, 'score-page');
+  const top = el('div', null, 'row');
+  top.append(heading('成績'), ankiSourceLink(true));
+  const sync = el('details', null, 'score-sync');
+  sync.append(el('summary', 'GitHub同期 · ' + (syncSettings() ? '接続中' : '設定')), syncSettingsPanel());
+  const block = el('section', null, 'panel score-progress');
+  const fields = el('div', null, 'score-fields');
+  const groups = sectionGroups();
+  const [rangeLabel, range] = select('範囲', [['all', 'すべて'], ...sectionScopeOptions(groups)], 'all');
+  fields.append(subjectPicker(), rangeLabel);
+  const list = el('div', null, 'stats-list');
+  const summary = el('div', null, 'score-overview');
+  block.append(el('h2', '教科別の進捗'), fields, summary, list);
+  function caption(title, questions, tag) {
+    const stats = aggregate(questions);
+    const line = el('summary');
+    line.append(el(tag, title), el('small', stats.correct + ' / ' + questions.length + '問'));
+    return line;
+  }
+  function sectionRow(section) {
+    const details = el('details', null, 'score-section');
+    details.append(caption(section.title, section.questions, 'h2'));
+    details.addEventListener('toggle', () => {
+      if (!details.open || details.querySelector('ul')) return;
+      const results = el('ul', null, 'results');
+      const stats = aggregate(section.questions);
+      details.append(el('small', '正解済み ' + stats.percent + '% · 回答済み ' + stats.answered + '問', 'muted'));
+      for (const question of section.questions) {
+        const current = count(question);
+        const row = el('li', null, 'row result-row');
+        const name = levelText(question) + (question.label || question.prompt || '問題 ' + question.number);
+        row.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
+          ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
+        results.append(row);
+      }
+      details.append(results);
+    });
+    return details;
+  }
+  function showSections() {
+    const filtered = range.value !== 'all';
+    list.replaceChildren();
+    const ids = new Map();
+    for (const [name, items] of groups) {
+      const selected = orderedCatalogSections(items).filter(s => !filtered || s.id === range.value);
+      if (!selected.length) continue;
+      const questions = [...new Map(selected.flatMap(s => s.questions.map(q => [q.id, q]))).values()];
+      for (const q of questions) ids.set(q.id, q);
+      const group = el('details', null, 'score-group');
+      group.append(caption(name, questions, 'strong'), ...selected.map(sectionRow));
+      group.open = filtered;
+      if (filtered) group.querySelector('details').open = true;
+      list.append(group);
+    }
+    const total = aggregate([...ids.values()]);
+    summary.replaceChildren(el('strong', '正解済み ' + total.correct + ' / ' + ids.size + '問（' + total.percent + '%）'),
+      progressBar(total.correct, Math.max(1, ids.size), '正解済みの割合'),
+      el('small', '回答済み ' + total.answered + '問 · 一度でも正解した問題を集計', 'muted'));
   }
   range.addEventListener('change', showSections);
   showSections();
-  body.append(rangeLabel, list);
+  body.append(top, dailyPanel(app.querySelector('.daily')), sync, block);
   render(body, moveFocus);
 }
 
@@ -885,7 +994,7 @@ function openQuiz(questions, title) {
   session = {
     structure: questions.every(q => q.kind === 'structure'),
     questions: questions.map(practiceQuestion), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
-    outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
+    solveTime: new Map(), revealed: new Set(), solving: null, outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
   };
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
@@ -907,6 +1016,13 @@ function updateQuizTimer() {
   const running = visible && session.answers.size < session.questions.length
     && document.visibilityState === 'visible' && document.hasFocus();
   const now = performance.now();
+  // Charge the interval to the position displayed before any navigation.
+  if (session.solving) {
+    const { index, start } = session.solving;
+    session.solveTime.set(index, (session.solveTime.get(index) ?? 0) + now - start);
+  }
+  session.solving = running && !session.answers.has(session.position) && !session.revealed.has(session.position)
+    ? { index: session.position, start: now } : null;
   if (running) {
     session.activeSince ??= now;
     quizTimerInterval ??= window.setInterval(updateQuizTimer, 250);
@@ -1167,6 +1283,8 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (check.disabled) return;
+    session.revealed.add(position);
+    updateQuizTimer();
     input.disabled = true;
     check.disabled = true;
     grades.hidden = false;
@@ -1506,8 +1624,8 @@ const diagrams = {
 function recordQuizAnswer(question, position, response, correct) {
   session.answers.set(position, response);
   session.outcomes.set(position, correct);
-  if (session.answers.size === session.questions.length) updateQuizTimer();
-  record(question, correct);
+  updateQuizTimer();
+  record(question, correct, Math.round(session.solveTime.get(position) ?? 0));
   session.correct += Number(correct);
   if (!correct) session.missed.push(question);
 }

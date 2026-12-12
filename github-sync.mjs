@@ -1,3 +1,4 @@
+import { mergeDays } from './daily.mjs?v=1';
 const api = 'https://api.github.com/repos/kenken49-2401/review-test-app/contents/history.json';
 const branch = 'study-history';
 const configKey = 'review-test-app:github-session:v1';
@@ -84,7 +85,7 @@ export function deviceHistory(local, paper) {
   for (const [id, entry] of Object.entries(local)) {
     // Structure and Toshin questions use their original q-prefixed IDs.
     const trackedQuestion = id.startsWith('s') || /^q-(?:structure|toshin-qa)-\d+-\d+$/.test(id);
-    if (!trackedQuestion || !Number.isInteger(entry?.attempts) || entry.attempts < 1) continue;
+    if (!(trackedQuestion || (entry?.days && id.startsWith('q-toshin-'))) || !Number.isInteger(entry?.attempts) || entry.attempts < 1) continue;
     const paperEntry = subtractPaper && paper.results[id];
     const attempts = entry.attempts - Number(Boolean(paperEntry));
     if (attempts > 0) {
@@ -93,6 +94,7 @@ export function deviceHistory(local, paper) {
         correct: entry.correct - (paperEntry ? paperEntry.correct : 0),
         lastCorrect: entry.lastCorrect,
         lastAt: entry.lastAt ?? 1,
+        ...(entry.days && { days: entry.days }),
         ...(entry.review && { review: entry.review }),
       };
     }
@@ -118,6 +120,7 @@ export function combinedHistory(local, remote, id) {
         correct: (previous?.correct ?? 0) + entry.correct,
         lastCorrect: latest.lastCorrect,
         lastAt: latest.lastAt ?? 0,
+        ...((entry.days || previous?.days) && { days: mergeDays(previous?.days, entry.days) }),
         ...(review && { review }),
       };
     }
