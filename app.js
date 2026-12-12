@@ -790,10 +790,13 @@ function syncSettingsPanel() {
 
 function openSection(section) {
   const { questions, title } = section;
-  const lastMissed = questions.filter(question => count(question).lastCorrect === false);
+  const lastMissed = questions.filter(question => {
+    const { attempts, lastCorrect } = count(question);
+    return attempts === 0 || lastCorrect === false;
+  });
   const everMissed = questions.filter(question => {
     const { attempts, correct } = count(question);
-    return attempts > correct;
+    return attempts === 0 || attempts > correct;
   });
   const dialog = el('dialog', null, 'panel stack section-start');
   const heading = el('h2', title + ' の練習方法');
@@ -810,8 +813,8 @@ function openSection(section) {
     return control;
   }
   dialog.append(heading,
-    practiceOption('前回不正解', lastMissed, lastMissed.length ? 'primary' : 'secondary'),
-    practiceOption('一度でも不正解', everMissed, 'secondary'),
+    practiceOption('前回不正解または未回答', lastMissed, lastMissed.length ? 'primary' : 'secondary'),
+    practiceOption('一度以上不正解または未回答', everMissed, 'secondary'),
     practiceOption('すべて', questions, lastMissed.length ? 'secondary' : 'primary'),
     button('戻る', () => dialog.close(), 'secondary'));
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
