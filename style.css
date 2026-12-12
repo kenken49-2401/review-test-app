@@ -481,3 +481,7 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .order-line button { padding:6px 10px; }
 .order-selected { min-height:60px; background:var(--paper); padding:8px; border-radius:10px; }
 .exam-fields .controls > label:only-child { grid-column:1/-1; }
+
+.integral-image { display:block; max-width:100%; height:auto; background:white; padding:8px; border-radius:8px; box-sizing:border-box; }
+.integral-keys { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0; }
+.integral-keys button { flex:1 0 auto; padding:6px 9px; min-height:40px; font-size:16px; }

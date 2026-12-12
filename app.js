@@ -1,3 +1,5 @@
+import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=1';
+let integrals;
 import { vocabularyTests } from './vocabulary-tests.mjs?v=1';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=1';
@@ -69,7 +71,7 @@ const civicsCollections = ['教科書', '教科書・共通テスト型演習', 
 const collectionOrder = {
   english: ['鉄壁', '鉄壁 確認テスト', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
   chemistry: ['暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
-  mathematics: ['共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
+  mathematics: [integralTitle, '共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
     '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
   'politics-economics': civicsCollections,
@@ -704,7 +706,20 @@ function showHome(moveFocus) {
     link.href = 'https://kenken49-2401.github.io/anki-synchronizer/' + path;
     related.append(link);
   }
-  body.append(heading('一問一答クイズ'), ankiSourceLink(false), subjectPicker(), studyOverview(all), tools, bySection);
+  body.append(heading('一問一答クイズ'), ankiSourceLink(false), subjectPicker());
+  const saved = integrals && readRun(integrals.questions);
+  if (saved) body.append(button('積分を再開（第' + saved.questions[saved.position].number + '問・採点済み' + saved.answers.size + '問）', () => {
+    activeSubject = 'mathematics';
+    sections = sectionsBySubject.get(activeSubject);
+    practiceScope = null;
+    openQuiz(saved.questions, saved.title, null, saved);
+  }));
+  if (activeSubject === 'mathematics') {
+    if (integrals) body.append(button('積分100問を始める', () => openQuiz(integrals.questions, integralTitle), saved ? 'secondary' : 'primary'),
+      el('p','積分だけの練習は、このブラウザに途中の式と進み具合を1回分保存できます。','muted'));
+    else body.append(el('p','積分100問を読み込めませんでした。再読み込みしてください。','warning'));
+  }
+  body.append(studyOverview(all), tools, bySection);
   if (activeSubject === 'english') body.append(related);
   render(body, moveFocus);
 }
@@ -1019,13 +1034,28 @@ function practiceQuestion(question) {
   return { ...base, prompt, answer, explanation, originalQuestion: base };
 }
 
-function openQuiz(questions, title, fromProgress = null) {
+function saveIntegralDraft() {
+  if (!session?.integralRun) return true;
+  updateQuizTimer();
+  const ok = saveRun(session);
+  if (!ok && !session.warned) {
+    session.warned = true;
+    alert('積分の途中保存ができません。ブラウザの空き容量と保存設定を確認してください。');
+  }
+  return ok;
+}
+
+function openQuiz(questions, title, fromProgress = null, resume = null) {
+  const integralRun = !fromProgress && questions.length > 0 && questions.every(q => q.integral);
+  if (integralRun && !resume && readRun(integrals.questions) && !confirm('保存中の積分を新しい練習で置き換えますか？ 採点済みの成績は残ります。')) return;
   session = {
     fromProgress,
     structure: questions.every(q => q.kind === 'structure'),
     questions: questions.map(q => fromProgress && !q.shuffleChoices ? q : practiceQuestion(q)), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
     solveTime: new Map(), revealed: new Set(), solving: null, outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
+    integralRun, ...resume,
   };
+  saveIntegralDraft();
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
 }
@@ -1108,6 +1138,7 @@ function progressReturn() {
 
 function moveQuiz(offset) {
   session.position += offset;
+  saveIntegralDraft();
   showQuiz(true);
   window.scrollTo(0, 0);
 }
@@ -1332,7 +1363,13 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
   fieldset.append(el('legend', '記述式・自己採点'), label, answerActions);
   const example = el('section', null, 'explanation stack');
   example.hidden = true;
-  if (question.workbook) showWorkbookExplanation(example, question);
+  if (question.integral) {
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.placeholder = '例　(x²+1)/2 + C';
+    fieldset.insertBefore(mathKeys(input,button,el),answerActions);
+    solutionPanel(example,question,el);
+  } else if (question.workbook) showWorkbookExplanation(example, question);
   else example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
   if (hasExplanation) example.append(el('h3', '解説'), el('p', question.explanation));
   if (question.provenance) {
@@ -1356,11 +1393,15 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
   grades.append(button('正解として記録', () => submit(true)),
     button('不正解として記録', () => submit(false), 'secondary'));
   example.append(grades);
-  input.addEventListener('input', () => session.drafts.set(position, input.value));
+  input.addEventListener('input', () => {
+    session.drafts.set(position, input.value);
+    saveIntegralDraft();
+  });
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (check.disabled) return;
     session.revealed.add(position);
+    saveIntegralDraft();
     updateQuizTimer();
     input.disabled = true;
     check.disabled = true;
@@ -1368,6 +1409,10 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
     example.hidden = false;
     example.scrollIntoView({ block: 'nearest' });
   });
+  if (question.integral && session.revealed.has(position)) {
+    input.disabled = check.disabled = true;
+    example.hidden = false;
+  }
   form.append(fieldset, example);
   return { form, fieldset, showResult() { example.hidden = false; grades.hidden = true; } };
 }
@@ -1903,7 +1948,7 @@ function showQuiz(moveFocus) {
       explanation.hidden = false;
       if (question.structure) explanation.prepend(el('strong', '正解の構造　' + question.compound), solution(question.structure));
     }
-    else if (question.kind !== 'translation' && !question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
+    else if (!question.integral && question.kind !== 'translation' && !question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -1912,6 +1957,7 @@ function showQuiz(moveFocus) {
   function submit(response) {
     if (answers.has(position)) return;
     recordQuizAnswer(question, position, response, isCorrect(response));
+    saveIntegralDraft();
     if (!question.chunks && Array.isArray(response)) session.drafts.set(position, response);
     document.querySelector('#storage-warning').hidden = !storageFailed;
     showAnswer(response);
@@ -1955,7 +2001,12 @@ function showQuiz(moveFocus) {
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
     : question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
-  if (!imageOnly) card.append(prompt);
+  if (question.integral) {
+    card.append(formula(question,0,el));
+    if (session.integralRun) card.append(button('中断して保存', () => {
+      if (saveIntegralDraft()) location.hash = 'home';
+    },'secondary'));
+  } else if (!imageOnly) card.append(prompt);
   if (question.workbook) {
     prompt.classList.add('workbook-text');
     const { reviewPrompt, noScan } = question.workbook;
@@ -2292,6 +2343,15 @@ async function initialize() {
       // Keep the bank and saved history intact, but retire this duplicate collection from practice.
       const loaded = bankSections.filter(section => section.collection !== '12月4日 写真教材')
         .map(section => withTextbookDisplayTitle(section, bank.id));
+      if (bank.id === 'mathematics') {
+        try {
+          const pages = await fetch('./integral-pages.json?v=1');
+          if (pages.ok) {
+            integrals = integralSection(await pages.json());
+            loaded.unshift(integrals);
+          }
+        } catch { /* Keep other mathematics exercises available. */ }
+      }
       if (bank.id === 'english') loaded.push(...vocabularyTests);
       if (bank.supplementaryUrl) {
         try {
