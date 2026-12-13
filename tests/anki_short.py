@@ -23,11 +23,27 @@ with TemporaryDirectory() as temp, sync_playwright() as pw:
             page = browser.new_page(viewport=dict(width=width, height=780), color_scheme=mode)
             page.route('https://**', lambda r: r.abort())
             page.set_default_timeout(10000)
-            page.goto(f'http://127.0.0.1:{server.server_port}/review-test-app/')
+            requests = []
+            def snapshot(route):
+                requests.append(route.request.url)
+                if width == 1280 and len(requests) == 1:
+                    route.abort()
+                else:
+                    route.continue_()
+            page.route('**/snapshot.enc.json', snapshot)
+            with page.expect_request('**/snapshot.enc.json'):
+                page.goto(f'http://127.0.0.1:{server.server_port}/review-test-app/')
+            expect(page.locator('#subject-select')).to_be_visible()
+            expect(page.locator('input[type=password]:visible')).to_have_count(0)
             page.get_by_role('link', name='Ankiのデッキ').click()
             page.get_by_label('Anki Atlasの閲覧パスワード').fill(PASSWORD)
             page.get_by_role('button', name='Ankiに接続').click()
             field = page.locator('.anki-answer input')
+            expect(field).to_be_visible()
+            assert len(requests) == (1 if width == 360 else 2)
+            page.get_by_role('button', name='Ankiデータを更新').click()
+            expect(field).to_be_visible()
+            assert len(requests) == (2 if width == 360 else 3)
             field.fill('SYNTHETIC_<b>解答</b>')
             assert field.evaluate('i=>getComputedStyle(i).fontSize') == '16px'
             field.press('Enter')

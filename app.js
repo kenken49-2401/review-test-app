@@ -2258,6 +2258,7 @@ function showStructures(moveFocus) {
 }
 
 let ankiView;
+const loadAnki = () => import('../anki-synchronizer/quiz-integration.mjs?v=3');
 const isAnkiPage = (hash) => ['#anki', '#home-anki', '#stats-anki'].includes(hash);
 function ankiSourceLink(stats) {
   const link = el('a', stats ? 'Ankiの成績' : 'Ankiのデッキ');
@@ -2334,7 +2335,7 @@ function showAnki(moveFocus, stats) {
   body.append(heading(stats ? '成績 · Anki' : '問題 · Anki'), links, region);
   render(body, moveFocus);
   if (!stats) attachAnkiAnswer(region, controller.signal);
-  void import('../anki-synchronizer/quiz-integration.mjs?v=2').then(({ mountIntegratedAnki }) => {
+  void loadAnki().then(({ mountIntegratedAnki }) => {
     if (!controller.signal.aborted) mountIntegratedAnki(region, stats ? 'stats' : 'practice', controller.signal);
   }).catch(() => {
     if (!controller.signal.aborted) region.textContent = 'Ankiを読み込めませんでした。再読み込みしてください。';
@@ -2506,3 +2507,8 @@ window.addEventListener('hashchange', () => {
 });
 if (isAnkiPage(location.hash)) route(false);
 initialize();
+if (!isAnkiPage(location.hash)) {
+  void loadAnki().then(module => module.preloadIntegratedAnki?.()).catch(() => {
+    // Anki is optional. Report connection errors only when the view is opened.
+  });
+}
