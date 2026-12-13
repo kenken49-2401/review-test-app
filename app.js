@@ -1,3 +1,4 @@
+import { affixSets } from './affixes.mjs?v=1';
 import { schoolChemistry } from './school-chemistry.mjs?v=1';
 import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=1';
 let integrals;
@@ -70,7 +71,7 @@ const chemistryTopics = [
 const civicsCollections = ['教科書', '教科書・共通テスト型演習', '集中講義　一問一答',
   '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
 const collectionOrder = {
-  english: ['鉄壁', '鉄壁 確認テスト', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
+  english: ['鉄壁', '鉄壁 確認テスト', '難単語の品詞判定', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
   chemistry: ['学校の化学', '暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
   mathematics: [integralTitle, '共通テスト 数学Ⅰ・A', '共通テスト 数学Ⅱ・B・C', '共通テスト 数学Ⅰ',
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
@@ -2008,6 +2009,18 @@ function showQuiz(moveFocus) {
       if (saveIntegralDraft()) location.hash = 'home';
     },'secondary'));
   } else if (!imageOnly) card.append(prompt);
+  if (question.kind === 'affix') {
+    const example = el('p');
+    example.lang = 'en';
+    const [before, word, after] = question.example.split(/\[([^\]]+)\]/);
+    example.append(before, el('strong', word), after);
+    if (question.showExample) card.append(example);
+    else {
+      const hint = el('details');
+      hint.append(el('summary', '例文を見る'), example);
+      card.append(hint);
+    }
+  }
   if (question.workbook) {
     prompt.classList.add('workbook-text');
     const { reviewPrompt, noScan } = question.workbook;
@@ -2353,7 +2366,7 @@ async function initialize() {
           }
         } catch { /* Keep other mathematics exercises available. */ }
       }
-      if (bank.id === 'english') loaded.push(...vocabularyTests);
+      if (bank.id === 'english') loaded.push(...vocabularyTests, ...affixSets);
       if (bank.supplementaryUrl) {
         try {
           const extra = await fetch(bank.supplementaryUrl);
