@@ -485,3 +485,13 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .integral-image { display:block; max-width:100%; height:auto; background:white; padding:8px; border-radius:8px; box-sizing:border-box; }
 .integral-keys { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0; }
 .integral-keys button { flex:1 0 auto; padding:6px 9px; min-height:40px; font-size:16px; }
+.quiz-progress { display: grid; gap: 5px; --flag: #ba7400; }
+:root[data-theme="dark"] .quiz-progress { --flag: #ffca58; }
+.quiz-progress .correct { --tone: var(--green); }
+.quiz-progress .wrong { --tone: var(--red); }
+.quiz-progress .review { --tone: var(--flag); }
+.quiz-track { display: flex; height: 8px; border-radius: 5px; overflow: hidden; background: var(--line); }
+.quiz-track > span { flex-basis: 0; background: var(--tone, transparent); }
+.quiz-legend { display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 14px; font-size: .8rem; font-variant-numeric: tabular-nums; }
+.quiz-legend > span { display: inline-flex; align-items: center; gap: 5px; }
+.quiz-legend > span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--tone); }

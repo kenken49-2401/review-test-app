@@ -321,7 +321,7 @@ function saveHistory(local) {
   }
 }
 
-function reviewButton(question) {
+function reviewButton(question, refreshProgress) {
   const toggle = button('要復習', () => {
     let local = localHistory;
     if (!storageFailed) {
@@ -339,6 +339,7 @@ function reviewButton(question) {
     };
     saveHistory(local);
     refresh();
+    refreshProgress();
     document.querySelector('#storage-warning').hidden = !storageFailed;
     void requestSync();
   }, 'secondary review-toggle');
@@ -393,6 +394,50 @@ function progressBar(value, maximum, label) {
   bar.value = value;
   bar.setAttribute('aria-label', label);
   return bar;
+}
+
+function quizProgress() {
+  const { questions, outcomes } = session;
+  const view = el('div', null, 'quiz-progress');
+  const bar = el('div', null, 'quiz-track');
+  bar.setAttribute('role', 'progressbar');
+  bar.setAttribute('aria-label', '練習の進捗');
+  bar.setAttribute('aria-valuemax', questions.length);
+  const legend = el('div', null, 'quiz-legend');
+  legend.setAttribute('aria-hidden', 'true');
+  view.append(bar, legend);
+
+  function refresh() {
+    const totals = { correct: 0, wrong: 0, review: 0 };
+    const segments = [];
+    let last;
+    for (let i = 0; i < questions.length; i++) {
+      const state = !outcomes.has(i) ? 'pending' : !outcomes.get(i) ? 'wrong'
+        : count(questions[i]).review?.marked ? 'review' : 'correct';
+      if (state !== 'pending') totals[state]++;
+      if (last?.state === state) last.size++;
+      else {
+        last = { state, size: 1 };
+        segments.push(last);
+      }
+    }
+    bar.replaceChildren(...segments.map(({ state, size }) => {
+      const part = el('span', null, state);
+      part.style.flexGrow = size;
+      return part;
+    }));
+    const labels = [
+      ['correct', '正解 ' + totals.correct],
+      ['wrong', '不正解 ' + totals.wrong],
+      ['review', '要復習 ' + totals.review],
+    ];
+    legend.replaceChildren(...labels.map(([state, label]) => el('span', label, state)));
+    bar.setAttribute('aria-valuenow', outcomes.size);
+    bar.setAttribute('aria-valuetext', labels.map(([, label]) => label + '問').join('、')
+      + '、未回答 ' + (questions.length - outcomes.size) + '問');
+  }
+  refresh();
+  return { view, refresh };
 }
 
 function studyOverview(questions) {
@@ -1783,7 +1828,7 @@ function showDiagramQuiz(question, moveFocus) {
   const context = el('p', titlesByQuestion.get(question.id) + ' · 問題 ' + range, 'muted');
   const prompt = el('h2', instruction, 'prompt');
   prompt.lang = 'en';
-  const progress = progressBar(graded ? end : first, questions.length, '練習の進捗');
+  const progress = quizProgress();
   const figure = el('img', null, 'matching-diagram');
   figure.src = './question-diagrams/' + question.diagram + '.svg';
   figure.alt = alt;
@@ -1829,7 +1874,7 @@ function showDiagramQuiz(question, moveFocus) {
       const explanation = el('section', null, 'explanation stack');
       showQuestionExplanation(explanation, item, item.note ?? explanations[item.id], activeSubject === 'english');
       detail.append(explanation);
-      if (answers.get(first + index) === item.answer) detail.append(reviewButton(item));
+      if (answers.get(first + index) === item.answer) detail.append(reviewButton(item, progress.refresh));
       results.append(detail);
     }
   } else {
@@ -1854,7 +1899,7 @@ function showDiagramQuiz(question, moveFocus) {
     });
   }
 
-  const card = panel(context, progress, prompt, form, results);
+  const card = panel(context, progress.view, prompt, form, results);
   card.classList.add('quiz-card');
   if (question.source) card.append(questionImage(question, false));
   const actions = el('div', null, 'quiz-actions');
@@ -1891,7 +1936,7 @@ function showQuiz(moveFocus) {
     : question.answer === response;
 
   const body = el('div', null, 'roomy quiz-page');
-  const progress = progressBar(position, questions.length, '練習の進捗');
+  const progress = quizProgress();
   const number = question.number ? ' · 問題 ' + question.number : '';
   const sourcePage = question.sourcePages ? ' · ' + question.sourcePages : question.workbook ? ' · 冊子' + question.workbook.page + 'ページ' : '';
   const context = el('p', titlesByQuestion.get(question.id) + number + sourcePage + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
@@ -1933,7 +1978,7 @@ function showQuiz(moveFocus) {
     written?.showResult?.();
     unknown.disabled = true;
     if (response === -1) unknown.classList.add('is-wrong');
-    progress.value = position + 1;
+    progress.refresh();
     const note = question.note ?? explanations[question.id];
     const unordered = question.unorderedFields?.map(index => answerFields[index].label).join('・');
     const orderNote = unordered ? '（' + unordered + 'は順不同）' : question.unorderedAnswers ? '（順不同）' : '';
@@ -1949,7 +1994,7 @@ function showQuiz(moveFocus) {
     feedback.textContent = !chemistryExplanation && !selfGraded && !question.applied && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
-    review.replaceChildren(...(correct ? [reviewButton(question)] : []));
+    review.replaceChildren(...(correct ? [reviewButton(question, progress.refresh)] : []));
     review.hidden = !correct;
     if (question.workbook) {
       if (!selfGraded) {
@@ -2010,7 +2055,7 @@ function showQuiz(moveFocus) {
   feedback.hidden = true;
   if (answers.has(position)) showAnswer(answers.get(position));
   if (question.difficulty) context.prepend(chemistryBadge(question));
-  const card = panel(context, progress);
+  const card = panel(context, progress.view);
   card.classList.add('quiz-card');
   const instruction = question.practiceVariant && !session.fromProgress
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
