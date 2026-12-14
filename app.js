@@ -1,3 +1,4 @@
+import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=1';
 import { affixSets } from './affixes.mjs?v=1';
 import { schoolChemistry } from './school-chemistry.mjs?v=1';
@@ -1391,8 +1392,17 @@ function showWorkbookExplanation(container, question) {
   const { answerText, reviewAnswer, noScan } = question.workbook;
   container.append(el('h3', '解答・解説'));
   if (answerText) container.append(el('p', answerText, 'sample-answer'));
+  appendCivicsNote(container, question);
   if (reviewAnswer) container.append(el('p', '文字起こしに判読しにくい箇所があります。', 'muted'));
   if (!noScan) container.append(workbookReference(question, 'answer', !answerText));
+}
+
+function appendCivicsNote(container, question) {
+  const note = civicsNotes.get(question.id);
+  if (!note) return;
+  const choices = !question.booklet && (question.choices?.length > 2 || question.choiceSet || /①.*②/s.test(question.prompt));
+  const title = choices ? '選択肢の見分け方' : question.explanation || question.workbook || question.booklet ? '関連知識・具体例' : '解説';
+  container.append(el('strong', title), el('p', note));
 }
 
 function appendChemistryNote(container, question) {
@@ -1430,6 +1440,7 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
     example.append(el('h3', '解説'), el('p', question.explanation));
     appendChemistryNote(example, question);
   }
+  if (!question.workbook) appendCivicsNote(example, question);
   if (question.provenance) {
     const p = question.provenance;
     const detail = el('details', null, 'stack');
@@ -1990,8 +2001,8 @@ function showQuiz(moveFocus) {
     const result = selfGraded ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
-    const chemistryExplanation = !selfGraded && chemistryNotes.has(question.id);
-    feedback.textContent = !chemistryExplanation && !selfGraded && !question.applied && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
+    const extendedExplanation = !selfGraded && (chemistryNotes.has(question.id) || civicsNotes.has(question.id));
+    feedback.textContent = !extendedExplanation && !selfGraded && !question.applied && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question, progress.refresh)] : []));
@@ -2001,10 +2012,13 @@ function showQuiz(moveFocus) {
         showWorkbookExplanation(explanation, question);
         explanation.hidden = false;
       }
-    } else if (question.booklet) showBookletExplanation(explanation, question);
-    else if ((chemistryExplanation || question.applied) && question.explanation) {
+    } else if (question.booklet) {
+      showBookletExplanation(explanation, question);
+      appendCivicsNote(explanation, question);
+    } else if ((extendedExplanation || question.applied) && question.explanation) {
       explanation.replaceChildren(el('h3', '解説'), el('p', question.explanation));
-      if (chemistryExplanation) appendChemistryNote(explanation, question);
+      appendChemistryNote(explanation, question);
+      appendCivicsNote(explanation, question);
       explanation.hidden = false;
       if (question.structure) explanation.prepend(el('strong', '正解の構造　' + question.compound), solution(question.structure));
     }
