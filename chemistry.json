@@ -7160,7 +7160,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "水が還元され、水素が生じます。冷水との反応は非常に遅いです。",
+          "explanation": "Mgが電子を失い、水の水素が電子を受け取るのでH₂が生じる。常温の水では反応が非常に遅いので、文中の『熱水』が手がかり。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
@@ -7179,7 +7179,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "同時に水酸化カルシウムが生じます。",
+          "explanation": "CaはMgよりイオン化傾向が大きく、常温でも水と反応する。CaがCa²⁺になり、水の水素が還元されてH₂になる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
@@ -7198,7 +7198,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "MgSO₄は水に溶けやすい塩です。",
+          "explanation": "硫酸塩は陽イオンによって溶けやすさが異なる。難溶の代表はBaSO₄などで、MgSO₄は水に溶けやすいので誤り。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
@@ -7217,7 +7217,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "CaCO₃は難溶性で、石灰石や大理石の主成分です。",
+          "explanation": "CaCO₃は難溶性の炭酸塩で、純水にはわずかしか溶けない。CO₂を含む水では、炭酸水素イオンを含む溶液になり溶けやすくなる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
@@ -7236,7 +7236,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "単体が燃えるときの強い白色光は、炎色反応の色とは別です。",
+          "explanation": "Mgは通常の炎色反応で固有の色を示さない。金属Mgが燃えたときの強い白色光は、炎色反応とは別。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第3問 問6 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=12"
@@ -7356,7 +7356,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "同温同圧では、モル質量が約40 g/molのアルゴンは約29 g/molの空気より密度が大きくなります。",
+          "explanation": "同じ温度・圧力なら気体の密度はモル質量に比例する。空気は約29、Heは4、Neは20、Arは40なので、Arは空気より密度が大きい。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
@@ -7375,7 +7375,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "常温の純粋な気体の性質です。放電時には元素によって色の違う光が見えます。",
+          "explanation": "放電していない状態では、いずれも無色・無臭。放電管でNeが赤橙色に光るのは、励起された原子が光を放つためで、気体自体の色とは違う。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
@@ -7394,7 +7394,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "通常の条件では原子どうしが結合した分子を作りません。",
+          "explanation": "Heは最外殻が2個、NeとArは8個の電子で満たされている。普通の状態では原子同士が結合して分子になる必要がなく、1原子ずつ存在する。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
@@ -7413,7 +7413,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "いずれも電子配置が閉殻です。",
+          "explanation": "Heの最外殻は2個、NeとArは8個の電子で満たされている。この電子配置が安定で、電子の受け渡しや共有を起こしにくい。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
@@ -7432,7 +7432,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ヘリウムは、三つの中で分散力が最も弱くなります。",
+          "explanation": "この3つはどれも単原子で、原子間には分散力が働く。最も小さいHeは分散力が最も弱く、沸点も最も低い。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
@@ -7451,7 +7451,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "アルゴンは空気に体積比で約0.93%含まれます。",
+          "explanation": "乾いた空気にはArが約0.93%含まれるが、HeとNeはさらに微量。この3種類の中で最も多いのはAr。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問1 ⑥（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=11"
@@ -7470,7 +7470,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "分子の種類は同じで、結晶中の配列が異なります。",
+          "explanation": "両方とも構成分子は環状S₈。斜方硫黄と単斜硫黄の違いは、同じS₈分子が結晶中でどう並ぶかにある。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
@@ -7489,7 +7489,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "黒鉛の層内には動ける電子があり、ダイヤモンドでは価電子が結合に使われています。",
+          "explanation": "黒鉛では各Cが近くのC3個と結合し、残った電子が層内を移動できる。ダイヤモンドでは各Cが4個と結合し、純粋な結晶には動ける電子がほとんどない。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
@@ -7508,7 +7508,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ダイヤモンドは三次元の網目構造、C₆₀は閉じたかご状の構造です。",
+          "explanation": "ダイヤモンドではC原子が共有結合で結晶全体につながる。C₆₀の共有結合は球状分子の内部にあり、固体ではその分子が集まって結晶を作る。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
@@ -7527,7 +7527,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "自然発火しやすいのは黄リンで、赤リンは黄リンより安定です。",
+          "explanation": "空気中で自然発火しやすいのは黄リン。黄リンはP₄分子からなり、赤リンはP原子が連なった構造で、黄リンより安定。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
@@ -7546,7 +7546,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "O₂が光で解離して生じた酸素原子が、別のO₂と結合します。",
+          "explanation": "紫外線でO₂の一部がO原子に分かれ、そのO原子が別のO₂と結びつくとO₃になる。O₂だけからオゾンができる理由。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第3問 問3 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=12"
@@ -7666,7 +7666,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "濃硝酸では主にNO₂、希硝酸では主にNOを生じます。",
+          "explanation": "硝酸の濃さが決め手。高校化学では銅と濃硝酸の主な窒素酸化物はNO₂、希硝酸ではNOと区別する。この文は濃硝酸なのにNOとしている。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
@@ -7685,7 +7685,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "NOは水に溶けにくく、空気に触れると酸化されます。",
+          "explanation": "NOは水に溶けにくく、空気に触れるとO₂でNO₂に酸化される。水上置換なら空気との接触を減らせるので、この性質に合う。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
@@ -7704,7 +7704,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "反応式は2NO＋O₂ → 2NO₂です。",
+          "explanation": "NOにO原子を1個足すとNO₂。そのO原子をO₂が供給し、2NO＋O₂ → 2NO₂になる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
@@ -7723,7 +7723,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "NO₂に特有の色で、二量体のN₂O₄は無色です。",
+          "explanation": "NO₂は赤褐色、NO₂が2分子集まったN₂O₄はほぼ無色。両者が混じる場合、赤褐色を与えるのはNO₂の方。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
@@ -7742,7 +7742,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "例えば、3NO₂＋H₂O → 2HNO₃＋NOと表せます。",
+          "explanation": "NO₂を水に吸収させると硝酸はできるが、それだけとは限らない。酸素の供給がなくても 3NO₂＋H₂O → 2HNO₃＋NO と表せる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
