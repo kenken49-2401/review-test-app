@@ -6,7 +6,7 @@ import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readR
 let integrals;
 import { vocabularyTests } from './vocabulary-tests.mjs?v=2';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
-import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=2';
+import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=3';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=3';
 import structureSets from './structure-sets.mjs?v=2';
@@ -47,7 +47,7 @@ let toshinUnavailable = false;
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=25',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=26',
     supplementaryUrl: './chemistry-toshin.json?v=2',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
@@ -1401,6 +1401,7 @@ function appendCivicsNote(container, question) {
 }
 
 function appendChemistryNote(container, question) {
+  if (question.originalQuestion && question.prompt !== question.originalQuestion.prompt) return;
   const note = chemistryNotes.get(question.id);
   if (!note) return;
   const title = question.choices?.length > 2 ? '選択肢の見分け方・関連知識' : '見分け方・関連知識';
