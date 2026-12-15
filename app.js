@@ -13,7 +13,7 @@ import structureSets from './structure-sets.mjs?v=1';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
   syncHistory, syncSettings } from './github-sync.mjs?v=5';
 
-import { englishExplanation } from './english-explanation.mjs?v=1';
+import { englishExplanation } from './english-explanation.mjs?v=2';
 
 const app = document.querySelector('#app');
 const quizTimer = document.querySelector('#quiz-timer');
