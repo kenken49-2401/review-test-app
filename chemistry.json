@@ -499,7 +499,7 @@
     {"id":"s-class-261212-recall-ii-q8","number":8,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"鉄と希硫酸が反応すると、鉄イオンと気体はどうなる？","choices":["Fe²⁺とH₂","Fe³⁺とH₂","Fe²⁺とSO₂","Fe³⁺とSO₂"],"shuffleChoices":true,"answer":0,"explanation":"鉄は水素よりイオン化傾向が大きい。Fe + 2H⁺ → Fe²⁺ + H₂。"},
     {"id":"s-class-261212-recall-ii-q9","number":9,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"空気の影響を除き、銅を濃塩酸と熱濃硫酸にそれぞれ加えた。銅の酸化に伴う気体は？","choices":["濃塩酸ではなし・熱濃硫酸ではSO₂","H₂・SO₂","なし・H₂","Cl₂・SO₂"],"shuffleChoices":true,"answer":0,"explanation":"銅はH⁺だけでは酸化されない。熱濃硫酸は酸化剤として作用する。"},
     {"id":"s-class-261212-recall-ii-q10","number":10,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"NaHCO₃ 2 molを完全に熱分解した後、残った固体に十分な塩酸を加えた。各段階のCO₂発生量は？","choices":["1 mol・1 mol","2 mol・1 mol","1 mol・2 mol","2 mol・0 mol"],"shuffleChoices":true,"answer":0,"explanation":"2NaHCO₃ → Na₂CO₃ + H₂O + CO₂。Na₂CO₃ 1 molから酸でさらにCO₂が1 mol出る。"},
-    {"id":"s-class-261212-recall-ii-q11","number":11,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"NaClをKClに替えても濃硫酸との反応で同じ気体が出る理由は？","choices":["不揮発性の酸から揮発性のHClが遊離する","どちらのCl⁻もCl₂に酸化される","Na⁺もK⁺もH₂を発生させる","濃硫酸が還元されてSO₂になる"],"shuffleChoices":true,"answer":0,"explanation":"陽イオンを替えても塩化物である点は同じ。KCl + H₂SO₄ → KHSO₄ + HCl。"},
+    {"id":"s-class-261212-recall-ii-q11", "conditions": ["固体の塩化ナトリウムに濃硫酸を加えると塩化水素が発生する。"],"number":11,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"NaClをKClに替えても濃硫酸との反応で同じ気体が出る理由は？","choices":["不揮発性の酸から揮発性のHClが遊離する","どちらのCl⁻もCl₂に酸化される","Na⁺もK⁺もH₂を発生させる","濃硫酸が還元されてSO₂になる"],"shuffleChoices":true,"answer":0,"explanation":"陽イオンを替えても塩化物である点は同じ。KCl + H₂SO₄ → KHSO₄ + HCl。"},
     {"id":"s-class-261212-recall-ii-q12","number":12,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"銅と希硝酸の反応で生じる気体を空気に触れさせず集める組合せは？","choices":["NO・水上置換","NO・下方置換","NO₂・水上置換","NO₂・上方置換"],"shuffleChoices":true,"answer":0,"explanation":"3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O。NOは水に溶けにくく、空気中で酸化される。"},
     {"id":"s-class-261212-recall-ii-q13","number":13,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"銅と熱濃硫酸の反応で生じる気体と、高校化学での捕集法は？","choices":["SO₂・下方置換","SO₂・上方置換","H₂S・水上置換","H₂・上方置換"],"shuffleChoices":true,"answer":0,"explanation":"Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O。SO₂は水に溶けやすく空気より重い。"},
     {"id":"s-class-261212-recall-ii-q14","number":14,"kind":"class-choice","language":"ja","instruction":"最も適切なものを一つ選んでください。","prompt":"NaHCO₃の熱分解で出る気体から水蒸気を除き、水への溶解を避けて集めたい。気体と捕集法は？","choices":["CO₂・下方置換","CO₂・上方置換","CO・下方置換","CO・上方置換"],"shuffleChoices":true,"answer":0,"explanation":"CO₂は空気より重く水にある程度溶けるため、下方置換が適する。"},
@@ -4483,7 +4483,7 @@
           }
         },
         {
-          "id": "s-chem2016-d3-q5-o6",
+          "id": "s-chem2016-d3-q5-o6", "conditions": ["Al³⁺、Fe³⁺、Zn²⁺、Ba²⁺の混合水溶液から、過剰のアンモニア水でAlとFeを分ける。残ったZn²⁺とBa²⁺を含む塩基性のろ液に硫化水素を通じて沈殿を得る。"],
           "topic": "inorganic",
           "number": 37,
           "label": "金属イオンの分離　この系統分離で生じる硫化亜鉛は白色である。",
