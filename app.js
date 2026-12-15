@@ -6,7 +6,7 @@ import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readR
 let integrals;
 import { vocabularyTests } from './vocabulary-tests.mjs?v=2';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
-import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=8';
+import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=hydrogen1';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=3';
 import structureSets from './structure-sets.mjs?v=2';
@@ -47,7 +47,7 @@ let toshinUnavailable = false;
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=32',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=33',
     supplementaryUrl: './chemistry-toshin.json?v=2',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
