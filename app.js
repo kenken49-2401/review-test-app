@@ -47,7 +47,7 @@ let toshinUnavailable = false;
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=12',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=13',
     supplementaryUrl: './chemistry-toshin.json?v=1',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
@@ -2000,6 +2000,7 @@ function showQuiz(moveFocus) {
     feedback.textContent = !extendedExplanation && !selfGraded && !question.applied && question.explanation && activeSubject !== 'english' ? result + ' ' + question.explanation : result;
     feedback.dataset.result = correct ? 'correct' : 'wrong';
     feedback.hidden = false;
+    if (premiseDetails) premiseDetails.hidden = false;
     review.replaceChildren(...(correct ? [reviewButton(question, progress.refresh)] : []));
     review.hidden = !correct;
     if (question.workbook) {
@@ -2062,6 +2063,11 @@ function showQuiz(moveFocus) {
     : answerFields && examAnswerForm(answerFields, position, submit);
   options.append(...choices);
   feedback.hidden = true;
+  const premiseDetails = question.premise ? el('details') : null;
+  if (premiseDetails) {
+    premiseDetails.append(el('summary', '特定した物質・構造を確認'), el('p', question.premise));
+    premiseDetails.hidden = true;
+  }
   if (answers.has(position)) showAnswer(answers.get(position));
   if (question.difficulty) context.prepend(chemistryBadge(question));
   const card = panel(context, progress.view);
@@ -2075,7 +2081,15 @@ function showQuiz(moveFocus) {
     if (session.integralRun) card.append(button('中断して保存', () => {
       if (saveIntegralDraft()) location.hash = 'home';
     },'secondary'));
-  } else if (!imageOnly) card.append(prompt);
+  } else if (!imageOnly) {
+    if (question.premise && question.conditions?.length) {
+      const conditions = el('div', null, 'stack');
+      conditions.append(el('strong', '問題の条件'));
+      for (const paragraph of question.conditions) conditions.append(el('p', paragraph));
+      card.append(conditions);
+    }
+    card.append(prompt);
+  }
   if (question.kind === 'affix') {
     const example = el('p');
     example.lang = 'en';
@@ -2100,12 +2114,7 @@ function showQuiz(moveFocus) {
     figure.alt = question.figure.alt;
     card.append(figure);
   }
-  for (const paragraph of question.conditions ?? []) card.append(el('p', paragraph));
-  if (question.premise) {
-    const details = el('details');
-    details.append(el('summary', '特定した物質を確認'), el('p', question.premise));
-    card.append(details);
-  }
+  if (!question.premise) for (const paragraph of question.conditions ?? []) card.append(el('p', paragraph));
   if (question.source) card.append(questionImage(question, imageOnly));
   if (question.booklet) card.append(bookletReader(question));
   if (question.reference) {
@@ -2123,6 +2132,7 @@ function showQuiz(moveFocus) {
   card.append(written ? written.form : options);
   if (!selfGraded) card.append(unknown);
   card.append(feedback, review, explanation);
+  if (premiseDetails) card.append(premiseDetails);
   if (session.reviewFromResults) actions.replaceChildren(...resultNavigation());
   body.append(heading(title), card, actions);
   render(body, moveFocus);
