@@ -2466,7 +2466,7 @@ async function initialize() {
         }
         loaded.push(...schoolChemistry);
         try {
-          const response = await fetch('./chemistry-toshin-qa.json?v=6');
+          const response = await fetch('./chemistry-toshin-qa.json?v=7');
           if (!response.ok) throw new Error('HTTP ' + response.status);
           const supplemental = await response.json();
           loaded.push(...supplemental.sections);
