@@ -7995,7 +7995,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "同じ元素に属し、中性子数が異なります。",
+          "explanation": "陽子数が同じなら同じ元素。質量数＝陽子数＋中性子数なので、この二つは中性子数だけが違い、同位体にあたる。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8014,7 +8014,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "陽子数が異なるので、そもそも異なる元素です。",
+          "explanation": "同位体では陽子数が同じでなければならない。たとえば¹⁴Cと¹⁴Nは質量数が同じでも、陽子数が6と7なので別の元素。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8033,7 +8033,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "その和は質量数です。同位体では質量数が異なります。",
+          "explanation": "陽子数と中性子数の和は質量数。和だけでは陽子数が一致するとは限らず、同位体と判断できない。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8052,7 +8052,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "質量数が等しいまま中性子数だけが違えば陽子数も違うので、別の元素です。",
+          "explanation": "陽子数＝質量数−中性子数。質量数が同じとき中性子数が違えば陽子数も違い、同位体ではなく別の元素になる。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8071,7 +8071,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "質量数の差は陽子数の差を意味します。同位体は陽子数が同じです。",
+          "explanation": "中性子数が同じなら、質量数の差は陽子数の差。陽子数が違うので、二つは同位体ではなく別の元素。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8090,7 +8090,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "M → M⁺＋e⁻ に必要なエネルギーです。",
+          "explanation": "『第一』は中性の気体原子から最初の電子1個を外すこと。X(g) → X⁺(g)＋e⁻ に必要な最小エネルギー。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8109,7 +8109,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "必要なのは全体の電気的中性です。CaCl₂ではCa²⁺一つにCl⁻が二つ対応します。",
+          "explanation": "必要なのは電荷の合計が0になること。CaCl₂ではCa²⁺ 1個にCl⁻ 2個で電荷がつり合い、個数は等しくない。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8128,7 +8128,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Cl⁻では最外殻が閉殻になります。",
+          "explanation": "Clの最外殻電子は7個なので、電子1個を受け取ると8個になり、Arと同じ電子配置のCl⁻になる。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8147,7 +8147,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Na⁺にもNeにも電子が10個あります。",
+          "explanation": "Na原子の電子は11個で、Na⁺では1個失って10個。Ne原子と同じ1s²2s²2p⁶になる。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8166,7 +8166,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "符号が異なる電荷は互いに引き合います。",
+          "explanation": "正に帯電した陽イオンと負に帯電した陰イオンは互いに引き合う。そのクーロン引力でできる結合がイオン結合。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第1問 問3 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=2"
@@ -8577,7 +8577,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "酸化剤は相手から電子を受け取るため、自身の酸化数が下がります。",
+          "explanation": "酸化剤は相手から電子を受け取る。その結果、相手は酸化され、電子を得た酸化剤自身は還元される。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
@@ -8596,7 +8596,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "H₂O₂は還元されると水に、酸化されると酸素になります。",
+          "explanation": "H₂O₂中のOは酸化数−1。H₂Oの−2になれば酸化剤、O₂の0になれば還元剤として働く。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
@@ -8615,7 +8615,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "MnO₄⁻一つが電子を五つ受け取り、H₂O₂一つが電子を二つ放出するので、1 molには2.5 mol必要です。",
+          "explanation": "酸性でMnO₄⁻がMn²⁺になるには1 molあたり電子5 molが必要。H₂O₂ 1 molがO₂になると渡せるのは2 molなので、必要量は1 molではなく2.5 mol。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
@@ -8634,7 +8634,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "鉄から電子を受け取ったCu²⁺が、単体の銅になります。",
+          "explanation": "鉄はFe²⁺になって電子を放出し、Cu²⁺はその電子を受け取って金属銅になる。Cuの酸化数が＋2から0に下がるので還元。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
@@ -8653,7 +8653,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Caが電子を二つ失ってCa²⁺となり、水が還元されてH₂を生じます。",
+          "explanation": "Caは電子を2個失ってCa²⁺になる。酸化数が0から＋2に上がるので、カルシウムが酸化される。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第2問 問4 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=6"
@@ -8773,7 +8773,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "アセトアニリドは染料などの合成原料として用いられる芳香族アミドです。",
+          "explanation": "アセトアニリドはベンゼン環をもつアミドで、一般的な洗剤の界面活性剤ではない。芳香族化合物を合成する際の中間体に使われる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
@@ -8830,7 +8830,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "付加重合で得られるポリエチレンは、加工しやすい樹脂です。",
+          "explanation": "エチレンが付加重合するとポリエチレンになる。軽くて加工しやすく、袋のフィルムや各種容器に使われる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
@@ -15510,16 +15510,16 @@
     "s-center-chem2010-d4-q1-o3": {"prompt": "脂肪酸ナトリウムを主成分とするセッケンの水溶液は弱塩基性を示す。", "answer": 0, "explanation": "RCOO⁻＋H₂O ⇄ RCOOH＋OH⁻。脂肪酸イオンの加水分解でOH⁻が生じるので、弱塩基性になる。"},
     "s-center-chem2010-d4-q1-o4": {"prompt": "食用油をセッケン水と振り混ぜると、油滴が合一しやすくなり、油と水の分離が速まる。", "answer": 1, "explanation": "セッケンは油滴の表面を覆って油滴どうしが合体しにくくする。このため分離が速まるのではなく、乳化が保たれやすくなる。", "frequency": 0.35},
     "s-center-chem2010-d4-q1-o5": {"prompt": "セッケン水に塩化カルシウム水溶液を加えると、水に溶けやすい脂肪酸カルシウムが生じる。", "answer": 1, "explanation": "Ca²⁺でできる脂肪酸カルシウムは水に溶けにくい。硬水でセッケンかすが出るのも、この塩が沈殿するため。"},
-    "s-center-chem2009-d1-q2-o1": {"prompt": "陽子の数が同じでも、質量数が異なれば別の元素に属する。", "answer": 1, "explanation": "同じ元素に属し、中性子数が異なります。"},
-    "s-center-chem2009-d1-q2-o2": {"prompt": "質量数が同じでも、陽子の数が異なる原子は別の元素に属する。", "answer": 0, "explanation": "陽子数が異なるので、そもそも異なる元素です。", "frequency": 0.35},
-    "s-center-chem2009-d1-q2-o3": {"prompt": "同位体どうしでは、陽子の数は等しいが、陽子と中性子の数の和は異なる。", "answer": 0, "explanation": "その和は質量数です。同位体では質量数が異なります。", "frequency": 0.35},
-    "s-center-chem2009-d1-q2-o4": {"prompt": "質量数が同じで中性子の数が異なる二つの原子は、原子番号も異なる。", "answer": 0, "explanation": "質量数が等しいまま中性子数だけが違えば陽子数も違うので、別の元素です。", "frequency": 0.35},
-    "s-center-chem2009-d1-q2-o5": {"prompt": "中性子の数が同じで質量数が異なる原子どうしは、別の元素に属する。", "answer": 0, "explanation": "質量数の差は陽子数の差を意味します。同位体は陽子数が同じです。"},
-    "s-center-chem2009-d1-q3-o1": {"prompt": "第一イオン化エネルギーとは、気体の1価の陽イオンからさらに電子を1個取り去るのに必要な最小のエネルギーである。", "answer": 1, "explanation": "M → M⁺＋e⁻ に必要なエネルギーです。"},
-    "s-center-chem2009-d1-q3-o2": {"prompt": "イオン結晶では、陽イオンと陰イオンの数が違っていても、結晶全体の電荷はゼロになる。", "answer": 0, "explanation": "必要なのは全体の電気的中性です。CaCl₂ではCa²⁺一つにCl⁻が二つ対応します。"},
-    "s-center-chem2009-d1-q3-o3": {"prompt": "塩素原子は、電子を1個失って希ガスと同じ電子配置になる。", "answer": 1, "explanation": "Cl⁻では最外殻が閉殻になります。", "frequency": 0.35},
-    "s-center-chem2009-d1-q3-o4": {"prompt": "Na⁺の電子配置は、アルゴン原子の電子配置と同じである。", "answer": 1, "explanation": "Na⁺にもNeにも電子が10個あります。", "frequency": 0.35},
-    "s-center-chem2009-d1-q3-o5": {"prompt": "イオン結合では、陽イオンと陰イオンの間で電子対が共有されている。", "answer": 1, "explanation": "符号が異なる電荷は互いに引き合います。", "frequency": 0.35},
+    "s-center-chem2009-d1-q2-o1": {"prompt": "陽子の数が同じでも、質量数が異なれば別の元素に属する。", "answer": 1, "explanation": "元素を決めるのは質量数ではなく陽子数。同じ数の陽子をもち、中性子の数が異なる二つは同じ元素の同位体。"},
+    "s-center-chem2009-d1-q2-o2": {"prompt": "質量数が同じでも、陽子の数が異なる原子は別の元素に属する。", "answer": 0, "explanation": "質量数が同じでも、陽子数は原子番号そのもの。たとえば¹⁴Cと¹⁴Nは陽子数が異なり、それぞれ炭素と窒素。", "frequency": 0.35},
+    "s-center-chem2009-d1-q2-o3": {"prompt": "同位体どうしでは、陽子の数は等しいが、陽子と中性子の数の和は異なる。", "answer": 0, "explanation": "同位体は同じ元素なので陽子数が等しい。中性子数は異なるので、両者の和である質量数も異なる。", "frequency": 0.35},
+    "s-center-chem2009-d1-q2-o4": {"prompt": "質量数が同じで中性子の数が異なる二つの原子は、原子番号も異なる。", "answer": 0, "explanation": "質量数から中性子数を引くと原子番号になる。同じ質量数から違う数を引くので、原子番号も異なる。", "frequency": 0.35},
+    "s-center-chem2009-d1-q2-o5": {"prompt": "中性子の数が同じで質量数が異なる原子どうしは、別の元素に属する。", "answer": 0, "explanation": "原子番号は質量数−中性子数。中性子数が同じで質量数が違えば原子番号が異なるので、別々の元素に属する。"},
+    "s-center-chem2009-d1-q3-o1": {"prompt": "第一イオン化エネルギーとは、気体の1価の陽イオンからさらに電子を1個取り去るのに必要な最小のエネルギーである。", "answer": 1, "explanation": "出発点がすでにX⁺なら、もう一つ電子を取るのは第二イオン化。第一イオン化は中性の気体原子から始める。"},
+    "s-center-chem2009-d1-q3-o2": {"prompt": "イオン結晶では、陽イオンと陰イオンの数が違っていても、結晶全体の電荷はゼロになる。", "answer": 0, "explanation": "イオンの電荷の大きさが違えば、電荷を打ち消すのに異なる個数が必要。CaCl₂では＋2＋2×(−1)＝0。"},
+    "s-center-chem2009-d1-q3-o3": {"prompt": "塩素原子は、電子を1個失って希ガスと同じ電子配置になる。", "answer": 1, "explanation": "Clは電子を1個受け取って18電子となるとArと同じ配置。1個失うと16電子になり、希ガスと同じにはならない。", "frequency": 0.35},
+    "s-center-chem2009-d1-q3-o4": {"prompt": "Na⁺の電子配置は、アルゴン原子の電子配置と同じである。", "answer": 1, "explanation": "Na⁺は10電子、Arは18電子。電子数が異なるため同じ配置にはならず、Na⁺と同じなのは10電子のNe。", "frequency": 0.35},
+    "s-center-chem2009-d1-q3-o5": {"prompt": "イオン結合では、陽イオンと陰イオンの間で電子対が共有されている。", "answer": 1, "explanation": "電子対を共有するのは共有結合。イオン結合は、電荷をもった陽イオンと陰イオンが引き合うことで生じる。", "frequency": 0.35},
     "s-center-chem2009-d4-q1-o1": {"prompt": "天然ガスの主成分は、炭素原子を2個もつアルカンである。", "answer": 1, "explanation": "炭素原子が2個のアルカンはエタン（C₂H₆）。天然ガスの主成分はエタンではなくメタン（CH₄）なので、この文は誤り。エタンを含む天然ガスでも、主成分はメタン。"},
     "s-center-chem2009-d4-q1-o2": {"prompt": "エタンの二つのメチル基は、炭素間の単結合を軸に回転できない。", "answer": 1, "explanation": "エタンのC–C単結合の周りでは回転が可能。「回転できない」が誤り。重なり形とねじれ形ではエネルギーが違うが、回転自体が止められているわけではない。"},
     "s-center-chem2009-d4-q1-o3": {"prompt": "炭素数4のアルカンの構造異性体は二種類である。", "answer": 0, "explanation": "C₄H₁₀の構造異性体は、直鎖のブタンと枝分かれした2-メチルプロパンの2種類。鎖を曲げて描いても、炭素のつながり方が同じなら別の異性体には数えない。"},
@@ -15530,13 +15530,13 @@
     "s-center-chem2008-d4-q1-o3": {"prompt": "ポリエチレンの原料となる単量体は、エチレンである。", "answer": 0, "explanation": "エチレン（CH₂=CH₂）の二重結合を開き、−CH₂−CH₂−の単位を繰り返すとポリエチレンになる。エチレングリコールとは別物。", "frequency": 0.35},
     "s-center-chem2008-d4-q1-o4": {"prompt": "アセチレンに酢酸を付加すると、酢酸エチルが生成する。", "answer": 1, "explanation": "付加後もC=Cが1本残るので、生成物は酢酸ビニル（CH₃COOCH=CH₂）。酢酸エチル（CH₃COOCH₂CH₃）にはC=Cがない。"},
     "s-center-chem2008-d4-q1-o5": {"prompt": "塩化ビニルの重合では、単量体どうしが結合するたびに塩化水素が脱離する。", "answer": 1, "explanation": "塩化ビニルの重合は付加重合。C=Cが開いて単量体同士がつながり、Clは−CH₂−CHCl−に残る。結合するたびにHClが抜ける反応ではない。", "frequency": 0.35},
-    "s-center-chem2007-d2-q4-o1": {"prompt": "酸化還元反応では、酸化剤は相手に電子を与える。", "answer": 1, "explanation": "酸化剤は相手から電子を受け取るため、自身の酸化数が下がります。", "frequency": 0.35},
-    "s-center-chem2007-d2-q4-o2": {"prompt": "過酸化水素は、反応相手によらず酸化剤として働く。", "answer": 1, "explanation": "H₂O₂は還元されると水に、酸化されると酸素になります。", "frequency": 0.35},
-    "s-center-chem2007-d2-q4-o3": {"prompt": "硫酸酸性では、過マンガン酸カリウム1 molを完全に還元するのに過酸化水素2.5 molが必要である。", "answer": 0, "explanation": "MnO₄⁻一つが電子を五つ受け取り、H₂O₂一つが電子を二つ放出するので、1 molには2.5 mol必要です。"},
-    "s-center-chem2007-d2-q4-o4": {"prompt": "硫酸銅(II)水溶液に鉄を入れると、銅(II)イオンから鉄に電子が移動する。", "answer": 1, "explanation": "鉄から電子を受け取ったCu²⁺が、単体の銅になります。", "frequency": 0.35},
-    "s-center-chem2007-d2-q4-o5": {"prompt": "カルシウムと水の反応では、カルシウムは酸化剤として働く。", "answer": 1, "explanation": "Caが電子を二つ失ってCa²⁺となり、水が還元されてH₂を生じます。", "frequency": 0.35},
-    "s-center-chem2006-d1-q2-o1": {"prompt": "アセトアニリドは芳香族アミドの一種で、染料の合成原料として用いられる。", "answer": 0, "explanation": "アセトアニリドは染料などの合成原料として用いられる芳香族アミドです。", "frequency": 0.35},
-    "s-center-chem2006-d1-q2-o4": {"prompt": "エチレンを重合してつくる合成樹脂は熱硬化性で、加熱しても軟らかくならない。", "answer": 1, "explanation": "ポリエチレンは熱可塑性樹脂です。加熱すると軟らかくなるため、容器や袋に成形できます。", "frequency": 0.35},
+    "s-center-chem2007-d2-q4-o1": {"prompt": "酸化還元反応では、酸化剤は相手に電子を与える。", "answer": 1, "explanation": "酸化剤は電子を与えるのではなく受け取る。電子を渡して自ら酸化される側が還元剤。", "frequency": 0.35},
+    "s-center-chem2007-d2-q4-o2": {"prompt": "過酸化水素は、反応相手によらず酸化剤として働く。", "answer": 1, "explanation": "過マンガン酸イオンなどに対しては、H₂O₂中のOが−1から0になって電子を渡す。自ら酸化されるので、この場合は還元剤。", "frequency": 0.35},
+    "s-center-chem2007-d2-q4-o3": {"prompt": "硫酸酸性では、過マンガン酸カリウム1 molを完全に還元するのに過酸化水素2.5 molが必要である。", "answer": 0, "explanation": "硫酸酸性ではMnO₄⁻ 1 molが電子を5 mol受け取り、H₂O₂ 1 molが電子を2 mol渡す。5÷2＝2.5 molでつり合う。"},
+    "s-center-chem2007-d2-q4-o4": {"prompt": "硫酸銅(II)水溶液に鉄を入れると、銅(II)イオンから鉄に電子が移動する。", "answer": 1, "explanation": "電子の向きは鉄からCu²⁺。Fe → Fe²⁺＋2e⁻、Cu²⁺＋2e⁻ → Cu なので、逆向きではない。", "frequency": 0.35},
+    "s-center-chem2007-d2-q4-o5": {"prompt": "カルシウムと水の反応では、カルシウムは酸化剤として働く。", "answer": 1, "explanation": "Caは水に電子を渡してCa²⁺になり、水からH₂が生じる。電子を渡すCaは酸化剤ではなく還元剤。", "frequency": 0.35},
+    "s-center-chem2006-d1-q2-o1": {"prompt": "アセトアニリドは芳香族アミドの一種で、染料の合成原料として用いられる。", "answer": 0, "explanation": "構造はC₆H₅−NH−COCH₃で、ベンゼン環とアミド結合をもつ。染料などの芳香族化合物をつくる合成中間体になる。", "frequency": 0.35},
+    "s-center-chem2006-d1-q2-o4": {"prompt": "エチレンを重合してつくる合成樹脂は熱硬化性で、加熱しても軟らかくならない。", "answer": 1, "explanation": "生成物のポリエチレンは熱可塑性樹脂。加熱すると軟らかくなって成形できるので、熱硬化性という説明は誤り。", "frequency": 0.35},
     "s-tokyo-chem2020-d2-qIb-o1": {"prompt": "空気を水酸化ナトリウム水溶液に通すと、酸素が選択的に取り除かれる。", "answer": 1, "explanation": "酸性酸化物のCO₂はNaOHと反応して炭酸塩などになります。"},
     "s-tokyo-chem2020-d2-qIb-o2": {"prompt": "窒素、酸素、アルゴンの混合気体を赤熱した銅に通すと、窒素が選択的に除かれる。", "answer": 1, "explanation": "酸素が銅と反応して酸化銅(II)を生じるため、窒素とアルゴンが残ります。", "frequency": 0.35},
     "s-tokyo-chem2020-d2-qIb-o3": {"prompt": "窒素、アルゴン、水蒸気の混合気体を濃硫酸に通すと、水蒸気が取り除かれる。", "answer": 0, "explanation": "濃硫酸の吸湿性で除かれるのは水蒸気です。アルゴンはそのまま通過します。", "frequency": 0.35},
