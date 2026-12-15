@@ -747,9 +747,6 @@ const topics = [
     "q-toshin-qa-8411-008",
     "s-center-chem2013-d3-q2-o1",
     "s-center-chem2013-d3-q2-o2",
-    "s-center-chem2013-d3-q2-o3",
-    "s-center-chem2013-d3-q2-o4",
-    "s-center-chem2013-d3-q2-o5",
   ]],
   ["C₆₀は1個のCが3個のCと結合した球状分子。辺は60×3÷2＝90本。分子内は共有結合だが、結晶中の分子間には主に分散力が働く。ダイヤモンドのように結晶全体が共有結合でつながってはいない。", [
     "s-class-261203-recall-carbon-compounds-q11",
