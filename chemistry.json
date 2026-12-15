@@ -7065,7 +7065,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "水中の水酸化物イオンを増やす物質を塩基と定義します。",
+          "explanation": "水中でOH⁻を生じることがアレニウス塩基の条件。たとえばNaOHはNa⁺とOH⁻に電離する。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
@@ -7084,7 +7084,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "H⁺を受け取るのは塩基で、酸はH⁺を与えます。",
+          "explanation": "H⁺を受け取る側は塩基。たとえばNH₃＋H⁺ → NH₄⁺のNH₃が塩基で、H⁺を渡す側が酸。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
@@ -7103,7 +7103,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "相手によってH⁺を与えてOH⁻になったり、受け取ってH₃O⁺になったりします。",
+          "explanation": "HClと反応すると水はH⁺を受け取ってH₃O⁺になるので塩基。NH₃と反応するとH⁺を渡してOH⁻になるので酸。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
@@ -7122,7 +7122,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "酢酸は弱酸、塩化水素は強酸です。",
+          "explanation": "HClは強酸で水中ではほぼ全部が電離する。酢酸は弱酸で一部が分子のまま残るので、電離した割合は酢酸の方が小さい。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
@@ -7141,7 +7141,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "希釈で水素イオン濃度が下がるためです。",
+          "explanation": "水で薄めるとH₃O⁺の濃度が下がる。pHはその濃度の負の対数なので、pH 2から上がる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第2問 問3 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=6"
@@ -7255,7 +7255,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ベンゼン環のカルボキシ基が前者では1,2位、後者では1,4位にあります。",
+          "explanation": "どちらもベンゼン環に−COOHが二つあるが、フタル酸は1,2位、テレフタル酸は1,4位。分子式が同じで結合位置が違うので、構造異性体。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
@@ -7274,7 +7274,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二重結合に対し、カルボキシ基はマレイン酸で同じ側、フマル酸で反対側です。",
+          "explanation": "−COOHがC=Cの同じ側にあるのがマレイン酸、反対側にあるのがフマル酸。二重結合が自由に回転しないため区別できる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
@@ -7293,7 +7293,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二重結合の両端それぞれに、Hとメチル基が結合しています。",
+          "explanation": "CH₃−CH=CH−CH₃では二重結合の各炭素にHとCH₃が一つずつつく。そのため、二つのCH₃が同じ側か反対側かを区別できる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
@@ -7312,7 +7312,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "OHをもつ炭素には同じメチル基が二つ付いており、不斉炭素原子になりません。",
+          "explanation": "OHがついた炭素にはH、OH、CH₃、CH₃がつく。CH₃が二つ同じなので不斉炭素にならず、光学異性体は生じない。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
@@ -7331,7 +7331,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "中央の炭素にH、OH、CH₃、COOHの四つの異なる基が結合します。",
+          "explanation": "乳酸CH₃−CH(OH)−COOHの中央の炭素には、H・OH・CH₃・COOHの四つの異なる基がつく。鏡像と重ならない一対ができる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第4問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=14"
@@ -7565,7 +7565,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "合成ガスから触媒を用いてCH₃OHを製造できます。",
+          "explanation": "COとH₂から得る炭素1個のアルコールはCH₃OH。CO＋2H₂ → CH₃OH と、式の原子数も一致する。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
@@ -7584,7 +7584,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "C=CにHとOHが加わります。",
+          "explanation": "エチレンのC=Cに水のHとOHが分かれて付加すると、CH₃CH₂OH（エタノール）になる。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
@@ -7603,7 +7603,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "エタノール二分子が結合して水が一分子外れます。",
+          "explanation": "分子間脱水では、二つのエタノール分子から水1分子が取れて、二つのエチル基が酸素でつながる。生成物はC₂H₅−O−C₂H₅。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
@@ -7622,7 +7622,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "第一級アルコールなのでプロパナールを経てプロパン酸になります。アセトンになるのは2-プロパノールです。",
+          "explanation": "1-プロパノールは第一級アルコールで、酸化するとまずプロパナール、さらにプロパン酸になる。アセトンを与えるのは第二級の2-プロパノール。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
@@ -7641,7 +7641,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "OHの水素がナトリウムに置き換わり、アルコキシドとH₂ができます。",
+          "explanation": "金属NaがアルコールのO−HのHを置き換える。2分子から外れたHが一つのH₂分子になり、気体として出る。",
           "reference": {
             "label": "出典 · 2011年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2011-main-question-booklet.pdf#page=15"
@@ -7761,7 +7761,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "2NO₂ ⇄ N₂O₄ の平衡が成立します。",
+          "explanation": "常温ではNO₂どうしが結びつく反応と、N₂O₄がNO₂へ戻る反応の両方が進む。2NO₂ ⇄ N₂O₄ の平衡で二つの分子が共存する。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問1 ⑥（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=11"
@@ -7894,7 +7894,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二重結合の一部が単結合になり、脂肪酸鎖が密に並びやすくなります。",
+          "explanation": "油脂中のC=Cに水素が付加して飽和度が上がる。鎖が密に並びやすくなって融点が高くなり、固まりやすくなる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
@@ -7913,7 +7913,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "油脂の三つのエステル結合が塩基性条件で加水分解されます。",
+          "explanation": "油脂のエステル結合が切れ、グリセリンと脂肪酸の陰イオンが生じる。陰イオンはNa⁺と組になり、脂肪酸ナトリウムになる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
@@ -7932,7 +7932,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "脂肪酸イオンの加水分解でOH⁻が生じるため、弱い塩基性を示します。",
+          "explanation": "脂肪酸は弱酸なので、RCOO⁻は水からH⁺を一部受け取る。そのときOH⁻が増え、水溶液は弱塩基性になる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
@@ -7951,7 +7951,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "セッケン粒子の親油性部分が油に向き、油滴が水の中に分散します。",
+          "explanation": "セッケンの疎水部分が油に、親水部分が水に向き、小さな油滴を包む。油滴が水中に分散した状態が乳化。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
@@ -7970,7 +7970,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "脂肪酸イオンとCa²⁺から水に溶けにくいカルシウム塩ができます。",
+          "explanation": "脂肪酸イオンRCOO⁻はCa²⁺と難溶な塩をつくる。生じる(RCOO)₂Caが沈殿になる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=15"
@@ -15490,26 +15490,26 @@
     "s-center-chem2012-d1-q5-o3": {"prompt": "O²⁻とF⁻はネオン原子と同じ電子配置をもたない。", "answer": 1, "explanation": "O²⁻もF⁻も電子は10個。原子番号は違うが、電子を入れた結果はどちらも1s²2s²2p⁶で同じ。"},
     "s-center-chem2012-d1-q5-o4": {"prompt": "第2周期の元素のうち、第一イオン化エネルギーが最も大きいのはネオンである。", "answer": 0, "explanation": "第一イオン化エネルギーは電子を1個取り去るのに必要なエネルギー。Neでは電子が強く束縛されるため、第2周期で最も大きい。", "frequency": 0.35},
     "s-center-chem2012-d1-q5-o5": {"prompt": "フッ化物イオンは塩化物イオンより大きい。", "answer": 1, "explanation": "どちらも−1価だが、F⁻の電子殻は2層、Cl⁻は3層。電子殻の少ないF⁻の方が小さい。"},
-    "s-center-chem2012-d2-q3-o1": {"prompt": "水溶液中で電離してOH⁻を生じる物質を、アレニウスの定義では酸という。", "answer": 1, "explanation": "水中の水酸化物イオンを増やす物質を塩基と定義します。"},
-    "s-center-chem2012-d2-q3-o2": {"prompt": "ブレンステッドの定義では、H⁺を受け取る物質を塩基という。", "answer": 0, "explanation": "H⁺を受け取るのは塩基で、酸はH⁺を与えます。", "frequency": 0.35},
-    "s-center-chem2012-d2-q3-o3": {"prompt": "ブレンステッドの定義では、水は塩基としてしか働かない。", "answer": 1, "explanation": "相手によってH⁺を与えてOH⁻になったり、受け取ってH₃O⁺になったりします。"},
-    "s-center-chem2012-d2-q3-o4": {"prompt": "同じ濃度の水溶液では、酢酸の電離度は塩化水素の電離度より大きい。", "answer": 1, "explanation": "酢酸は弱酸、塩化水素は強酸です。"},
-    "s-center-chem2012-d2-q3-o5": {"prompt": "pH 2の塩酸を純水で薄めるとpHは下がる。", "answer": 1, "explanation": "塩酸を水で薄めると水素イオン濃度が下がり、pHは上がって7に近づきます。"},
-    "s-center-chem2012-d4-q2-o1": {"prompt": "フタル酸とテレフタル酸は、カルボキシ基の結合位置が同じ化合物の別名である。", "answer": 1, "explanation": "ベンゼン環のカルボキシ基が前者では1,2位、後者では1,4位にあります。"},
-    "s-center-chem2012-d4-q2-o2": {"prompt": "マレイン酸とフマル酸は、互いに鏡像異性体である。", "answer": 1, "explanation": "二重結合に対し、カルボキシ基はマレイン酸で同じ側、フマル酸で反対側です。"},
-    "s-center-chem2012-d4-q2-o3": {"prompt": "2-ブテンの二重結合をつくる炭素原子の一方には、二つの水素原子が結合している。", "answer": 1, "explanation": "二重結合の両端それぞれに、Hとメチル基が結合しています。"},
-    "s-center-chem2012-d4-q2-o4": {"prompt": "2-プロパノールには光学異性体がない。", "answer": 0, "explanation": "OHをもつ炭素には同じメチル基が二つ付いており、不斉炭素原子になりません。"},
-    "s-center-chem2012-d4-q2-o5": {"prompt": "乳酸には光学異性体がない。", "answer": 1, "explanation": "中央の炭素にH、OH、CH₃、COOHの四つの異なる基が結合します。"},
-    "s-center-chem2011-d4-q1-o1": {"prompt": "一酸化炭素と水素から工業的に合成される最も簡単なアルコールはエタノールである。", "answer": 1, "explanation": "合成ガスから触媒を用いてCH₃OHを製造できます。"},
-    "s-center-chem2011-d4-q1-o2": {"prompt": "エチレンに水を付加すると、アセトアルデヒドが生成する。", "answer": 1, "explanation": "エチレンの二重結合にHとOHが付加すると、エタノールCH₃CH₂OHができます。"},
-    "s-center-chem2011-d4-q1-o3": {"prompt": "エタノールを酸触媒のもとで分子間脱水すると、エチレンが生成する。", "answer": 1, "explanation": "分子間脱水ではエタノール2分子からジエチルエーテルが生じます。エチレンになるのは分子内脱水です。", "frequency": 0.35},
-    "s-center-chem2011-d4-q1-o4": {"prompt": "2-プロパノールを二クロム酸カリウムの硫酸酸性水溶液で酸化すると、アセトンが得られる。", "answer": 0, "explanation": "第一級アルコールなのでプロパナールを経てプロパン酸になります。アセトンになるのは2-プロパノールです。"},
-    "s-center-chem2011-d4-q1-o5": {"prompt": "2-プロパノールと金属ナトリウムが反応すると、酸素が発生する。", "answer": 1, "explanation": "OHの水素がナトリウムに置き換わり、アルコキシドとH₂ができます。"},
-    "s-center-chem2010-d4-q1-o1": {"prompt": "液体の油脂に水素を付加すると、融点が下がって固まりにくくなる。", "answer": 1, "explanation": "二重結合の一部が単結合になり、脂肪酸鎖が密に並びやすくなります。"},
-    "s-center-chem2010-d4-q1-o2": {"prompt": "油脂を水酸化ナトリウムでけん化すると、グリセリンと遊離の脂肪酸が得られる。", "answer": 1, "explanation": "油脂の三つのエステル結合が塩基性条件で加水分解されます。"},
-    "s-center-chem2010-d4-q1-o3": {"prompt": "脂肪酸ナトリウムを主成分とするセッケンの水溶液は弱塩基性を示す。", "answer": 0, "explanation": "脂肪酸イオンの加水分解でOH⁻が生じるため、弱い塩基性を示します。"},
-    "s-center-chem2010-d4-q1-o4": {"prompt": "食用油をセッケン水と振り混ぜると、油滴が合一しやすくなり、油と水の分離が速まる。", "answer": 1, "explanation": "セッケン粒子の親油性部分が油に向き、油滴が水の中に分散します。", "frequency": 0.35},
-    "s-center-chem2010-d4-q1-o5": {"prompt": "セッケン水に塩化カルシウム水溶液を加えると、水に溶けやすい脂肪酸カルシウムが生じる。", "answer": 1, "explanation": "脂肪酸イオンとCa²⁺から水に溶けにくいカルシウム塩ができます。"},
+    "s-center-chem2012-d2-q3-o1": {"prompt": "水溶液中で電離してOH⁻を生じる物質を、アレニウスの定義では酸という。", "answer": 1, "explanation": "OH⁻を生じるなら塩基。アレニウスの酸は、水溶液中でH⁺（実際にはH₃O⁺）を増やす。"},
+    "s-center-chem2012-d2-q3-o2": {"prompt": "ブレンステッドの定義では、H⁺を受け取る物質を塩基という。", "answer": 0, "explanation": "NH₃がH⁺を受け取ってNH₄⁺に変わるように、H⁺の受け手を塩基と呼ぶ。", "frequency": 0.35},
+    "s-center-chem2012-d2-q3-o3": {"prompt": "ブレンステッドの定義では、水は塩基としてしか働かない。", "answer": 1, "explanation": "水はHClからH⁺を受け取るだけでなく、NH₃へH⁺を渡すこともできる。後者では水が酸として働く。"},
+    "s-center-chem2012-d2-q3-o4": {"prompt": "同じ濃度の水溶液では、酢酸の電離度は塩化水素の電離度より大きい。", "answer": 1, "explanation": "酢酸は一部しか電離しないのに対し、HClはほぼ完全に電離する。同濃度なら大きいのはHClの電離度。"},
+    "s-center-chem2012-d2-q3-o5": {"prompt": "pH 2の塩酸を純水で薄めるとpHは下がる。", "answer": 1, "explanation": "希釈でH₃O⁺は少なくなり、酸性が弱まる。したがってpHは下がらず、中性の7に近づく。"},
+    "s-center-chem2012-d4-q2-o1": {"prompt": "フタル酸とテレフタル酸は、カルボキシ基の結合位置が同じ化合物の別名である。", "answer": 1, "explanation": "フタル酸は隣り合う1,2位、テレフタル酸は向かい合う1,4位に−COOHをもつ。同じ物質の別名ではない。"},
+    "s-center-chem2012-d4-q2-o2": {"prompt": "マレイン酸とフマル酸は、互いに鏡像異性体である。", "answer": 1, "explanation": "違いは二重結合の同じ側か反対側か。マレイン酸はシス、フマル酸はトランスで、互いの鏡像ではない。"},
+    "s-center-chem2012-d4-q2-o3": {"prompt": "2-ブテンの二重結合をつくる炭素原子の一方には、二つの水素原子が結合している。", "answer": 1, "explanation": "2-ブテンはCH₃−CH=CH−CH₃で、二重結合の各炭素にHは一つずつ。末端が=CH₂になるのは1-ブテン。"},
+    "s-center-chem2012-d4-q2-o4": {"prompt": "2-プロパノールには光学異性体がない。", "answer": 0, "explanation": "中央の炭素につく二つのCH₃が同じで、異なる四つの基という条件を満たさない。したがって光学異性体はない。"},
+    "s-center-chem2012-d4-q2-o5": {"prompt": "乳酸には光学異性体がない。", "answer": 1, "explanation": "中央の炭素が不斉炭素。H、OH、CH₃、COOHがすべて異なるため、互いに重ね合わせられない鏡像が存在する。"},
+    "s-center-chem2011-d4-q1-o1": {"prompt": "一酸化炭素と水素から工業的に合成される最も簡単なアルコールはエタノールである。", "answer": 1, "explanation": "最も簡単なアルコールは炭素1個のメタノールCH₃OH。エタノールC₂H₅OHは炭素を2個もつ別の物質。"},
+    "s-center-chem2011-d4-q1-o2": {"prompt": "エチレンに水を付加すると、アセトアルデヒドが生成する。", "answer": 1, "explanation": "水和ではHとOHが二重結合に加わり、CH₃CH₂OHができる。アセトアルデヒドCH₃CHOはそこから酸化して得られる物質。"},
+    "s-center-chem2011-d4-q1-o3": {"prompt": "エタノールを酸触媒のもとで分子間脱水すると、エチレンが生成する。", "answer": 1, "explanation": "エチレンは1分子から水が取れる分子内脱水の生成物。分子間脱水では2分子がつながってジエチルエーテルになる。", "frequency": 0.35},
+    "s-center-chem2011-d4-q1-o4": {"prompt": "2-プロパノールを二クロム酸カリウムの硫酸酸性水溶液で酸化すると、アセトンが得られる。", "answer": 0, "explanation": "OHが中央の炭素についているので第二級アルコール。酸化して中央にC=Oができ、CH₃COCH₃（アセトン）になる。"},
+    "s-center-chem2011-d4-q1-o5": {"prompt": "2-プロパノールと金属ナトリウムが反応すると、酸素が発生する。", "answer": 1, "explanation": "反応で置き換わるのはO−Hの水素で、出る気体はH₂。酸素はアルコキシドのO⁻として生成物に残る。"},
+    "s-center-chem2010-d4-q1-o1": {"prompt": "液体の油脂に水素を付加すると、融点が下がって固まりにくくなる。", "answer": 1, "explanation": "付加でC=Cが減って分子鎖が詰まりやすくなる。融点は下がるのではなく上がり、油脂は固まりやすくなる。"},
+    "s-center-chem2010-d4-q1-o2": {"prompt": "油脂を水酸化ナトリウムでけん化すると、グリセリンと遊離の脂肪酸が得られる。", "answer": 1, "explanation": "NaOHを使うので脂肪酸は遊離酸RCOOHでなく、RCOO⁻Na⁺として得られる。遊離酸にするには別に酸を加える必要がある。"},
+    "s-center-chem2010-d4-q1-o3": {"prompt": "脂肪酸ナトリウムを主成分とするセッケンの水溶液は弱塩基性を示す。", "answer": 0, "explanation": "RCOO⁻＋H₂O ⇄ RCOOH＋OH⁻。脂肪酸イオンの加水分解でOH⁻が生じるので、弱塩基性になる。"},
+    "s-center-chem2010-d4-q1-o4": {"prompt": "食用油をセッケン水と振り混ぜると、油滴が合一しやすくなり、油と水の分離が速まる。", "answer": 1, "explanation": "セッケンは油滴の表面を覆って油滴どうしが合体しにくくする。このため分離が速まるのではなく、乳化が保たれやすくなる。", "frequency": 0.35},
+    "s-center-chem2010-d4-q1-o5": {"prompt": "セッケン水に塩化カルシウム水溶液を加えると、水に溶けやすい脂肪酸カルシウムが生じる。", "answer": 1, "explanation": "Ca²⁺でできる脂肪酸カルシウムは水に溶けにくい。硬水でセッケンかすが出るのも、この塩が沈殿するため。"},
     "s-center-chem2009-d1-q2-o1": {"prompt": "陽子の数が同じでも、質量数が異なれば別の元素に属する。", "answer": 1, "explanation": "同じ元素に属し、中性子数が異なります。"},
     "s-center-chem2009-d1-q2-o2": {"prompt": "質量数が同じでも、陽子の数が異なる原子は別の元素に属する。", "answer": 0, "explanation": "陽子数が異なるので、そもそも異なる元素です。", "frequency": 0.35},
     "s-center-chem2009-d1-q2-o3": {"prompt": "同位体どうしでは、陽子の数は等しいが、陽子と中性子の数の和は異なる。", "answer": 0, "explanation": "その和は質量数です。同位体では質量数が異なります。", "frequency": 0.35},
