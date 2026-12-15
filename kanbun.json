@@ -26,7 +26,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：陳勝が呉広に、秦の皇子・扶蘇について語っている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-1-1-q2",
@@ -70,7 +73,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：儀の地の役人が、孔子に会ったあと、その弟子たちに語っている。"
+          ]
         }
       ]
     },
@@ -100,7 +106,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：陳勝が呉広に、秦の皇子・扶蘇について語っている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-1-2-q2",
@@ -144,7 +153,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：儀の地の役人が、孔子に会ったあと、その弟子たちに語っている。"
+          ]
         }
       ]
     },
@@ -218,7 +230,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が、人の内面を見極める手がかりについて述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-2-1-q7",
@@ -240,7 +255,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：関羽と張飛が劉備と諸葛亮の親しさを快く思わず、劉備が二人に、自分にとって諸葛亮がどんな存在かを語っている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-2-1-q8",
@@ -358,7 +376,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E9%9B%A2%E5%A9%81%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が、人の内面を見極める手がかりについて述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-2-2-q7",
@@ -380,7 +401,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：関羽と張飛が劉備と諸葛亮の親しさを快く思わず、劉備が二人に、自分にとって諸葛亮がどんな存在かを語っている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-2-2-q8",
@@ -454,7 +478,10 @@
                 "url": "https://zh.wikisource.org/zh-hant/%E6%88%B0%E5%9C%8B%E7%AD%96_(%E9%AE%91%E5%BD%AA%E6%B3%A8,_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：虎に捕まった狐が、虎に向かってこう言った。"
+          ]
         },
         {
           "id": "s-kanbun-261212-3-1-q11",
@@ -476,7 +503,10 @@
                 "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：荀子は、異なる土地の子どもでも生まれたときの泣き声は似ているのに、成長すると土地ごとに習慣が異なる、と述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-3-1-q12",
@@ -520,7 +550,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が斉の宣王に、王の施す恩恵が民にまで及んでいないことについて述べている。"
+          ]
         }
       ]
     },
@@ -550,7 +583,10 @@
                 "url": "https://zh.wikisource.org/zh-hant/%E6%88%B0%E5%9C%8B%E7%AD%96_(%E9%AE%91%E5%BD%AA%E6%B3%A8,_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：虎に捕まった狐が、虎に向かってこう言った。"
+          ]
         },
         {
           "id": "s-kanbun-261212-3-2-q11",
@@ -572,7 +608,10 @@
                 "url": "https://zh.wikisource.org/zh/%E8%8D%80%E5%AD%90_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B701"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：荀子は、異なる土地の子どもでも生まれたときの泣き声は似ているのに、成長すると土地ごとに習慣が異なる、と述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-3-2-q12",
@@ -616,7 +655,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が斉の宣王に、王の施す恩恵が民にまで及んでいないことについて述べている。"
+          ]
         }
       ]
     },
@@ -646,7 +688,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E9%9B%A3%E4%B8%80"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：楚の商人が、売り物の矛の鋭さについて自慢している。"
+          ]
         },
         {
           "id": "s-kanbun-261212-4-1-q14",
@@ -668,7 +713,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が斉の宣王に、王が民に恩恵を及ぼさずにいることについて述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-4-1-q26",
@@ -720,7 +768,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E9%9F%93%E9%9D%9E%E5%AD%90/%E9%9B%A3%E4%B8%80"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：楚の商人が、売り物の矛の鋭さについて自慢している。"
+          ]
         },
         {
           "id": "s-kanbun-261212-4-2-q14",
@@ -742,7 +793,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が斉の宣王に、王が民に恩恵を及ぼさずにいることについて述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-4-2-q26",
@@ -898,7 +952,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：軍の動き方を、いくつかの自然の事物にたとえて述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-6-1-q18",
@@ -950,7 +1007,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：軍の動き方を、いくつかの自然の事物にたとえて述べている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-6-2-q18",
@@ -1002,7 +1062,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が、良心を失ったように見える人について、その人がもともと持っている心を考えている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-7-1-q20",
@@ -1024,7 +1087,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B754"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：夜に金を持ってきた王密が、夜更けなので誰にも知られないと言う。それを受けて楊震が答える。"
+          ]
         },
         {
           "id": "s-kanbun-261212-7-1-q21",
@@ -1068,7 +1134,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7007"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：垓下の夜、項羽は敵方から自分の故郷である楚の歌が聞こえてきたのに驚いた。"
+          ]
         },
         {
           "id": "s-kanbun-261212-7-1-q23",
@@ -1112,7 +1181,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E4%BA%94"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：昔と今では時代が変わったのに、昔の法は変えずに使い続ける場合について述べている。"
+          ]
         }
       ]
     },
@@ -1142,7 +1214,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：孟子が、良心を失ったように見える人について、その人がもともと持っている心を考えている。"
+          ]
         },
         {
           "id": "s-kanbun-261212-7-2-q20",
@@ -1164,7 +1239,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B754"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：夜に金を持ってきた王密が、夜更けなので誰にも知られないと言う。それを受けて楊震が答える。"
+          ]
         },
         {
           "id": "s-kanbun-261212-7-2-q21",
@@ -1208,7 +1286,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7007"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：垓下の夜、項羽は敵方から自分の故郷である楚の歌が聞こえてきたのに驚いた。"
+          ]
         },
         {
           "id": "s-kanbun-261212-7-2-q23",
@@ -1252,7 +1333,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E4%BA%94"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：昔と今では時代が変わったのに、昔の法は変えずに使い続ける場合について述べている。"
+          ]
         }
       ]
     },
@@ -1304,7 +1388,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：苗を早く伸ばそうとして、引っ張って伸びたように見せる人の話。文中の「之」は苗を指す。"
+          ]
         }
       ]
     },
@@ -1356,7 +1443,10 @@
                 "url": "https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A"
               }
             ]
-          }
+          },
+          "conditions": [
+            "場面：苗を早く伸ばそうとして、引っ張って伸びたように見せる人の話。文中の「之」は苗を指す。"
+          ]
         }
       ]
     }
