@@ -9,7 +9,7 @@ import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=2';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=3';
-import structureSets from './structure-sets.mjs?v=1';
+import structureSets from './structure-sets.mjs?v=2';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
   syncHistory, syncSettings } from './github-sync.mjs?v=5';
 
@@ -2466,7 +2466,7 @@ async function initialize() {
         }
         loaded.push(...schoolChemistry);
         try {
-          const response = await fetch('./chemistry-toshin-qa.json?v=10');
+          const response = await fetch('./chemistry-toshin-qa.json?v=11');
           if (!response.ok) throw new Error('HTTP ' + response.status);
           const supplemental = await response.json();
           loaded.push(...supplemental.sections);
