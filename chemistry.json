@@ -6489,7 +6489,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "最外殻の電子を二つ失うと希ガス型の電子配置になります。",
+          "explanation": "2族元素の最外殻電子は2個。MgやCaはこれを失って希ガスと同じ電子配置になり、電荷＋2の陽イオンをつくる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
@@ -6508,7 +6508,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ハロゲンの最外殻電子配置はns²np⁵です。",
+          "explanation": "17族のハロゲンは最外殻に電子が7個あり、これらが価電子になる。電子をあと1個受け取れば殻が満たされる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
@@ -6527,7 +6527,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "電子殻が閉殻になっているためです。",
+          "explanation": "18族は最外殻が満たされた電子配置をもつ。Heは2個、Neなどは8個で安定なため、一般に電子の受け渡しが起こりにくい。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
@@ -6546,7 +6546,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "ナトリウムやマグネシウムのような金属も典型元素です。",
+          "explanation": "1族のNaは典型元素だが、単体は金属。よって『すべて非金属』とはいえない。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
@@ -6565,7 +6565,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "鉄や銅のように、単体は金属の性質を示します。",
+          "explanation": "高校化学で扱う遷移元素の単体は金属。たとえばFeやCuが該当し、非金属のCやOは典型元素に分類される。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第1問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=2"
@@ -6869,7 +6869,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "塩化ビニルのC=Cが開いてつながる付加重合です。",
+          "explanation": "塩化ビニルのC=Cが開いて次々につながる。水などを脱離しないため、縮合重合ではなく付加重合。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
@@ -6888,7 +6888,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "繰り返し単位 –CH₂–CHCl– にC–Cl結合があります。",
+          "explanation": "繰り返し単位は−CH₂−CHCl−。Clは側鎖として炭素に直接ついているので、C−Cl結合がある。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
@@ -6907,7 +6907,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "硬質塩化ビニル樹脂は配管材料として使われます。",
+          "explanation": "硬質ポリ塩化ビニルは管状に成形でき、水に溶けにくく、腐食しにくいので水道管などに使われる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
@@ -6926,7 +6926,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "カルボキシ基とアミノ基が脱水縮合してアミド結合になります。",
+          "explanation": "アジピン酸の−COOHとヘキサメチレンジアミンの−NH₂から水が取れて、−CO−NH−ができる。両端で繰り返すとナイロン66になる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
@@ -6945,7 +6945,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "アミド結合をもつポリアミド繊維の一種です。",
+          "explanation": "ナイロン66は繊維に加工できるポリアミド。主鎖のアミド結合どうしが水素結合をつくり、繊維の強さに寄与する。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第4問 問4 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=17"
@@ -6970,7 +6970,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "組成式に両元素が一つずつ含まれています。",
+          "explanation": "KIの式にはKとIが1個ずつ含まれるので、式量はKの原子量とIの原子量を1回ずつ足す。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
@@ -6989,7 +6989,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "硫黄原子が電子を二つ得たS²⁻です。",
+          "explanation": "硫黄原子の最外殻電子は6個。電子を2個受け取って殻を満たすため、硫化物イオンはS²⁻となる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
@@ -7008,7 +7008,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "どれも電子を10個もちます。",
+          "explanation": "O²⁻は8＋2＝10個、F⁻は9＋1＝10個の電子をもつ。Neも10個なので、いずれも1s²2s²2p⁶になる。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
@@ -7027,7 +7027,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "閉殻のネオンから電子を取り除きにくく、第2周期で最も大きくなります。",
+          "explanation": "Neは最外殻が満たされ、電子を1個引き離しにくい。第2周期で第一イオン化エネルギーが最も小さいのはLiで、Neはむしろ最大。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
@@ -7046,7 +7046,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "F⁻の電子殻は第2殻まで、Cl⁻は第3殻まで占有されています。",
+          "explanation": "F⁻は最外殻が第2殻、Cl⁻は第3殻。Cl⁻は電子殻が1層多いので、F⁻より大きい。",
           "reference": {
             "label": "出典 · 2012年度 センター試験 化学Ⅰ 第1問 問5 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2012-main-question-booklet.pdf#page=3"
@@ -8868,7 +8868,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "アルミニウムやナトリウムなど、金属の典型元素もあります。",
+          "explanation": "典型元素は非金属だけではない。たとえば1族のNaは典型元素で、単体は金属である。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
@@ -8887,7 +8887,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "アルカリ土類金属は2族の典型元素に含まれます。",
+          "explanation": "アルカリ土類金属は周期表の2族にあり、典型元素に分類される。金属だからといって遷移元素とは限らない。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
@@ -8906,7 +8906,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "最外殻電子を一つ失い、1価の陽イオンになります。",
+          "explanation": "アルカリ金属の最外殻電子は1個。これを失うと安定な電子配置になり、Na⁺などの1価の陽イオンをつくる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
@@ -8925,7 +8925,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "電子を一つ受け取り、1価の陰イオンになりやすいです。",
+          "explanation": "17族の最外殻電子は7個。電子を失うのではなく1個受け取って殻を満たすため、Cl⁻などの陰イオンになりやすい。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
@@ -8944,7 +8944,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "鉄が+2と+3をとるように、異なる数の電子が結合に関わります。",
+          "explanation": "たとえば鉄はFe²⁺にもFe³⁺にもなる。遷移元素では最外殻だけでなく、その内側のd電子も結合に関わるため、酸化数が複数ありうる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問5 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=3"
@@ -8963,7 +8963,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "負極は亜鉛で、MnO₂は正極側で還元されます。",
+          "explanation": "負極で酸化するのは亜鉛。二酸化マンガンは電子を受け取って還元される側なので、正極の材料になる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
@@ -8982,7 +8982,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "PbCl₂の溶解度は冷水中では小さく、熱水では大きくなります。",
+          "explanation": "PbCl₂は冷水では溶解度が小さく、Pb²⁺とCl⁻が共存すると白い沈殿を生じる。熱水には冷水より溶けやすい。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
@@ -9001,7 +9001,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "塩基性条件で硫化物イオンが生じやすく、ZnSの白色沈殿ができます。",
+          "explanation": "塩基性ではH₂Sの電離が進み、S²⁻が増える。Zn²⁺とS²⁻が結びつき、難溶なZnSが沈殿する。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
@@ -9020,7 +9020,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "H⁺を加えると、クロム酸イオンから二クロム酸イオンができる側に平衡が移ります。",
+          "explanation": "2CrO₄²⁻＋2H⁺ ⇄ Cr₂O₇²⁻＋H₂O。酸を加えてH⁺が増えると右に移り、二クロム酸イオンが増える。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
@@ -9039,7 +9039,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "光を受けた結晶ではAg⁺が還元されて金属の銀になります。",
+          "explanation": "光でハロゲン化銀の一部が分解すると、Ag⁺が電子を受け取り、金属銀Agができる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=8"
@@ -15475,21 +15475,21 @@
     "s-center-chem2014-d4-q2-o3": {"prompt": "分子式がC₄H₁₀のアルカンには、構造異性体が3種類ある。", "answer": 1, "explanation": "C₄H₁₀の骨格はC4個の直鎖と、C1個に残り3個がつく枝分かれの2通り。末端から番号を振り直して同じ形になる描き方は、3種類目ではない。"},
     "s-center-chem2014-d4-q2-o4": {"prompt": "エタノールとジメチルエーテルは、官能基が異なるので分子式も異なる。", "answer": 1, "explanation": "官能基が異なっても分子式が異なるとは限らない。CH₃CH₂OHとCH₃OCH₃はいずれもC₂H₆Oで、違うのは酸素がつながる相手。"},
     "s-center-chem2014-d4-q2-o5": {"prompt": "酢酸とギ酸メチルは、分子式も原子の結合順序も同じである。", "answer": 1, "explanation": "分子式は共にC₂H₄O₂だが、酢酸ではCH₃がカルボニル炭素に、ギ酸メチルではOに結合する。『原子の結合順序も同じ』が誤り。"},
-    "s-center-chem2013-d1-q2-o1": {"prompt": "2族元素の原子は、電子を2個受け取って2価の陰イオンになりやすい。", "answer": 1, "explanation": "最外殻の電子を二つ失うと希ガス型の電子配置になります。", "frequency": 0.35},
-    "s-center-chem2013-d1-q2-o2": {"prompt": "17族元素の原子の価電子数は、同じ周期の16族元素より1個少ない。", "answer": 1, "explanation": "ハロゲンの最外殻電子配置はns²np⁵です。", "frequency": 0.35},
-    "s-center-chem2013-d1-q2-o3": {"prompt": "18族元素は、最外殻に電子を1個受け入れて安定な陰イオンになりやすい。", "answer": 1, "explanation": "希ガスの原子は最外殻が閉じた安定な電子配置をもつため、電子を1個受け取って陰イオンになることはまれです。", "frequency": 0.35},
-    "s-center-chem2013-d1-q2-o4": {"prompt": "典型元素には、金属元素と非金属元素の両方が含まれる。", "answer": 0, "explanation": "ナトリウムやマグネシウムのような金属も典型元素です。", "frequency": 0.35},
-    "s-center-chem2013-d1-q2-o5": {"prompt": "遷移元素には、金属元素と非金属元素の両方が含まれる。", "answer": 1, "explanation": "鉄や銅のように、単体は金属の性質を示します。"},
-    "s-center-chem2013-d4-q4-o1": {"prompt": "塩化ビニルが付加重合すると、ポリ塩化ビニルが生成する。", "answer": 0, "explanation": "塩化ビニルのC=Cが開いてつながる付加重合です。", "frequency": 0.35},
-    "s-center-chem2013-d4-q4-o2": {"prompt": "ポリ塩化ビニルの塩素は、塩化物イオンとして高分子鎖にイオン結合している。", "answer": 1, "explanation": "繰り返し単位 –CH₂–CHCl– にC–Cl結合があります。", "frequency": 0.35},
-    "s-center-chem2013-d4-q4-o3": {"prompt": "ポリ塩化ビニルは水に溶けやすいため、水道管の材料には適さない。", "answer": 1, "explanation": "硬質ポリ塩化ビニルは水に溶けにくく、耐水性があるため水道管に使われます。", "frequency": 0.35},
-    "s-center-chem2013-d4-q4-o4": {"prompt": "ナイロン66は、ヘキサメチレンジアミンとテレフタル酸の縮合重合によって得られる。", "answer": 1, "explanation": "カルボキシ基とアミノ基が脱水縮合してアミド結合になります。", "frequency": 0.35},
-    "s-center-chem2013-d4-q4-o5": {"prompt": "ナイロン66は、主鎖にエステル結合をもつポリエステル系の合成繊維である。", "answer": 1, "explanation": "アミド結合をもつポリアミド繊維の一種です。"},
-    "s-center-chem2012-d1-q5-o1": {"prompt": "ヨウ化カリウムKIの式量は、KとIの原子量の平均値に等しい。", "answer": 1, "explanation": "組成式に両元素が一つずつ含まれています。", "frequency": 0.35},
-    "s-center-chem2012-d1-q5-o2": {"prompt": "硫化物イオンは、硫黄原子が電子を1個受け取ってできる1価の陰イオンである。", "answer": 1, "explanation": "硫黄原子が電子を二つ得たS²⁻です。"},
-    "s-center-chem2012-d1-q5-o3": {"prompt": "O²⁻とF⁻はネオン原子と同じ電子配置をもたない。", "answer": 1, "explanation": "どれも電子を10個もちます。"},
-    "s-center-chem2012-d1-q5-o4": {"prompt": "第2周期の元素のうち、第一イオン化エネルギーが最も大きいのはネオンである。", "answer": 0, "explanation": "閉殻のネオンから電子を取り除きにくく、第2周期で最も大きくなります。", "frequency": 0.35},
-    "s-center-chem2012-d1-q5-o5": {"prompt": "フッ化物イオンは塩化物イオンより大きい。", "answer": 1, "explanation": "F⁻の電子殻は第2殻まで、Cl⁻は第3殻まで占有されています。"},
+    "s-center-chem2013-d1-q2-o1": {"prompt": "2族元素の原子は、電子を2個受け取って2価の陰イオンになりやすい。", "answer": 1, "explanation": "2族のMgやCaは最外殻電子2個を失う側。電子を受け取って−2になるのではなく、失って＋2になる。", "frequency": 0.35},
+    "s-center-chem2013-d1-q2-o2": {"prompt": "17族元素の原子の価電子数は、同じ周期の16族元素より1個少ない。", "answer": 1, "explanation": "同じ周期では16族が6個、17族が7個。17族の方が1個多いので、『少ない』は逆。", "frequency": 0.35},
+    "s-center-chem2013-d1-q2-o3": {"prompt": "18族元素は、最外殻に電子を1個受け入れて安定な陰イオンになりやすい。", "answer": 1, "explanation": "18族は外側の殻がすでに満たされている。電子をあと1個受け取って殻を満たすという説明は、17族のハロゲンに当てはまる。", "frequency": 0.35},
+    "s-center-chem2013-d1-q2-o4": {"prompt": "典型元素には、金属元素と非金属元素の両方が含まれる。", "answer": 0, "explanation": "典型元素には、1族のNaのような金属と17族のClのような非金属の両方がある。", "frequency": 0.35},
+    "s-center-chem2013-d1-q2-o5": {"prompt": "遷移元素には、金属元素と非金属元素の両方が含まれる。", "answer": 1, "explanation": "遷移元素は金属元素であり、この分類に非金属は含まれない。金属と非金属の両方を含むのは典型元素の方。"},
+    "s-center-chem2013-d4-q4-o1": {"prompt": "塩化ビニルが付加重合すると、ポリ塩化ビニルが生成する。", "answer": 0, "explanation": "CH₂=CHClの二重結合が開き、−CH₂−CHCl−が繰り返しつながる。低分子の脱離を伴わない付加重合である。", "frequency": 0.35},
+    "s-center-chem2013-d4-q4-o2": {"prompt": "ポリ塩化ビニルの塩素は、塩化物イオンとして高分子鎖にイオン結合している。", "answer": 1, "explanation": "−CH₂−CHCl−のClは共有結合で炭素についている。遊離したCl⁻が高分子と結びついているわけではない。", "frequency": 0.35},
+    "s-center-chem2013-d4-q4-o3": {"prompt": "ポリ塩化ビニルは水に溶けやすいため、水道管の材料には適さない。", "answer": 1, "explanation": "ポリ塩化ビニルは水に溶けにくい。したがって水に溶けるから不向きという説明は逆で、硬質品は水道管に使われる。", "frequency": 0.35},
+    "s-center-chem2013-d4-q4-o4": {"prompt": "ナイロン66は、ヘキサメチレンジアミンとテレフタル酸の縮合重合によって得られる。", "answer": 1, "explanation": "ヘキサメチレンジアミンは合っているが、相手は芳香族のテレフタル酸ではなく、炭素数6のアジピン酸。", "frequency": 0.35},
+    "s-center-chem2013-d4-q4-o5": {"prompt": "ナイロン66は、主鎖にエステル結合をもつポリエステル系の合成繊維である。", "answer": 1, "explanation": "合成繊維に使われるのは正しいが、主鎖にあるのはエステル結合−CO−O−ではなくアミド結合−CO−NH−。分類はポリアミド。"},
+    "s-center-chem2012-d1-q5-o1": {"prompt": "ヨウ化カリウムKIの式量は、KとIの原子量の平均値に等しい。", "answer": 1, "explanation": "式量は化学式1組分の合計。KIにはKとIがそれぞれ1個なので、平均ではなく和をとる。", "frequency": 0.35},
+    "s-center-chem2012-d1-q5-o2": {"prompt": "硫化物イオンは、硫黄原子が電子を1個受け取ってできる1価の陰イオンである。", "answer": 1, "explanation": "硫黄が受け取る電子は1個ではなく2個。電荷が−2になるので、硫化物イオンはS²⁻。"},
+    "s-center-chem2012-d1-q5-o3": {"prompt": "O²⁻とF⁻はネオン原子と同じ電子配置をもたない。", "answer": 1, "explanation": "O²⁻もF⁻も電子は10個。原子番号は違うが、電子を入れた結果はどちらも1s²2s²2p⁶で同じ。"},
+    "s-center-chem2012-d1-q5-o4": {"prompt": "第2周期の元素のうち、第一イオン化エネルギーが最も大きいのはネオンである。", "answer": 0, "explanation": "第一イオン化エネルギーは電子を1個取り去るのに必要なエネルギー。Neでは電子が強く束縛されるため、第2周期で最も大きい。", "frequency": 0.35},
+    "s-center-chem2012-d1-q5-o5": {"prompt": "フッ化物イオンは塩化物イオンより大きい。", "answer": 1, "explanation": "どちらも−1価だが、F⁻の電子殻は2層、Cl⁻は3層。電子殻の少ないF⁻の方が小さい。"},
     "s-center-chem2012-d2-q3-o1": {"prompt": "水溶液中で電離してOH⁻を生じる物質を、アレニウスの定義では酸という。", "answer": 1, "explanation": "水中の水酸化物イオンを増やす物質を塩基と定義します。"},
     "s-center-chem2012-d2-q3-o2": {"prompt": "ブレンステッドの定義では、H⁺を受け取る物質を塩基という。", "answer": 0, "explanation": "H⁺を受け取るのは塩基で、酸はH⁺を与えます。", "frequency": 0.35},
     "s-center-chem2012-d2-q3-o3": {"prompt": "ブレンステッドの定義では、水は塩基としてしか働かない。", "answer": 1, "explanation": "相手によってH⁺を与えてOH⁻になったり、受け取ってH₃O⁺になったりします。"},
