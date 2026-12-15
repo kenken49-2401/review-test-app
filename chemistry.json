@@ -6008,7 +6008,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "例えばNaClはNa⁺とCl⁻の個数比が1対1であることを示します。",
+          "explanation": "NaClのようなイオン結晶は、独立したNaCl分子からできているのではない。Na⁺とCl⁻が格子に並ぶので、式には構成イオンの最も簡単な個数比1：1を書く。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
@@ -6027,7 +6027,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "電子を手放すのに必要なエネルギーが小さいためです。",
+          "explanation": "第一イオン化エネルギーは、中性原子から電子1個を取り去るのに必要なエネルギー。小さいほど少ないエネルギーで電子を失い、1価の陽イオンになりやすい。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
@@ -6046,7 +6046,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "固体ではイオンが結晶中に固定されています。融解した状態や水溶液では、イオンが移動できます。",
+          "explanation": "電流を流すには電荷を運ぶ粒子が移動できる必要がある。固体のNaClではNa⁺とCl⁻が格子に固定されるため、電気をほとんど通さない。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
@@ -6065,7 +6065,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "結晶全体として電気的に中性です。",
+          "explanation": "イオンの数ではなく、電荷を符号込みで足す。CaCl₂ならCa²⁺1個の＋2とCl⁻2個の−2が相殺し、全体は0になる。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
@@ -6084,7 +6084,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Na₂SO₄ 1 molからNa⁺が2 mol、SO₄²⁻が1 mol生じます。",
+          "explanation": "溶けているNa₂SO₄は0.10×1.0＝0.10 mol。式のNa₂とSO₄から、Na⁺が0.20 mol、SO₄²⁻が0.10 mol。したがって合計0.30 mol。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第1問 問3 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=2"
@@ -6198,7 +6198,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "過酸化水素が酸化されて生じる気体はO₂です。",
+          "explanation": "酸性のMnO₄⁻は酸化剤なので、相手のH₂O₂は電子を失う。半反応式はH₂O₂ → O₂＋2H⁺＋2e⁻。気体はO₂で、O₃ではない。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6217,7 +6217,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "酸素を−2とすると、Mnの酸化数は−1−4×(−2)＝+7です。",
+          "explanation": "Mnの酸化数をxと置き、Oを−2、イオン全体を−1として x＋4×(−2)＝−1。x＝＋7なので、＋6は誤り。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6236,7 +6236,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "酸性ではMnO₄⁻が還元され、酸化数+2のMn²⁺になります。",
+          "explanation": "『硫酸酸性』が判断の鍵。MnO₄⁻は酸性でMn²⁺まで還元されるので、Mnの酸化数は＋2。＋4はMnO₂中の値で、この条件の生成物ではない。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6255,7 +6255,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "水素を+1とすると、分子全体が中性になるには酸素1個につき−1です。",
+          "explanation": "分子全体の電荷は0。Hの酸化数を＋1、Oをxと置くと2×(+1)＋2x＝0なので、Oは−1。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6274,7 +6274,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "硫酸は酸性条件を与え、硫黄の酸化数は+6のままです。",
+          "explanation": "酸化数が変わるのは、還元されるMnと酸化されるH₂O₂のO。硫酸はH⁺を供給し、硫酸イオンとして残るSの＋6は変わらない。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6388,7 +6388,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "CH₂Cl₂は炭素が一つで原子の結合順序が一通りです。",
+          "explanation": "CH₂Cl₂では炭素が1個しかないため、Clを別の炭素につける選択肢はない。2個のHと2個のClが全て同じCに結合し、つなぎ方は1通り。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
@@ -6407,7 +6407,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "塩素が同じ炭素に結合する1,1-体と、別の炭素に結合する1,2-体があります。",
+          "explanation": "まずCl2個を同じ炭素につけるか、別々の炭素につけるかで分ける。CH₃−CHCl₂とCH₂Cl−CH₂Clの2通り。左右を逆に描いたものは重複なので数えない。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
@@ -6426,7 +6426,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "直鎖のブタンと枝分かれした2-メチルプロパンです。",
+          "explanation": "Cを4個つなぐには、4個を直列に置くか、1個から3方向へ枝を出す。これがブタンと2-メチルプロパン。環にするとHが2個減り、C₄H₁₀ではなくなる。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
@@ -6445,7 +6445,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ともにC₂H₆Oですが、一方はOHをもち、他方は酸素が二つの炭素をつなぎます。",
+          "explanation": "CH₃CH₂OHとCH₃OCH₃を数えると、どちらもC₂H₆O。前者はC−C−O、後者はC−O−Cと結合順が違うので構造異性体。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
@@ -6464,7 +6464,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ともにC₂H₄O₂ですが、カルボン酸とエステルで結合の仕方が異なります。",
+          "explanation": "酢酸CH₃−C(=O)−OHとギ酸メチルH−C(=O)−O−CH₃は、原子を数えると共にC₂H₄O₂。メチル基が結合する相手が違うため構造異性体。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第4問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=18"
@@ -15460,21 +15460,21 @@
     "s-chem2015-d6-q1-o3": {"prompt": "デンプンを構成するアミロースとアミロペクチンのうち、枝分かれが多いのはアミロペクチンである。", "answer": 0, "explanation": "アミロースはほぼ直鎖状です。アミロペクチンはα-1,6-グリコシド結合による分岐をもちます。", "frequency": 0.35},
     "s-chem2015-d6-q1-o4": {"prompt": "DNAとRNAでは、ヌクレオチドに含まれる糖が等しい。", "answer": 1, "explanation": "DNAにはデオキシリボース、RNAにはリボースが含まれます。"},
     "s-chem2015-d6-q1-o5": {"prompt": "核酸に含まれる塩基の環は、炭素原子だけでできている。", "answer": 1, "explanation": "核酸塩基をつくるプリン環やピリミジン環はいずれも含窒素複素環です。"},
-    "s-center-chem2014-d1-q3-o1": {"prompt": "イオン結晶の化学式は、1分子中に含まれる各元素の原子数を表す。", "answer": 1, "explanation": "例えばNaClはNa⁺とCl⁻の個数比が1対1であることを示します。"},
-    "s-center-chem2014-d1-q3-o2": {"prompt": "第一イオン化エネルギーが大きい原子ほど、電子を1個失って陽イオンになりやすい。", "answer": 1, "explanation": "電子を手放すのに必要なエネルギーが小さいためです。", "frequency": 0.35},
-    "s-center-chem2014-d1-q3-o3": {"prompt": "塩化ナトリウムは固体の状態ではイオンが自由に移動できないため、電気をほとんど通さない。", "answer": 0, "explanation": "固体ではイオンが結晶中に固定されています。融解した状態や水溶液では、イオンが移動できます。", "frequency": 0.35},
-    "s-center-chem2014-d1-q3-o4": {"prompt": "イオン結晶全体の電荷がゼロになるのは、陽イオンと陰イオンの数が等しい場合に限られる。", "answer": 1, "explanation": "例えばCaCl₂では、Ca²⁺が1個に対してCl⁻は2個です。イオンの数が異なっても、電荷の合計はゼロになります。", "frequency": 0.35},
-    "s-center-chem2014-d1-q3-o5": {"prompt": "0.10 mol/Lの硫酸ナトリウム水溶液1.0 Lに含まれるイオンの物質量は、完全に電離しているとすると合計0.20 molである。", "answer": 1, "explanation": "Na₂SO₄ 1 molからNa⁺が2 mol、SO₄²⁻が1 mol生じます。", "frequency": 0.35},
-    "s-center-chem2014-d3-q2-o1": {"prompt": "硫酸酸性の過マンガン酸カリウム水溶液に過酸化水素水を加えると、酸素が発生する。", "answer": 0, "explanation": "過酸化水素が酸化されて生じる気体はO₂です。", "frequency": 0.35},
-    "s-center-chem2014-d3-q2-o2": {"prompt": "過マンガン酸イオンMnO₄⁻のマンガンの酸化数は+7である。", "answer": 0, "explanation": "酸素を−2とすると、Mnの酸化数は−1−4×(−2)＝+7です。"},
-    "s-center-chem2014-d3-q2-o3": {"prompt": "過マンガン酸イオンが硫酸酸性で過酸化水素と反応すると、マンガンの酸化数は+7から+2に変化する。", "answer": 0, "explanation": "酸性ではMnO₄⁻が還元され、酸化数+2のMn²⁺になります。", "frequency": 0.35},
-    "s-center-chem2014-d3-q2-o4": {"prompt": "過酸化水素H₂O₂に含まれる酸素の酸化数は、水の中の酸素と同じく−2である。", "answer": 1, "explanation": "水素を+1とすると、分子全体が中性になるには酸素1個につき−1です。"},
-    "s-center-chem2014-d3-q2-o5": {"prompt": "過マンガン酸イオンと過酸化水素の反応を硫酸酸性で行うとき、硫酸中の硫黄の酸化数は反応の前後で+6のままである。", "answer": 0, "explanation": "硫酸は酸性条件を与え、硫黄の酸化数は+6のままです。", "frequency": 0.35},
-    "s-center-chem2014-d4-q2-o1": {"prompt": "ジクロロメタンの構造は、2個の塩素原子の位置によらず1種類である。", "answer": 0, "explanation": "CH₂Cl₂は炭素が一つで原子の結合順序が一通りです。"},
-    "s-center-chem2014-d4-q2-o2": {"prompt": "エタンの水素原子2個を塩素原子で置換してできる化合物の構造は1種類だけである。", "answer": 1, "explanation": "塩素が同じ炭素に結合する1,1-体と、別の炭素に結合する1,2-体があります。"},
-    "s-center-chem2014-d4-q2-o3": {"prompt": "分子式がC₄H₁₀のアルカンには、構造異性体が3種類ある。", "answer": 1, "explanation": "直鎖のブタンと枝分かれした2-メチルプロパンです。"},
-    "s-center-chem2014-d4-q2-o4": {"prompt": "エタノールとジメチルエーテルは、官能基が異なるので分子式も異なる。", "answer": 1, "explanation": "ともにC₂H₆Oですが、一方はOHをもち、他方は酸素が二つの炭素をつなぎます。"},
-    "s-center-chem2014-d4-q2-o5": {"prompt": "酢酸とギ酸メチルは、分子式も原子の結合順序も同じである。", "answer": 1, "explanation": "ともにC₂H₄O₂ですが、カルボン酸とエステルで結合の仕方が異なります。"},
+    "s-center-chem2014-d1-q3-o1": {"prompt": "イオン結晶の化学式は、1分子中に含まれる各元素の原子数を表す。", "answer": 1, "explanation": "『1分子中』が誤り。NaClでは独立したNaCl分子を数えるのではなく、格子全体でNa⁺とCl⁻が1：1という比を表す。"},
+    "s-center-chem2014-d1-q3-o2": {"prompt": "第一イオン化エネルギーが大きい原子ほど、電子を1個失って陽イオンになりやすい。", "answer": 1, "explanation": "第一イオン化エネルギーが大きいとは、電子1個を外すのに多くのエネルギーが要ること。『大きいほど失いやすい』は逆で、小さいほど失いやすい。", "frequency": 0.35},
+    "s-center-chem2014-d1-q3-o3": {"prompt": "塩化ナトリウムは固体の状態ではイオンが自由に移動できないため、電気をほとんど通さない。", "answer": 0, "explanation": "イオンがあるだけでは電流は流れない。固体ではイオンが格子に固定されているので、移動できないとするこの文は正しい。融解物や水溶液ならイオンが移動する。", "frequency": 0.35},
+    "s-center-chem2014-d1-q3-o4": {"prompt": "イオン結晶全体の電荷がゼロになるのは、陽イオンと陰イオンの数が等しい場合に限られる。", "answer": 1, "explanation": "『陽イオンと陰イオンの個数が等しい場合だけ』が誤り。CaCl₂では1対2でも、＋2＋2×(−1)＝0。等しくなるべきなのは個数でなく、正負の電荷の大きさ。", "frequency": 0.35},
+    "s-center-chem2014-d1-q3-o5": {"prompt": "0.10 mol/Lの硫酸ナトリウム水溶液1.0 Lに含まれるイオンの物質量は、完全に電離しているとすると合計0.20 molである。", "answer": 1, "explanation": "0.10×1.0＝0.10 molのNa₂SO₄は、完全電離するとNa⁺を0.20 mol、SO₄²⁻を0.10 mol生じる。0.20 molはNa⁺だけの量で、合計は0.30 mol。", "frequency": 0.35},
+    "s-center-chem2014-d3-q2-o1": {"prompt": "硫酸酸性の過マンガン酸カリウム水溶液に過酸化水素水を加えると、酸素が発生する。", "answer": 0, "explanation": "硫酸酸性ではMnO₄⁻が酸化剤として働く。酸化される側の半反応はH₂O₂ → O₂＋2H⁺＋2e⁻なので、出てくる気体は酸素。", "frequency": 0.35},
+    "s-center-chem2014-d3-q2-o2": {"prompt": "過マンガン酸イオンMnO₄⁻のマンガンの酸化数は+7である。", "answer": 0, "explanation": "Mnの酸化数をxとすると、x＋4×(−2)＝−1。右辺はイオン全体の電荷であって0ではない。解くとx＝＋7。"},
+    "s-center-chem2014-d3-q2-o3": {"prompt": "過マンガン酸イオンが硫酸酸性で過酸化水素と反応すると、マンガンの酸化数は+7から+2に変化する。", "answer": 0, "explanation": "反応前のMnO₄⁻ではx−8＝−1からMnは＋7。硫酸酸性で還元されてMn²⁺になるので、反応後は＋2。", "frequency": 0.35},
+    "s-center-chem2014-d3-q2-o4": {"prompt": "過酸化水素H₂O₂に含まれる酸素の酸化数は、水の中の酸素と同じく−2である。", "answer": 1, "explanation": "水H₂OではOは−2だが、H₂O₂にその値を入れると 2×(+1)＋2×(−2)＝−2 となり、中性に矛盾する。Oは−1。"},
+    "s-center-chem2014-d3-q2-o5": {"prompt": "過マンガン酸イオンと過酸化水素の反応を硫酸酸性で行うとき、硫酸中の硫黄の酸化数は反応の前後で+6のままである。", "answer": 0, "explanation": "硫酸中で2×(+1)＋x＋4×(−2)＝0よりSは＋6。硫酸は反応に必要なH⁺を供給するが、Sの酸化還元は起こらないので反応後も＋6。", "frequency": 0.35},
+    "s-center-chem2014-d4-q2-o1": {"prompt": "ジクロロメタンの構造は、2個の塩素原子の位置によらず1種類である。", "answer": 0, "explanation": "構造異性体は原子のつながり方が異なるもの。CH₂Cl₂ではHとClはすべて同じ炭素1個につくので、描く位置を変えてもつなぎ方は変わらない。"},
+    "s-center-chem2014-d4-q2-o2": {"prompt": "エタンの水素原子2個を塩素原子で置換してできる化合物の構造は1種類だけである。", "answer": 1, "explanation": "エタンには炭素が2個ある。Clを片方に2個つける1,1-体と、1個ずつ分ける1,2-体は結合の順序が違うので、1種類ではなく2種類。"},
+    "s-center-chem2014-d4-q2-o3": {"prompt": "分子式がC₄H₁₀のアルカンには、構造異性体が3種類ある。", "answer": 1, "explanation": "C₄H₁₀の骨格はC4個の直鎖と、C1個に残り3個がつく枝分かれの2通り。末端から番号を振り直して同じ形になる描き方は、3種類目ではない。"},
+    "s-center-chem2014-d4-q2-o4": {"prompt": "エタノールとジメチルエーテルは、官能基が異なるので分子式も異なる。", "answer": 1, "explanation": "官能基が異なっても分子式が異なるとは限らない。CH₃CH₂OHとCH₃OCH₃はいずれもC₂H₆Oで、違うのは酸素がつながる相手。"},
+    "s-center-chem2014-d4-q2-o5": {"prompt": "酢酸とギ酸メチルは、分子式も原子の結合順序も同じである。", "answer": 1, "explanation": "分子式は共にC₂H₄O₂だが、酢酸ではCH₃がカルボニル炭素に、ギ酸メチルではOに結合する。『原子の結合順序も同じ』が誤り。"},
     "s-center-chem2013-d1-q2-o1": {"prompt": "2族元素の原子は、電子を2個受け取って2価の陰イオンになりやすい。", "answer": 1, "explanation": "最外殻の電子を二つ失うと希ガス型の電子配置になります。", "frequency": 0.35},
     "s-center-chem2013-d1-q2-o2": {"prompt": "17族元素の原子の価電子数は、同じ周期の16族元素より1個少ない。", "answer": 1, "explanation": "ハロゲンの最外殻電子配置はns²np⁵です。", "frequency": 0.35},
     "s-center-chem2013-d1-q2-o3": {"prompt": "18族元素は、最外殻に電子を1個受け入れて安定な陰イオンになりやすい。", "answer": 1, "explanation": "希ガスの原子は最外殻が閉じた安定な電子配置をもつため、電子を1個受け取って陰イオンになることはまれです。", "frequency": 0.35},
