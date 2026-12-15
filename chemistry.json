@@ -6103,7 +6103,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "アルミニウムには展性があり、圧延で薄くできます。",
+          "explanation": "金属は原子層がずれても金属結合が保たれやすく、圧力をかけると薄く広げられる。アルミニウムを箔にできるのは展性の例。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6122,7 +6122,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "金はイオン化傾向が小さく、反応しにくい金属です。",
+          "explanation": "金はイオン化傾向が小さく、電子を失って酸化されにくい。そのため自然界で単体のまま残り、自然金として見つかることがある。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6141,7 +6141,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "銀の電気伝導率は銅より高くなります。",
+          "explanation": "『最も』が誤り。室温の単体では電気伝導率は銀が銅より高い。銅が配線によく使われることと、銅の伝導率が最大であることは別。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6160,7 +6160,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "青銅は銅とスズを主成分とする合金です。",
+          "explanation": "青銅は銅にスズを加えた合金。銅と亜鉛の黄銅と名前が似ているが、亜鉛ではなくスズが青銅を見分ける手がかり。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6179,7 +6179,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "リチウムを含む化合物や単体が、電池の電極材料などに使われます。",
+          "explanation": "リチウムイオン電池では、充放電のたびにLi⁺が正極と負極の間を移動する。リチウムはイオンとしても電池材料に使われるので正しい。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=11"
@@ -6293,7 +6293,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "窒素と酸素などの沸点の違いを利用します。",
+          "explanation": "液化した空気中の窒素と酸素は沸点が異なる。窒素の方が沸点が低く気体に移りやすいことを利用し、分留して取り出せる。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
@@ -6312,7 +6312,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "2NO＋O₂ → 2NO₂ の反応です。",
+          "explanation": "NOに空気中のO₂が反応すると 2NO＋O₂ → 2NO₂。NOのNは＋2から＋4に上がるので、これは窒素が酸化される段階。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
@@ -6331,7 +6331,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "NH₄⁺からH⁺を取り除くために強塩基を加えます。強酸ではNH₄⁺のままです。",
+          "explanation": "塩化アンモニウム中で窒素はNH₄⁺の形。強酸を加えてもH⁺が外れにくい。NH₃を得るには塩基のOH⁻でNH₄⁺からH⁺を取り除く。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
@@ -6350,7 +6350,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二つの窒素原子が三組の電子対を共有します。",
+          "explanation": "窒素は価電子を5個もち、各原子が3個ずつ出し合って電子対を3組共有すると、それぞれ最外殻を8個にできる。構造はN≡N。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
@@ -6369,7 +6369,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "アゾ基は –N=N– です。",
+          "explanation": "アゾ基は−N=N−。両端のNは芳香環にも単結合しているので、Nどうしは二重結合。窒素分子N≡Nの三重結合とは異なる。",
           "reference": {
             "label": "出典 · 2014年度 センター試験 化学Ⅰ 第3問 問3 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2014-main-question-booklet.pdf#page=12"
@@ -6679,7 +6679,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "HSO₃⁻がH⁺を受け取ると、SO₂とH₂Oになります。",
+          "explanation": "亜硫酸水素イオンHSO₃⁻がH⁺を受け取ると、形式上H₂SO₃になり、SO₂とH₂Oに分かれる。したがって気体は二酸化硫黄。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
@@ -6698,7 +6698,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "硫化水素の硫黄は−2から0へ酸化され、ヨウ素がI⁻へ還元されます。",
+          "explanation": "この反応でH₂SのSは−2から単体の0になり、電子を失う。酸化数が上がるのは酸化なので、『還元される』は逆。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
@@ -6717,7 +6717,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二つのHは段階的に電離でき、どちらの電離も弱いです。",
+          "explanation": "H₂SはH⁺を失ってHS⁻に、HS⁻はさらにH⁺を失ってS²⁻になれる。二段階とも電離が弱いので、二価の弱酸に分類される。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
@@ -6736,7 +6736,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "脱水作用で水の成分が取り除かれ、炭素を含む黒い残留物ができます。",
+          "explanation": "濃硫酸には脱水作用があり、ショ糖から水に相当する成分を取り除く。炭素を多く含む黒い残留物ができるので、ショ糖は黒くなる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
@@ -6755,7 +6755,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "希釈にともなう水和などで熱が放出されます。",
+          "explanation": "濃硫酸を希釈すると、硫酸由来のイオンなどが水に強く水和し、熱を放出する。そのため溶液の温度が上がる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問4 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=12"
@@ -6774,7 +6774,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "硫化銅(II)は溶解度が小さく、酸性でも黒色のCuSが沈殿します。",
+          "explanation": "酸性ではS²⁻の濃度は低くなるが、CuSは非常に溶けにくく、その濃度でも黒色沈殿が生じる。酸性なら全ての硫化物が沈殿しないわけではない。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
@@ -6793,7 +6793,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Cu(OH)₂が沈殿した後、過剰のNH₃によりテトラアンミン銅(II)イオンができます。",
+          "explanation": "少量のアンモニア水では、生じたOH⁻がCu²⁺と結びつきCu(OH)₂を沈殿させる。過剰のNH₃はCu²⁺と深青色の錯イオンを作るため、沈殿は溶ける。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
@@ -6812,7 +6812,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "亜鉛が酸化され、Cu²⁺が還元されます。",
+          "explanation": "亜鉛の方が銅よりイオン化傾向が大きい。ZnがZn²⁺になって放出した電子をCu²⁺が受け取り、単体Cuとなって析出する。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
@@ -6831,7 +6831,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Cu²⁺が陰極で電子を受け取って単体の銅になります。",
+          "explanation": "電解では陰極で還元が起こる。Cu²⁺が電子2個を受け取るとCuになり、陰極に析出する。陽極側の粗銅はこれと逆に溶ける。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
@@ -6850,7 +6850,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "銀や金などはイオンになりにくく、陽極泥として残ります。",
+          "explanation": "銀や金は銅よりイオン化傾向が小さく、銅が溶ける条件ではイオンになりにくい。固体のまま陽極から落ち、陽極泥になる。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問5 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=13"
