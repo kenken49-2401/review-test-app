@@ -132,7 +132,7 @@ export default [
         "level": "高",
         "applied": true,
         "instruction": "高難度 ・ 構造を描いてください。立体配置は問いません。",
-        "prompt": "C₄H₆　炭素間二重結合を1個もつ。還元的オゾン分解でホルムアルデヒドと、炭素数3の環状ケトンに相当する断片を生じると考える。開裂直後の構造だけを考えよ。",
+        "prompt": "C₄H₆　炭素間二重結合を1個もつ。還元的オゾン分解でホルムアルデヒドと、炭素数3の環状ケトンに相当する断片を生じる。二重結合を切った直後の構造を考え、その後の分解・転位は考えない。",
         "structure": {
           "atoms": [
             [
@@ -180,7 +180,7 @@ export default [
           ]
         },
         "compound": "メチレンシクロプロパン",
-        "explanation": "小さな断片は末端の ＝CH₂ を示す。残りの3炭素は三員環をつくり、環上の炭素から環の外に二重結合が伸びる。",
+        "explanation": "ホルムアルデヒド HCHO が出るので、切れた二重結合の片側は ＝CH₂。もう片側のカルボニル炭素は三員環の一部なので、そこを環外の CH₂ と二重結合でつなぎ直す。環内に二重結合を置くと、環が開いて一つの断片になる。",
         "reference": {
           "label": "大阪大学 2026年の入試解説を参考にした自作問題",
           "url": "https://studytree.co/articles/osaka-u-chemistry-r8-daimon-kaisetsu/"
@@ -559,7 +559,7 @@ export default [
           ]
         },
         "compound": "3-ヘキセン-2-オール",
-        "explanation": "どちらの断片も末端の CHO が切断位置。OH のある炭素を残し、アルデヒド炭素同士をつなぐ。",
+        "explanation": "プロパナールは CH₃CH₂CHO。二つの断片の –CHO の炭素がもともと二重結合をつくっていたので、カルボニル酸素だけを外して、その炭素同士をつなぐ。元からあった OH は残り、CH₃CH₂CH＝CHCH(OH)CH₃ になる。",
         "reference": {
           "label": "東京大学 2021年の入試解説を参考にした自作問題",
           "url": "https://matsubushiart.wordpress.com/2021/02/27/%E3%82%AA%E3%82%BE%E3%83%B3%E5%88%86%E8%A7%A3%E7%94%A3%E7%89%A9%E3%81%AE%E8%A1%8C%E6%96%B9-2021%E5%B9%B4-%E6%9D%B1%E5%A4%A7%E5%8C%96%E5%AD%A6-%E7%AC%AC%E4%B8%80%E5%95%8F-i/"
@@ -808,7 +808,7 @@ export default [
           ]
         },
         "compound": "2-メチル-2-ブテン",
-        "explanation": "末端二重結合は除外できる。枝分かれした骨格で内部に二重結合を置ける位置は一つ。",
+        "explanation": "2-メチルブタン骨格で末端に二重結合を置くと、還元的オゾン分解で末端の ＝CH₂ が HCHO になる。条件は HCHO が出ないので、内部の二重結合をもつ (CH₃)₂C＝CHCH₃。開裂すると左はアセトン、右はアセトアルデヒドになる。",
         "reference": {
           "label": "北海道大学 2026年の入試解説を参考にした自作問題",
           "url": "https://studytree.co/articles/hokkaido-u-chemistry-r8-daimon-kaisetsu/"
@@ -910,7 +910,7 @@ export default [
           ]
         },
         "compound": "o-キシレン",
-        "explanation": "二価の酸を生じるので側鎖はメチル基2個。五員環をつくれるのは二つの置換基が隣り合う場合。",
+        "explanation": "二価のカルボン酸になるので、ベンゼン環に酸化できる側鎖が2本ある。残る炭素は2個だから両方ともメチル基。隣り合う COOH 同士なら、環の隣接炭素2個・カルボニル炭素2個・橋渡しの酸素1個で五員環の酸無水物を作れる。",
         "reference": {
           "label": "北海道大学 2026年の入試解説を参考にした自作問題",
           "url": "https://studytree.co/articles/hokkaido-u-chemistry-r8-daimon-kaisetsu/"
@@ -1453,7 +1453,7 @@ export default [
           ]
         },
         "compound": "2-メチルプロパン酸イソブチル",
-        "explanation": "炭素数は両側で等しく4個ずつ。枝分かれした酸は (CH₃)₂CHCOOH。第一級アルコールは (CH₃)₂CHCH₂OH となる。",
+        "explanation": "第一級アルコールの −CH₂OH を −COOH に酸化しても炭素数は変わらない。両生成物が同じ酸になるので、エステルの炭素8個は両側に4個ずつ。分岐するC₄のカルボン酸は (CH₃)₂CHCOOH、対応するアルコールは (CH₃)₂CHCH₂OH。",
         "reference": {
           "label": "山形大学 2026年の入試解説を参考にした自作問題",
           "url": "https://studytree.co/articles/yamagata-u-chemistry-r8-daimon-kaisetsu/"
@@ -1467,7 +1467,7 @@ export default [
         "level": "高",
         "applied": true,
         "instruction": "高難度 ・ 構造を描いてください。立体配置は問いません。",
-        "prompt": "C₆H₈O₄　鎖式ジエステル1 mol からメタノール2 mol とジカルボン酸1 mol が得られる。酸に水素を付加するとコハク酸になり、付加前の酸にはシス・トランス異性体がある。",
+        "prompt": "C₆H₈O₄　鎖式ジエステル1 molを完全に加水分解すると、メタノール2 molとジカルボン酸1 molが得られる。酸に水素を付加するとコハク酸になり、付加前の酸にはシス・トランス異性体がある。解答では幾何異性を区別しない。",
         "structure": {
           "atoms": [
             [
@@ -1570,7 +1570,7 @@ export default [
           ]
         },
         "compound": "ブテン二酸ジメチル",
-        "explanation": "コハク酸の中央の単結合を二重結合に戻す。両端の COOH を COOCH₃ にする。幾何異性は区別しない。",
+        "explanation": "コハク酸は HOOC–CH₂–CH₂–COOH。水素付加前は中央が –CH＝CH– で、各炭素に H と COOH が一つずつ付くため幾何異性がある。メタノールが2 mol出るので、両端の COOH を COOCH₃ に替える。",
         "reference": {
           "label": "山形大学 2026年の入試解説を参考にした自作問題",
           "url": "https://studytree.co/articles/yamagata-u-chemistry-r8-daimon-kaisetsu/"
@@ -2832,7 +2832,7 @@ export default [
           ]
         },
         "compound": "2,3-ジメチルコハク酸ジメチル",
-        "explanation": "酸は炭素数6。二つの COOH と二つの不斉炭素のほかに炭素は2個。各中心にメチル基を一つずつ置き、両端をメチル化する。",
+        "explanation": "メタノールがエステルの両端から離れるので、酸は炭素数6。そのうち2個は COOH、2個は不斉炭素。両不斉炭素を結び、残り2個をメチル基として一つずつ付ければ、各中心は H・CH₃・COOH・隣の炭素につながる異なる基の四つを持つ。",
         "reference": {
           "label": "東北大学 2026年の入試解説を参考にした自作問題",
           "url": "https://studytree.co/articles/tohoku-u-chemistry-r8-daimon-kaisetsu/"
@@ -3084,7 +3084,7 @@ export default [
           ]
         },
         "compound": "グリセリン1,3-ジアセタート",
-        "explanation": "ケトンになるのは中央の第二級 OH。グリセリンの両端にある第一級 OH が酢酸と結合している。",
+        "explanation": "グリセリンの3個の OH のうち2個が酢酸でエステル化され、1個だけが残る。ケトンに酸化できるのは中央の第二級 OH。末端の第一級 OH が残っていれば、まずアルデヒドになる。従ってエステル化されるのは両端。",
         "reference": {
           "label": "京都大学 2017年の入試解説を参考にした自作問題",
           "url": "https://service.zkai.co.jp/home/analysis/kyodai2017/chemistry.html"
