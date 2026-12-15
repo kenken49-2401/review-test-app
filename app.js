@@ -410,19 +410,14 @@ function quizProgress() {
 
   function refresh() {
     const totals = { correct: 0, wrong: 0, review: 0 };
-    const segments = [];
-    let last;
-    for (let i = 0; i < questions.length; i++) {
-      const state = !outcomes.has(i) ? 'pending' : !outcomes.get(i) ? 'wrong'
-        : count(questions[i]).review?.marked ? 'review' : 'correct';
-      if (state !== 'pending') totals[state]++;
-      if (last?.state === state) last.size++;
-      else {
-        last = { state, size: 1 };
-        segments.push(last);
-      }
-    }
-    bar.replaceChildren(...segments.map(({ state, size }) => {
+    outcomes.forEach((correct, index) => {
+      const state = !correct ? 'wrong'
+        : count(questions[index]).review?.marked ? 'review' : 'correct';
+      totals[state]++;
+    });
+    const pending = questions.length - outcomes.size;
+    const segments = Object.entries({ ...totals, pending }).filter(([, size]) => size > 0);
+    bar.replaceChildren(...segments.map(([state, size]) => {
       const part = el('span', null, state);
       part.style.flexGrow = size;
       return part;
