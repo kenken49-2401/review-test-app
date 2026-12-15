@@ -1,5 +1,5 @@
 import { civicsNotes } from './civics-notes.mjs?v=1';
-import { chemistryNotes } from './chemistry-notes.mjs?v=1';
+import { chemistryNotes } from './chemistry-notes.mjs?v=2';
 import { affixSets } from './affixes.mjs?v=1';
 import { schoolChemistry } from './school-chemistry.mjs?v=1';
 import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=1';
