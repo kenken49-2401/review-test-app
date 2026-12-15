@@ -55,10 +55,10 @@ const subjectBanks = [
   { id: 'mathematics', title: '数学', collection: '共通テスト', url: './mathematics.json?v=9' },
   {
     id: 'politics-economics', title: '政治・経済', collection: 'センター試験',
-    url: './politics-economics.json?v=30', supplementaryUrl: './politics-economics-applied.json?v=3',
+    url: './politics-economics.json?v=31', supplementaryUrl: './politics-economics-applied.json?v=3',
   },
-  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=25' },
-  { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=1', optional: true },
+  { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=26' },
+  { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=2', optional: true },
 ];
 const sectionsBySubject = new Map();
 const themeSectionsBySubject = new Map();
