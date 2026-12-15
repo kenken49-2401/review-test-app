@@ -6584,7 +6584,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "炭素60原子が五角形と六角形からなる閉じたかごを作ります。",
+          "explanation": "C₆₀は60個の炭素が作る閉じたかごで、五角形12個と六角形20個の面が組み合わさる。サッカーボールのような球状の分子なので正しい。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
@@ -6603,7 +6603,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "どちらも原子が四面体方向に結合した共有結合の結晶です。",
+          "explanation": "結晶を比べるときは最も近い原子の数と配置を見る。SiもダイヤモンドのCも、各原子が正四面体の頂点方向に4個の原子と共有結合するので同じ型。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
@@ -6622,7 +6622,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "SiO₂から酸素を除くとケイ素になります。",
+          "explanation": "SiO₂ではOが−2なのでSiは＋4。単体Siになると酸化数が0に下がる。酸化数が下がる変化は還元なので、この文は正しい。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
@@ -6641,7 +6641,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "スズは水素よりイオン化傾向が大きく、希塩酸と反応して水素を生じます。",
+          "explanation": "スズは水素よりイオン化傾向が大きく、希塩酸中でSnが電子を失い、H⁺が受け取ってH₂になる。Sn＋2HCl → SnCl₂＋H₂なので、スズは溶ける。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
@@ -6660,7 +6660,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "難溶性の塩化鉛(II)が表面を覆い、反応を妨げます。",
+          "explanation": "鉛は反応し始めても、難溶性のPbCl₂が表面を覆う。これが希塩酸と鉛の接触を妨げるため、室温で溶けやすいとする文は誤り。",
           "reference": {
             "label": "出典 · 2013年度 センター試験 化学Ⅰ 第3問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2013-main-question-booklet.pdf#page=11"
