@@ -2278,69 +2278,12 @@ function showStructures(moveFocus) {
 }
 
 let ankiView;
-const loadAnki = () => import('../anki-synchronizer/quiz-integration.mjs?v=3');
+const loadAnki = () => import('../anki-synchronizer/quiz-integration.mjs?v=4');
 const isAnkiPage = (hash) => ['#anki', '#home-anki', '#stats-anki'].includes(hash);
 function ankiSourceLink(stats) {
   const link = el('a', stats ? 'Ankiの成績' : 'Ankiのデッキ');
   link.href = stats ? '#stats-anki' : '#home-anki';
   return link;
-}
-
-// Atlas replaces the whole practice panel on reveal. Keep the draft in the
-// current form only and leave grading, media, encryption and sync to Atlas.
-function attachAnkiAnswer(region, signal) {
-  let pending = null;
-  const observe = new MutationObserver(() => {
-    const panel = region.querySelector('.anki-quiz-panel');
-    const card = panel?.querySelector(':scope > .anki-quiz-card');
-    const actions = panel?.querySelector(':scope > .anki-quiz-actions');
-    const draft = pending;
-    pending = null;
-    if (!card || !actions || card.dataset.shortAnswer || signal.aborted) return;
-    const find = text => [...actions.children].find(node => node.textContent === text);
-    const reveal = find('答えを見る');
-    const correct = find('正解');
-    const wrong = find('不正解');
-    if (!reveal && !(correct && wrong)) return;
-    card.dataset.shortAnswer = 'true';
-    const field = el('fieldset', null, 'exam-fields anki-answer');
-    field.append(el('legend', '記述式・自己採点'));
-    if (reveal) {
-      const form = el('form');
-      form.autocomplete = 'off';
-      const label = el('label', '解答');
-      const input = el('input');
-      input.type = 'text';
-      input.enterKeyHint = 'done';
-      input.autocomplete = 'off';
-      input.spellcheck = false;
-      label.append(input);
-      field.append(label);
-      form.append(field);
-      card.after(form);
-      reveal.textContent = '解答を表示';
-      reveal.addEventListener('click', () => { pending = input.value; }, { capture: true });
-      form.addEventListener('submit', event => {
-        event.preventDefault();
-        if (!signal.aborted && reveal.isConnected) reveal.click();
-      });
-    } else {
-      const heading = card.querySelector(':scope > h3:last-of-type');
-      if (heading) {
-        heading.textContent = '模範解答';
-        field.append(el('strong', 'あなたの解答'), el('p', draft || '未入力'));
-        heading.before(field);
-      }
-      correct.textContent = '正解として記録';
-      wrong.textContent = '不正解として記録';
-      wrong.classList.add('secondary');
-      field.tabIndex = -1;
-      field.focus({ preventScroll: true });
-      field.scrollIntoView({ block: 'center' });
-    }
-  });
-  observe.observe(region, { childList: true, subtree: true });
-  signal.addEventListener('abort', () => { observe.disconnect(); pending = null; }, { once: true });
 }
 
 function showAnki(moveFocus, stats) {
@@ -2354,7 +2297,6 @@ function showAnki(moveFocus, stats) {
   const region = el('div', 'Ankiを読み込み中…', 'stack');
   body.append(heading(stats ? '成績 · Anki' : '問題 · Anki'), links, region);
   render(body, moveFocus);
-  if (!stats) attachAnkiAnswer(region, controller.signal);
   void loadAnki().then(({ mountIntegratedAnki }) => {
     if (!controller.signal.aborted) mountIntegratedAnki(region, stats ? 'stats' : 'practice', controller.signal);
   }).catch(() => {
