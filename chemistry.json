@@ -8185,7 +8185,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "炭素数1のアルカンはメタンCH₄です。",
+          "explanation": "天然ガスの主成分はメタン（CH₄）。メタン分子の炭素原子は1個なので、この文は正しい。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
@@ -8204,7 +8204,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "C–C単結合の周りには、重なり形とねじれ形などの配座があります。",
+          "explanation": "エタンのC–C単結合を軸に、片方のメチル基はもう片方に対して回転できる。回転すると、Hの位置が重なって見える配座と、ずれて見える配座などをとる。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
@@ -8223,7 +8223,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "直鎖のブタンと枝分かれした2-メチルプロパンの二種類です。",
+          "explanation": "炭素4個をつなぐ骨格は、4個を一直線につなぐ形と、中央の炭素1個に残り3個をつなぐ形の2つ。ブタンと2-メチルプロパンで、3種類にはならない。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
@@ -8242,7 +8242,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "鎖式のCₙH₂ₙ₊₂は、単環のCₙH₂ₙよりHが二つ多くなります。",
+          "explanation": "同じ炭素数nなら、鎖式アルカンはCₙH₂ₙ₊₂、単環のシクロアルカンはCₙH₂ₙ。たとえばC₃H₈とC₃H₆では炭素原子数が同じで、Hの多いC₃H₈の方が全原子中のHの割合が大きい。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
@@ -8261,7 +8261,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "CₙH₂ₙ₊₂が1 mol燃えると、CO₂がn mol、水がn＋1 mol生成します。",
+          "explanation": "CₙH₂ₙ₊₂が1 mol完全燃焼すると、炭素n個からCO₂がn mol、水素2n＋2個からH₂Oがn＋1 molできる。H₂Oの方が1 mol多い。",
           "reference": {
             "label": "出典 · 2009年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2009-main-question-booklet.pdf#page=15"
@@ -8476,7 +8476,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "テレフタル酸とエチレングリコールを縮合重合させるとPETが得られます。",
+          "explanation": "PETはテレフタル酸（ベンゼン環の1,4位に−COOH）とエチレングリコールからできる。−COOHと−OHの間にエステル結合が生じ、鎖が伸びる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
@@ -8495,7 +8495,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "アミノ基とカルボキシ基が縮合して、アミド結合でつながります。",
+          "explanation": "ヘキサメチレンジアミンとアジピン酸はどちらも1分子に炭素が6個ある。両端のアミノ基とカルボキシ基が反応してアミド結合を繰り返すので、ナイロン66になる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
@@ -8514,7 +8514,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "エチレンのC=Cを開いてつなぐ付加重合で得られます。",
+          "explanation": "ポリエチレンの原料はエチレン（CH₂=CH₂）。C=Cを開いて付加重合する。エチレングリコール（HO−CH₂−CH₂−OH）の縮合重合ではない。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
@@ -8533,7 +8533,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "合成した酢酸ビニルを重合させるとポリ酢酸ビニルになります。",
+          "explanation": "アセチレン（HC≡CH）に酢酸が1分子付加すると、C=Cが残り、CH₂=CH−OCOCH₃（酢酸ビニル）が生じる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
@@ -8552,7 +8552,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二重結合が開いて –CH₂–CHCl– の繰り返し構造ができます。",
+          "explanation": "塩化ビニル（CH₂=CHCl）のC=Cが開き、−CH₂−CHCl−が繰り返す。Clは側鎖に残り、ポリ塩化ビニルになる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第4問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=13"
@@ -15520,16 +15520,16 @@
     "s-center-chem2009-d1-q3-o3": {"prompt": "塩素原子は、電子を1個失って希ガスと同じ電子配置になる。", "answer": 1, "explanation": "Cl⁻では最外殻が閉殻になります。", "frequency": 0.35},
     "s-center-chem2009-d1-q3-o4": {"prompt": "Na⁺の電子配置は、アルゴン原子の電子配置と同じである。", "answer": 1, "explanation": "Na⁺にもNeにも電子が10個あります。", "frequency": 0.35},
     "s-center-chem2009-d1-q3-o5": {"prompt": "イオン結合では、陽イオンと陰イオンの間で電子対が共有されている。", "answer": 1, "explanation": "符号が異なる電荷は互いに引き合います。", "frequency": 0.35},
-    "s-center-chem2009-d4-q1-o1": {"prompt": "天然ガスの主成分は、炭素原子を2個もつアルカンである。", "answer": 1, "explanation": "炭素数1のアルカンはメタンCH₄です。"},
-    "s-center-chem2009-d4-q1-o2": {"prompt": "エタンの二つのメチル基は、炭素間の単結合を軸に回転できない。", "answer": 1, "explanation": "C–C単結合の周りには、重なり形とねじれ形などの配座があります。"},
-    "s-center-chem2009-d4-q1-o3": {"prompt": "炭素数4のアルカンの構造異性体は二種類である。", "answer": 0, "explanation": "直鎖のブタンと枝分かれした2-メチルプロパンの二種類です。"},
-    "s-center-chem2009-d4-q1-o4": {"prompt": "同じ炭素数なら、鎖式アルカンは単環のシクロアルカンより水素原子の割合が小さい。", "answer": 1, "explanation": "鎖式のCₙH₂ₙ₊₂は、単環のCₙH₂ₙよりHが二つ多くなります。"},
-    "s-center-chem2009-d4-q1-o5": {"prompt": "アルカン1 molを完全燃焼させると、二酸化炭素の方が水よりも1 mol多く生じる。", "answer": 1, "explanation": "CₙH₂ₙ₊₂が1 mol燃えると、CO₂がn mol、水がn＋1 mol生成します。", "frequency": 0.35},
-    "s-center-chem2008-d4-q1-o1": {"prompt": "ポリエチレンテレフタラートの原料となるジカルボン酸は、イソフタル酸である。", "answer": 1, "explanation": "テレフタル酸とエチレングリコールを縮合重合させるとPETが得られます。"},
-    "s-center-chem2008-d4-q1-o2": {"prompt": "ヘキサメチレンジアミンとアジピン酸を縮合重合させると、ナイロン6が得られる。", "answer": 1, "explanation": "アミノ基とカルボキシ基が縮合して、アミド結合でつながります。", "frequency": 0.35},
-    "s-center-chem2008-d4-q1-o3": {"prompt": "ポリエチレンの原料となる単量体は、エチレンである。", "answer": 0, "explanation": "エチレンのC=Cを開いてつなぐ付加重合で得られます。", "frequency": 0.35},
-    "s-center-chem2008-d4-q1-o4": {"prompt": "アセチレンに酢酸を付加すると、酢酸エチルが生成する。", "answer": 1, "explanation": "合成した酢酸ビニルを重合させるとポリ酢酸ビニルになります。"},
-    "s-center-chem2008-d4-q1-o5": {"prompt": "塩化ビニルの重合では、単量体どうしが結合するたびに塩化水素が脱離する。", "answer": 1, "explanation": "二重結合が開いて –CH₂–CHCl– の繰り返し構造ができます。", "frequency": 0.35},
+    "s-center-chem2009-d4-q1-o1": {"prompt": "天然ガスの主成分は、炭素原子を2個もつアルカンである。", "answer": 1, "explanation": "炭素原子が2個のアルカンはエタン（C₂H₆）。天然ガスの主成分はエタンではなくメタン（CH₄）なので、この文は誤り。エタンを含む天然ガスでも、主成分はメタン。"},
+    "s-center-chem2009-d4-q1-o2": {"prompt": "エタンの二つのメチル基は、炭素間の単結合を軸に回転できない。", "answer": 1, "explanation": "エタンのC–C単結合の周りでは回転が可能。「回転できない」が誤り。重なり形とねじれ形ではエネルギーが違うが、回転自体が止められているわけではない。"},
+    "s-center-chem2009-d4-q1-o3": {"prompt": "炭素数4のアルカンの構造異性体は二種類である。", "answer": 0, "explanation": "C₄H₁₀の構造異性体は、直鎖のブタンと枝分かれした2-メチルプロパンの2種類。鎖を曲げて描いても、炭素のつながり方が同じなら別の異性体には数えない。"},
+    "s-center-chem2009-d4-q1-o4": {"prompt": "同じ炭素数なら、鎖式アルカンは単環のシクロアルカンより水素原子の割合が小さい。", "answer": 1, "explanation": "同じ炭素数で比べると、鎖式のCₙH₂ₙ₊₂の方が単環のCₙH₂ₙよりHが2個多い。全原子中のHの割合は小さくなるのではなく、大きくなる。"},
+    "s-center-chem2009-d4-q1-o5": {"prompt": "アルカン1 molを完全燃焼させると、二酸化炭素の方が水よりも1 mol多く生じる。", "answer": 1, "explanation": "CₙH₂ₙ₊₂の炭素はn個なのでCO₂はn mol。水素は2n＋2個で、水1分子にはHが2個なのでH₂Oはn＋1 mol。1 mol多いのは二酸化炭素ではなく水。", "frequency": 0.35},
+    "s-center-chem2008-d4-q1-o1": {"prompt": "ポリエチレンテレフタラートの原料となるジカルボン酸は、イソフタル酸である。", "answer": 1, "explanation": "PETの原料は−COOHがベンゼン環の1,4位にあるテレフタル酸。イソフタル酸は1,3位で、官能基が同じでも位置が違う。"},
+    "s-center-chem2008-d4-q1-o2": {"prompt": "ヘキサメチレンジアミンとアジピン酸を縮合重合させると、ナイロン6が得られる。", "answer": 1, "explanation": "このジアミンとジカルボン酸は炭素数がそれぞれ6で、できるのはナイロン66。ナイロン6は、たとえばε-カプロラクタムを開環重合して作る。", "frequency": 0.35},
+    "s-center-chem2008-d4-q1-o3": {"prompt": "ポリエチレンの原料となる単量体は、エチレンである。", "answer": 0, "explanation": "エチレン（CH₂=CH₂）の二重結合を開き、−CH₂−CH₂−の単位を繰り返すとポリエチレンになる。エチレングリコールとは別物。", "frequency": 0.35},
+    "s-center-chem2008-d4-q1-o4": {"prompt": "アセチレンに酢酸を付加すると、酢酸エチルが生成する。", "answer": 1, "explanation": "付加後もC=Cが1本残るので、生成物は酢酸ビニル（CH₃COOCH=CH₂）。酢酸エチル（CH₃COOCH₂CH₃）にはC=Cがない。"},
+    "s-center-chem2008-d4-q1-o5": {"prompt": "塩化ビニルの重合では、単量体どうしが結合するたびに塩化水素が脱離する。", "answer": 1, "explanation": "塩化ビニルの重合は付加重合。C=Cが開いて単量体同士がつながり、Clは−CH₂−CHCl−に残る。結合するたびにHClが抜ける反応ではない。", "frequency": 0.35},
     "s-center-chem2007-d2-q4-o1": {"prompt": "酸化還元反応では、酸化剤は相手に電子を与える。", "answer": 1, "explanation": "酸化剤は相手から電子を受け取るため、自身の酸化数が下がります。", "frequency": 0.35},
     "s-center-chem2007-d2-q4-o2": {"prompt": "過酸化水素は、反応相手によらず酸化剤として働く。", "answer": 1, "explanation": "H₂O₂は還元されると水に、酸化されると酸素になります。", "frequency": 0.35},
     "s-center-chem2007-d2-q4-o3": {"prompt": "硫酸酸性では、過マンガン酸カリウム1 molを完全に還元するのに過酸化水素2.5 molが必要である。", "answer": 0, "explanation": "MnO₄⁻一つが電子を五つ受け取り、H₂O₂一つが電子を二つ放出するので、1 molには2.5 mol必要です。"},
