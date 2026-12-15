@@ -15535,7 +15535,7 @@
     "s-center-chem2007-d2-q4-o3": {"prompt": "硫酸酸性では、過マンガン酸カリウム1 molを完全に還元するのに過酸化水素2.5 molが必要である。", "answer": 0, "explanation": "硫酸酸性ではMnO₄⁻ 1 molが電子を5 mol受け取り、H₂O₂ 1 molが電子を2 mol渡す。5÷2＝2.5 molでつり合う。"},
     "s-center-chem2007-d2-q4-o4": {"prompt": "硫酸銅(II)水溶液に鉄を入れると、銅(II)イオンから鉄に電子が移動する。", "answer": 1, "explanation": "電子の向きは鉄からCu²⁺。Fe → Fe²⁺＋2e⁻、Cu²⁺＋2e⁻ → Cu なので、逆向きではない。", "frequency": 0.35},
     "s-center-chem2007-d2-q4-o5": {"prompt": "カルシウムと水の反応では、カルシウムは酸化剤として働く。", "answer": 1, "explanation": "Caは水に電子を渡してCa²⁺になり、水からH₂が生じる。電子を渡すCaは酸化剤ではなく還元剤。", "frequency": 0.35},
-    "s-center-chem2006-d1-q2-o1": {"prompt": "アセトアニリドは芳香族アミドの一種で、染料の合成原料として用いられる。", "answer": 0, "explanation": "構造はC₆H₅−NH−COCH₃で、ベンゼン環とアミド結合をもつ。染料などの芳香族化合物をつくる合成中間体になる。", "frequency": 0.35},
+    "s-center-chem2006-d1-q2-o1": {"prompt": "アセトアニリドは芳香族アミドの一種で、染料の合成原料として用いられる。", "answer": 0, "explanation": "C₆H₅−NH−COCH₃はベンゼン環とアミド結合をもつ芳香族アミド。アニリンのアミノ基をアセチル化して保護した形なので、ベンゼン環への置換反応を調節しやすく、染料などの合成中間体になる。", "frequency": 0.35},
     "s-center-chem2006-d1-q2-o4": {"prompt": "エチレンを重合してつくる合成樹脂は熱硬化性で、加熱しても軟らかくならない。", "answer": 1, "explanation": "生成物のポリエチレンは熱可塑性樹脂。加熱すると軟らかくなって成形できるので、熱硬化性という説明は誤り。", "frequency": 0.35},
     "s-tokyo-chem2020-d2-qIb-o1": {"prompt": "空気を水酸化ナトリウム水溶液に通すと、酸素が選択的に取り除かれる。", "answer": 1, "explanation": "酸性酸化物のCO₂はNaOHと反応して炭酸塩などになります。"},
     "s-tokyo-chem2020-d2-qIb-o2": {"prompt": "窒素、酸素、アルゴンの混合気体を赤熱した銅に通すと、窒素が選択的に除かれる。", "answer": 1, "explanation": "酸素が銅と反応して酸化銅(II)を生じるため、窒素とアルゴンが残ります。", "frequency": 0.35},
