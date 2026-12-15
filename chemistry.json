@@ -7780,7 +7780,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "F₂が水を酸化します。全体は2F₂＋2H₂O → 4HF＋O₂と表せます。",
+          "explanation": "F₂が電子を受け取ってF⁻になり、水中の酸素は酸化数−2から0になってO₂として出る。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
@@ -7799,7 +7799,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Cl₂が水中で不均化し、HClとHClOを生じます。",
+          "explanation": "Cl₂＋H₂O ⇄ HCl＋HClO。Clの一部は−1へ、残りは＋1へ変わり、＋1の化合物が次亜塩素酸。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
@@ -7818,7 +7818,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "二原子分子Br₂からなり、融点と沸点の間に室温があります。",
+          "explanation": "臭素Br₂の融点は約−7 ℃、沸点は約59 ℃。常温はその間なので、単体は赤褐色の液体。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
@@ -7837,7 +7837,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "Br₂はCl₂より酸化力が弱く、Cl⁻を酸化できません。",
+          "explanation": "Br₂はCl⁻から電子を奪ってCl₂にするほど酸化力が強くない。単体の酸化力は Cl₂＞Br₂。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
@@ -7856,7 +7856,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ヨウ化物イオンI⁻と反応して、水溶性のI₃⁻ができます。",
+          "explanation": "KIが水中で供給するI⁻とI₂が結合して、I₃⁻になる。I₂がイオンとして水溶液中に取り込まれるため、よく溶ける。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
@@ -7875,7 +7875,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "I₂分子からなる分子結晶で、蒸気は紫色を示します。",
+          "explanation": "I₂の融点は約114 ℃で常温より高い。常温では黒紫色の固体で、紫色はその蒸気にも見られる。",
           "reference": {
             "label": "出典 · 2010年度 センター試験 化学Ⅰ 第3問 問3a ⑥（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2010-main-question-booklet.pdf#page=12"
@@ -8286,7 +8286,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "似た性質が現れやすいのは、価電子配置の似た同じ族の元素です。",
+          "explanation": "同じ周期でも右に進むと最外殻電子の数が変わり、金属のNaと非金属のClのように性質は大きく異なる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8305,7 +8305,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "典型元素の単体である臭素Br₂は常温で液体です。",
+          "explanation": "17族の臭素は典型元素で、単体Br₂は常温・常圧で液体。よって『すべて気体か固体』には反例がある。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8324,7 +8324,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "水銀は常温・常圧で液体の金属です。",
+          "explanation": "水銀Hgが反例。水銀は金属だが融点が約−39 ℃のため、常温・常圧で液体。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8343,7 +8343,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "1族には常温で気体の水素も含まれます。",
+          "explanation": "1族には水素も入る。単体H₂は常温・常圧で気体なので、1族がすべて固体という説明は誤り。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8362,7 +8362,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "ヘリウムからラドンまでの希ガスは、この条件では気体です。",
+          "explanation": "高校で扱う希ガスの単体は単原子で、原子間の引力が弱い。たとえばキセノンの沸点も約−108 ℃で、常温では気体。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問1 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8381,7 +8381,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "電子雲が大きく分極しやすい分子ほど、分散力が強くなります。",
+          "explanation": "Cl₂→Br₂→I₂と分子の電子が増えると、分散力が強くなる。分子同士を引き離しにくくなり、融点・沸点が高くなる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8400,7 +8400,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "ハロゲン単体の酸化力はCl₂、Br₂、I₂の順に弱くなります。",
+          "explanation": "酸化力の強さは Cl₂＞Br₂＞I₂。たとえばCl₂はBr⁻を酸化してBr₂を生じさせるが、その逆は進まない。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8419,7 +8419,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "これらの銀塩は水中では難溶性の沈殿になります。",
+          "explanation": "AgCl・AgBr・AgIはいずれも水に難溶。Ag⁺と対応するハロゲン化物イオンを混ぜると、溶液中にとどまらず沈殿を生じる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8438,7 +8438,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "光によって銀イオンが還元され、金属の銀が生じます。",
+          "explanation": "光を受けると、結晶中のAg⁺の一部が電子を受け取って金属銀Agになる。この銀が写真の感光などに関わる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8457,7 +8457,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "水中でほぼ完全に電離し、H₃O⁺を生じます。",
+          "explanation": "HCl・HBr・HIはいずれも、水にH⁺を渡してほぼ完全に電離する。水中ではH₃O⁺とCl⁻・Br⁻・I⁻のいずれかを生じる。",
           "reference": {
             "label": "出典 · 2008年度 センター試験 化学Ⅰ 第3問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2008-main-question-booklet.pdf#page=8"
@@ -8672,7 +8672,7 @@
             "誤り"
           ],
           "answer": 1,
-          "explanation": "赤紫色を示すのはマンガンの酸化数が+7のMnO₄⁻です。",
+          "explanation": "水溶液の赤紫色はMnO₄⁻の色。Mn²⁺はごく淡い桃色で、過マンガン酸カリウムの溶液に見える濃い赤紫色とは異なる。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ①（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
@@ -8691,7 +8691,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "Cu²⁺とOH⁻から難溶性のCu(OH)₂ができます。",
+          "explanation": "NaOHが供給するOH⁻とCu²⁺が結びつき、難溶なCu(OH)₂が青白色の沈殿として生じる。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
@@ -8710,7 +8710,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "アンモニア水から生じるOH⁻でFe(OH)₃が沈殿します。",
+          "explanation": "NH₃が水からH⁺を受け取るとOH⁻が生じ、Fe³⁺と結びついて赤褐色のFe(OH)₃が沈殿する。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
@@ -8729,7 +8729,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "黄色の難溶性塩PbCrO₄が生成します。",
+          "explanation": "Pb²⁺とCrO₄²⁻が1対1で結びついて難溶なPbCrO₄になる。クロム酸鉛(II)の沈殿は黄色。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ④（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
@@ -8748,7 +8748,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "生成する水酸化銀は不安定なので、Ag₂Oと水に変わります。",
+          "explanation": "Ag⁺がOH⁻とつくるAgOHは不安定で、水が取れてAg₂Oになる。残るのは褐色の酸化銀(I)の沈殿。",
           "reference": {
             "label": "出典 · 2007年度 センター試験 化学Ⅰ 第3問 問5 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2007-main-question-booklet.pdf#page=12"
@@ -8792,7 +8792,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "空気中の水分を取り込む吸湿性があります。",
+          "explanation": "無水CaCl₂は水分を取り込み、水和したり溶液になったりする。周囲から水を除けるので乾燥剤に使われる。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ②（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
@@ -8811,7 +8811,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "シリコンは電気伝導性を調整できる半導体です。",
+          "explanation": "単体Siは電気の通しやすさを調整できる半導体。電流を制御する集積回路にも、光で電流を得る太陽電池にも利用される。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ③（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
@@ -8849,7 +8849,7 @@
             "誤り"
           ],
           "answer": 0,
-          "explanation": "酸や加熱によって生じるCO₂が、生地を膨らませます。",
+          "explanation": "加熱でNaHCO₃が分解してCO₂が出る。この気体の泡が生地の中で広がるので、生地がふくらむ。",
           "reference": {
             "label": "出典 · 2006年度 センター試験 化学Ⅰ 第1問 問2 ⑤（問題冊子）",
             "url": "https://sukyojuku.com/wp-content/uploads/2026/08/dnc-center-test-chemistry-i-2006-main-question-booklet.pdf#page=1"
