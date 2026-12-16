@@ -474,9 +474,35 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .date-nav button { min-width:36px; }
 .date-nav [aria-label] { font-size:1.3rem; line-height:1; }
 .score-section .results { gap:0; }
-.anki-answer { margin-block:12px; gap:4px; }
-.anki-answer input { background:var(--white); min-width:0; }
-.anki-answer p { padding:8px; border-radius:8px; background:var(--accent-soft); overflow-wrap:anywhere; }
+/* The shared Anki exercise renderer owns the form and answer lifecycle. */
+.integrated-anki .anki-quiz-card { display: grid; gap: 10px; margin-block: 10px; min-width: 0; }
+.integrated-anki .anki-quiz-card h3 { margin: 0; }
+.integrated-anki .anki-quiz-card form { margin-block: 8px; }
+.integrated-anki .anki-quiz-card label { display: grid; gap: 6px; font-weight: 700; }
+.integrated-anki .anki-quiz-card input[type="text"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--white);
+  color: var(--ink);
+}
+.integrated-anki .anki-quiz-card input[readonly] { background: var(--accent-soft); }
+.integrated-anki .anki-quiz-card form + h3 { border-top: 1px solid var(--line); padding-top: 12px; }
+.integrated-anki .anki-quiz-panel progress { width: 100%; height: 12px; accent-color: var(--accent); }
+.integrated-anki .anki-quiz-grade-status { min-height: 1.4em; overflow-wrap: anywhere; }
+.integrated-anki .anki-quiz-actions .subtle {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 8px 12px;
+  color: var(--ink);
+  background: var(--white);
+}
+
 .order-line { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
 .order-line button { padding:6px 10px; }
 .order-selected { min-height:60px; background:var(--paper); padding:8px; border-radius:10px; }
