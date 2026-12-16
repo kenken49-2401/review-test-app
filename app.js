@@ -1925,11 +1925,111 @@ function showDiagramQuiz(question, moveFocus) {
   render(body, moveFocus);
 }
 
+const answerOverrideKey = 'review-test-app:answer-overrides:v1';
+function personalAnswer(question) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(answerOverrideKey) || '{}');
+    return Object.hasOwn(saved, question.id) ? saved[question.id] : null;
+  } catch { return null; }
+}
+function effectiveQuestion(question) {
+  const value = personalAnswer(question);
+  if (!value) return question;
+  if (value.type === 'choice' && Number.isInteger(value.answer) && question.choices?.[value.answer] != null)
+    return {...question, answer: value.answer};
+  if (value.type === 'set' && Array.isArray(value.answers) && question.choiceSet)
+    return {...question, choiceSet: {...question.choiceSet, answers: value.answers}};
+  if (value.type === 'fields' && Array.isArray(value.answers) && question.answerFields?.length === value.answers.length)
+    return {...question, answerFields: question.answerFields.map((field,i)=>({...field,answer:value.answers[i]})), answerVariants: []};
+  if (value.type === 'sample' && typeof value.answer === 'string' && question.sampleAnswer)
+    return {...question, sampleAnswer:value.answer};
+  return question;
+}
+function answerEditButton(original, question) {
+  if (question.diagram || question.structure || question.integral || question.chunks || question.practiceVariant) return null;
+  const type = question.choiceSet ? 'set' : question.answerFields ? 'fields' : question.choices ? 'choice'
+    : question.sampleAnswer && !question.workbook ? 'sample' : null;
+  if (!type) return null;
+  const open = button('✎', () => {
+    const dialog = el('dialog', null, 'panel stack section-start');
+    const title = el('h2', '解答を編集');
+    dialog.setAttribute('aria-label', '解答を編集');
+    const form = el('form', null, 'stack');
+    const inputList = [];
+    const field = (label, control) => {
+      const wrapper = el('label', label);
+      wrapper.append(control);
+      form.append(wrapper);
+      inputList.push(control);
+    };
+    if (type === 'choice') {
+      const select = el('select');
+      question.choices.forEach((choice, index) => select.append(new Option(choice, String(index))));
+      select.value = String(question.answer);
+      field('正解の選択肢', select);
+    } else if (type === 'set') {
+      const options = question.choiceSet.choices ?? question.choiceSet.options;
+      if (!Array.isArray(options) || !options.every(x=>typeof x === 'string')) return;
+      for (const option of options) {
+        const input = el('input');
+        input.type = 'checkbox'; input.value = option; input.checked = question.choiceSet.answers.includes(option);
+        field(option, input);
+      }
+    } else if (type === 'fields') for (const entry of question.answerFields) {
+      const input = el(question.markSymbols ? 'select' : 'input');
+      if (question.markSymbols) for (const symbol of question.markSymbols)
+        input.append(new Option(symbol, symbol));
+      input.value = entry.answer; input.required = true;
+      field(entry.label || '正解', input);
+    } else {
+      const input = el('textarea'); input.rows = 4; input.value = question.sampleAnswer; input.required = true;
+      field('模範解答', input);
+    }
+    const status = el('p', '', 'feedback');
+    status.setAttribute('role','status');
+    const save = value => {
+      try {
+        const data = JSON.parse(localStorage.getItem(answerOverrideKey) || '{}');
+        if (value) Object.defineProperty(data, original.id, {value, enumerable:true, configurable:true});
+        else delete data[original.id];
+        localStorage.setItem(answerOverrideKey, JSON.stringify(data));
+      } catch { status.textContent = 'この端末に保存できませんでした。'; return; }
+      dialog.close();
+      showQuiz(false);
+    };
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const values = inputList.map(input=>input.value.trim());
+      if (type === 'set') {
+        const answers = inputList.filter(input=>input.checked).map(input=>input.value);
+        if (!answers.length) {status.textContent='正解を1つ以上選んでください。';return;}
+        save({type,answers});
+      } else if (type === 'fields') {
+        if (values.some(value=>!value)) {status.textContent='すべての解答欄を入力してください。';return;}
+        save({type,answers:values});
+      } else if (type === 'choice') save({type,answer:Number(values[0])});
+      else if (values[0]) save({type,answer:values[0]});
+    });
+    const submit = el('button', '保存', 'primary'); submit.type = 'submit';
+    form.append(el('p', '変更はこのブラウザーにだけ保存されます。過去の正誤記録や公開問題集は変わりません。','muted'), status,
+      submit, button('元の解答に戻す', () => save(null), 'secondary'),
+      button('キャンセル', () => dialog.close(), 'secondary'));
+    dialog.append(title,form);
+    dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+    document.body.append(dialog);
+    dialog.showModal();
+  }, 'secondary paper-result-edit');
+  open.title = '解答を編集'; open.setAttribute('aria-label','解答を編集');
+  Object.assign(open.style, {minWidth:'32px', minHeight:'32px', padding:'2px 6px', lineHeight:'1'});
+  return open;
+}
+
 function showQuiz(moveFocus) {
   const { questions, position, title, answers } = session;
-  const question = questions[position];
-  if (!question) return showSummary(moveFocus);
-  if (question.diagram) return showDiagramQuiz(question, moveFocus);
+  const original = questions[position];
+  if (!original) return showSummary(moveFocus);
+  if (original.diagram) return showDiagramQuiz(original, moveFocus);
+  const question = effectiveQuestion(original);
   const imageOnly = question.kind === 'source';
   const { answerFields, choiceSet } = question;
   const selfGraded = question.sampleAnswer || (question.workbook && !question.choices && !answerFields);
@@ -1975,7 +2075,7 @@ function showQuiz(moveFocus) {
   next.hidden = !session.fromProgress && !answers.has(position);
   actions.append(previous, next);
   function showAnswer(response) {
-    const correct = isCorrect(response);
+    const correct = session.outcomes.get(position) ?? isCorrect(response);
     choices.forEach((choiceButton, choiceIndex) => {
       choiceButton.disabled = true;
       if (choiceIndex === question.answer) choiceButton.classList.add('is-correct');
@@ -1994,6 +2094,7 @@ function showQuiz(moveFocus) {
       : question.choices?.[question.answer]);
     const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
+    if (question !== original) context.title = 'この端末で編集した解答を使用';
     const result = selfGraded ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
       ? (correct ? '登録済みの解答と一致。' : '登録済みの解答は「' + correctLabel + '」です。')
       : (correct ? '正解' : '不正解。正解は「' + correctLabel + '」です。');
@@ -2023,6 +2124,7 @@ function showQuiz(moveFocus) {
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
+    if (edit) edit.hidden = false;
   }
 
   function submit(response) {
@@ -2069,9 +2171,12 @@ function showQuiz(moveFocus) {
     premiseDetails.append(el('summary', '特定した物質・構造を確認'), el('p', question.premise));
     premiseDetails.hidden = true;
   }
+  const edit = answerEditButton(original, question);
+  if (edit) edit.hidden = true;
   if (answers.has(position)) showAnswer(answers.get(position));
   if (question.difficulty) context.prepend(chemistryBadge(question));
-  const card = panel(context, progress.view);
+  const heading = el('div', null, 'controls'); heading.append(context); if (edit) heading.append(edit);
+  const card = panel(heading, progress.view);
   card.classList.add('quiz-card');
   const instruction = question.practiceVariant && !session.fromProgress
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
