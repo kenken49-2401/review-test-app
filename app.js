@@ -1824,7 +1824,8 @@ function showDiagramQuiz(question, moveFocus) {
   let end = position + 1;
   while (questions[first - 1]?.diagram === question.diagram) first -= 1;
   while (questions[end]?.diagram === question.diagram) end += 1;
-  const group = questions.slice(first, end);
+  const originals = questions.slice(first, end);
+  const group = originals.map(effectiveQuestion);
   const graded = group.every((_, index) => answers.has(first + index));
 
   const body = el('div', null, 'roomy quiz-page');
@@ -1860,7 +1861,7 @@ function showDiagramQuiz(question, moveFocus) {
     field.required = true;
     field.disabled = graded;
     field.addEventListener('change', () => drafts.set(key, field.value));
-    if (graded) label.dataset.result = answers.get(key) === item.answer ? 'correct' : 'wrong';
+    if (graded) label.dataset.result = (session.outcomes.get(key) ?? answers.get(key) === item.answer) ? 'correct' : 'wrong';
     rows.append(label);
     return field;
   });
@@ -1869,19 +1870,22 @@ function showDiagramQuiz(question, moveFocus) {
   form.append(worksheet);
   const results = el('div', null, 'stack diagram-results');
   if (graded) {
-    const correct = group.filter((item, index) => answers.get(first + index) === item.answer).length;
+    const correct = group.filter((item, index) => session.outcomes.get(first + index) ?? answers.get(first + index) === item.answer).length;
     const result = el('p', correct + ' / ' + group.length + '問正解', 'feedback');
     result.setAttribute('role', 'status');
     results.append(result);
     for (const [index, item] of group.entries()) {
       const detail = el('details');
       if (session.reviewFromResults && first + index === position) detail.open = true;
-      const mark = answers.get(first + index) === item.answer ? '正解' : '不正解';
+      const wasCorrect = session.outcomes.get(first + index) ?? answers.get(first + index) === item.answer;
+      const mark = wasCorrect ? '正解' : '不正解';
       detail.append(el('summary', item.number + '　' + mark + ' · ' + symbols[item.answer] + '. ' + item.choices[item.answer]));
       const explanation = el('section', null, 'explanation stack');
       showQuestionExplanation(explanation, item, item.note ?? explanations[item.id], activeSubject === 'english');
       detail.append(explanation);
-      if (answers.get(first + index) === item.answer) detail.append(reviewButton(item, progress.refresh));
+      const edit = answerEditButton(originals[index], item);
+      if (edit) {edit.setAttribute('aria-label', '問題 ' + item.number + ' の解答を編集');detail.append(edit);}
+      if (wasCorrect) detail.append(reviewButton(item, progress.refresh));
       results.append(detail);
     }
   } else {
@@ -1946,7 +1950,7 @@ function effectiveQuestion(question) {
   return question;
 }
 function answerEditButton(original, question) {
-  if (question.diagram || question.structure || question.integral || question.chunks || question.practiceVariant) return null;
+  if (question.structure || question.integral || question.chunks || question.practiceVariant) return null;
   const type = question.choiceSet ? 'set' : question.answerFields ? 'fields' : question.choices ? 'choice'
     : question.sampleAnswer && !question.workbook ? 'sample' : null;
   if (!type) return null;
