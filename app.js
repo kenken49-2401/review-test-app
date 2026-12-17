@@ -2179,8 +2179,10 @@ function showQuiz(moveFocus) {
   if (edit) edit.hidden = true;
   if (answers.has(position)) showAnswer(answers.get(position));
   if (question.difficulty) context.prepend(chemistryBadge(question));
-  const heading = el('div', null, 'controls'); heading.append(context); if (edit) heading.append(edit);
-  const card = panel(heading, progress.view);
+  const questionHeader = el('div', null, 'controls');
+  questionHeader.append(context);
+  if (edit) questionHeader.append(edit);
+  const card = panel(questionHeader, progress.view);
   card.classList.add('quiz-card');
   const instruction = question.practiceVariant && !session.fromProgress
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
