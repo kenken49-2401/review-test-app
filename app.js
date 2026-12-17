@@ -56,6 +56,7 @@ const subjectBanks = [
   {
     id: 'politics-economics', title: '政治・経済', collection: 'センター試験',
     url: './politics-economics.json?v=31', supplementaryUrl: './politics-economics-applied.json?v=3',
+    choicePracticeUrl: './politics-economics-choice-practice.json?v=1',
   },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=26' },
   { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=2', optional: true },
@@ -71,7 +72,7 @@ const chemistryTopics = [
 ];
 // Explicit navigation order. Unlisted collections follow in their original order.
 const civicsCollections = ['教科書', '教科書・共通テスト型演習', '集中講義　一問一答',
-  '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', '赤×復習'];
+  '共通テスト対策・一問一答（自作）', 'センター試験', 'センター試験 現代社会から選定', 'センター試験 テーマ別', 'センター試験 テーマ別・選択肢別', '赤×復習'];
 const collectionOrder = {
   english: ['鉄壁', '鉄壁 確認テスト', '難単語の品詞判定', '授業プリント', '東大英語 第4問A（原題）', '東大英語 第4問A（類題）'],
   chemistry: ['学校の化学', '暗記・想起マスターリスト', '東進 一問一答', '復習テスト', '東大本番レベル模試（再構成）', '構造決定', 'センター試験', '東大化学', '東工大・東京科学大 化学', '赤×復習'],
@@ -2057,7 +2058,7 @@ function showQuiz(moveFocus) {
     const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
     prompt.append(before, el('strong', target), after || '');
   } else {
-    prompt.textContent = question.prompt;
+    prompt.textContent = question.choicePractice?.statement ?? question.prompt;
   }
   const options = el('div', null, 'choices');
   options.setAttribute('aria-label', '選択肢');
@@ -2119,6 +2120,25 @@ function showQuiz(moveFocus) {
       appendCivicsNote(explanation, question);
     } else if ((extendedExplanation || question.applied) && question.explanation) {
       explanation.replaceChildren(el('h3', '解説'), el('p', question.explanation));
+      if (question.choicePractice) {
+        const source = question.choicePractice;
+        if (source.url) {
+          const link = el('a', source.label);
+          link.href = source.url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          explanation.append(link);
+          if (/^\.\/exam-booklets\/20\d{2}-(?:main|follow)\/\d+\.webp$/.test(source.pageAsset)) {
+            const pageLink = el('a', '照合済みの原本ページ画像');
+            pageLink.href = source.pageAsset;
+            pageLink.target = '_blank';
+            pageLink.rel = 'noopener noreferrer';
+            explanation.append(pageLink);
+          }
+        } else {
+          explanation.append(el('p', source.label, 'muted'));
+        }
+      }
       appendChemistryNote(explanation, question);
       appendCivicsNote(explanation, question);
       explanation.hidden = false;
@@ -2153,7 +2173,7 @@ function showQuiz(moveFocus) {
     letter.setAttribute('aria-hidden', 'true');
     const choiceText = el('span', choice);
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
-    if (!workbookTrueFalse && question.kind !== 'exam-mark' && !question.booklet && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
+    if (!question.choicePractice && !workbookTrueFalse && question.kind !== 'exam-mark' && !question.booklet && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
     pick.append(choiceText);
     return pick;
   });
@@ -2188,6 +2208,12 @@ function showQuiz(moveFocus) {
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
     : question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
+  if (question.choicePractice?.context) {
+    const premise = el('p', question.choicePractice.context);
+    premise.lang = 'ja';
+    premise.style.whiteSpace = 'pre-line';
+    card.append(premise);
+  }
   if (question.integral) {
     card.append(formula(question,0,el));
     if (session.integralRun) card.append(button('中断して保存', () => {
@@ -2511,6 +2537,17 @@ async function initialize() {
           }
         } catch {
           // The original bank is usable even if the supplementary file is unavailable.
+        }
+      }
+      if (bank.choicePracticeUrl) {
+        try {
+          const response = await fetch(bank.choicePracticeUrl);
+          if (response.ok) {
+            const { sections: practice } = await response.json();
+            if (Array.isArray(practice)) loaded.push(...practice);
+          }
+        } catch {
+          // A missing optional practice pack cannot disable the original bank.
         }
       }
       if (bank.id === 'chemistry') {
