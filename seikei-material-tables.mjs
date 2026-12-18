@@ -1,4 +1,5 @@
 import tables from './seikei-material-data.mjs';
+import figures from './seikei-figure-data.mjs?v=1';
 const el = (name, text) => { const node=document.createElement(name); if(text!=null) node.textContent=text;return node; };
 export function renderChoiceMaterial(cp) {
   if (cp?.id === 's-center-seikei-2019-main-q30') {
@@ -18,6 +19,16 @@ export function renderChoiceMaterial(cp) {
     source.target='_blank';source.rel='noopener noreferrer';
     section.append(chart,legend,source);
     return section;
+  }
+  const diagram=cp&&figures[cp.id];
+  if(diagram){
+    const figure=el('figure');figure.className='seikei-source-figure';figure.style.cssText='margin:0;min-width:0';
+    const caption=el('figcaption',diagram.caption);caption.style.cssText='white-space:pre-line;margin:0 0 .65rem;line-height:1.6';figure.append(caption);
+    const [x1,y1,x2,y2]=diagram.box,dx=x2-x1,dy=y2-y1,[w,h]=diagram.size;
+    const frame=el('div');frame.style.cssText='position:relative;overflow:hidden;background:#fff;border-radius:6px;width:100%;max-width:760px;aspect-ratio:'+(w*dx)+' / '+(h*dy);
+    const img=el('img');img.src=new URL('./'+diagram.path,import.meta.url).href;img.alt='原題の図・グラフ（軸・凡例を含む）';img.style.cssText='position:absolute;display:block;max-width:none;height:auto;width:'+(10000/dx)+'%;left:'+(-100*x1/dx)+'%;top:'+(-100*y1/dy)+'%;';img.decoding='async';
+    frame.append(img);figure.append(frame);
+    const source=el('a','出典：センター試験の原図（出典ページを開く）');source.href=new URL('./'+diagram.path,import.meta.url).href;source.target='_blank';source.rel='noopener noreferrer';source.style.cssText='font-size:.8rem;display:inline-block;margin-top:.4rem';figure.append(source);return figure;
   }
   const spec=cp && tables[cp.id];
   if (!spec || (cp.tableContext??cp.context)!==spec[0]) return null;

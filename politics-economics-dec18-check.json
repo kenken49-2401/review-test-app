@@ -1,0 +1,1374 @@
+{
+  "sections": [
+    {
+      "id": "s-pe261218-1",
+      "title": "① 公共：エネルギー・生命倫理・青年期",
+      "collection": "直前チェック総整理",
+      "questions": [
+        {
+          "id": "s-pe261218-1-q01",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "発電機を回したあとの排熱を捨てず、病院の給湯にも利用する。この仕組みは？",
+          "choices": [
+            "コージェネレーション",
+            "スマートグリッド",
+            "揚水発電"
+          ],
+          "answer": 0,
+          "explanation": "同じ燃料から電気と役立つ熱を得る「熱電併給」だ。スマートグリッドの要点は情報通信による電力需給の調整にある。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q02",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "植物由来の燃料をカーボンニュートラルとみなすとき、燃焼時のCO₂と差し引くものは？",
+          "choices": [
+            "原料植物が成長時に吸収したCO₂",
+            "輸送時に排出したCO₂",
+            "化石燃料の採掘時に放出したCO₂"
+          ],
+          "answer": 0,
+          "explanation": "植物による吸収と燃焼による放出を対応させる考え方。栽培や輸送の排出まで自動的にゼロになるわけではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q03",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "死亡率が先に低下し、出生率はなお高い。人口転換のこの段階の特徴は？",
+          "choices": [
+            "人口の自然増加が大きくなる",
+            "出生数が死亡数を下回る",
+            "人口の自然増減が必ずゼロになる"
+          ],
+          "answer": 0,
+          "explanation": "出生が多いまま死亡が減るので、出生数と死亡数の差が広がる。多産少死の段階に当たる。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q04",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "子どもの世話を、各家庭だけでなく保育所も担うようになった。家族の変化を表す語は？",
+          "choices": [
+            "家族機能の外部化",
+            "人口転換",
+            "少子化"
+          ],
+          "answer": 0,
+          "explanation": "担い手が家庭の外にも移ったことが手がかり。子どもの人数が減ったかどうかは、この事例だけでは分からない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q05",
+          "number": 5,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "医師が複数の治療法の利点・不利益を説明し、患者が理解して選んだ。何を実践した例？",
+          "choices": [
+            "インフォームド・コンセント",
+            "リビング・ウィル",
+            "セカンド・オピニオン"
+          ],
+          "answer": 0,
+          "explanation": "説明に基づく本人の同意が中心。別の医師に意見を求めるのがセカンド・オピニオン、将来の医療への意思をあらかじめ示すのがリビング・ウィルだ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q06",
+          "number": 6,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "病気を治せるかだけでなく、痛みなく食事や会話を楽しめるかを重視した。この観点は？",
+          "choices": [
+            "QOL",
+            "GDP",
+            "合計特殊出生率"
+          ],
+          "answer": 0,
+          "explanation": "QOLは生活の質。生存期間だけでなく、本人がどう生活を営めるかを見る。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q07",
+          "number": 7,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "「若い人はみな同じ考え方だ」と個人差を無視する見方は？",
+          "choices": [
+            "モラトリアム",
+            "ステレオタイプ",
+            "アニミズム"
+          ],
+          "answer": 1,
+          "explanation": "ある集団への固定的なイメージを個人にも一律に当てはめている。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q08",
+          "number": 8,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "青年がすぐ社会的役割を決めず、進路や価値観を試しながら自分を探る猶予期間を何という？",
+          "choices": [
+            "モラトリアム",
+            "心理的離乳",
+            "葛藤"
+          ],
+          "answer": 0,
+          "explanation": "社会的責任を全面的に担う前の試行期間がモラトリアム。親から精神的に自立する過程とは区別する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q09",
+          "number": 9,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "子ども集団にも大人集団にも完全には属さない青年を、レヴィンは何と呼んだ？",
+          "choices": [
+            "マージナル・マン（境界人）",
+            "ホモ・エコノミクス",
+            "社会契約の当事者"
+          ],
+          "answer": 0,
+          "explanation": "二つの集団の境界に位置することに注目する。単に心理的に迷っているという意味ではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q10",
+          "number": 10,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "祭礼の日と普段の農作業の日。伝統的な生活の区別に合わせると、順に何と呼ぶ？",
+          "choices": [
+            "ハレ・ケ",
+            "ケ・ハレ",
+            "ハレ・ハレ"
+          ],
+          "answer": 0,
+          "explanation": "ハレは祭りや儀礼などの非日常、ケは普段の暮らし。価値の上下を表す分け方ではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q11",
+          "number": 11,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "進路を決める際、地元で家族を支えたい気持ちと遠方で学びたい気持ちが衝突した。この状態は？",
+          "choices": [
+            "葛藤",
+            "同調",
+            "条件づけ"
+          ],
+          "answer": 0,
+          "explanation": "同時には満たしにくい複数の動機がぶつかっている。どちらを選んだかではなく、選ぶ前の心の状態を問う。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-1-q12",
+          "number": 12,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "浄水設備と肥料は十分あるが、低所得世帯が食料を購入できない。まず注目すべき食料問題の側面は？",
+          "choices": [
+            "太陽光の不足だけ",
+            "所得や流通による食料へのアクセス",
+            "世界全体の耕地面積だけ"
+          ],
+          "answer": 1,
+          "explanation": "地域に供給があっても買えない人に届かない。生産量の問題と、分配・購買力の問題を分けて考える。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "① 公共：エネルギー・生命倫理・青年期",
+            "originalSource": "直前チェック総整理 pp.1に基づくオリジナル演習"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-pe261218-2",
+      "title": "② 民主政治・憲法と政治参加",
+      "collection": "直前チェック総整理",
+      "questions": [
+        {
+          "id": "s-pe261218-2-q01",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "他文化の食習慣を、自国の慣習だけを物差しにして「劣っている」と評した。これは？",
+          "choices": [
+            "多文化共生",
+            "文化相対主義",
+            "自文化中心主義"
+          ],
+          "answer": 2,
+          "explanation": "自分の文化の基準で他文化を一方的に評価するのが自文化中心主義。文化相対主義は、その文化の文脈を考えて理解しようとする。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q02",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "「人を単なる道具として扱わず、目的として尊重する」という考えと結びつくのは？",
+          "choices": [
+            "ホッブズ",
+            "ベンサム",
+            "カント"
+          ],
+          "answer": 2,
+          "explanation": "カントは人格そのものへの尊重を求めた。幸福の総量を判断の基準にする功利主義とは区別する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q03",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "政府が自然権を侵せば、市民は政府に抵抗できると論じた思想家は？",
+          "choices": [
+            "モンテスキュー",
+            "ホッブズ",
+            "ロック"
+          ],
+          "answer": 2,
+          "explanation": "ロックにとって政府は生命・自由・財産の保護を託された存在。その信託に反する政府に抵抗する権利を認める。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q04",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "議会が多数決で法律を成立させた。それでも基本的人権を侵す法律は制約されるべきだという考えは？",
+          "choices": [
+            "直接民主制",
+            "立憲主義",
+            "多数代表制"
+          ],
+          "answer": 1,
+          "explanation": "決定した人の数ではなく、その決定も憲法による制約を受ける点が核心。多数決だけで権力の正しさが決まるわけではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q05",
+          "number": 5,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "劣悪な労働条件を放置せず、国に人間らしい生活の保障を求める。どの権利の発展と結びつく？",
+          "choices": [
+            "財産権",
+            "身体の自由",
+            "社会権"
+          ],
+          "answer": 2,
+          "explanation": "国家の不介入だけでなく、生活条件を整える積極的な措置を求めている。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q06",
+          "number": 6,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "発信された記事で名誉を傷つけられた人が、同じ媒体に自分の反論を載せる機会を求めた。この主張と最も関係が深いのは？",
+          "choices": [
+            "適正手続の保障",
+            "知る権利",
+            "アクセス権"
+          ],
+          "answer": 2,
+          "explanation": "情報の受け手が、媒体を利用して意見を発信する機会を求めている。発信済みの情報を知ろうとするだけではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q07",
+          "number": 7,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "衆議院で内閣不信任案が可決された。内閣が10日以内に衆議院を解散しなかった場合は？",
+          "choices": [
+            "衆議院議長が自動的に首相になる",
+            "参議院を解散する",
+            "内閣が総辞職する"
+          ],
+          "answer": 2,
+          "explanation": "憲法69条は、衆議院の信任を失った場合に解散か総辞職を求める。議院内閣制の下で議会に責任を負うためだ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q08",
+          "number": 8,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "法律の条文が憲法に反するかが、ある裁判の結論を左右する。日本で下級裁判所はこれを審査できる？",
+          "choices": [
+            "できない。最高裁だけが初めから扱う",
+            "できる。最高裁は終審裁判所である",
+            "できない。内閣だけが審査する"
+          ],
+          "answer": 1,
+          "explanation": "最高裁が最終判断を行うことは、下級裁判所が具体的な事件で憲法適合性を判断できないという意味ではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q09",
+          "number": 9,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "有権者が地方議員の解職を求めて署名を集める。この仕組みは？",
+          "choices": [
+            "イニシアティブ",
+            "リコール",
+            "国民審査による最高裁裁判官の罷免"
+          ],
+          "answer": 1,
+          "explanation": "選ばれた公職者を任期途中で辞めさせることを求めるのがリコール。条例案の提案とは対象が違う。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q10",
+          "number": 10,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "各選挙区で最も多く得票した1人だけが当選する。得票が広く薄く分散する政党に起こりやすいことは？",
+          "choices": [
+            "全国で最も多く票を得れば全区で当選する",
+            "得票率と議席率が必ず一致する",
+            "得票率に比べて議席率が低くなる"
+          ],
+          "answer": 2,
+          "explanation": "各区で2位以下の候補への票はその区の議席に結びつかない。全国の票を合算して配分する方式ではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q11",
+          "number": 11,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "国会が法律を作り、内閣が執行し、裁判所が適用する。仕事を分けるだけでなく相互に抑制する主な目的は？",
+          "choices": [
+            "多数党による司法判断を保証する",
+            "三機関を指揮する一人の権限を強める",
+            "権力の集中と濫用を防ぐ"
+          ],
+          "answer": 2,
+          "explanation": "権力を持つ機関同士が独立してチェックし合い、一つの機関が好きなように行使できないようにする。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-2-q12",
+          "number": 12,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "新聞やテレビがある政策を集中的に取り上げたことで、有権者がその政策を重要争点と考えた。何に着目した例？",
+          "choices": [
+            "権力分立",
+            "投票の秘密",
+            "メディアの議題設定機能"
+          ],
+          "answer": 2,
+          "explanation": "賛否のどちらへ誘導したかではなく、「何を重要な問題とみなすか」に影響した点が手がかり。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "② 民主政治・憲法と政治参加",
+            "originalSource": "直前チェック総整理 pp.2–5に基づくオリジナル演習"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-pe261218-3",
+      "title": "③ 国際政治・市場と財政金融",
+      "collection": "直前チェック総整理",
+      "questions": [
+        {
+          "id": "s-pe261218-3-q01",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "国連安保理の実質事項の決議案で、賛成は10か国、常任理事国1か国が反対した。採択される？",
+          "choices": [
+            "必ず総会に自動移送される",
+            "10票以上なので採択される",
+            "採択されない"
+          ],
+          "answer": 2,
+          "explanation": "実質事項では9票以上の賛成に加え、常任理事国の反対がないことが必要。常任理事国の棄権と反対は同じではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q02",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "国家間の条約解釈をめぐる紛争を、当事国の同意に基づき裁判で解決する国連の主要機関は？",
+          "choices": [
+            "国際司法裁判所（ICJ）",
+            "国際刑事裁判所（ICC）",
+            "国際労働機関（ILO）"
+          ],
+          "answer": 0,
+          "explanation": "当事者が国家である点に注目。ICCは一定の重大な国際犯罪について個人の刑事責任を扱う。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q03",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "冷戦期に米ソのどちらの軍事陣営にも属さず、独自に国際政治に参加しようとした立場は？",
+          "choices": [
+            "非同盟",
+            "集団的自衛",
+            "軍事的封じ込め"
+          ],
+          "answer": 0,
+          "explanation": "どの陣営にも従属しないという外交方針で、外国との交流や国際会議への参加を避ける孤立主義ではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q04",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "ある経済でパン屋が小麦粉を80万円で仕入れ、パンを200万円で販売した。他の中間投入がなければ、パン屋が生んだ付加価値は？",
+          "choices": [
+            "200万円",
+            "120万円",
+            "280万円"
+          ],
+          "answer": 1,
+          "explanation": "売上200万円から、他の企業で既に生まれた小麦粉80万円分を除く。売上の単純合計では二重計上になる。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q05",
+          "number": 5,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "国内で外国企業の工場が生産した付加価値は、日本のGDPに入る？",
+          "choices": [
+            "日本国内の生産なので入る",
+            "外国企業の本国に送金すると入らない",
+            "日本人株主の比率に応じた分だけ入る"
+          ],
+          "answer": 0,
+          "explanation": "GDPの境界は生産場所。海外との所得の受け払いを反映する国民総所得とは基準が異なる。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q06",
+          "number": 6,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "家計の可処分所得が100万円から110万円、消費支出が80万円から85万円に変化した。限界消費性向は？",
+          "choices": [
+            "約0.77",
+            "0.8",
+            "0.5"
+          ],
+          "answer": 2,
+          "explanation": "所得が増えた10万円のうち消費増は5万円なので5÷10。各時点の消費額を所得で割るのは平均消費性向だ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q07",
+          "number": 7,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "茶葉の価格は不変だが、紅茶の人気が高まり、どの価格でも以前より多く買いたい人がいる。紅茶の需要曲線は？",
+          "choices": [
+            "同じ曲線上を移動するだけ",
+            "右へ移動する",
+            "左へ移動する"
+          ],
+          "answer": 1,
+          "explanation": "同じ価格のもとでも需要量が増えるので曲線自体が移る。財自身の価格だけが変わった場合と区別する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q08",
+          "number": 8,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "商品価格が変わらないまま、技術革新で単位当たりの製造費が下がった。供給曲線の変化は？",
+          "choices": [
+            "右へ移動する",
+            "左へ移動する",
+            "需要曲線だけが右へ移動する"
+          ],
+          "answer": 0,
+          "explanation": "生産者は従来と同じ販売価格でもより多く供給できるから、供給量の増加を右方向で示す。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q09",
+          "number": 9,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "養蜂家のミツバチが近くの果樹の受粉を助けたが、果樹園から対価は支払われていない。これは？",
+          "choices": [
+            "外部不経済",
+            "外部経済",
+            "公共財の非排除性"
+          ],
+          "answer": 1,
+          "explanation": "市場取引を経ず第三者が便益を得たので外部経済。第三者に被害が生じる外部不経済とは逆だ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q10",
+          "number": 10,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "不況で企業収益が減った結果、税制を変えなくても納める税額が減り、所得の減少が和らいだ。これは？",
+          "choices": [
+            "裁量的な公共投資",
+            "自動安定化装置",
+            "中央銀行の公開市場操作"
+          ],
+          "answer": 1,
+          "explanation": "新しい政策決定を待たず、既存の税や給付の仕組みが景気変動を和らげている。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q11",
+          "number": 11,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "中央銀行が金融機関から国債を買い、代金を支払った。取引直後に金融機関全体の中央銀行当座預金は？",
+          "choices": [
+            "国債と同じ額だけ消滅する",
+            "減る",
+            "増える"
+          ],
+          "answer": 2,
+          "explanation": "中央銀行は代金を当座預金に入金する。債券を売ることで資金を吸収する売りオペとは方向が逆だ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q12",
+          "number": 12,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "原油など輸入原料の価格上昇が企業の費用を押し上げ、販売価格が上がった。どの型のインフレ？",
+          "choices": [
+            "ディマンド・プル型",
+            "コスト・プッシュ型",
+            "資産デフレ型"
+          ],
+          "answer": 1,
+          "explanation": "値上げの起点が需要の過熱ではなく生産コストの上昇にある。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-3-q13",
+          "number": 13,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "一般会計で、借金以外の収入は70兆円、元利払いを除く支出は75兆円だった。基礎的財政収支は？",
+          "choices": [
+            "5兆円の赤字",
+            "5兆円の黒字",
+            "国債の発行額が分からないので計算不能"
+          ],
+          "answer": 0,
+          "explanation": "借金に頼らない収入と、過去の借金の元利払い以外の支出を比べる。70−75＝−5兆円。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "③ 国際政治・市場と財政金融",
+            "originalSource": "直前チェック総整理 pp.6–9に基づくオリジナル演習"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-pe261218-4",
+      "title": "④ 日本経済・労働・国際経済",
+      "collection": "直前チェック総整理",
+      "questions": [
+        {
+          "id": "s-pe261218-4-q01",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "戦後の日本で、石炭や鉄鋼などの基幹産業に資金や資材を集中する復興策を何と呼ぶ？",
+          "choices": [
+            "所得倍増計画",
+            "傾斜生産方式",
+            "金融ビッグバン"
+          ],
+          "answer": 1,
+          "explanation": "生産基盤となる産業を優先し、他産業への波及を狙う。「何を優先したか」が手がかり。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q02",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "1980年代後半の日本で、土地や株式の価格が将来の値上がり期待で実体以上に上がった。この状況は？",
+          "choices": [
+            "デフレスパイラル",
+            "スタグフレーション",
+            "バブル経済"
+          ],
+          "answer": 2,
+          "explanation": "消費財一般の値上がりでなく、資産の転売益を期待した買いがさらに価格を押し上げる過程をいう。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q03",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "企業は商品の品質を詳しく知っているが、購入前の消費者には見分けにくい。市場のどんな問題？",
+          "choices": [
+            "規模の経済",
+            "公共財の非競合性",
+            "情報の非対称性"
+          ],
+          "answer": 2,
+          "explanation": "取引の両側で、品質などの情報に偏りがある。情報が多い側と少ない側がいる点が核心だ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q04",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "工場の排煙で近隣に健康被害が生じた。対策費を原因企業に負わせる考えは？",
+          "choices": [
+            "最恵国待遇の原則",
+            "受益者負担の原則",
+            "汚染者負担の原則"
+          ],
+          "answer": 2,
+          "explanation": "環境対策の費用を汚染者に負わせ、費用を地域へ押し付けたままにしない仕組みだ。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q05",
+          "number": 5,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "買い物袋を再使用する工夫と、包装材そのものを減らす工夫。3Rで後者は？",
+          "choices": [
+            "リサイクル",
+            "リユース",
+            "リデュース"
+          ],
+          "answer": 2,
+          "explanation": "ごみの発生を元から抑えるのがリデュース。同じ品を使い直すリユースや、材料に戻すリサイクルとは違う。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q06",
+          "number": 6,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "会社が従業員に「組合から抜けることを雇用継続の条件とする」と求めた。直接問題となる労働基本権は？",
+          "choices": [
+            "団体交渉権",
+            "団結権",
+            "団体行動権"
+          ],
+          "answer": 1,
+          "explanation": "条件が妨げているのは組合をつくり加入する自由。組合が会社と労働条件を話し合う段階の団体交渉権とは区別する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q07",
+          "number": 7,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "失業時の生活を支える雇用保険の給付と、困窮した人への生活保護。後者が属する社会保障の柱は？",
+          "choices": [
+            "公衆衛生",
+            "社会保険",
+            "公的扶助"
+          ],
+          "answer": 2,
+          "explanation": "生活保護は過去に保険料を払ったことを給付の条件とせず、必要に応じ最低生活を保障する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q08",
+          "number": 8,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の2国のうち、布の生産に比較優位があるのはどちら？",
+          "choices": [
+            "どちらも同じ",
+            "B国",
+            "A国"
+          ],
+          "answer": 2,
+          "explanation": "布1単位のために諦めるワインはA国で2÷6＝1/3単位、B国で4÷8＝1/2単位。布の機会費用が小さいA国に比較優位がある。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          },
+          "figure": {
+            "file": "pe261218-comparison",
+            "alt": "1単位の生産に必要な労働時間。A国は布2時間、ワイン6時間。B国は布4時間、ワイン8時間。"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q09",
+          "number": 9,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "外国で現地法人を設立し工場を運営するための出資は、株価の値上がり益を狙う投資と区別して何という？",
+          "choices": [
+            "第二次所得収支への計上",
+            "証券投資",
+            "直接投資"
+          ],
+          "answer": 2,
+          "explanation": "現地企業の経営に継続して関与する目的が手がかり。値上がり益や配当の獲得だけを狙う証券投資とは異なる。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q10",
+          "number": 10,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "日本に住む人が保有する外国企業の株から配当を受け取った。日本の国際収支ではどこに計上する？",
+          "choices": [
+            "第一次所得収支",
+            "サービス収支",
+            "第二次所得収支"
+          ],
+          "answer": 0,
+          "explanation": "資本の提供に対する見返りは第一次所得。物の輸出入や無償の送金ではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q11",
+          "number": 11,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "国際収支の悪化で短期的に外貨が不足した国を資金面で支援することを主な役割とする機関は？",
+          "choices": [
+            "IBRD（世界銀行）",
+            "IMF",
+            "WTO"
+          ],
+          "answer": 1,
+          "explanation": "通貨・国際収支の安定はIMFの役割。長期の復興や開発への融資を主とする世界銀行と区別する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q12",
+          "number": 12,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "域内の関税を原則撤廃した2国が、域外からの輸入についても共通関税を定めた。FTAより一段進んだ形は？",
+          "choices": [
+            "自由貿易地域のままで違いはない",
+            "通貨同盟",
+            "関税同盟"
+          ],
+          "answer": 2,
+          "explanation": "FTAだけなら対域外の関税は各国が決める。関税同盟は域外に対する共通関税まで導入する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        },
+        {
+          "id": "s-pe261218-4-q13",
+          "number": 13,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "米国による金とドルの交換停止は、戦後の国際通貨制度のどの柱を直接揺るがした？",
+          "choices": [
+            "各国がすべてユーロで決済する仕組み",
+            "ドルの価値を金との交換で裏づける仕組み",
+            "原油輸出国が原油価格を決める仕組み"
+          ],
+          "answer": 1,
+          "explanation": "ブレトンウッズ体制ではドルが基軸通貨で、金との交換がその支えだった。交換停止後すぐ全ての国が変動相場制になったわけではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "④ 日本経済・労働・国際経済",
+            "originalSource": "直前チェック総整理 pp.10–13に基づくオリジナル演習"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-pe261218-5",
+      "title": "⑤ 日本経済のグラフと国際協力",
+      "collection": "直前チェック総整理",
+      "questions": [
+        {
+          "id": "s-pe261218-5-q01",
+          "number": 1,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の期間で、日本の実質GDPの水準が前年より小さくなったのはどの年？",
+          "choices": [
+            "1973年",
+            "1974年",
+            "1975年"
+          ],
+          "answer": 1,
+          "explanation": "読むのは傾きではなく、成長率が0％を下回る年。1974年は負で、1975年はプラスに戻っている。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：世界銀行 WDI「GDP growth (annual %)」日本",
+            "figureSource": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=JP"
+          },
+          "figure": {
+            "file": "pe261218-gdp",
+            "alt": "実質GDP成長率。前年比（％）。1972年：8.4、1973年：8.0、1974年：-1.2、1975年：3.1。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q02",
+          "number": 2,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の1974年の成長率が負、1975年の成長率が正である。この情報だけからいえることは？",
+          "choices": [
+            "1975年の実質GDPは1974年を上回った",
+            "1974年には一切の生産がなかった",
+            "1975年の成長率は1973年より高かった"
+          ],
+          "answer": 0,
+          "explanation": "実質成長率は前年からの増減率。マイナスは生産ゼロではなく、前年を下回ったことを示す。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：世界銀行 WDI「GDP growth (annual %)」日本",
+            "figureSource": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=JP"
+          },
+          "figure": {
+            "file": "pe261218-gdp",
+            "alt": "実質GDP成長率。前年比（％）。1972年：8.4、1973年：8.0、1974年：-1.2、1975年：3.1。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q03",
+          "number": 3,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図で公債依存度が最も高い年度に、一般会計の歳出のうち新規の公債発行で賄った割合は、およそいくら？",
+          "choices": [
+            "半分",
+            "4分の1",
+            "ほぼ全部"
+          ],
+          "answer": 0,
+          "explanation": "2009年度の51.5％が最大。「何年分の国債が残っているか」ではなく、その年度の歳出を公債発行で賄った割合を読む。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：財務省「令和3年度予算政府案」公債依存度（決算値）",
+            "figureSource": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2021/seifuan2021/04.pdf"
+          },
+          "figure": {
+            "file": "pe261218-bond",
+            "alt": "一般会計の公債依存度。決算（％）。2007年度：31.0、2008年度：39.2、2009年度：51.5、2010年度：44.4。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q04",
+          "number": 4,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の2008年度から2009年度にかけての公債依存度の変化だけから、どこまで判断できる？",
+          "choices": [
+            "税収が必ずゼロになった",
+            "国債残高が必ず同じ割合だけ増えた",
+            "歳出を新規の公債発行で賄う比率が上がった"
+          ],
+          "answer": 2,
+          "explanation": "示しているのはその年度の新規公債発行額と歳出の比。過去の発行分を含む債務残高の増加率とは異なる。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：財務省「令和3年度予算政府案」公債依存度（決算値）",
+            "figureSource": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2021/seifuan2021/04.pdf"
+          },
+          "figure": {
+            "file": "pe261218-bond",
+            "alt": "一般会計の公債依存度。決算（％）。2007年度：31.0、2008年度：39.2、2009年度：51.5、2010年度：44.4。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q05",
+          "number": 5,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "日本の完全失業率は、図の2008年から2009年に何ポイント上昇した？",
+          "choices": [
+            "0.11ポイント",
+            "1.1ポイント",
+            "約28ポイント"
+          ],
+          "answer": 1,
+          "explanation": "5.1％−4.0％＝1.1ポイント。増加率として4.0で割る場合とは単位が違う。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：総務省統計局「労働力調査」年平均",
+            "figureSource": "https://www.stat.go.jp/data/roudou/rireki/nen/ft/pdf/2022.pdf"
+          },
+          "figure": {
+            "file": "pe261218-job",
+            "alt": "完全失業率。年平均（％）。2007年：3.9、2008年：4.0、2009年：5.1、2010年：5.1。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q06",
+          "number": 6,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の縦軸の分母に当たるのはどれ？",
+          "choices": [
+            "15歳以上の人口すべて",
+            "就業者と完全失業者の合計",
+            "働いていない人すべて"
+          ],
+          "answer": 1,
+          "explanation": "完全失業率の分母は労働力人口。働いておらず仕事も探していない人を、全員分母に入れるわけではない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：総務省統計局「労働力調査」年平均",
+            "figureSource": "https://www.stat.go.jp/data/roudou/rireki/nen/ft/pdf/2022.pdf"
+          },
+          "figure": {
+            "file": "pe261218-job",
+            "alt": "完全失業率。年平均（％）。2007年：3.9、2008年：4.0、2009年：5.1、2010年：5.1。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q07",
+          "number": 7,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図で1974年から1975年にかけて上昇率が低下した。この2年間の消費者物価の水準は？",
+          "choices": [
+            "1975年は前年より11.7％下落した",
+            "1975年も上昇したが、上がり方が緩やかになった",
+            "1975年の物価は1973年と同じになった"
+          ],
+          "answer": 1,
+          "explanation": "1975年の上昇率はプラス11.7％。上昇率の低下は物価の下落を意味しない。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：世界銀行 WDI「Inflation, consumer prices (annual %)」日本",
+            "figureSource": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JP"
+          },
+          "figure": {
+            "file": "pe261218-cpi",
+            "alt": "消費者物価上昇率。前年比（％）。1972年：4.8、1973年：11.6、1974年：23.2、1975年：11.7。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q08",
+          "number": 8,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図で見られる1970年代前半の物価上昇と、輸入原油の大幅な値上がりを結ぶ経路は？",
+          "choices": [
+            "燃料・輸送費などの上昇が製品の価格に波及した",
+            "日本のすべての産業で需要だけが減少した",
+            "円で測る輸入原油価格が必ず下がった"
+          ],
+          "answer": 0,
+          "explanation": "石油を生産・輸送に使うため、輸入コストの上昇が幅広い価格に及びうる。上昇率の図だけでは原因まで特定できないので、設問の原油高という条件を使う。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：世界銀行 WDI「Inflation, consumer prices (annual %)」日本",
+            "figureSource": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JP"
+          },
+          "figure": {
+            "file": "pe261218-cpi",
+            "alt": "消費者物価上昇率。前年比（％）。1972年：4.8、1973年：11.6、1974年：23.2、1975年：11.7。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q09",
+          "number": 9,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の1985年から1987年の円相場の変化は、円高・円安のどちら？",
+          "choices": [
+            "ほぼ一定",
+            "円安",
+            "円高"
+          ],
+          "answer": 2,
+          "explanation": "1ドルを得るのに必要な円が約239円から約145円に減った。グラフの数値が下がっても、円そのものの価値は上がっている。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：世界銀行 WDI「Official exchange rate (period average)」日本",
+            "figureSource": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=JP"
+          },
+          "figure": {
+            "file": "pe261218-fx",
+            "alt": "円の対ドル相場。円／ドル（年平均）。1984年：237.5、1985年：238.5、1986年：168.5、1987年：144.6。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q10",
+          "number": 10,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "図の1985年と1987年で、ドル建て100ドルの商品を買う。ドル価格や手数料が変わらなければ、1987年の円での支払額は？",
+          "choices": [
+            "1985年より約9,400円多い",
+            "1985年より約9,400円少ない",
+            "どちらの年も100円"
+          ],
+          "answer": 1,
+          "explanation": "およその支払額は23,850円と14,460円で、差は約9,400円。為替を円／ドルで表示しているので100ドルに掛ける。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習／図：世界銀行 WDI「Official exchange rate (period average)」日本",
+            "figureSource": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=JP"
+          },
+          "figure": {
+            "file": "pe261218-fx",
+            "alt": "円の対ドル相場。円／ドル（年平均）。1984年：237.5、1985年：238.5、1986年：168.5、1987年：144.6。"
+          }
+        },
+        {
+          "id": "s-pe261218-5-q11",
+          "number": 11,
+          "kind": "multiple",
+          "applied": true,
+          "language": "ja",
+          "prompt": "先進国の政府や政府機関が、開発途上国の経済発展や福祉を主目的に行う、条件を満たす援助は何と呼ぶ？",
+          "choices": [
+            "海外直接投資",
+            "ODA",
+            "ポートフォリオ投資"
+          ],
+          "answer": 1,
+          "explanation": "公的機関が開発を目的に行う点が決め手。海外で企業が利益を求めて工場をつくる民間投資とは区別する。",
+          "instruction": "最も適切な選択肢を一つ選んでください。",
+          "provenance": {
+            "category": "公共・政治経済",
+            "chapter": "⑤ 日本経済のグラフと国際協力",
+            "originalSource": "直前チェック総整理 pp.14–17に基づくオリジナル演習"
+          }
+        }
+      ]
+    }
+  ]
+}
