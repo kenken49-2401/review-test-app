@@ -1,3 +1,4 @@
+import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=1';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=1';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=4';
@@ -2734,7 +2735,7 @@ async function initialize() {
             const { sections: practice } = await response.json();
             if (Array.isArray(practice)){
               const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
-              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=4'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of [...original,...splitIndependentStatements(original)])for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);loaded.push(...splitIndependentStatements(applyLawReview(original)));}
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=4'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of [...original,...splitIndependentStatements(original)])for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);loaded.push(...refineSeikeiTopics(splitIndependentStatements(applyLawReview(original))));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
