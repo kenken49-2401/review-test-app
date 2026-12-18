@@ -175,7 +175,12 @@ function select(label, choices, value) {
 }
 
 function currentThemeSections() {
-  return themeSectionsBySubject.get(activeSubject) ?? [];
+  const all = themeSectionsBySubject.get(activeSubject) ?? [];
+  // Archive the old theme index only: the annual question bank, its IDs and
+  // saved history remain unchanged. The new per-choice theme bank stays visible.
+  return activeSubject === 'politics-economics'
+    ? all.filter(section => section.collection !== 'センター試験 テーマ別')
+    : all;
 }
 
 function sectionGroups(includeThemes = false) {
