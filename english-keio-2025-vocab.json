@@ -56,6 +56,16 @@
           "explanation": "形容詞。それ自体で明らかなこと。"
         },
         {
+          "id": "keio-riko-2025-vocab-supposed",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "supposed",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～とされている、～と思われている",
+          "explanation": "形容詞。alleged に近い。"
+        },
+        {
           "id": "keio-riko-2025-vocab-antagonist",
           "number": 8,
           "kind": "translation",
@@ -96,6 +106,16 @@
           "explanation": "形容詞。"
         },
         {
+          "id": "keio-riko-2025-vocab-demanding",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "demanding",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "要求が厳しい、骨の折れる",
+          "explanation": "形容詞。"
+        },
+        {
           "id": "keio-riko-2025-vocab-derisive",
           "number": 16,
           "kind": "translation",
@@ -114,6 +134,16 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "卑劣な、軽蔑すべき",
           "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-blurred",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "blurred",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "ぼやけた、曖昧な",
+          "explanation": "形容詞。blur は輪郭・区別を曖昧にすること。"
         },
         {
           "id": "keio-riko-2025-vocab-eradicated",
@@ -176,6 +206,26 @@
           "explanation": "名詞。"
         },
         {
+          "id": "keio-riko-2025-vocab-diversion",
+          "number": 33,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "diversion",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "気晴らし、転換、注意をそらすこと",
+          "explanation": "名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-domain",
+          "number": 34,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "domain",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "領域、分野、範囲",
+          "explanation": "名詞。domain of knowledge は知識の領域。"
+        },
+        {
           "id": "keio-riko-2025-vocab-duplicity",
           "number": 35,
           "kind": "translation",
@@ -226,6 +276,26 @@
           "explanation": "熟語。感情などを制御する意味でも使う。"
         },
         {
+          "id": "keio-riko-2025-vocab-in-favour-of",
+          "number": 47,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "in favour of",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～に賛成して、～を支持して",
+          "explanation": "熟語。米式は in favor of。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-in-praise-of",
+          "number": 48,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "in praise of",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～を称賛して",
+          "explanation": "熟語。"
+        },
+        {
           "id": "keio-riko-2025-vocab-in-quest-of",
           "number": 49,
           "kind": "translation",
@@ -236,6 +306,36 @@
           "explanation": "熟語。quest は探索・探求。"
         },
         {
+          "id": "keio-riko-2025-vocab-according-to",
+          "number": 50,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "according to",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～によれば、～に従って",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-attending-to",
+          "number": 51,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "attending to",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～に注意を向けて、～の世話をして",
+          "explanation": "attend to の動名詞・分詞形。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-compared-to",
+          "number": 52,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "compared to",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～と比較すると、～にたとえると",
+          "explanation": "熟語。"
+        },
+        {
           "id": "keio-riko-2025-vocab-complementary-to",
           "number": 53,
           "kind": "translation",
@@ -244,6 +344,56 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を補完する、～と相互に補い合う",
           "explanation": "形容詞句。complimentary（無料の・称賛の）と区別。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-contrary-to",
+          "number": 54,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "contrary to",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～に反して",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-by-contrast",
+          "number": 55,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "by contrast",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "対照的に、それとは反対に",
+          "explanation": "接続表現。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-for-instance",
+          "number": 56,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "for instance",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "例えば",
+          "explanation": "接続表現。for example と同義。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-nevertheless",
+          "number": 57,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "nevertheless",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "それにもかかわらず、それでも",
+          "explanation": "接続副詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-still",
+          "number": 58,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Still, ...",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "それでも、とはいえ",
+          "explanation": "文頭で逆接の接続副詞として用いる still。時間の「まだ」とは別の用法。"
         },
         {
           "id": "keio-riko-2025-vocab-that-said",
@@ -276,6 +426,16 @@
           "explanation": "形容詞。"
         },
         {
+          "id": "keio-riko-2025-vocab-command",
+          "number": 65,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "command（a good command of English）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（言語などの）使いこなし、習熟",
+          "explanation": "command は命令・指揮のほか、a good command of English で英語を使いこなす能力を表す。"
+        },
+        {
           "id": "keio-riko-2025-vocab-quest",
           "number": 69,
           "kind": "translation",
@@ -303,6 +463,16 @@
       "collection": "入試英単語・熟語",
       "questions": [
         {
+          "id": "keio-riko-2025-vocab-coat",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "coat（a protective coat）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "覆い、塗膜、被膜",
+          "explanation": "coat は衣服だけでなく、物体表面を覆う層も表す。"
+        },
+        {
           "id": "keio-riko-2025-vocab-thaw",
           "number": 5,
           "kind": "translation",
@@ -311,6 +481,16 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "解凍する、雪や氷が解ける",
           "explanation": "動詞・名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-race",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "race（人について）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "人種",
+          "explanation": "race は競走という意味のほか、人間の集団区分を指す語として使われる。"
         },
         {
           "id": "keio-riko-2025-vocab-butcher",
@@ -370,6 +550,16 @@
           "explanation": "形容詞。薬や働きなどの効果が大きいこと。"
         },
         {
+          "id": "keio-riko-2025-vocab-documented",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "documented（a well-documented fact）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "証拠や記録によって裏付けられた",
+          "explanation": "document は動詞として記録する・証拠で裏付ける。"
+        },
+        {
           "id": "keio-riko-2025-vocab-standardized",
           "number": 23,
           "kind": "translation",
@@ -388,6 +578,36 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（健康・訓練のための）計画的な日課、療法、生活管理法",
           "explanation": "名詞。regime（政体・体制）と区別。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-discipline",
+          "number": 26,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "discipline（an academic discipline）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "学問分野",
+          "explanation": "規律・訓練だけでなく、専門的な学問分野を指す。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-resting",
+          "number": 28,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "resting（resting heart rate）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "安静時の",
+          "explanation": "resting heart rate は安静時心拍数。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-running",
+          "number": 30,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "running（three years running）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "連続して、立て続けに",
+          "explanation": "three years running は3年連続で、の意味。"
         }
       ]
     },
@@ -457,6 +677,16 @@
           "explanation": "熟語。"
         },
         {
+          "id": "keio-riko-2025-vocab-avoid-the-main-topic",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "avoid the main topic",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "主要な話題を避ける",
+          "explanation": "語句。"
+        },
+        {
           "id": "keio-riko-2025-vocab-bark-up-the-wrong-tree",
           "number": 8,
           "kind": "translation",
@@ -465,6 +695,16 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "見当違いのことをする、誤った相手や方法を追う",
           "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-get-angry",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "get angry",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "怒る、腹を立てる",
+          "explanation": "語句。"
         },
         {
           "id": "keio-riko-2025-vocab-miss-the-forest-for-the-trees",
@@ -505,6 +745,16 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "悪い知らせをやんわり伝える、傷つけないように断る",
           "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-tell-me-honestly",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "tell me honestly",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "正直に言う、率直に話す",
+          "explanation": "語句。"
         },
         {
           "id": "keio-riko-2025-vocab-water-it-down",
@@ -557,6 +807,26 @@
           "explanation": "熟語。"
         },
         {
+          "id": "keio-riko-2025-vocab-take-a-risk",
+          "number": 20,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "take a risk",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "リスクを取る、危険を冒す",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-weigh",
+          "number": 28,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "weigh（weigh the evidence）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（証拠などを）慎重に比較・検討する",
+          "explanation": "重量を量るだけでなく、判断材料の重要性を考慮する意味。"
+        },
+        {
           "id": "keio-riko-2025-vocab-peace-of-mind",
           "number": 38,
           "kind": "translation",
@@ -604,6 +874,16 @@
           "prompt": "get in the way of",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～の邪魔をする、妨げる",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-come-far",
+          "number": 43,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "come far",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "大きく進歩する、ここまで進んでくる",
           "explanation": "熟語。"
         },
         {
@@ -704,6 +984,26 @@
           "explanation": "動詞・形容詞。"
         },
         {
+          "id": "keio-riko-2025-vocab-extract",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "extract（an extract from a novel）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "抜粋",
+          "explanation": "名詞 extract は文章などから取り出した一部分。動詞では抽出する。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-trap",
+          "number": 18,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "trap（trap heat）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（熱などを）閉じ込める",
+          "explanation": "温室効果などの説明では、熱が逃げにくくなることを表す。"
+        },
+        {
           "id": "keio-riko-2025-vocab-aeroacoustic",
           "number": 19,
           "kind": "translation",
@@ -772,6 +1072,16 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "次元、寸法",
           "explanation": "名詞 dimension の複数形。物理量の次元は質量・長さ・時間などで表す。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-qualities",
+          "number": 29,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "qualities（physical qualities）",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "性質、特性",
+          "explanation": "quality は品質の良し悪しだけでなく、物や人が持つ個々の特性も表す。"
         }
       ]
     },
@@ -1895,16 +2205,6 @@
       "collection": "入試英単語・熟語",
       "questions": [
         {
-          "id": "keio-riko-2025-vocab-supposed",
-          "number": 6,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "supposed",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～とされている、～と思われている",
-          "explanation": "形容詞。alleged に近い。"
-        },
-        {
           "id": "keio-riko-2025-vocab-advocate",
           "number": 7,
           "kind": "translation",
@@ -1945,16 +2245,6 @@
           "explanation": "名詞・動詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-demanding",
-          "number": 15,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "demanding",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "要求が厳しい、骨の折れる",
-          "explanation": "形容詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-desperate",
           "number": 17,
           "kind": "translation",
@@ -1963,16 +2253,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "絶望的な、切迫した、必死の",
           "explanation": "形容詞。desperate situation は深刻な状況。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-blurred",
-          "number": 19,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "blurred",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "ぼやけた、曖昧な",
-          "explanation": "形容詞。blur は輪郭・区別を曖昧にすること。"
         },
         {
           "id": "keio-riko-2025-vocab-eliminated",
@@ -2045,26 +2325,6 @@
           "explanation": "名詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-diversion",
-          "number": 33,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "diversion",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "気晴らし、転換、注意をそらすこと",
-          "explanation": "名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-domain",
-          "number": 34,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "domain",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "領域、分野、範囲",
-          "explanation": "名詞。domain of knowledge は知識の領域。"
-        },
-        {
           "id": "keio-riko-2025-vocab-however",
           "number": 36,
           "kind": "translation",
@@ -2135,106 +2395,6 @@
           "explanation": "形容詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-in-favour-of",
-          "number": 47,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "in favour of",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～に賛成して、～を支持して",
-          "explanation": "熟語。米式は in favor of。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-in-praise-of",
-          "number": 48,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "in praise of",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～を称賛して",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-according-to",
-          "number": 50,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "according to",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～によれば、～に従って",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-attending-to",
-          "number": 51,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "attending to",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～に注意を向けて、～の世話をして",
-          "explanation": "attend to の動名詞・分詞形。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-compared-to",
-          "number": 52,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "compared to",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～と比較すると、～にたとえると",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-contrary-to",
-          "number": 54,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "contrary to",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～に反して",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-by-contrast",
-          "number": 55,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "by contrast",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "対照的に、それとは反対に",
-          "explanation": "接続表現。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-for-instance",
-          "number": 56,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "for instance",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "例えば",
-          "explanation": "接続表現。for example と同義。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-nevertheless",
-          "number": 57,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "nevertheless",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "それにもかかわらず、それでも",
-          "explanation": "接続副詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-still",
-          "number": 58,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "still",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "まだ、依然として；それでも",
-          "explanation": "副詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-patriotic",
           "number": 62,
           "kind": "translation",
@@ -2263,16 +2423,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "表面的な、浅薄な",
           "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-command",
-          "number": 65,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "command",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "命令、指揮、支配、（言語などの）使いこなし",
-          "explanation": "名詞・動詞。in command of は～を制御して。"
         },
         {
           "id": "keio-riko-2025-vocab-demand",
@@ -2392,16 +2542,6 @@
           "explanation": "前置詞・副詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-coat",
-          "number": 3,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "coat",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "上着、コート；覆い、塗膜",
-          "explanation": "名詞・動詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-laugh",
           "number": 4,
           "kind": "translation",
@@ -2449,16 +2589,6 @@
           "prompt": "farm",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "農場；農業を営む",
-          "explanation": "名詞・動詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-race",
-          "number": 10,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "race",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "競走、人種；競争する",
           "explanation": "名詞・動詞。"
         },
         {
@@ -2699,16 +2829,6 @@
           "explanation": "形容詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-documented",
-          "number": 19,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "documented",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "記録されている、証拠で裏づけられた",
-          "explanation": "形容詞・document の過去分詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-computed",
           "number": 20,
           "kind": "translation",
@@ -2749,16 +2869,6 @@
           "explanation": "動詞 verify の過去分詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-discipline",
-          "number": 26,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "discipline",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "規律、訓練、学問分野",
-          "explanation": "名詞・動詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-experiment",
           "number": 27,
           "kind": "translation",
@@ -2769,16 +2879,6 @@
           "explanation": "名詞・動詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-resting",
-          "number": 28,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "resting",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "休んでいる、安静時の",
-          "explanation": "形容詞・rest の分詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-routine",
           "number": 29,
           "kind": "translation",
@@ -2786,16 +2886,6 @@
           "prompt": "routine",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "決まった日課、習慣；日常的な",
-          "explanation": "名詞・形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-running",
-          "number": 30,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "running",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "走ること、運転・運営すること、連続した",
           "explanation": "名詞・形容詞。"
         }
       ]
@@ -2805,46 +2895,6 @@
       "title": "慶應理工 2025｜第3問　会話・熟語",
       "collection": "入試英単語・熟語",
       "questions": [
-        {
-          "id": "keio-riko-2025-vocab-avoid-the-main-topic",
-          "number": 7,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "avoid the main topic",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "主要な話題を避ける",
-          "explanation": "語句。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-get-angry",
-          "number": 9,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "get angry",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "怒る、腹を立てる",
-          "explanation": "語句。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-tell-me-honestly",
-          "number": 14,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "tell me honestly",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "正直に言う、率直に話す",
-          "explanation": "語句。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-take-a-risk",
-          "number": 20,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "take a risk",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "リスクを取る、危険を冒す",
-          "explanation": "熟語。"
-        },
         {
           "id": "keio-riko-2025-vocab-bumping",
           "number": 21,
@@ -2914,16 +2964,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "急ぐこと、性急に行動すること",
           "explanation": "rush の分詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-weigh",
-          "number": 28,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "weigh",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "重さを量る、比較検討する",
-          "explanation": "動詞。"
         },
         {
           "id": "keio-riko-2025-vocab-around",
@@ -3014,16 +3054,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "道、方法、やり方",
           "explanation": "名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-come-far",
-          "number": 43,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "come far",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "大きく進歩する、ここまで進んでくる",
-          "explanation": "熟語。"
         },
         {
           "id": "keio-riko-2025-vocab-drag",
@@ -3213,16 +3243,6 @@
           "explanation": "動詞。effect（名詞：効果）と区別。"
         },
         {
-          "id": "keio-riko-2025-vocab-extract",
-          "number": 16,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "extract",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "取り出す、抽出する；抜粋",
-          "explanation": "動詞・名詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-soften",
           "number": 17,
           "kind": "translation",
@@ -3231,16 +3251,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "柔らかくする、和らげる",
           "explanation": "動詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-trap",
-          "number": 18,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "trap",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "閉じ込める、捕らえる；わな",
-          "explanation": "動詞・名詞。温室効果では熱を閉じ込める。"
         },
         {
           "id": "keio-riko-2025-vocab-amount",
@@ -3271,16 +3281,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "数、数字、数量",
           "explanation": "名詞 number の複数形。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-qualities",
-          "number": 29,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "qualities",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "性質、特質、品質",
-          "explanation": "名詞 quality の複数形。"
         },
         {
           "id": "keio-riko-2025-vocab-sizes",
