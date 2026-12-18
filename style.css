@@ -521,3 +521,10 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .quiz-legend { display: flex; justify-content: center; flex-wrap: wrap; gap: 2px 14px; font-size: .8rem; font-variant-numeric: tabular-nums; }
 .quiz-legend > span { display: inline-flex; align-items: center; gap: 5px; }
 .quiz-legend > span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--tone); }
+
+.seikei-readable{white-space:pre-line;overflow-wrap:anywhere}
+.matching-fields,.match-part{display:grid;gap:.5rem;min-width:0}
+.match-option{display:flex;align-items:baseline;gap:.55rem;padding:.35rem;overflow-wrap:anywhere}
+.match-option input{flex:0 0 auto;width:auto}
+.choice-review-refs{border-inline-start:.22rem solid currentColor;padding-inline-start:.7rem;margin-block:.8rem}
+.matching-feedback li{margin:.45rem 0}

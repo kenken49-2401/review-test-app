@@ -1,3 +1,6 @@
+import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=1';
+import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=1';
+import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback} from './seikei-choice.mjs?v=1';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=2';
@@ -231,7 +234,7 @@ function readHistory() {
 }
 
 function count(question) {
-  return history[question.id] ?? { attempts: 0, correct: 0, lastCorrect: null };
+  return combinationStats(question,history) ?? { attempts: 0, correct: 0, lastCorrect: null };
 }
 
 function updateHistory(local) {
@@ -807,7 +810,7 @@ function dailyPanel(previous) {
   let days;
   function loadDays() {
     const entries = scope.value === 'all' ? Object.values(history)
-      : [...new Set(sectionsBySubject.get(scope.value).flatMap(s => s.questions.map(q => q.id)))].map(id => history[id]);
+      : [...new Set(sectionsBySubject.get(scope.value).flatMap(s => s.questions.flatMap(q=>[q.id,...(q.comboSourceIds??[])])))].map(id => history[id]);
     days = summarizeDays(entries);
     refresh();
   }
@@ -1073,6 +1076,7 @@ function openSection(section) {
 
 function practiceQuestion(question) {
   const base = question.originalQuestion ?? question;
+  if(base.choiceVariant)return choosePractice(base,Math.random()<0.5);
   const variant = base.practiceVariant;
   if (base.shuffleChoices || variant?.inorganic) return drawInorganic(base);
   if (!variant || Math.random() >= (variant.frequency ?? 0.5)) return base;
@@ -1080,7 +1084,10 @@ function practiceQuestion(question) {
   return { ...base, prompt, label: prompt, answer, explanation, originalQuestion: base };
 }
 
-function saveIntegralDraft() {
+const seikey='review-test-app:politics-choice:run:v1';
+function saveSeikei(){if(!session?.choiceRun)return;const s=session;try{sessionStorage.setItem(seikey,JSON.stringify({picks:s.questions.map(q=>[q.id,q.originalQuestion?.choiceVariant?q.prompt:null]),title:s.title,pos:s.position,from:s.fromProgress,answers:[...s.answers],outcomes:[...s.outcomes],drafts:[...s.drafts],times:[...s.solveTime],elapsed:elapsedQuizSeconds()*1000,review:s.reviewFromResults,roundId:s.roundId,endedAt:s.endedAt}));}catch{}}
+function restoreSeikei(){try{const d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));const qs=d.picks.map(([id,p])=>{const q=ids.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
+function saveIntegralDraft() { saveSeikei();
   if (!session?.integralRun) return true;
   updateQuizTimer();
   const ok = saveRun(session);
@@ -1097,11 +1104,12 @@ function openQuiz(questions, title, fromProgress = null, resume = null) {
   session = {
     fromProgress, roundSubject:activeSubject,
     structure: questions.every(q => q.kind === 'structure'),
-    questions: questions.map(q => fromProgress && !q.shuffleChoices ? q : practiceQuestion(q)), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
+    questions: questions.map(q => fromProgress && !q.shuffleChoices && !q.choiceVariant ? q : practiceQuestion(q)), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
     solveTime: new Map(), revealed: new Set(), solving: null, outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
-    integralRun, ...resume,
+    choiceRun:activeSubject==="politics-economics" && questions.length>0 && questions.every(q=>q.choicePractice), integralRun, ...resume,
   };
   saveIntegralDraft();
+  if(!session.choiceRun)try{sessionStorage.removeItem(seikey);}catch{}
   if (location.hash === '#quiz') route(true);
   else location.hash = 'quiz';
 }
@@ -1947,6 +1955,7 @@ function personalAnswer(question) {
   } catch { return null; }
 }
 function effectiveQuestion(question) {
+  if(question.originalQuestion?.choiceVariant||question.matching)return question;
   const value = personalAnswer(question);
   if (!value) return question;
   if (value.type === 'choice' && Number.isInteger(value.answer) && question.choices?.[value.answer] != null)
@@ -1960,6 +1969,7 @@ function effectiveQuestion(question) {
   return question;
 }
 function answerEditButton(original, question) {
+  if(question.originalQuestion?.choiceVariant||question.matching)return null;
   if (question.structure || question.integral || question.chunks || question.practiceVariant) return null;
   const type = question.choiceSet ? 'set' : question.answerFields ? 'fields' : question.choices ? 'choice'
     : question.sampleAnswer && !question.workbook ? 'sample' : null;
@@ -2048,7 +2058,7 @@ function showQuiz(moveFocus) {
   const { answerFields, choiceSet } = question;
   const selfGraded = question.sampleAnswer || (question.workbook && !question.choices && !answerFields);
   const answerSets = answerFields && [answerFields.map(({ answer }) => answer), ...(question.answerVariants ?? [])];
-  const isCorrect = response => question.structure ? equivalent(response, question.structure)
+  const isCorrect = response => question.matching ? slotMatches(response,question.answerFields) : question.structure ? equivalent(response, question.structure)
     : selfGraded ? response === true : choiceSet
     ? Array.isArray(response) && response.length === choiceSet.answers.length
       && choiceSet.answers.every(answer => response.includes(answer))
@@ -2069,7 +2079,8 @@ function showQuiz(moveFocus) {
     const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
     prompt.append(before, el('strong', target), after || '');
   } else {
-    prompt.textContent = question.choicePractice?.statement ?? question.prompt;
+    prompt.textContent = question.choicePractice ? readableSeikeiText(question.choicePractice.statement??question.prompt) : question.prompt;
+    if(question.choicePractice)prompt.classList.add('seikei-readable');
   }
   const options = el('div', null, 'choices');
   options.setAttribute('aria-label', '選択肢');
@@ -2133,7 +2144,7 @@ function showQuiz(moveFocus) {
     } else if ((extendedExplanation || question.applied) && question.explanation) {
       explanation.replaceChildren(el('h3', '解説'), el('p', question.explanation));
       if (question.choicePractice) {
-        const source = question.choicePractice;
+        const source = question.choicePractice; explanation.append(seikeiFeedback(question,response,correct,el));
         if (source.url) {
           const link = el('a', source.label);
           link.href = source.url;
@@ -2199,7 +2210,7 @@ function showQuiz(moveFocus) {
     : question.markSymbols
       ? markSheetForm(answerFields, question.markSymbols, position, submit)
     : question.chunks ? reorderForm(question, position, submit)
-    : answerFields && examAnswerForm(answerFields, position, submit);
+    : question.matching ? matchingForm(question,position,submit,session,el) : answerFields && examAnswerForm(answerFields, position, submit);
   options.append(...choices);
   feedback.hidden = true;
   const premiseDetails = question.premise ? el('details') : null;
@@ -2221,9 +2232,9 @@ function showQuiz(moveFocus) {
     : question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
   if (question.choicePractice?.context) {
-    const premise = el('p', question.choicePractice.context);
+    const premise = renderChoiceMaterial(question.choicePractice) || el('p',readableSeikeiText(question.choicePractice.context));
     premise.lang = 'ja';
-    premise.style.whiteSpace = 'pre-line';
+    if(premise.tagName==='P')premise.style.whiteSpace = 'pre-line';
     card.append(premise);
   }
   if (question.integral) {
@@ -2291,9 +2302,9 @@ function showQuiz(moveFocus) {
 function archiveCompletedRound(status) {
   if (session.fromProgress) return;
   session.roundId ??= crypto.randomUUID();
-  session.endedAt ??= Date.now();
+  session.endedAt ??= Date.now();saveSeikei();
   const items = session.questions.map((base, index) => {
-    const { originalQuestion, practiceVariant, ...question } = session.answeredVersions?.get(index) ?? effectiveQuestion(base);
+    const { originalQuestion, practiceVariant, choiceVariant, ...question } = session.answeredVersions?.get(index) ?? effectiveQuestion(base);
     return { question, section:titlesByQuestion.get(base.id), response:session.answers.get(index), draft:session.drafts.get(index),
       outcome:session.outcomes.get(index) ?? null, review:Boolean(count(base).review?.marked),
       note:question.note ?? explanations[base.id], solveMs:Math.round(session.solveTime.get(index) ?? 0) };
@@ -2388,7 +2399,7 @@ async function showArchivedRound(path,moveFocus) {
       const i=Number(which),item=items[i],q=item.question;
       const review=panel(el('p',(i+1)+' / '+items.length+'問 · '+mark(item),'muted'),
         el('p',item.section || ''),el('p',q.instruction||'','muted'));
-      if(q.choicePractice?.context) review.append(el('p',q.choicePractice.context));
+      if(q.choicePractice?.context) review.append(renderChoiceMaterial(q.choicePractice)||el('p',readableSeikeiText(q.choicePractice.context),'seikei-readable'));
       for(const condition of q.conditions ?? []) review.append(el('p',condition));
       review.append(el('h2',q.choicePractice?.statement ?? q.prompt,'prompt'));
       if(q.example) review.append(el('p',q.example));
@@ -2410,7 +2421,7 @@ async function showArchivedRound(path,moveFocus) {
       if(q.structure) review.append(solution(q.structure));
       if(q.integral) solutionPanel(review,q,el);
       const reason=q.explanation ?? q.answerNote?.summary ?? item.note?.summary;
-      if(typeof reason==='string') review.append(el('h3','解説'),el('p',reason));
+      if(typeof reason==='string') review.append(el('h3','解説'),el('p',reason));if(q.choicePractice&&item.outcome!==null)review.append(seikeiFeedback(q,item.response,item.outcome,el));
       const next=wrong.find(n=>n>i);
       body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
       if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));
@@ -2699,7 +2710,9 @@ async function initialize() {
           const response = await fetch(bank.choicePracticeUrl);
           if (response.ok) {
             const { sections: practice } = await response.json();
-            if (Array.isArray(practice)) loaded.push(...practice);
+            if (Array.isArray(practice)){
+              const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=1'),optional('./politics-economics-review-refs.json?v=1')]);loaded.push(...prepareChoiceSections(practice,pack,refs));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
@@ -2741,7 +2754,7 @@ async function initialize() {
       const response = await fetch('./explanations.json?v=6');
       if (response.ok) explanations = await response.json();
     } catch {}
-    banksStatus = 'ready';
+    banksStatus = 'ready';restoreSeikei();window.addEventListener('pagehide',saveSeikei);
     if (!isAnkiPage(location.hash)) route(false);
     if (syncSettings()) void requestSync().then(success => {
       if (success && location.hash !== '#quiz' && !isAnkiPage(location.hash)) route(false);
