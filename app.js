@@ -1,3 +1,4 @@
+import {applyLawReview} from './seikei-law-review.mjs?v=1';
 import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=1';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=1';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=2';
@@ -66,6 +67,7 @@ const subjectBanks = [
   { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=2', optional: true },
 ];
 const sectionsBySubject = new Map();
+const originalSeikeiChoiceById = new Map();
 const themeSectionsBySubject = new Map();
 const sectionGroupStates = new Map();
 const chemistryTopics = [
@@ -1086,7 +1088,7 @@ function practiceQuestion(question) {
 
 const seikey='review-test-app:politics-choice:run:v1';
 function saveSeikei(){if(!session?.choiceRun)return;const s=session;try{sessionStorage.setItem(seikey,JSON.stringify({picks:s.questions.map(q=>[q.id,q.originalQuestion?.choiceVariant?q.prompt:null]),title:s.title,pos:s.position,from:s.fromProgress,answers:[...s.answers],outcomes:[...s.outcomes],drafts:[...s.drafts],times:[...s.solveTime],elapsed:elapsedQuizSeconds()*1000,review:s.reviewFromResults,roundId:s.roundId,endedAt:s.endedAt}));}catch{}}
-function restoreSeikei(){try{const d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));const qs=d.picks.map(([id,p])=>{const q=ids.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
+function restoreSeikei(){try{const d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));const qs=d.picks.map(([id,p])=>{let q=ids.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
 function saveIntegralDraft() { saveSeikei();
   if (!session?.integralRun) return true;
   updateQuizTimer();
@@ -2716,7 +2718,7 @@ async function initialize() {
             const { sections: practice } = await response.json();
             if (Array.isArray(practice)){
               const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
-              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=3'),optional('./politics-economics-review-refs.json?v=1')]);loaded.push(...prepareChoiceSections(practice,pack,refs));}
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=3'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of original)for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);loaded.push(...applyLawReview(original));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
