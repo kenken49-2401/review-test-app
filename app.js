@@ -1,6 +1,6 @@
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=1';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
-import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=2';
+import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=3';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=1';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=2';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
