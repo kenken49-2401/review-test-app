@@ -2128,7 +2128,7 @@ function showQuiz(moveFocus) {
     const choice = question.compound ?? question.sampleAnswer ?? (choiceSet ? choiceSet.answers.join(' / ') : answerFields
       ? answerSets.map(expected => expected.join(' / ')).join(' または ') + orderNote
       : question.choices?.[question.answer]);
-    const correctLabel = imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
+    const correctLabel = question.matching ? question.answerFields.map(f => f.label + '：' + f.answer).join(' ／ ') : imageOnly && note?.choices?.[question.answer] ? choice + ' ' + note.choices[question.answer] : choice;
     const hasAnswerDisagreement = Number.isInteger(note?.analysisChoice);
     if (question !== original) context.title = 'この端末で編集した解答を使用';
     const result = selfGraded ? (correct ? '正解として記録しました。' : '不正解として記録しました。') : hasAnswerDisagreement
@@ -2149,8 +2149,11 @@ function showQuiz(moveFocus) {
     } else if (question.booklet) {
       showBookletExplanation(explanation, question);
       appendCivicsNote(explanation, question);
-    } else if ((extendedExplanation || question.applied) && question.explanation) {
-      explanation.replaceChildren(el('h3', '解説'), el('p', withSeikeiYear(question.explanation,question)));
+    } else if ((extendedExplanation || question.applied) && (question.explanation || question.matching)) {
+      explanation.replaceChildren(el('h3', '解説'));
+      // The inherited gold-option explanation describes a different response format.
+      // For grouped questions explain every field instead, without the old verdict.
+      if (!question.matching && question.explanation) explanation.append(el('p', withSeikeiYear(question.explanation,question)));
       if (question.choicePractice) {
         const source = question.choicePractice; explanation.append(seikeiFeedback(question,response,correct,el));
         if (source.url) {
@@ -2433,7 +2436,7 @@ async function showArchivedRound(path,moveFocus) {
       if(q.structure) review.append(solution(q.structure));
       if(q.integral) solutionPanel(review,q,el);
       const reason=q.explanation ?? q.answerNote?.summary ?? item.note?.summary;
-      if(typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null)review.append(seikeiFeedback(q,item.response,item.outcome,el));
+      if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null)review.append(seikeiFeedback(q,item.response,item.outcome,el));
       const next=wrong.find(n=>n>i);
       body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
       if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));
