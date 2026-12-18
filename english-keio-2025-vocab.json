@@ -2144,6 +2144,123 @@
           "explanation": "名詞 size の複数形。"
         }
       ]
+    },
+    {
+      "id": "s-english-user-vocab-20261219",
+      "title": "追加英単語",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "english-user-vocab-pane",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "pane",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "窓ガラス（の1枚）、板ガラス",
+          "explanation": "名詞。a window pane は窓にはめ込まれたガラス1枚。"
+        },
+        {
+          "id": "english-user-vocab-terrestrial",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "terrestrial",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "地球の、陸上の、陸生の",
+          "explanation": "形容詞。terrestrial animals は陸生動物。aquatic（水生の）と対比できる。"
+        },
+        {
+          "id": "english-user-vocab-crust",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "crust",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "外皮、硬い表面、地殻",
+          "explanation": "名詞。the Earth's crust は地殻、bread crust はパンの耳・皮。"
+        },
+        {
+          "id": "english-user-vocab-dichotomy",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "dichotomy",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "二分法、二つの対立・区分",
+          "explanation": "名詞。a dichotomy between theory and practice は理論と実践の二分・対立。"
+        },
+        {
+          "id": "english-user-vocab-segregation",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "segregation",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "分離、隔離（特に人種隔離）",
+          "explanation": "名詞。racial segregation は人種隔離。動詞は segregate（分離する）。"
+        },
+        {
+          "id": "english-user-vocab-exhort",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "exhort",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～に強く勧める、～を励ます、～に促す",
+          "explanation": "動詞。exhort A to do は A に～するよう強く促す。"
+        },
+        {
+          "id": "english-user-vocab-warfare",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "warfare",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "戦争、戦闘、戦い",
+          "explanation": "名詞。通常不可算。war は個々の戦争も指すが warfare は戦闘行為・戦争の遂行を指すことが多い。"
+        },
+        {
+          "id": "english-user-vocab-aftermath",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "aftermath",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（災害・戦争などの）余波、後に生じる影響",
+          "explanation": "名詞。in the aftermath of ～ は～の直後・余波の中で。"
+        },
+        {
+          "id": "english-user-vocab-chamber",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "chamber",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "部屋、室、（議会の）議院、（心臓などの）腔",
+          "explanation": "名詞。the upper chamber は上院、a heart chamber は心腔。"
+        },
+        {
+          "id": "english-user-vocab-erratically",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "erratically",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "不規則に、むらがあって、予測不能に",
+          "explanation": "副詞。形容詞 erratic は不規則な、予測しにくい。"
+        },
+        {
+          "id": "english-user-vocab-cardiac",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "cardiac",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "心臓の、心臓病に関する",
+          "explanation": "形容詞。cardiac muscle は心筋、cardiac arrest は心停止。"
+        }
+      ]
     }
   ]
 }

@@ -52,7 +52,7 @@ let sections = [];
 let banksStatus = 'loading';
 let toshinUnavailable = false;
 const subjectBanks = [
-  { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10', supplementaryUrl: './english-keio-2025-vocab.json?v=1' },
+  { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10', supplementaryUrl: './english-keio-2025-vocab.json?v=2' },
   {
     id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=36',
     supplementaryUrl: './chemistry-toshin.json?v=2',
