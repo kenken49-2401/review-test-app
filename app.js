@@ -1,8 +1,9 @@
+import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=2';
 import { affixSets } from './affixes.mjs?v=1';
 import { schoolChemistry } from './school-chemistry.mjs?v=1';
-import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=1';
+import { integralTitle, integralSection, formula, solutionPanel, mathKeys, readRun, saveRun } from './integrals.mjs?v=2';
 let integrals;
 import { vocabularyTests } from './vocabulary-tests.mjs?v=2';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
@@ -942,7 +943,7 @@ function showStats(moveFocus) {
     field.dispatchEvent(new Event('change'));
     restore = null;
   }
-  body.append(top, daily, sync, block);
+  body.append(top, roundArchivePanel(), daily, sync, block);
   render(body, moveFocus);
   if (opener) requestAnimationFrame(() => {
     if (!opener.isConnected) return;
@@ -1094,7 +1095,7 @@ function openQuiz(questions, title, fromProgress = null, resume = null) {
   const integralRun = !fromProgress && questions.length > 0 && questions.every(q => q.integral);
   if (integralRun && !resume && readRun(integrals.questions) && !confirm('保存中の積分を新しい練習で置き換えますか？ 採点済みの成績は残ります。')) return;
   session = {
-    fromProgress,
+    fromProgress, roundSubject:activeSubject,
     structure: questions.every(q => q.kind === 'structure'),
     questions: questions.map(q => fromProgress && !q.shuffleChoices ? q : practiceQuestion(q)), title, position: 0, answers: new Map(), drafts: new Map(), correct: 0, missed: [],
     solveTime: new Map(), revealed: new Set(), solving: null, outcomes: new Map(), reviewFromResults: false, elapsedMilliseconds: 0, activeSince: null,
@@ -1181,6 +1182,12 @@ function progressReturn() {
   return button('進捗に戻る', () => { location.hash = 'stats'; });
 }
 
+function skipControl(offset) {
+  const control = button('問題を飛ばす', () => moveQuiz(offset), 'secondary quiz-skip');
+  control.title = '採点せず、未回答のまま次へ';
+  return control;
+}
+
 function moveQuiz(offset) {
   session.position += offset;
   saveIntegralDraft();
@@ -1199,7 +1206,7 @@ function resultNavigation() {
 }
 
 function openResultQuestion(index) {
-  if (!session.answers.has(index)) return;
+  if (!session.questions[index]) return;
   session.reviewFromResults = true;
   session.position = index;
   showQuiz(true);
@@ -1810,6 +1817,7 @@ const diagrams = {
 };
 
 function recordQuizAnswer(question, position, response, correct) {
+  (session.answeredVersions ??= new Map()).set(position, question);
   session.answers.set(position, response);
   session.outcomes.set(position, correct);
   updateQuizTimer();
@@ -1835,6 +1843,7 @@ function showDiagramQuiz(question, moveFocus) {
   const range = group.length > 1 && group.length === endNumber - startNumber + 1
     ? startNumber + '〜' + endNumber : group.map(item => item.number).join('・');
   const context = el('p', titlesByQuestion.get(question.id) + ' · 問題 ' + range, 'muted');
+  if (!graded && !session.fromProgress && !session.reviewFromResults) context.append(' ', skipControl(end - position));
   const prompt = el('h2', instruction, 'prompt');
   prompt.lang = 'en';
   const progress = quizProgress();
@@ -2052,6 +2061,8 @@ function showQuiz(moveFocus) {
   const number = question.number ? ' · 問題 ' + question.number : '';
   const sourcePage = question.sourcePages ? ' · ' + question.sourcePages : question.workbook ? ' · 冊子' + question.workbook.page + 'ページ' : '';
   const context = el('p', titlesByQuestion.get(question.id) + number + sourcePage + ' · ' + (position + 1) + ' / ' + questions.length + '問', 'muted');
+  const skip = skipControl(1);
+  if (!session.fromProgress && !session.reviewFromResults && !answers.has(position)) context.append(' ', skip);
   const prompt = el('h2', null, 'prompt');
   if (!imageOnly) prompt.lang = question.language ?? (question.kind === 'body' ? 'ja' : 'en');
   if (question.kind === 'meaning') {
@@ -2080,6 +2091,7 @@ function showQuiz(moveFocus) {
   next.hidden = !session.fromProgress && !answers.has(position);
   actions.append(previous, next);
   function showAnswer(response) {
+    skip.hidden = true;
     const correct = session.outcomes.get(position) ?? isCorrect(response);
     choices.forEach((choiceButton, choiceIndex) => {
       choiceButton.disabled = true;
@@ -2271,17 +2283,159 @@ function showQuiz(moveFocus) {
   if (!selfGraded) card.append(unknown);
   card.append(feedback, review, explanation);
   if (premiseDetails) card.append(premiseDetails);
-  if (session.reviewFromResults) actions.replaceChildren(...resultNavigation());
+  if (session.reviewFromResults) { actions.replaceChildren(...resultNavigation()); actions.hidden = false; body.classList.add('has-quiz-actions'); }
   body.append(heading(title), card, actions);
   render(body, moveFocus);
 }
 
+function archiveCompletedRound(status) {
+  if (session.fromProgress) return;
+  session.roundId ??= crypto.randomUUID();
+  session.endedAt ??= Date.now();
+  const items = session.questions.map((base, index) => {
+    const { originalQuestion, practiceVariant, ...question } = session.answeredVersions?.get(index) ?? effectiveQuestion(base);
+    return { question, section:titlesByQuestion.get(base.id), response:session.answers.get(index), draft:session.drafts.get(index),
+      outcome:session.outcomes.get(index) ?? null, review:Boolean(count(base).review?.marked),
+      note:question.note ?? explanations[base.id], solveMs:Math.round(session.solveTime.get(index) ?? 0) };
+  });
+  const meta = {id:session.roundId, endedAt:session.endedAt, subject:session.roundSubject ?? activeSubject,
+    title:session.title, total:items.length, correct:session.correct, attempted:session.outcomes.size,
+    duration:elapsedQuizSeconds()};
+  status.textContent = '演習結果を保存中…';
+  saveRound(meta,items).then(() => { status.textContent = '成績に保存済み（この端末）'; },
+    () => { status.textContent = '演習結果を保存できませんでした。ブラウザーの空き容量と保存設定を確認してください。'; });
+}
+
+const roundDate = date => new Date(date).toLocaleString('ja-JP',{year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+const roundSubject = id => subjectBanks.find(s => s.id === id)?.title ?? id;
+const roundLocation = (id, i) => { location.hash = 'round/' + id + (i === undefined ? '' : '/' + i); };
+function roundArchivePanel() {
+  const details = el('details', null, 'panel score-section');
+  details.append(el('summary', '過去の演習結果'));
+  const list = el('div', null, 'stack');
+  details.append(el('p','この端末に保存した演習です。保存機能の追加より前の回は、各問題の成績からは復元できません。','muted'),list);
+  details.addEventListener('toggle', async () => {
+    if (!details.open) return;
+    try {
+      const rows = await listRounds();
+      list.replaceChildren();
+      if (!rows.length) list.append(el('p','保存された演習はまだありません。'));
+      for (const row of rows) list.append(button(
+        roundDate(row.endedAt) + '　' + roundSubject(row.subject) + '｜' + row.title + '　' + row.correct + ' / ' + row.total + '問正解 · ' + formatQuizDuration(row.duration),
+        () => roundLocation(row.id),'secondary'));
+    } catch { list.textContent = '演習結果を読み込めませんでした。'; }
+  });
+  if (location.hash === '#stats-rounds') details.open = true;
+  return details;
+}
+
+function archivedResponse(q,item) {
+  if (item.outcome === null) return '未回答';
+  const r=item.response;
+  if (r === -1) return '分からない';
+  if (typeof r === 'boolean') return item.draft || '（入力なし・自己採点）';
+  if (Array.isArray(r)) return r.map((word,i) => (q.answerFields?.[i]?.label ? q.answerFields[i].label + '：' : '') +word).join(' ／ ');
+  if (Number.isInteger(r)) return q.choices?.[r] ?? String(r);
+  return typeof r === 'string' ? r : '';
+}
+function archivedModel(q) {
+  return q.compound ?? q.sampleAnswer ?? q.workbook?.answerText ?? q.choiceSet?.answers?.join(' ／ ') ??
+    q.answerFields?.map(f=>f.label+'：'+f.answer).join(' ／ ') ?? q.choices?.[q.answer] ?? '';
+}
+
+async function showArchivedRound(path,moveFocus) {
+  const [,id,which] = path.split('/');
+  const body = el('div',null,'roomy');
+  const toStats = button('成績に戻る',()=>{location.hash='stats-rounds';},'secondary');
+  try {
+    const round = await readRound(id);
+    if (location.hash !== '#'+path) return;
+    if (!round) throw Error();
+    const {items} = round;
+    const wrong = items.flatMap((r,i)=>r.outcome===false?[i]:[]);
+    const unanswered = items.flatMap((r,i)=>r.outcome===null?[i]:[]);
+    const marked = items.filter(r => r.review).length;
+    const mark = item => (item.outcome===true?'○ 正解':item.outcome===false?'× 不正解':'未回答') + (item.review?' · 要復習':'');
+    const retry = indexes => {
+      if (!indexes.length) return;
+      activeSubject=round.subject;
+      sections=sectionsBySubject.get(activeSubject) ?? [];
+      practiceScope=null;
+      // Historical snapshots remain unchanged; practice uses the current bank if the ID still exists.
+      const current=new Map(sections.flatMap(s=>s.questions.map(q=>[q.id,q])));
+      const set=indexes.map(i=>current.get(items[i].question.id)).filter(Boolean);
+      if(set.length) openQuiz(set,round.title+'（再練習）');
+      else alert('現在の問題集に該当する問題がないため、再練習はできません。過去の結果は引き続き確認できます。');
+    };
+    body.append(heading('過去の演習結果',roundDate(round.endedAt)+' · '+roundSubject(round.subject)+' · '+round.title));
+    if(which === undefined) {
+      const stats=panel(el('h2',rate({correct:round.correct,attempts:round.attempted})),
+        el('p',round.correct+' / '+round.total+'問正解 · 未回答 '+unanswered.length+'問 · 要復習 '+marked+'問'),
+        el('p','所要時間 '+formatQuizDuration(round.duration)));
+      if(wrong.length) stats.append(button('誤答を順に見る（'+wrong.length+'問）',()=>roundLocation(id,wrong[0])),
+        button('誤答を再練習',()=>retry(wrong),'secondary'));
+      if(unanswered.length) stats.append(button('未回答を再練習',()=>retry(unanswered),'secondary'));
+      const list=el('ol',null,'results quiz-result-list');
+      items.forEach((item,i)=>{
+        const row=el('li',null,'quiz-result-row');
+        row.append(el('span',(i+1)+'問目 · '+mark(item)+'　'+(item.question.label||item.question.prompt||'')),
+          button('問題を見る',()=>roundLocation(id,i),'secondary'));
+        list.append(row);
+      });
+      body.append(stats,panel(el('h2','問題ごとの結果'),list),toStats);
+    } else {
+      if (!/^\d+$/.test(which) || !items[Number(which)]) throw Error();
+      const i=Number(which),item=items[i],q=item.question;
+      const review=panel(el('p',(i+1)+' / '+items.length+'問 · '+mark(item),'muted'),
+        el('p',item.section || ''),el('p',q.instruction||'','muted'));
+      if(q.choicePractice?.context) review.append(el('p',q.choicePractice.context));
+      for(const condition of q.conditions ?? []) review.append(el('p',condition));
+      review.append(el('h2',q.choicePractice?.statement ?? q.prompt,'prompt'));
+      if(q.example) review.append(el('p',q.example));
+      if(q.source) review.append(questionImage(q,q.kind==='source'));
+      if(q.integral) review.append(formula(q,0,el));
+      if(q.booklet && /^[\w-]+$/.test(q.booklet.id) && Number.isInteger(q.booklet.page)){
+        const img=el('img',null,'booklet-page'); img.src='./exam-booklets/'+q.booklet.id+'/'+q.booklet.page+'.webp';img.alt='出題時の冊子 '+q.booklet.page+'ページ';review.append(img);
+      }
+      if(q.workbook && !q.workbook.noScan) review.append(workbookReference(q,'prompt'));
+      if(q.figure || q.diagram){
+        const img=el('img',null,'question-figure');img.src='./question-diagrams/'+(q.diagram ?? q.figure.file)+'.svg';img.alt=q.figure?.alt??'問題の図';review.append(img);
+      }
+      if(q.matching) for(const field of q.answerFields ?? []) review.append(el('p',field.label+'：'+(field.symbols??[]).join(' ／ ')));
+      if(q.chunks) review.append(el('p','語群：'+q.chunks.join(' / ')));
+      for(const text of q.choices ?? q.choiceSet?.options ?? []) review.append(el('p',text));
+      review.append(el('h3','当時の解答'),el('p',archivedResponse(q,item)));
+      if(q.structure && item.response?.atoms) review.append(solution(item.response));
+      review.append(el('h3','模範解答'),el('p',archivedModel(q)));
+      if(q.structure) review.append(solution(q.structure));
+      if(q.integral) solutionPanel(review,q,el);
+      const reason=q.explanation ?? q.answerNote?.summary ?? item.note?.summary;
+      if(typeof reason==='string') review.append(el('h3','解説'),el('p',reason));
+      const next=wrong.find(n=>n>i);
+      body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
+      if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));
+      body.append(toStats);
+    }
+  } catch {
+    if (location.hash !== '#'+path) return;
+    body.replaceChildren(heading('演習結果を開けませんでした'),el('p','この端末に保存された結果か確認してください。'),toStats);
+  }
+  render(body,moveFocus);
+}
+
 function showSummary(moveFocus) {
+  updateQuizTimer();
   const body = el('div', null, 'roomy');
   const { correct, missed, questions, title, outcomes } = session;
-  const stats = { correct, attempts: questions.length };
-  const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + questions.length + '問正解'),
+  const stats = { correct, attempts: outcomes.size };
+  const pending = questions.filter((_, index) => !outcomes.has(index));
+  const saved = el('small', '', 'muted');
+  saved.setAttribute('role', 'status');
+  archiveCompletedRound(saved);
+  const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + stats.attempts + '問正解' + (pending.length ? ' · 未回答 ' + pending.length + '問' : '')),
     el('p', '所要時間 ' + formatQuizDuration(elapsedQuizSeconds())));
+  summary.append(saved);
+  if (pending.length) summary.append(button('未回答の' + pending.length + '問を練習', () => openQuiz(pending, '今回の未回答')));
   if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
     summary.append(button('誤答を順に見る（' + missed.length + '問）', () => openResultQuestion(nextWrongIndex(-1)), 'secondary'));
@@ -2304,7 +2458,7 @@ function showSummary(moveFocus) {
     const view = button('問題を見る', () => openResultQuestion(index), 'secondary quiz-result-review');
     view.id = 'result-review-' + index;
     view.setAttribute('aria-label', number + '問目の問題を見る');
-    view.disabled = state === 'unanswered';
+    // Unanswered questions are also available for review and answering.
     row.append(caption, view);
     list.append(row);
   }
@@ -2445,7 +2599,7 @@ function route(moveFocus) {
   ankiView?.abort();
   const page = location.hash.slice(1);
   const isStructure = page === 'structure' || (page === 'quiz' && session?.structure);
-  const navPage = isStructure ? 'structure' : ['stats', 'stats-anki'].includes(page) ? 'stats' : 'home';
+  const navPage = isStructure ? 'structure' : (['stats', 'stats-rounds', 'stats-anki'].includes(page) || page.startsWith('round/')) ? 'stats' : 'home';
   for (const name of ['home', 'structure', 'stats']) {
     const nav = document.querySelector('#nav-' + name);
     if (name === navPage) nav.setAttribute('aria-current', 'page');
@@ -2456,7 +2610,8 @@ function route(moveFocus) {
   else if (banksStatus === 'failed') render(panel(heading('問題を読み込めませんでした'), button('再読み込み', () => location.reload())), moveFocus);
   else if (page.startsWith('import=')) showPaperImport(page.slice(7), moveFocus);
   else if (page === 'structure') showStructures(moveFocus);
-  else if (page === 'stats') showStats(moveFocus);
+  else if (page === 'stats' || page === 'stats-rounds') showStats(moveFocus);
+  else if (page.startsWith('round/')) void showArchivedRound(page, moveFocus);
   else if (page === 'quiz' && session) showQuiz(moveFocus);
   else showHome(moveFocus);
 }

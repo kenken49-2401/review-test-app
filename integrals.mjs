@@ -81,7 +81,7 @@ export function saveRun(s) {
       localStorage.removeItem(key);
       s.integralRun=false;
     } else localStorage.setItem(key,JSON.stringify({
-      ids:s.questions.map(q=>q.id),position:s.position,title:s.title,answers:[...s.answers],
+      ids:s.questions.map(q=>q.id),position:s.questions[s.position] ? s.position : s.questions.findIndex((_,i)=>!s.answers.has(i)),title:s.title,answers:[...s.answers],
       drafts:[...s.drafts],revealed:[...s.revealed],solveTime:[...s.solveTime],
       elapsedMilliseconds:s.elapsedMilliseconds+(s.activeSince===null?0:performance.now()-s.activeSince)
     }));
