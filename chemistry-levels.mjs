@@ -1418,5 +1418,6 @@ export default {
   "s-dec18-sugars-33": 1,
   "s-dec18-sugars-34": 2,
   "s-dec18-sugars-35": 1,
-  "s-dec18-sugars-36": 1
+  "s-dec18-sugars-36": 1,
+  "s-dec18-sugars-inclusion-compound": 1
 };
