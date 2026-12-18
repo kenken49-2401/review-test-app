@@ -1,4 +1,4 @@
-import {applyLawReview} from './seikei-law-review.mjs?v=1';
+import {applyLawReview} from './seikei-law-review.mjs?v=2';
 import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=1';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=1';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=2';
