@@ -14,7 +14,7 @@ import { vocabularyTests } from './vocabulary-tests.mjs?v=2';
 import { dayKey, addDay, summarizeDays } from './daily.mjs?v=1';
 import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=hydrogen2';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
-import chemistryLevels from './chemistry-levels.mjs?v=4';
+import chemistryLevels from './chemistry-levels.mjs?v=5';
 import structureSets from './structure-sets.mjs?v=2';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
   syncHistory, syncSettings } from './github-sync.mjs?v=5';
@@ -53,7 +53,7 @@ let toshinUnavailable = false;
 const subjectBanks = [
   { id: 'english', title: '英語', collection: '鉄壁', url: './questions.json?v=10' },
   {
-    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=35',
+    id: 'chemistry', title: '化学', collection: 'センター試験', url: './chemistry.json?v=36',
     supplementaryUrl: './chemistry-toshin.json?v=2',
     collectionAliases: { '確認テスト': '復習テスト', '月例テスト': '復習テスト' },
   },
