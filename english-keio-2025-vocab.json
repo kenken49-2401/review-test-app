@@ -56,26 +56,6 @@
           "explanation": "形容詞。それ自体で明らかなこと。"
         },
         {
-          "id": "keio-riko-2025-vocab-supposed",
-          "number": 6,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "supposed",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～とされている、～と思われている",
-          "explanation": "形容詞。alleged に近い。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-advocate",
-          "number": 7,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "advocate",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "提唱者、擁護者；～を提唱する",
-          "explanation": "名詞・動詞。本文ではある考えの支持者。"
-        },
-        {
           "id": "keio-riko-2025-vocab-antagonist",
           "number": 8,
           "kind": "translation",
@@ -94,6 +74,1845 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "擁護者、支持者；優勝者",
           "explanation": "名詞。advocate に近いのは擁護者の意味。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-dire",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "dire",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "深刻な、切迫した、悲惨な",
+          "explanation": "形容詞。dire danger は非常に深刻な危険。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-decadent",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "decadent",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "退廃的な、堕落した",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-derisive",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "derisive",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "あざけるような、嘲笑的な",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-despicable",
+          "number": 18,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "despicable",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "卑劣な、軽蔑すべき",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-eradicated",
+          "number": 21,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "eradicated",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "根絶された",
+          "explanation": "動詞 eradicate の過去分詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-obliterated",
+          "number": 23,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "obliterated",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "完全に消された、跡形もなく破壊された",
+          "explanation": "動詞 obliterate の過去分詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-impending",
+          "number": 25,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "impending",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "差し迫った、間近に迫った",
+          "explanation": "形容詞。特に危険・災害などに使われる。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-belated",
+          "number": 27,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "belated",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "遅れた、時機を逸した",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-imminent",
+          "number": 28,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "imminent",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "今にも起こりそうな、差し迫った",
+          "explanation": "形容詞。impending と近い。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-discontent",
+          "number": 32,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "discontent",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "不満、不平",
+          "explanation": "名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-duplicity",
+          "number": 35,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "duplicity",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "二枚舌、欺瞞、不誠実さ",
+          "explanation": "名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-arithmetical",
+          "number": 41,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "arithmetical",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "算術の、計算の",
+          "explanation": "形容詞。arithmetic は算術。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-commendable",
+          "number": 42,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "commendable",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "称賛に値する、立派な",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-consensual",
+          "number": 43,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "consensual",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "合意に基づく",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-in-command-of",
+          "number": 46,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "in command of",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～を指揮している、～をコントロールしている",
+          "explanation": "熟語。感情などを制御する意味でも使う。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-in-quest-of",
+          "number": 49,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "in quest of",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～を求めて",
+          "explanation": "熟語。quest は探索・探求。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-complementary-to",
+          "number": 53,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "complementary to",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～を補完する、～と相互に補い合う",
+          "explanation": "形容詞句。complimentary（無料の・称賛の）と区別。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-that-said",
+          "number": 59,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "that said",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "そうは言っても、とはいえ",
+          "explanation": "接続表現。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-catastrophic",
+          "number": 60,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "catastrophic",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "壊滅的な、悲惨な",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-multicultural",
+          "number": 61,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "multicultural",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "多文化の",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-quest",
+          "number": 69,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "quest",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "探求、探索",
+          "explanation": "名詞。in quest of は～を求めて。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-complementary",
+          "number": 73,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "complementary",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "補完的な、互いに補い合う",
+          "explanation": "形容詞。complimentary とは異なる。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-vocab-2",
+      "title": "慶應理工 2025｜第1問　発音問題の語彙",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "keio-riko-2025-vocab-thaw",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "thaw",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "解凍する、雪や氷が解ける",
+          "explanation": "動詞・名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-butcher",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "butcher",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "肉屋、食肉処理業者",
+          "explanation": "名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-buffer",
+          "number": 17,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "buffer",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "緩衝材、緩衝装置、緩衝するもの",
+          "explanation": "名詞・動詞。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-vocab-3",
+      "title": "慶應理工 2025｜第2問　同意語問題",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "keio-riko-2025-vocab-impeccable",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "impeccable",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "非の打ちどころのない、完璧な",
+          "explanation": "形容詞。impeccable health は申し分のない健康状態。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-sedentary",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "sedentary",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "座りがちの、体を動かさない",
+          "explanation": "形容詞。sedentary lifestyle は運動不足の生活。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-potent",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "potent",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "効力の強い、強力な",
+          "explanation": "形容詞。薬や働きなどの効果が大きいこと。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-standardized",
+          "number": 23,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "standardized",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "標準化された",
+          "explanation": "動詞 standardize の過去分詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-regimen",
+          "number": 25,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "regimen",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（健康・訓練のための）計画的な日課、療法、生活管理法",
+          "explanation": "名詞。regime（政体・体制）と区別。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-vocab-4",
+      "title": "慶應理工 2025｜第3問　会話・熟語",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "keio-riko-2025-vocab-cut-to-the-chase",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "cut to the chase",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "前置きを省いて本題に入る",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-dodge-the-question",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "dodge the question",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "質問をはぐらかす",
+          "explanation": "熟語。dodge は避ける・かわす。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-drag-this-on",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "drag this on",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "これを長引かせる",
+          "explanation": "drag on は長引く、drag ～ on は～を長引かせる。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-get-to-the-point",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "get to the point",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "要点に入る、核心に触れる",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-sit-on-this",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "sit on this",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "これを保留にする、放っておく",
+          "explanation": "熟語。sit on ～ は判断・措置を先送りする。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-beat-around-the-bush",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "beat around the bush",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "遠回しに言う、核心を避ける",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-bark-up-the-wrong-tree",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "bark up the wrong tree",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "見当違いのことをする、誤った相手や方法を追う",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-miss-the-forest-for-the-trees",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "miss the forest for the trees",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "細部にとらわれ全体を見失う",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-give-it-to-me-straight",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "give it to me straight",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "私にはっきり言う、率直に伝える",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-give-me-the-short-version",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "give me the short version",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "手短に説明する、要約して話す",
+          "explanation": "語句。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-let-me-down-easy",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "let me down easy",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "悪い知らせをやんわり伝える、傷つけないように断る",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-water-it-down",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "water it down",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "内容を薄める、調子を弱める",
+          "explanation": "熟語。water down ～ は弱めたり骨抜きにしたりすること。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-throw-caution-to-the-wind",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "throw caution to the wind",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "慎重さを捨てて思い切る、危険を顧みず行動する",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-give-in-to-fate",
+          "number": 17,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "give in to fate",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "運命に屈する、運命に身を任せる",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-sit-on-the-fence",
+          "number": 18,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "sit on the fence",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "どちらにもつかない、態度を決めず中立を保つ",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-take-a-breather",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "take a breather",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一息つく、少し休む",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-peace-of-mind",
+          "number": 38,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "peace of mind",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "安心、心の平穏",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-rush-into-something",
+          "number": 39,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "rush into something",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～に性急に取りかかる、早まって～をする",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-think-something-over",
+          "number": 40,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "think something over",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～をよく考える、熟考する",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-weigh-up-the-pros-and-cons",
+          "number": 41,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "weigh up the pros and cons",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "長所と短所を比較検討する",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-get-in-the-way-of",
+          "number": 42,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "get in the way of",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～の邪魔をする、妨げる",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-keep-one-s-eye-on-the-prize",
+          "number": 44,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "keep one's eye on the prize",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "目標から目を離さない、目標に集中する",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-be-behind-someone",
+          "number": 45,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "be behind someone",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～を支持する、応援する",
+          "explanation": "熟語。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-dodge",
+          "number": 46,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "dodge",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "避ける、かわす、はぐらかす",
+          "explanation": "動詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-breather",
+          "number": 54,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "breather",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一休み、息抜き",
+          "explanation": "名詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-pros-and-cons",
+          "number": 55,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "pros and cons",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "賛否、長所と短所",
+          "explanation": "名詞句。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-vocab-5",
+      "title": "慶應理工 2025｜第4問　理系語彙",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "keio-riko-2025-vocab-supersonic",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "supersonic",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "超音速の",
+          "explanation": "形容詞。ultrasonic（超音波の）と異なる。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-validated",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "validated",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "妥当性が確認された、有効と認められた",
+          "explanation": "動詞 validate の過去分詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-augment",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "augment",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "増やす、増大させる",
+          "explanation": "動詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-damp",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "damp",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "湿らせる、弱める；湿った",
+          "explanation": "動詞・形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-aeroacoustic",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "aeroacoustic",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "空力音響の、空気の流れによる音に関する",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-electromagnetic",
+          "number": 20,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "electromagnetic",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "電磁気の、電磁的な",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-gravitational",
+          "number": 21,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "gravitational",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "重力の、万有引力の",
+          "explanation": "形容詞。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-longitudinal",
+          "number": 22,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "longitudinal",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "縦方向の、縦の",
+          "explanation": "形容詞。longitudinal wave は縦波。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-seismic",
+          "number": 23,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "seismic",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "地震の、地震に関する",
+          "explanation": "形容詞。seismic wave は地震波。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-transverse",
+          "number": 24,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "transverse",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "横方向の、横切る",
+          "explanation": "形容詞。transverse wave は横波。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-dimensions",
+          "number": 26,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "dimensions",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "次元、寸法",
+          "explanation": "名詞 dimension の複数形。物理量の次元は質量・長さ・時間などで表す。"
+        }
+      ]
+    },
+    {
+      "id": "s-english-user-vocab-20261219",
+      "title": "追加英単語",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "english-user-vocab-pane",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "pane",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "窓ガラス（の1枚）、板ガラス",
+          "explanation": "名詞。a window pane は窓にはめ込まれたガラス1枚。"
+        },
+        {
+          "id": "english-user-vocab-terrestrial",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "terrestrial",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "地球の、陸上の、陸生の",
+          "explanation": "形容詞。terrestrial animals は陸生動物。aquatic（水生の）と対比できる。"
+        },
+        {
+          "id": "english-user-vocab-crust",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "crust",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "外皮、硬い表面、地殻",
+          "explanation": "名詞。the Earth's crust は地殻、bread crust はパンの耳・皮。"
+        },
+        {
+          "id": "english-user-vocab-dichotomy",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "dichotomy",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "二分法、二つの対立・区分",
+          "explanation": "名詞。a dichotomy between theory and practice は理論と実践の二分・対立。"
+        },
+        {
+          "id": "english-user-vocab-segregation",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "segregation",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "分離、隔離（特に人種隔離）",
+          "explanation": "名詞。racial segregation は人種隔離。動詞は segregate（分離する）。"
+        },
+        {
+          "id": "english-user-vocab-exhort",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "exhort",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～に強く勧める、～を励ます、～に促す",
+          "explanation": "動詞。exhort A to do は A に～するよう強く促す。"
+        },
+        {
+          "id": "english-user-vocab-warfare",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "warfare",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "戦争、戦闘、戦い",
+          "explanation": "名詞。通常不可算。war は個々の戦争も指すが warfare は戦闘行為・戦争の遂行を指すことが多い。"
+        },
+        {
+          "id": "english-user-vocab-aftermath",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "aftermath",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（災害・戦争などの）余波、後に生じる影響",
+          "explanation": "名詞。in the aftermath of ～ は～の直後・余波の中で。"
+        },
+        {
+          "id": "english-user-vocab-chamber",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "chamber",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "部屋、室、（議会の）議院、（心臓などの）腔",
+          "explanation": "名詞。the upper chamber は上院、a heart chamber は心腔。"
+        },
+        {
+          "id": "english-user-vocab-erratically",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "erratically",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "不規則に、むらがあって、予測不能に",
+          "explanation": "副詞。形容詞 erratic は不規則な、予測しにくい。"
+        },
+        {
+          "id": "english-user-vocab-cardiac",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "cardiac",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "心臓の、心臓病に関する",
+          "explanation": "形容詞。cardiac muscle は心筋、cardiac arrest は心停止。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-1-syn",
+      "title": "慶應理工 2025｜第1問 同義語",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-1",
+          "number": 1,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "alleged",
+          "instruction": "慶應理工2025 第1問（マーク1）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "conclusive",
+            "elusive",
+            "lucrative",
+            "self-evident",
+            "supposed"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 4,
+          "explanation": "alleged は真実か未確認ながら「〜とされている」。supposed が最も近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-2",
+          "number": 2,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "advocate",
+          "instruction": "慶應理工2025 第1問（マーク2）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "antagonist",
+            "champion",
+            "founder",
+            "opponent",
+            "pioneer"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "名詞の advocate は主義・考えの擁護者。champion も何かを強く支持する人。"
+        },
+        {
+          "id": "keio-riko-2025-original-3",
+          "number": 3,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "dire",
+          "instruction": "慶應理工2025 第1問（マーク3）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "decadent",
+            "demanding",
+            "derisive",
+            "desperate",
+            "despicable"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "dire は極めて深刻な、切迫した。desperate が最も近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-4",
+          "number": 4,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "blurred",
+          "instruction": "慶應理工2025 第1問（マーク4）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "eliminated",
+            "eradicated",
+            "erased",
+            "obliterated",
+            "obscured"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 4,
+          "explanation": "blurred は輪郭・区別が曖昧になった状態。obscured（不明瞭になった）が近い。消滅したという意味ではない。"
+        },
+        {
+          "id": "keio-riko-2025-original-5",
+          "number": 5,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "impending",
+          "instruction": "慶應理工2025 第1問（マーク5）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "accelerated",
+            "belated",
+            "imminent",
+            "permanent",
+            "unexpected"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 2,
+          "explanation": "impending はまもなく起こる、差し迫った。imminent と同義。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-1-blank",
+      "title": "慶應理工 2025｜第1問 語彙・空所補充",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-6",
+          "number": 6,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Men were still being taught that their (　　) was understanding and knowledge.",
+          "instruction": "慶應理工2025 第1問（マーク6）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "deception",
+            "discontent",
+            "diversion",
+            "domain",
+            "duplicity"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "男女で知性と感情の役割を分ける考えが背景。domain は領域・活動範囲。"
+        },
+        {
+          "id": "keio-riko-2025-original-8",
+          "number": 8,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "There have been several different strategies in trying to overcome this (　　) contrasting of female feeling with male rationality.",
+          "instruction": "慶應理工2025 第1問（マーク8）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "arithmetical",
+            "commendable",
+            "consensual",
+            "factual",
+            "stereotypical"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 4,
+          "explanation": "男女の役割に関する固定観念が問題。stereotypical は型にはまった、固定観念に基づく。"
+        },
+        {
+          "id": "keio-riko-2025-original-9",
+          "number": 9,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Women, like men, should be rational beings in (　　) of their feelings.",
+          "instruction": "慶應理工2025 第1問（マーク9）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "command",
+            "demand",
+            "favour",
+            "praise",
+            "quest"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "in command of ～ は～を掌握して、制御して。感情を制御できるという主張。"
+        },
+        {
+          "id": "keio-riko-2025-original-10",
+          "number": 10,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "The American moral philosopher Martha Nussbaum has been a prominent advocate of this view, (　　) to which emotions are a kind of value judgement about the external world.",
+          "instruction": "慶應理工2025 第1問（マーク10）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "according",
+            "attending",
+            "compared",
+            "complementary",
+            "contrary"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "according to which で「その見解によれば」。which は先行する view を指す。"
+        },
+        {
+          "id": "keio-riko-2025-original-11",
+          "number": 11,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "On this view, passions and emotions are opinions or judgements about the world. (　　), my rage is the belief I have been insulted and should take revenge.",
+          "instruction": "慶應理工2025 第1問（マーク11）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "By contrast",
+            "For instance",
+            "Nevertheless",
+            "Still",
+            "That said"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explanation": "後半は前の一般論の具体例なので、For instance（例えば）が適切。"
+        },
+        {
+          "id": "keio-riko-2025-original-12",
+          "number": 12,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "The emotional reaction of terror, as a negative value judgement about the impending possible destruction of one's home by a bombing raid, surely seems quite a (　　) and intelligent one.",
+          "instruction": "慶應理工2025 第1問（マーク12）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "catastrophic",
+            "multicultural",
+            "patriotic",
+            "rational",
+            "superficial"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "恐怖も現実を合理的に評価した反応だという文脈。intelligent と並ぶ rational（合理的な）。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-1-pron",
+      "title": "慶應理工 2025｜第1問 発音",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-16",
+          "number": 16,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "t[au]ght",
+          "instruction": "慶應理工2025 第1問（マーク16）｜[ ] の部分の発音が同じものを選んでください。",
+          "choices": [
+            "ab[ou]t",
+            "c[oa]t",
+            "l[au]gh",
+            "th[aw]"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explanation": "taught の au と thaw の aw は /ɔː/。"
+        },
+        {
+          "id": "keio-riko-2025-original-17",
+          "number": 17,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "r[a]tionality",
+          "instruction": "慶應理工2025 第1問（マーク17）｜[ ] の部分の発音が同じものを選んでください。",
+          "choices": [
+            "[a]bility",
+            "c[a]t",
+            "f[a]rm",
+            "r[a]ce"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "rationality の最初の a と cat の a は /æ/。"
+        },
+        {
+          "id": "keio-riko-2025-original-18",
+          "number": 18,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "[th]us",
+          "instruction": "慶應理工2025 第1問（マーク18）｜[ ] の部分の発音が同じものを選んでください。",
+          "choices": [
+            "aes[th]etic",
+            "brea[th]",
+            "clo[th]e",
+            "[Th]ailand"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "thus、clothe の th は有声 /ð/。aesthetic と breath は /θ/、Thailand は /t/。"
+        },
+        {
+          "id": "keio-riko-2025-original-19",
+          "number": 19,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "b[u]tcher",
+          "instruction": "慶應理工2025 第1問（マーク19）｜[ ] の部分の発音が同じものを選んでください。",
+          "choices": [
+            "b[u]ffer",
+            "b[u]llet",
+            "b[u]ry",
+            "b[u]sy"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explanation": "butcher と bullet の u は /ʊ/。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-2-syn",
+      "title": "慶應理工 2025｜第2問 同義語",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-20",
+          "number": 20,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "impeccable",
+          "instruction": "慶應理工2025 第2問（マーク20）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "acceptable",
+            "broken",
+            "long",
+            "perfect",
+            "questionable"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "impeccable は非の打ちどころのない。perfect が最も近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-21",
+          "number": 21,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "sedentary",
+          "instruction": "慶應理工2025 第2問（マーク21）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "inactive",
+            "long-term",
+            "low risk",
+            "sick",
+            "sleepy"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "sedentary は座りがちで活動量の少ない。inactive が最も近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-22",
+          "number": 22,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "potent",
+          "instruction": "慶應理工2025 第2問（マーク22）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "influential",
+            "moderate",
+            "political",
+            "powerful",
+            "serious"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "potent は強い効力のある。ここでは運動の効果の強さを表すので powerful。"
+        },
+        {
+          "id": "keio-riko-2025-original-23",
+          "number": 23,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "documented",
+          "instruction": "慶應理工2025 第2問（マーク23）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "computed",
+            "copied",
+            "filmed",
+            "standardized",
+            "verified"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 4,
+          "explanation": "documented は記録・証拠によって裏付けられた。verified（確認された）が最も近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-24",
+          "number": 24,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "regimen",
+          "instruction": "慶應理工2025 第2問（マーク24）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "discipline",
+            "experiment",
+            "resting",
+            "routine",
+            "running"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "regimen は健康維持などのための規則的な行動計画。運動の場合は routine が近い。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-3-syn",
+      "title": "慶應理工 2025｜第3問 熟語・同義表現",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-39",
+          "number": 39,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "cut to the chase",
+          "instruction": "慶應理工2025 第3問（マーク39）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "dodge the question",
+            "drag this on",
+            "get to the point",
+            "sit on this"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "cut to the chase は前置きを省いて本題に入る。get to the point が同義。"
+        },
+        {
+          "id": "keio-riko-2025-original-40",
+          "number": 40,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "beat around the bush",
+          "instruction": "慶應理工2025 第3問（マーク40）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "avoid the main topic",
+            "bark up the wrong tree",
+            "get angry",
+            "miss the forest for the trees"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "beat around the bush は核心を避けて遠回しに話す。avoid the main topic が近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-41",
+          "number": 41,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "give it to me straight",
+          "instruction": "慶應理工2025 第3問（マーク41）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "give me the short version",
+            "let me down easy",
+            "tell me honestly",
+            "water it down"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "give it to me straight は隠さず率直に言ってほしいという表現。tell me honestly が近い。"
+        },
+        {
+          "id": "keio-riko-2025-original-42",
+          "number": 42,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "throwing caution to the wind",
+          "instruction": "慶應理工2025 第3問（マーク42）｜最も意味が近い語句を選んでください。",
+          "choices": [
+            "giving in to fate",
+            "sitting on the fence",
+            "taking a breather",
+            "taking a risk"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explanation": "throw caution to the wind は用心を捨てて思い切ること。taking a risk が最も近い。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-3-blank",
+      "title": "慶應理工 2025｜第3問 熟語・空所補充",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-43",
+          "number": 43,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "You've really given me peace of (　　).",
+          "instruction": "慶應理工2025 第3問（マーク43）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "bumping",
+            "down",
+            "heart",
+            "keep",
+            "mind",
+            "over",
+            "running",
+            "rushing",
+            "weigh"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 4,
+          "explanation": "peace of mind は安心感、心の平穏。"
+        },
+        {
+          "id": "keio-riko-2025-original-44",
+          "number": 44,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Thanks too for your advice about not (　　) into things.",
+          "instruction": "慶應理工2025 第3問（マーク44）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "bumping",
+            "down",
+            "heart",
+            "keep",
+            "mind",
+            "over",
+            "running",
+            "rushing",
+            "weigh"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 7,
+          "explanation": "rush into ～ はあわてて～を始める。not rushing into things は性急な判断をしないこと。"
+        },
+        {
+          "id": "keio-riko-2025-original-45",
+          "number": 45,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "I'm going to take some time to think things (　　).",
+          "instruction": "慶應理工2025 第3問（マーク45）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "bumping",
+            "down",
+            "heart",
+            "keep",
+            "mind",
+            "over",
+            "running",
+            "rushing",
+            "weigh"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 5,
+          "explanation": "think something over は～をよく考える、熟考する。"
+        },
+        {
+          "id": "keio-riko-2025-original-46",
+          "number": 46,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Moving to the States could be a great move for me, but I want to (　　) up the pros and cons first.",
+          "instruction": "慶應理工2025 第3問（マーク46）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "bumping",
+            "down",
+            "heart",
+            "keep",
+            "mind",
+            "over",
+            "running",
+            "rushing",
+            "weigh"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 8,
+          "explanation": "weigh up は比較して慎重に判断する。pros and cons は長所と短所。"
+        },
+        {
+          "id": "keio-riko-2025-original-47",
+          "number": 47,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "I also want to make sure I don't get in the (　　) of your studies.",
+          "instruction": "慶應理工2025 第3問（マーク47）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "around",
+            "before",
+            "behind",
+            "believe",
+            "come",
+            "prize",
+            "studied",
+            "support",
+            "way"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 8,
+          "explanation": "get in the way of ～ は～の邪魔をする。"
+        },
+        {
+          "id": "keio-riko-2025-original-48",
+          "number": 48,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "I'm really proud of how far you've (　　).",
+          "instruction": "慶應理工2025 第3問（マーク48）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "around",
+            "before",
+            "behind",
+            "believe",
+            "come",
+            "prize",
+            "studied",
+            "support",
+            "way"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 4,
+          "explanation": "how far you've come はここまでどれほど進歩したか。come が適切。"
+        },
+        {
+          "id": "keio-riko-2025-original-49",
+          "number": 49,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "I know you need to keep your eye on the (　　).",
+          "instruction": "慶應理工2025 第3問（マーク49）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "around",
+            "before",
+            "behind",
+            "believe",
+            "come",
+            "prize",
+            "studied",
+            "support",
+            "way"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 5,
+          "explanation": "keep one's eye on the prize は目標から目を離さない、目標に集中する。"
+        },
+        {
+          "id": "keio-riko-2025-original-50",
+          "number": 50,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "What I'm trying to say is that I'm (　　) you 100%.",
+          "instruction": "慶應理工2025 第3問（マーク50）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "around",
+            "before",
+            "behind",
+            "believe",
+            "come",
+            "prize",
+            "studied",
+            "support",
+            "way"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "explanation": "be behind someone は人を支持・応援する。"
+        }
+      ]
+    },
+    {
+      "id": "s-keio-riko-2025-original-4-science",
+      "title": "慶應理工 2025｜第4問 理系語彙",
+      "collection": "入試語彙問題（原題）",
+      "questions": [
+        {
+          "id": "keio-riko-2025-original-51",
+          "number": 51,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Although it was once commonly believed that the universe was unchanging, today it is a scientific consensus that the universe is (　　).",
+          "instruction": "慶應理工2025 第4問（マーク51）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "altered",
+            "expanding",
+            "infinite",
+            "organic",
+            "shrinking",
+            "supersonic"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "宇宙が不変という旧来の考えと対比して、膨張している（expanding）。"
+        },
+        {
+          "id": "keio-riko-2025-original-52",
+          "number": 52,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "When a scientific hypothesis has been tested experimentally many times and has not been (　　), it may become known as a law or a principle.",
+          "instruction": "慶應理工2025 第4問（マーク52）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "contradicted",
+            "criticized",
+            "disliked",
+            "evaluated",
+            "scrutinized",
+            "validated"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "実験結果によって仮説と矛盾する結果が出ていないことを表す contradicted。"
+        },
+        {
+          "id": "keio-riko-2025-original-53",
+          "number": 53,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Like the glass panes in a greenhouse, atmospheric gases such as water vapor and carbon dioxide (　　) long-wavelength terrestrial radiation, thereby giving rise to global warming.",
+          "instruction": "慶應理工2025 第4問（マーク53）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "affect",
+            "augment",
+            "damp",
+            "extract",
+            "soften",
+            "trap"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 5,
+          "explanation": "温室効果ガスが地表からの長波放射を吸収・再放射し、熱を逃がしにくくする。trap（閉じ込める）が適切。"
+        },
+        {
+          "id": "keio-riko-2025-original-54",
+          "number": 54,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "The speed at which (　　) waves travel and the paths that they take provide physicists with a clear view into the Earth's interior, which consists of the crust, mantle, outer core, and inner core.",
+          "instruction": "慶應理工2025 第4問（マーク54）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "aeroacoustic",
+            "electromagnetic",
+            "gravitational",
+            "longitudinal",
+            "seismic",
+            "transverse"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 4,
+          "explanation": "地球内部の構造は地震波の伝わる速さや経路から調べる。seismic waves が正解。"
+        },
+        {
+          "id": "keio-riko-2025-original-55",
+          "number": 55,
+          "kind": "multiple",
+          "language": "en",
+          "prompt": "Physical quantities have (　　) such as mass, length, and time.",
+          "instruction": "慶應理工2025 第4問（マーク55）｜空所に入る最も適切な語句を選んでください。",
+          "choices": [
+            "amount",
+            "dimensions",
+            "extent",
+            "numbers",
+            "qualities",
+            "sizes"
+          ],
+          "choiceLabels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "質量・長さ・時間は物理量の基本次元（dimensions）。"
+        }
+      ]
+    }
+  ],
+  "archivedSections": [
+    {
+      "id": "s-keio-riko-2025-vocab-1",
+      "title": "慶應理工 2025｜第1問　語彙・空所補充",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "keio-riko-2025-vocab-supposed",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "supposed",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～とされている、～と思われている",
+          "explanation": "形容詞。alleged に近い。"
+        },
+        {
+          "id": "keio-riko-2025-vocab-advocate",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "advocate",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "提唱者、擁護者；～を提唱する",
+          "explanation": "名詞・動詞。本文ではある考えの支持者。"
         },
         {
           "id": "keio-riko-2025-vocab-founder",
@@ -126,26 +1945,6 @@
           "explanation": "名詞・動詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-dire",
-          "number": 13,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "dire",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "深刻な、切迫した、悲惨な",
-          "explanation": "形容詞。dire danger は非常に深刻な危険。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-decadent",
-          "number": 14,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "decadent",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "退廃的な、堕落した",
-          "explanation": "形容詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-demanding",
           "number": 15,
           "kind": "translation",
@@ -153,16 +1952,6 @@
           "prompt": "demanding",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "要求が厳しい、骨の折れる",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-derisive",
-          "number": 16,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "derisive",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "あざけるような、嘲笑的な",
           "explanation": "形容詞。"
         },
         {
@@ -174,16 +1963,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "絶望的な、切迫した、必死の",
           "explanation": "形容詞。desperate situation は深刻な状況。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-despicable",
-          "number": 18,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "despicable",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "卑劣な、軽蔑すべき",
-          "explanation": "形容詞。"
         },
         {
           "id": "keio-riko-2025-vocab-blurred",
@@ -206,16 +1985,6 @@
           "explanation": "動詞 eliminate の過去分詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-eradicated",
-          "number": 21,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "eradicated",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "根絶された",
-          "explanation": "動詞 eradicate の過去分詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-erased",
           "number": 22,
           "kind": "translation",
@@ -224,16 +1993,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "消された、消去された",
           "explanation": "動詞 erase の過去分詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-obliterated",
-          "number": 23,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "obliterated",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "完全に消された、跡形もなく破壊された",
-          "explanation": "動詞 obliterate の過去分詞。"
         },
         {
           "id": "keio-riko-2025-vocab-obscured",
@@ -246,16 +2005,6 @@
           "explanation": "動詞 obscure の過去分詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-impending",
-          "number": 25,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "impending",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "差し迫った、間近に迫った",
-          "explanation": "形容詞。特に危険・災害などに使われる。"
-        },
-        {
           "id": "keio-riko-2025-vocab-accelerated",
           "number": 26,
           "kind": "translation",
@@ -264,26 +2013,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "加速した、加速された",
           "explanation": "動詞 accelerate の過去分詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-belated",
-          "number": 27,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "belated",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "遅れた、時機を逸した",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-imminent",
-          "number": 28,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "imminent",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "今にも起こりそうな、差し迫った",
-          "explanation": "形容詞。impending と近い。"
         },
         {
           "id": "keio-riko-2025-vocab-permanent",
@@ -316,16 +2045,6 @@
           "explanation": "名詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-discontent",
-          "number": 32,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "discontent",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "不満、不平",
-          "explanation": "名詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-diversion",
           "number": 33,
           "kind": "translation",
@@ -344,16 +2063,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "領域、分野、範囲",
           "explanation": "名詞。domain of knowledge は知識の領域。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-duplicity",
-          "number": 35,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "duplicity",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "二枚舌、欺瞞、不誠実さ",
-          "explanation": "名詞。"
         },
         {
           "id": "keio-riko-2025-vocab-however",
@@ -406,36 +2115,6 @@
           "explanation": "所有を表す疑問詞・関係代名詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-arithmetical",
-          "number": 41,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "arithmetical",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "算術の、計算の",
-          "explanation": "形容詞。arithmetic は算術。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-commendable",
-          "number": 42,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "commendable",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "称賛に値する、立派な",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-consensual",
-          "number": 43,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "consensual",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "合意に基づく",
-          "explanation": "形容詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-factual",
           "number": 44,
           "kind": "translation",
@@ -456,16 +2135,6 @@
           "explanation": "形容詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-in-command-of",
-          "number": 46,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "in command of",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～を指揮している、～をコントロールしている",
-          "explanation": "熟語。感情などを制御する意味でも使う。"
-        },
-        {
           "id": "keio-riko-2025-vocab-in-favour-of",
           "number": 47,
           "kind": "translation",
@@ -484,16 +2153,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を称賛して",
           "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-in-quest-of",
-          "number": 49,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "in quest of",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～を求めて",
-          "explanation": "熟語。quest は探索・探求。"
         },
         {
           "id": "keio-riko-2025-vocab-according-to",
@@ -524,16 +2183,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～と比較すると、～にたとえると",
           "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-complementary-to",
-          "number": 53,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "complementary to",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～を補完する、～と相互に補い合う",
-          "explanation": "形容詞句。complimentary（無料の・称賛の）と区別。"
         },
         {
           "id": "keio-riko-2025-vocab-contrary-to",
@@ -584,36 +2233,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "まだ、依然として；それでも",
           "explanation": "副詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-that-said",
-          "number": 59,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "that said",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "そうは言っても、とはいえ",
-          "explanation": "接続表現。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-catastrophic",
-          "number": 60,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "catastrophic",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "壊滅的な、悲惨な",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-multicultural",
-          "number": 61,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "multicultural",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "多文化の",
-          "explanation": "形容詞。"
         },
         {
           "id": "keio-riko-2025-vocab-patriotic",
@@ -686,16 +2305,6 @@
           "explanation": "名詞・動詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-quest",
-          "number": 69,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "quest",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "探求、探索",
-          "explanation": "名詞。in quest of は～を求めて。"
-        },
-        {
           "id": "keio-riko-2025-vocab-according",
           "number": 70,
           "kind": "translation",
@@ -724,16 +2333,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "比較された、比較して",
           "explanation": "compare の過去分詞。compared to は～と比べて。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-complementary",
-          "number": 73,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "complementary",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "補完的な、互いに補い合う",
-          "explanation": "形容詞。complimentary とは異なる。"
         },
         {
           "id": "keio-riko-2025-vocab-contrary",
@@ -810,16 +2409,6 @@
           "prompt": "laugh",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "笑う；笑い",
-          "explanation": "動詞・名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-thaw",
-          "number": 5,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "thaw",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "解凍する、雪や氷が解ける",
           "explanation": "動詞・名詞。"
         },
         {
@@ -923,26 +2512,6 @@
           "explanation": "固有名詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-butcher",
-          "number": 16,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "butcher",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "肉屋、食肉処理業者",
-          "explanation": "名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-buffer",
-          "number": 17,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "buffer",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "緩衝材、緩衝装置、緩衝するもの",
-          "explanation": "名詞・動詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-bullet",
           "number": 18,
           "kind": "translation",
@@ -979,16 +2548,6 @@
       "title": "慶應理工 2025｜第2問　同意語問題",
       "collection": "入試英単語・熟語",
       "questions": [
-        {
-          "id": "keio-riko-2025-vocab-impeccable",
-          "number": 1,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "impeccable",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "非の打ちどころのない、完璧な",
-          "explanation": "形容詞。impeccable health は申し分のない健康状態。"
-        },
         {
           "id": "keio-riko-2025-vocab-acceptable",
           "number": 2,
@@ -1040,16 +2599,6 @@
           "explanation": "形容詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-sedentary",
-          "number": 7,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "sedentary",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "座りがちの、体を動かさない",
-          "explanation": "形容詞。sedentary lifestyle は運動不足の生活。"
-        },
-        {
           "id": "keio-riko-2025-vocab-inactive",
           "number": 8,
           "kind": "translation",
@@ -1098,16 +2647,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "眠い、眠そうな",
           "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-potent",
-          "number": 13,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "potent",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "効力の強い、強力な",
-          "explanation": "形容詞。薬や働きなどの効果が大きいこと。"
         },
         {
           "id": "keio-riko-2025-vocab-influential",
@@ -1200,16 +2739,6 @@
           "explanation": "動詞 film の過去分詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-standardized",
-          "number": 23,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "standardized",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "標準化された",
-          "explanation": "動詞 standardize の過去分詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-verified",
           "number": 24,
           "kind": "translation",
@@ -1218,16 +2747,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "検証された、確認された",
           "explanation": "動詞 verify の過去分詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-regimen",
-          "number": 25,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "regimen",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "（健康・訓練のための）計画的な日課、療法、生活管理法",
-          "explanation": "名詞。regime（政体・体制）と区別。"
         },
         {
           "id": "keio-riko-2025-vocab-discipline",
@@ -1287,66 +2806,6 @@
       "collection": "入試英単語・熟語",
       "questions": [
         {
-          "id": "keio-riko-2025-vocab-cut-to-the-chase",
-          "number": 1,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "cut to the chase",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "前置きを省いて本題に入る",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-dodge-the-question",
-          "number": 2,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "dodge the question",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "質問をはぐらかす",
-          "explanation": "熟語。dodge は避ける・かわす。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-drag-this-on",
-          "number": 3,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "drag this on",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "これを長引かせる",
-          "explanation": "drag on は長引く、drag ～ on は～を長引かせる。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-get-to-the-point",
-          "number": 4,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "get to the point",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "要点に入る、核心に触れる",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-sit-on-this",
-          "number": 5,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "sit on this",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "これを保留にする、放っておく",
-          "explanation": "熟語。sit on ～ は判断・措置を先送りする。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-beat-around-the-bush",
-          "number": 6,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "beat around the bush",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "遠回しに言う、核心を避ける",
-          "explanation": "熟語。"
-        },
-        {
           "id": "keio-riko-2025-vocab-avoid-the-main-topic",
           "number": 7,
           "kind": "translation",
@@ -1355,16 +2814,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "主要な話題を避ける",
           "explanation": "語句。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-bark-up-the-wrong-tree",
-          "number": 8,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "bark up the wrong tree",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "見当違いのことをする、誤った相手や方法を追う",
-          "explanation": "熟語。"
         },
         {
           "id": "keio-riko-2025-vocab-get-angry",
@@ -1377,46 +2826,6 @@
           "explanation": "語句。"
         },
         {
-          "id": "keio-riko-2025-vocab-miss-the-forest-for-the-trees",
-          "number": 10,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "miss the forest for the trees",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "細部にとらわれ全体を見失う",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-give-it-to-me-straight",
-          "number": 11,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "give it to me straight",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "私にはっきり言う、率直に伝える",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-give-me-the-short-version",
-          "number": 12,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "give me the short version",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "手短に説明する、要約して話す",
-          "explanation": "語句。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-let-me-down-easy",
-          "number": 13,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "let me down easy",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "悪い知らせをやんわり伝える、傷つけないように断る",
-          "explanation": "熟語。"
-        },
-        {
           "id": "keio-riko-2025-vocab-tell-me-honestly",
           "number": 14,
           "kind": "translation",
@@ -1425,56 +2834,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "正直に言う、率直に話す",
           "explanation": "語句。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-water-it-down",
-          "number": 15,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "water it down",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "内容を薄める、調子を弱める",
-          "explanation": "熟語。water down ～ は弱めたり骨抜きにしたりすること。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-throw-caution-to-the-wind",
-          "number": 16,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "throw caution to the wind",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "慎重さを捨てて思い切る、危険を顧みず行動する",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-give-in-to-fate",
-          "number": 17,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "give in to fate",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "運命に屈する、運命に身を任せる",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-sit-on-the-fence",
-          "number": 18,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "sit on the fence",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "どちらにもつかない、態度を決めず中立を保つ",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-take-a-breather",
-          "number": 19,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "take a breather",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "一息つく、少し休む",
-          "explanation": "熟語。"
         },
         {
           "id": "keio-riko-2025-vocab-take-a-risk",
@@ -1657,56 +3016,6 @@
           "explanation": "名詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-peace-of-mind",
-          "number": 38,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "peace of mind",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "安心、心の平穏",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-rush-into-something",
-          "number": 39,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "rush into something",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～に性急に取りかかる、早まって～をする",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-think-something-over",
-          "number": 40,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "think something over",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～をよく考える、熟考する",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-weigh-up-the-pros-and-cons",
-          "number": 41,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "weigh up the pros and cons",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "長所と短所を比較検討する",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-get-in-the-way-of",
-          "number": 42,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "get in the way of",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～の邪魔をする、妨げる",
-          "explanation": "熟語。"
-        },
-        {
           "id": "keio-riko-2025-vocab-come-far",
           "number": 43,
           "kind": "translation",
@@ -1715,36 +3024,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "大きく進歩する、ここまで進んでくる",
           "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-keep-one-s-eye-on-the-prize",
-          "number": 44,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "keep one's eye on the prize",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "目標から目を離さない、目標に集中する",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-be-behind-someone",
-          "number": 45,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "be behind someone",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～を支持する、応援する",
-          "explanation": "熟語。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-dodge",
-          "number": 46,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "dodge",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "避ける、かわす、はぐらかす",
-          "explanation": "動詞。"
         },
         {
           "id": "keio-riko-2025-vocab-drag",
@@ -1815,26 +3094,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "柵、塀",
           "explanation": "名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-breather",
-          "number": 54,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "breather",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "一休み、息抜き",
-          "explanation": "名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-pros-and-cons",
-          "number": 55,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "pros and cons",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "賛否、長所と短所",
-          "explanation": "名詞句。"
         }
       ]
     },
@@ -1894,16 +3153,6 @@
           "explanation": "動詞 shrink の分詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-supersonic",
-          "number": 6,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "supersonic",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "超音速の",
-          "explanation": "形容詞。ultrasonic（超音波の）と異なる。"
-        },
-        {
           "id": "keio-riko-2025-vocab-contradicted",
           "number": 7,
           "kind": "translation",
@@ -1954,16 +3203,6 @@
           "explanation": "動詞 scrutinize の過去分詞。"
         },
         {
-          "id": "keio-riko-2025-vocab-validated",
-          "number": 12,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "validated",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "妥当性が確認された、有効と認められた",
-          "explanation": "動詞 validate の過去分詞。"
-        },
-        {
           "id": "keio-riko-2025-vocab-affect",
           "number": 13,
           "kind": "translation",
@@ -1972,26 +3211,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～に影響する",
           "explanation": "動詞。effect（名詞：効果）と区別。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-augment",
-          "number": 14,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "augment",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "増やす、増大させる",
-          "explanation": "動詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-damp",
-          "number": 15,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "damp",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "湿らせる、弱める；湿った",
-          "explanation": "動詞・形容詞。"
         },
         {
           "id": "keio-riko-2025-vocab-extract",
@@ -2024,66 +3243,6 @@
           "explanation": "動詞・名詞。温室効果では熱を閉じ込める。"
         },
         {
-          "id": "keio-riko-2025-vocab-aeroacoustic",
-          "number": 19,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "aeroacoustic",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "空力音響の、空気の流れによる音に関する",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-electromagnetic",
-          "number": 20,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "electromagnetic",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "電磁気の、電磁的な",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-gravitational",
-          "number": 21,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "gravitational",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "重力の、万有引力の",
-          "explanation": "形容詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-longitudinal",
-          "number": 22,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "longitudinal",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "縦方向の、縦の",
-          "explanation": "形容詞。longitudinal wave は縦波。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-seismic",
-          "number": 23,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "seismic",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "地震の、地震に関する",
-          "explanation": "形容詞。seismic wave は地震波。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-transverse",
-          "number": 24,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "transverse",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "横方向の、横切る",
-          "explanation": "形容詞。transverse wave は横波。"
-        },
-        {
           "id": "keio-riko-2025-vocab-amount",
           "number": 25,
           "kind": "translation",
@@ -2092,16 +3251,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "量、総額",
           "explanation": "名詞。"
-        },
-        {
-          "id": "keio-riko-2025-vocab-dimensions",
-          "number": 26,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "dimensions",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "次元、寸法",
-          "explanation": "名詞 dimension の複数形。物理量の次元は質量・長さ・時間などで表す。"
         },
         {
           "id": "keio-riko-2025-vocab-extent",
@@ -2142,123 +3291,6 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "大きさ、寸法、規格",
           "explanation": "名詞 size の複数形。"
-        }
-      ]
-    },
-    {
-      "id": "s-english-user-vocab-20261219",
-      "title": "追加英単語",
-      "collection": "入試英単語・熟語",
-      "questions": [
-        {
-          "id": "english-user-vocab-pane",
-          "number": 1,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "pane",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "窓ガラス（の1枚）、板ガラス",
-          "explanation": "名詞。a window pane は窓にはめ込まれたガラス1枚。"
-        },
-        {
-          "id": "english-user-vocab-terrestrial",
-          "number": 2,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "terrestrial",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "地球の、陸上の、陸生の",
-          "explanation": "形容詞。terrestrial animals は陸生動物。aquatic（水生の）と対比できる。"
-        },
-        {
-          "id": "english-user-vocab-crust",
-          "number": 3,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "crust",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "外皮、硬い表面、地殻",
-          "explanation": "名詞。the Earth's crust は地殻、bread crust はパンの耳・皮。"
-        },
-        {
-          "id": "english-user-vocab-dichotomy",
-          "number": 4,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "dichotomy",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "二分法、二つの対立・区分",
-          "explanation": "名詞。a dichotomy between theory and practice は理論と実践の二分・対立。"
-        },
-        {
-          "id": "english-user-vocab-segregation",
-          "number": 5,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "segregation",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "分離、隔離（特に人種隔離）",
-          "explanation": "名詞。racial segregation は人種隔離。動詞は segregate（分離する）。"
-        },
-        {
-          "id": "english-user-vocab-exhort",
-          "number": 6,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "exhort",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "～に強く勧める、～を励ます、～に促す",
-          "explanation": "動詞。exhort A to do は A に～するよう強く促す。"
-        },
-        {
-          "id": "english-user-vocab-warfare",
-          "number": 7,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "warfare",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "戦争、戦闘、戦い",
-          "explanation": "名詞。通常不可算。war は個々の戦争も指すが warfare は戦闘行為・戦争の遂行を指すことが多い。"
-        },
-        {
-          "id": "english-user-vocab-aftermath",
-          "number": 8,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "aftermath",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "（災害・戦争などの）余波、後に生じる影響",
-          "explanation": "名詞。in the aftermath of ～ は～の直後・余波の中で。"
-        },
-        {
-          "id": "english-user-vocab-chamber",
-          "number": 9,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "chamber",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "部屋、室、（議会の）議院、（心臓などの）腔",
-          "explanation": "名詞。the upper chamber は上院、a heart chamber は心腔。"
-        },
-        {
-          "id": "english-user-vocab-erratically",
-          "number": 10,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "erratically",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "不規則に、むらがあって、予測不能に",
-          "explanation": "副詞。形容詞 erratic は不規則な、予測しにくい。"
-        },
-        {
-          "id": "english-user-vocab-cardiac",
-          "number": 11,
-          "kind": "translation",
-          "language": "en",
-          "prompt": "cardiac",
-          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
-          "sampleAnswer": "心臓の、心臓病に関する",
-          "explanation": "形容詞。cardiac muscle は心筋、cardiac arrest は心停止。"
         }
       ]
     }
