@@ -2235,7 +2235,8 @@ function showQuiz(moveFocus) {
     const premise = renderChoiceMaterial(question.choicePractice) || el('p',readableSeikeiText(question.choicePractice.context));
     premise.lang = 'ja';
     if(premise.tagName==='P')premise.style.whiteSpace = 'pre-line';
-    card.append(premise);
+    card.append(el('p','原題の資料・設問','muted'),premise);
+    if(!question.matching)card.append(el('p','今回判定する記述','muted'));
   }
   if (question.integral) {
     card.append(formula(question,0,el));
@@ -2399,7 +2400,7 @@ async function showArchivedRound(path,moveFocus) {
       const i=Number(which),item=items[i],q=item.question;
       const review=panel(el('p',(i+1)+' / '+items.length+'問 · '+mark(item),'muted'),
         el('p',item.section || ''),el('p',q.instruction||'','muted'));
-      if(q.choicePractice?.context) review.append(renderChoiceMaterial(q.choicePractice)||el('p',readableSeikeiText(q.choicePractice.context),'seikei-readable'));
+      if(q.choicePractice?.context) {review.append(el('p','原題の資料・設問','muted'),renderChoiceMaterial(q.choicePractice)||el('p',readableSeikeiText(q.choicePractice.context),'seikei-readable'));if(!q.matching)review.append(el('p','今回判定する記述','muted'));}
       for(const condition of q.conditions ?? []) review.append(el('p',condition));
       review.append(el('h2',q.choicePractice?.statement ?? q.prompt,'prompt'));
       if(q.example) review.append(el('p',q.example));
@@ -2712,7 +2713,7 @@ async function initialize() {
             const { sections: practice } = await response.json();
             if (Array.isArray(practice)){
               const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
-              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=1'),optional('./politics-economics-review-refs.json?v=1')]);loaded.push(...prepareChoiceSections(practice,pack,refs));}
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=2'),optional('./politics-economics-review-refs.json?v=1')]);loaded.push(...prepareChoiceSections(practice,pack,refs));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
