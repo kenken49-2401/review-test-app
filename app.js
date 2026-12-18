@@ -2713,7 +2713,7 @@ async function initialize() {
             const { sections: practice } = await response.json();
             if (Array.isArray(practice)){
               const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
-              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=2'),optional('./politics-economics-review-refs.json?v=1')]);loaded.push(...prepareChoiceSections(practice,pack,refs));}
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=3'),optional('./politics-economics-review-refs.json?v=1')]);loaded.push(...prepareChoiceSections(practice,pack,refs));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
