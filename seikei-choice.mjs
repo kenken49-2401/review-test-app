@@ -3,7 +3,7 @@ function fingerprint(q){let h=2166136261;for(const c of q.prompt+'\n'+(q.choiceP
 export function prepareChoiceSections(sections,pack={},refs={}){return sections.map(s=>({...s,questions:mergeSeikeiCombinations(s.questions.map(q=>{const names=new Set();for(const r of refs.refs?.[q.id]??[]){const t=refs.sections?.[r.section]?.title;if(t)names.add('第'+r.section+'節「'+t+'」'+(r.heading?' › '+r.heading:''));}const v=pack.variants?.[q.id];return {...q,reviewRefs:[...names],...(v?.prompt&&v.explanation&&v.answer===1-q.answer&&v.base===fingerprint(q)?{choiceVariant:v}:{})};}))}));}
 export function choosePractice(q,alt){const b=q.originalQuestion??q,v=b.choiceVariant;if(!alt||!v)return b;return {...b,label:v.prompt,prompt:v.prompt,answer:v.answer,explanation:v.explanation,choicePractice:{...b.choicePractice,statement:v.prompt,context:v.context??b.choicePractice.context},originalQuestion:b};}
 export function readableSeikeiText(raw=''){const s=String(raw),tag='(?:[A-FＡ-Ｆア-オ①-⑥]|米国|米国政府|英国|フランス|日本|ドイツ|中国|ロシア|スウェーデン|韓国|カナダ|イタリア|アメリカ)',head=new RegExp(tag+'[＝：:]','gu');let t=(s.match(head)??[]).length>1?s.replace(new RegExp('([、。／/]\\s*)(?='+tag+'[＝：:])','gu'),'$1\n'):s;return t.split('\n').map(l=>{if(l.length<95)return l;let out='',line='',d=0;for(const ch of l){line+=ch;if('「『（('.includes(ch))d++;if('」』）)'.includes(ch))d=Math.max(0,d-1);if(ch==='。'&&!d&&line.length>=42){out+=line+'\n';line='';}}return(out+line).trimEnd();}).join('\n');}
-export function seikeiFeedback(q,r,correct,el){const wrap=el('div');if(q.matching){const ul=el('ul',null,'matching-feedback');for(const [i,f]of q.answerFields.entries()){const selected=Array.isArray(r)?r[i]:null,ok=selected===f.answer;const li=el('li',f.label+'｜正答：'+f.answer+'。'+(!ok&&selected?'あなたの解答：'+selected+'。':'')+withSeikeiYear(f.why,q));li.dataset.result=ok?'correct':'wrong';ul.append(li);}wrap.append(ul);}if(q.reviewRefs?.length){const aside=el('aside',null,'choice-review-refs'),ul=el('ul');ul.append(...q.reviewRefs.map(x=>el('li',x)));aside.append(el('strong',correct?'「公共・政経まとめ」の関連箇所':'「公共・政経まとめ」で復習'),ul);wrap.append(aside);}return wrap;}
+export function seikeiFeedback(q,r,correct,el){const wrap=el('div');if(q.matching){const ul=el('ul',null,'matching-feedback');for(const [i,f]of q.answerFields.entries()){const selected=Array.isArray(r)?r[i]:null,ok=selected===f.answer;const li=el('li',f.label+'｜正答：'+f.answer+'。'+(!ok&&selected?'あなたの解答：'+selected+'。':'')+withSeikeiYear(f.why,q));li.dataset.result=ok?'correct':'wrong';ul.append(li);}wrap.append(ul);}if(q.choicePractice?.id===diversificationId)wrap.append(diversificationContrast(el));if(q.reviewRefs?.length){const aside=el('aside',null,'choice-review-refs'),ul=el('ul');ul.append(...q.reviewRefs.map(x=>el('li',x)));aside.append(el('strong',correct?'「公共・政経まとめ」の関連箇所':'「公共・政経まとめ」で復習'),ul);wrap.append(aside);}return wrap;}
 
 export function seikeiExamYear(q){return /^s-center-seikei-(19\d{2}|20\d{2})-(?:main|follow)-q\d+/.exec(q?.choicePractice?.id??q?.id??'')?.[1]??null;}
 export function withSeikeiYear(raw,q){
@@ -18,6 +18,73 @@ export function withSeikeiYear(raw,q){
 // Display only. Never rewrite the stored statement, variant key, or answer.
 const judicialReviewFamilies=/^s-center-seikei-(?:2020-main-q28|2014-main-q29)-tf-[1-4]$/;
 const tailQuestion=/[か][。？?](?:[（(][^）)]+[）)])?$/;
+const diversificationId='s-center-seikei-2019-follow-q14';
+const coveredAlternate=/^s-center-seikei-(?:2019-(?:follow-q(?:14|18)|main-q29)|2018-main-q31|2012-follow-q13|2010-main-q32|2017-follow-q31)(?:-tf-[1-4])$/;
+const diversificationCases=[
+ '不振事業をB社に分け、A社から完全に切り離す',
+ '増えた資産の管理と運用だけをC社に委託する',
+ 'D社を買収し、その技術を既存製品の品質向上だけに使う',
+ 'E社を吸収合併し、基幹事業を続けながらその技術で別の成長事業を立ち上げる',
+];
+
+function diversificationContrast(el){
+ const box=el('aside',null,'seikei-diversification-contrast');
+ box.style.cssText='border:1px solid var(--line);border-radius:8px;padding:.65rem .8rem;margin:.7rem 0';
+ const list=el('dl');list.style.cssText='display:grid;gap:.4rem;margin:.45rem 0 0';
+ for(const [name,reason] of [
+  ['既存の製品を改良','同じ事業分野を強化する。事業分野は増えない。'],
+  ['別の事業を新設','従来の事業を続けながら新分野に進出する。事業分野が増える。']
+ ]){
+  const row=el('div');row.style.cssText='padding:.35rem .55rem;background:var(--paper);border-radius:6px';
+  const title=el('dt',name),detail=el('dd',reason);title.style.fontWeight='700';detail.style.margin='0';
+  row.append(title,detail);list.append(row);
+ }
+ box.append(el('strong','買収・合併そのものではなく、その後の事業を見る'),list);
+ return box;
+}
+
+const emptyCheck=/^(?:(?:この|次の|以下の|各|上記の|いずれの)?(?:記述|文|説明|判断|読み取り|候補|選択肢)(?:そのもの)?(?:は|が|を)?[、, ]*)?(?:(?:このとき|この場面で)[、, ]*)?(?:正しい(?:記述|文|説明)?|適切(?:な(?:記述|文|説明))?|妥当(?:な(?:記述|文|説明))?)$/u;
+function neutralSeikeiContext(context,statement,isAlternate){
+ const pieces=context.split(/(?<=。)(?=[^）)」』])/u).map(s=>s.trim()).filter(Boolean);
+ const topics=[],info=[];
+ for(const part of pieces){
+  if(!tailQuestion.test(part)){info.push(part);continue;}
+  // 「X・YはAとBのいずれか」は範囲を指定する文。設問ではない。
+  if(/いずれか[。？?]$/u.test(part)){info.push(part.replace(/いずれか[。？?]$/u,'いずれかとする。'));continue;}
+  let base=part.replace(/か[。？?](?:[（(][^）)]+[）)])?$/u,'').trim();
+  if(!base||emptyCheck.test(base))continue;
+  // Keep numeric or conditional inputs separately from the old instruction.
+  base=base.replace(/^(GDPが[\d,]+)なら[、,](.*)$/u,(_,value,rest)=>{
+   info.push(value.replace('が','は')+'とする。');
+   return rest;
+  });
+  if(/^(?:示された|次の|この)(?:記述|説明|数値|額).*は正しい$/u.test(base))continue;
+  const generic=/^(.*?)(?:について|に関して)[、, ]*(?:(?:この|次の|各)?(?:記述|文|説明)(?:そのもの)?[はが])?(?:(?:正しい|適切)(?:な(?:記述|説明))?)$/u.exec(base);
+  let topic=(generic?.[1]??base)
+   .replace(/^(民法)は何法に属する$/u,'$1の法分野')
+   .replace(/^また、(.*)は、民法を理解するどんな手掛かりになる$/u,'民法を理解する背景：$1')
+   .replace(/(?:の説明として|について|に関する説明は)[、, ]*([^。]*?出題(?:の)?(?:時点|当時|時)|\d{4}年(?:の)?時点)(?:の制度)?(?:で|に|の日本を踏まえて|に照らして)?正しい$/u,'（$1）')
+   .replace(/(?:について|に関して)[、, ]*(?:(?:この|次の|各)?(?:記述|文|説明)(?:そのもの)?[はが])?(?:正しい|適切な|適切|妥当な|妥当)(?:説明|記述)?$/u,'')
+   .replace(/(?:として|について|に関して)[、, ]*$/u,'')
+   .replace(/(?:[はが](?:正しく|適切に)述べられている|[はが](?:正しい|適切)|として(?:、)?(?:正しい記述|正しい説明|正しい|適切)|に照らして正しい|に合う|に当てはまる)$/u,'')
+   .replace(/(?:は正しく対応している|は対応している|は合っている)$/u,'の対応')
+   .replace(/を(?:正しく)?(?:対応させている|結びつけている)$/u,'の対応')
+   .replace(/を(?:正しく)?説明している$/u,'')
+   .replace(/^日本国憲法に、その内容が明文で規定されている$/u,'日本国憲法の明文規定')
+   .replace(/^次の特徴は(.*)$/u,'$1')
+   .replace(/^次の事例では、(.*)が生じている$/u,'$1の該当性')
+   .replace(/(?:[はが](?:どれ|どこ|何|どういう仕組み)(?:だった|である)?|(?:を|が)指す|になっている|といえる|と結び付けてよい)$/u,'')
+   .replace(/^(?:この|次の|各)(?:記述|文|説明|候補)(?:は|が)[、, ]*/u,'')
+   .replace(/(?:において|のうち|として|について|に関して)[、, ]*$/u,'')
+   .replace(/[、, ]+$/u,'').trim();
+  // Only discard a clean topical question when the whole topic is already
+  // named by the graded proposition. Dates, data and actual scenarios stay.
+  if(!topic||emptyCheck.test(topic))continue;
+  if(isAlternate&&!/[\d０-９]/u.test(topic)&&String(statement).includes(topic))continue;
+  topics.push('観点：'+topic);
+ }
+ return [...info,...topics].join('\n');
+}
 export function seikeiDisplayedQuestion(q,isAlternate=Boolean(q?.originalQuestion?.choiceVariant)){
  const cp=q?.choicePractice;
  const statement=cp?.statement??q?.prompt;
@@ -29,29 +96,14 @@ export function seikeiDisplayedQuestion(q,isAlternate=Boolean(q?.originalQuestio
  if(judicialReviewFamilies.test(q.id)){
   return {statement:isAlternate?statement:'「'+statement.replace(/[。．]$/,'')+'」は、裁判所が違憲審査権を積極的に行使すべきだという立場を支える根拠である。',context:'',trueFalse:true};
  }
- if(!isAlternate||!tailQuestion.test(context)){
-  return {statement,context,label:'判定に使う前提・資料',trueFalse:true};
+ if(cp.id===diversificationId){
+  const action=diversificationCases[Number(cp.index)-1]??statement.replace(/[。．]$/u,'');
+  return {statement:isAlternate?statement:'A社が'+action+'ことは、自社の事業分野を増やす再編（多角化）に当たる。',
+   context:isAlternate?'':'A社は既存の基幹事業を中心に複数の事業を行っている。',
+   label:'判定に使う前提・資料',trueFalse:true};
  }
- // Keep a scenario or data, not a trailing instruction about what to select.
- // Only split after a sentence boundary; content in a single mixed sentence
- // remains as scope unless it is a known standalone instruction.
- const parts=context.split(/(?<=。)(?=[^）)])/u).map(p=>p.trim()).filter(Boolean);
- let final=parts.at(-1);
- const standalone=/^(?:この(?:資料|図|とき|ケース)(?:から|の)?|ここから|資料の|上記の|次の(?:記述|文)|各(?:説明|記述|文)|文(?:そのもの)?|判断(?:の組合せ)?|(?:実際の)?(?:取引量|成立数量)|記述|読み取り|説明|輸出量と輸出額|円換算売上の増減|最初の預金を除く、新たな預金の増加額|\d{4}年の実質成長率|.*に当たる行)/u;
- // A number or qualification in the tail may be real data, so only remove
- // recognized instruction clauses that contain no inline data values.
- if(parts.length>1&&tailQuestion.test(final)&&standalone.test(final)&&(!/\d/.test(final)||/^\d{4}年の実質成長率として正しいか。$/.test(final))){
-  parts.pop();
- }else if(final){
-  const neutral=final.replace(/(?:に照らして[、,]?(?:次の記述は)?正しい|として正しい|として適切|の説明は正しい|に(?:直接)?当たる|の根拠になる|を支える根拠|に該当する|を説明したもの)か[。？?]/u,'について。');
-  if(final!==neutral)parts[parts.length-1]=neutral;
- }
- // If a clause still asks the old question, keep access to it without
- // competing with the current statement. Do not silently discard its facts.
- const references=[];
- while(tailQuestion.test(parts.at(-1)??''))references.unshift(parts.pop());
- const reference=references.join('\n')||null;
- return {statement,context:parts.join('\n'),reference,label:'判定に使う前提・資料',trueFalse:true};
+ const premise=isAlternate&&coveredAlternate.test(q.id)?'':neutralSeikeiContext(context,statement,isAlternate);
+ return {statement,context:premise,label:'判定に使う前提・資料',trueFalse:true};
 }
 
 const ordinalFamilies = {
