@@ -33,7 +33,7 @@ const filters = [
   ['review', '前回不正解・要復習'],
   ['ever-missed', '一度でも不正解'],
   ['low', '正答率が低い'],
-  ['unseen', '未回答'],
+  ['unseen', '未回答のみ'],
 ];
 const instructions = {
   'true-false': '記述が正しいか誤りかを選んでください。',
@@ -1040,6 +1040,7 @@ function syncSettingsPanel() {
 
 function openSection(section) {
   const { questions, title } = section;
+  const unanswered = questions.filter(question => count(question).attempts === 0);
   const lastMissed = questions.filter(question => {
     const { attempts, lastCorrect, review } = count(question);
     return attempts === 0 || lastCorrect === false || !!review?.marked;
@@ -1080,6 +1081,7 @@ function openSection(section) {
   dialog.append(
     practiceOption('前回不正解・未回答・要復習', lastMissed, lastMissed.length ? 'primary' : 'secondary'),
     practiceOption('一度以上不正解・未回答・要復習', everMissed, 'secondary'),
+    practiceOption('未回答のみ', unanswered, 'secondary'),
     practiceOption('すべて', questions, lastMissed.length ? 'secondary' : 'primary'),
     button('戻る', () => dialog.close(), 'secondary'));
   dialog.addEventListener('close', () => dialog.remove(), { once: true });
