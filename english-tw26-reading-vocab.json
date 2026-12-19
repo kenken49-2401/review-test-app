@@ -1,0 +1,1151 @@
+{
+  "sections": [
+    {
+      "id": "s-tw26-reading-vocab-20261219",
+      "title": "英語テストゼミ 2026｜意味確認",
+      "collection": "入試英単語・熟語",
+      "questions": [
+        {
+          "id": "tw26-reading-vocab-put-oneself-in-another-person-s-shoes",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "put oneself in another person's shoes",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "相手の立場に立って考える",
+          "explanation": "同じ靴で同じ道を歩くイメージ。\n\n用例：Put yourself in my shoes before you judge.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-weed-out",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "weed out",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "望ましくないものを取り除く、淘汰する",
+          "explanation": "weed は雑草。選別して外に出す out が続く。\n\n用例：The editor weeded out repeated examples.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-keep-tabs-on",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "keep tabs on",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～の動向を継続して把握する",
+          "explanation": "一度見るのではなく、その後も追い続ける。\n\n用例：We keep tabs on changes in river levels.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-neurological",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "neurological",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "神経系に関する、神経学的な",
+          "explanation": "neuro- は神経を表す。psychological（心理的な）とは別。\n\n用例：The doctor checked for neurological symptoms.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-chidingly",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "chidingly",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "たしなめるように、小言を言うように",
+          "explanation": "chide（たしなめる）から。言葉に責めるような響きがある。\n\n用例：“You promised,” she said chidingly.\n出典：英語テストゼミ・「子どもの作品への助言」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-credence",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "credence",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "話・説を真実だと認めること、信用",
+          "explanation": "give credence to は、話を信じる、またはその信憑性を高めること。\n\n用例：The new evidence lent credence to her account.\n出典：英語テストゼミ・「店選び・迷信と判断」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-accommodating",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "accommodating",
+          "instruction": "文脈：店員・接客を形容。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "人の都合や希望に快く応じる",
+          "explanation": "宿泊施設ではなく、ここではサービスの融通が利くという評価。\n\n用例：The staff were accommodating when we asked to change seats.\n出典：英語テストゼミ・「店選び・迷信と判断」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-touchstone",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "touchstone",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "物事の性質を見極める基準、試金石",
+          "explanation": "もとは金の純度を調べる石。比喩では判断のよりどころ。\n\n用例：Trust is a touchstone of a good partnership.\n出典：英語テストゼミ・「夫婦の習慣と安心感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-telltale",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "telltale",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "隠れた事実を示す、真相を物語る",
+          "explanation": "tell a tale のように、物や跡が真相を語る。\n\n用例：The telltale footprints gave him away.\n出典：英語テストゼミ・「夫婦の習慣と安心感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-bring-home-to-someone",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "bring home to someone",
+          "instruction": "文脈：事実を目的語に取る表現。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "～を人に痛感させる、実感させる",
+          "explanation": "bring home の目的語は認識させたい事実。持ち帰る意味ではない。\n\n用例：The empty shelves brought home to us how severe the shortage was.\n出典：英語テストゼミ・「夫婦の習慣と安心感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-flannel",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "flannel",
+          "instruction": "文脈：衣服の素材。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "フランネル、柔らかな起毛地",
+          "explanation": "衣服の素材を指す名詞。a flannel shirt はその生地のシャツ。\n\n用例：She chose soft flannel for the lining.\n出典：英語テストゼミ・「夫婦の習慣と安心感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-oblivious-to",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "oblivious to",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "周囲のことにまるで気づかない",
+          "explanation": "気づいていて無視した、とは限らない。対象には to を使う。\n\n用例：He read on, oblivious to the noise.\n出典：英語テストゼミ・「集団と公共のマナー」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-wantonly",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "wantonly",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "節度なく、好き勝手に",
+          "explanation": "wanton（無軌道な）＋ -ly。want の副詞ではない。\n\n用例：The hikers were told not to damage the plants wantonly.\n出典：英語テストゼミ・「集団と公共のマナー」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-shed-one-s-inhibitions",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "shed one's inhibitions",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "遠慮や自制を振り払う",
+          "explanation": "shed は脱いで手放すイメージ。inhibitions は行動にブレーキをかけるもの。\n\n用例：The shy actor shed her inhibitions on stage.\n出典：英語テストゼミ・「集団と公共のマナー」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-sustenance",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "sustenance",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "生命を支える栄養、糧",
+          "explanation": "sustain（支える、生き続けさせる）と結びつける。\n\n用例：Insects provide sustenance for the chicks.\n出典：英語テストゼミ・「植物とその生育環境」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-nook",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "nook",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "奥まった小さな場所、片隅",
+          "explanation": "開けた場所でなく、少し引っ込んだ一角。\n\n用例：A fern grew in a shady nook.\n出典：英語テストゼミ・「植物とその生育環境」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-utilities",
+          "number": 17,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "utilities",
+          "instruction": "文脈：賃貸契約の話。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "水道・電気・ガスなどの公共サービス",
+          "explanation": "賃貸の文脈では水道光熱費を含意する。utility の「有用性」ではない。\n\n用例：The rent includes utilities.\n出典：英語テストゼミ・「住まいと共同生活」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-stethoscope",
+          "number": 18,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "stethoscope",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "聴診器",
+          "explanation": "-scope は観察する器具の名に現れる。これは体内の音を聴く器具。\n\n用例：The vet listened through a stethoscope.\n出典：英語テストゼミ・「経験と一般化」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-openhanded",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "openhanded",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "気前のよい、物惜しみしない",
+          "explanation": "open ＋ hand。握りしめず手を開いて分け与えるイメージ。\n\n用例：An openhanded donor paid for the repairs.\n出典：英語テストゼミ・「震災後の寄付」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-chip-in",
+          "number": 20,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "chip in",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "皆でお金を出し合う",
+          "explanation": "寄付の文脈。「口を挟む」という別の意味もある。\n\n用例：We each chipped in five dollars for the gift.\n出典：英語テストゼミ・「震災後の寄付」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-alterations",
+          "number": 21,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "alterations",
+          "instruction": "文脈：衣料店の料金。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "衣服の寸法直し、仕立て直し",
+          "explanation": "alter（変更する）に由来。衣料店で料金の話ならこの意味。\n\n用例：The tailor charges extra for alterations.\n出典：英語テストゼミ・「母と衣料店での出来事」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-soap-opera",
+          "number": 22,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "soap opera",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "連続ドラマ、特に人間関係を描くメロドラマ",
+          "explanation": "opera とあっても、歌で演じる舞台作品ではない。\n\n用例：The plot of the soap opera continued the next day.\n出典：英語テストゼミ・「小説が果たす役割」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-lavish-a-upon-b",
+          "number": 23,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "lavish A upon B",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "AをBに惜しみなく与える",
+          "explanation": "lavish はここでは動詞。与えるものが先、相手は upon/on の後。\n\n用例：They lavished praise upon the young pianist.\n出典：英語テストゼミ・「異国の文学を読むこと」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-pancreas",
+          "number": 24,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "pancreas",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "膵臓",
+          "explanation": "形容詞は pancreatic。インスリンを産生する臓器。\n\n用例：The diagram shows the position of the pancreas.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-hyperglycaemia",
+          "number": 25,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "hyperglycaemia",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "高血糖",
+          "explanation": "hyper- は過剰、glyc- は糖、-aemia は血液の状態。米綴りは hyperglycemia。\n\n用例：The chart distinguishes hyperglycaemia from low blood sugar.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-autoimmune",
+          "number": 26,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "autoimmune",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "自己免疫の",
+          "explanation": "auto- は「自己」。免疫系が自分の体の成分を攻撃することに関する。\n\n用例：The course includes a chapter on autoimmune disorders.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-measles",
+          "number": 27,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "measles",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "麻疹（はしか）",
+          "explanation": "語尾に -s があるが、一つの病気の名。\n\n用例：Measles is the subject of the next chapter.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-mumps",
+          "number": 28,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "mumps",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "流行性耳下腺炎、おたふくかぜ",
+          "explanation": "measles（はしか）とは別の病名。語尾が -s でも一つの病気。\n\n用例：The index lists mumps under viral illnesses.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-wasting",
+          "number": 29,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "wasting",
+          "instruction": "文脈：筋肉の変化。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "筋肉などの萎縮、消耗",
+          "explanation": "waste away は「やせ衰える」。食物の浪費ではない。\n\n用例：The report described muscle wasting.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-juvenile-onset",
+          "number": 30,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "juvenile-onset",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "若年発症の",
+          "explanation": "juvenile（若年の）＋ onset（発症）。病名中で発症時期を示す。\n\n用例：The glossary explains the label juvenile-onset.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-manufacture",
+          "number": 31,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "manufacture",
+          "instruction": "文脈：細胞を主語とする動詞。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "細胞などが物質を作り出す、産生する",
+          "explanation": "工場での製造から、細胞が物質を作る比喩的用法へ。\n\n用例：These cells manufacture a protein.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-insulin-resistant",
+          "number": 32,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "insulin-resistant",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "インスリンに反応しにくい、インスリン抵抗性の",
+          "explanation": "resistant はここではホルモンの作用に反応しにくいことを表す。\n\n用例：The paper compares insulin-resistant cells with normal cells.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-token",
+          "number": 33,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "token",
+          "instruction": "文脈：語を数えるとき。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "言語学で、語を出現のたびに数えた一件、延べ語",
+          "explanation": "同じ語が二度出れば二つの token。「種類」を数える type と区別。\n\n用例：In “go, go now,” there are three tokens.\n出典：英語テストゼミ・「語をどう数えるか」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-type",
+          "number": 34,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "type",
+          "instruction": "文脈：語を数えるとき。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "言語学で、重複を除いた語の種類、異なり語",
+          "explanation": "token が出現回数を数えるのに対し、type は同じ語形をまとめる。\n\n用例：“Yes, yes, no” contains two types.\n出典：英語テストゼミ・「語をどう数えるか」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-sight-vocabulary",
+          "number": 35,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "sight vocabulary",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一目で素早く認識できる語の集まり",
+          "explanation": "sight は見た時点でわかること。推測してやっと読める語とは異なる。\n\n用例：Common signs helped build her sight vocabulary.\n出典：英語テストゼミ・「語をどう数えるか」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-common-denominator",
+          "number": 36,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "common denominator",
+          "instruction": "文脈：ものの価値を比べる文脈。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "異なるものの共通項、共通の基準",
+          "explanation": "数学では共通分母。比較・文化の文章では比喩として読む。\n\n用例：Curiosity was the common denominator among these projects.\n出典：英語テストゼミ・「異文化と比較の尺度」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-incommensurable",
+          "number": 37,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "incommensurable",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "共通の尺度では比較できない",
+          "explanation": "単に違うのでなく、一つの物差しで測れないこと。\n\n用例：The two surveys used incommensurable measures of success.\n出典：英語テストゼミ・「異文化と比較の尺度」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-unidimensional",
+          "number": 38,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "unidimensional",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一次元の、一つの尺度だけに基づく",
+          "explanation": "uni- は「一」、dimension は「次元」。\n\n用例：A single score gives a unidimensional picture of progress.\n出典：英語テストゼミ・「異文化と比較の尺度」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-vernacular",
+          "number": 39,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "vernacular",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "その土地の人々が日常使う言葉、現地語",
+          "explanation": "公用語や学術語と対比される。単に「外国の」の意ではない。\n\n用例：The announcement was repeated in the local vernacular.\n出典：英語テストゼミ・「国語・公用語の選択」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-rallying-point",
+          "number": 40,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "rallying point",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "人々を団結させる象徴・よりどころ",
+          "explanation": "rally は人々を共通の目的に結集させること。物理的な集合場所に限らない。\n\n用例：The old flag became a rallying point for the movement.\n出典：英語テストゼミ・「国語・公用語の選択」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-nationhood",
+          "number": 41,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "nationhood",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一つの国民・国家として成り立つこと",
+          "explanation": "nation ＋ -hood（状態・身分）。国籍 nationality とは違う。\n\n用例：The author traces the island's path to nationhood.\n出典：英語テストゼミ・「国語・公用語の選択」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-semigovernmental",
+          "number": 42,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "semigovernmental",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "半官半民の、政府が部分的に関与する",
+          "explanation": "semi- は「半ば」。組織の性質を説明する語。\n\n用例：The survey was issued by a semigovernmental body.\n出典：英語テストゼミ・「就業と家計」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-undernourished",
+          "number": 43,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "undernourished",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "栄養不足の、必要な栄養を得ていない",
+          "explanation": "under-（不足）＋ nourished（養われた）。単に細身ということではない。\n\n用例：The survey counted undernourished children in the district.\n出典：英語テストゼミ・「世界の食料事情」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-ice-core",
+          "number": 44,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "ice core",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "氷床を柱状に掘り抜いた試料、氷床コア",
+          "explanation": "core はここでは「中心」ではなく、深い層を順に含む柱状試料。\n\n用例：An ice core preserves traces of ancient air.\n出典：英語テストゼミ・「氷床に記録された気候変動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-bubonic-plague",
+          "number": 45,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "bubonic plague",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "腺ペスト",
+          "explanation": "plague はここでは災難一般でなく、ペストという病気。\n\n用例：The museum describes a medieval outbreak of bubonic plague.\n出典：英語テストゼミ・「氷床に記録された気候変動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-regrowth",
+          "number": 46,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "regrowth",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "いったん失われたものが再び生えること、再生",
+          "explanation": "re-（再び）＋ growth。森林なら木々が再び育つこと。\n\n用例：The photo shows forest regrowth after the storm.\n出典：英語テストゼミ・「氷床に記録された気候変動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-antiquity",
+          "number": 47,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "antiquity",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "大昔、古代",
+          "explanation": "antique（古い時代の）と同語族。複数形 antiquities は古代の遺物にもなる。\n\n用例：The custom can be traced back to antiquity.\n出典：英語テストゼミ・「地震をめぐる古代の考え」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-agribusiness",
+          "number": 48,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "agribusiness",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "農業関連産業、企業的農業",
+          "explanation": "agri-（農業）＋ business。生産だけでなく加工・流通も含み得る。\n\n用例：The region depends on agribusiness for employment.\n出典：英語テストゼミ・「現代農業のあり方」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-satrap",
+          "number": 49,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "satrap",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "古代ペルシャの州の総督",
+          "explanation": "王そのものではなく、帝国内の一地方の統治者。\n\n用例：A satrap governed the province on behalf of the king.\n出典：英語テストゼミ・「歴史上の帝国を比較する」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-polity",
+          "number": 50,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "polity",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "政治的に組織された共同体、政体",
+          "explanation": "policy（政策）ではなく、統治の単位となる集団や組織。\n\n用例：The island developed into an independent polity.\n出典：英語テストゼミ・「歴史上の帝国を比較する」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-subject",
+          "number": 51,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "subject",
+          "instruction": "文脈：帝国の統治。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "君主・国家の支配を受ける人、臣民",
+          "explanation": "主題ではなく、ruler と対をなす、統治される側の人。\n\n用例：The ruler demanded taxes from his subjects.\n出典：英語テストゼミ・「歴史上の帝国を比較する」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-flower",
+          "number": 52,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "flower",
+          "instruction": "文脈：文明を主語とする動詞。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "文化・文明などが花開く、隆盛を迎える",
+          "explanation": "名詞は「花」だが、ここでは繁栄するという比喩的な動詞。\n\n用例：Poetry flowered during the long peace.\n出典：英語テストゼミ・「歴史上の帝国を比較する」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-the-raj",
+          "number": 53,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "the Raj",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "英国のインド統治、英領インド時代",
+          "explanation": "歴史上の特定の支配を指し、ふつう定冠詞と大文字を使う。\n\n用例：The book examines railways under the Raj.\n出典：英語テストゼミ・「歴史上の帝国を比較する」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-per-capita",
+          "number": 54,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "per capita",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一人当たりの、一人当たりで",
+          "explanation": "集団全体の総量ではなく人口で割った量。所得などの比較に使う。\n\n用例：Water use per capita fell last year.\n出典：英語テストゼミ・「食料供給と所得」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-bumper",
+          "number": 55,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "bumper",
+          "instruction": "文脈：作物の収穫を形容。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "作物の収穫が並外れて多い、豊作の",
+          "explanation": "車の部品ではなく、収穫量を形容する語。\n\n用例：The orchard produced a bumper crop.\n出典：英語テストゼミ・「食料供給と所得」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-granary",
+          "number": 56,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "granary",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "穀物倉、穀物を貯蔵する建物",
+          "explanation": "grain（穀物）と結びつける。複数形は granaries。\n\n用例：The grain was taken to a dry granary.\n出典：英語テストゼミ・「食料供給と所得」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-herbicide",
+          "number": 57,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "herbicide",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "除草剤",
+          "explanation": "herb（草本）に関わる語で、-cide は殺すもの。insecticide（殺虫剤）と区別。\n\n用例：The gardener removed the weeds without herbicide.\n出典：英語テストゼミ・「食料供給と所得」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-prune",
+          "number": 58,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "prune",
+          "instruction": "文脈：木を目的語に取る動詞。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "枝などを剪定する、刈り込む",
+          "explanation": "木の成長のために不要な枝を切る。名詞 prune「干しスモモ」と区別。\n\n用例：We prune the apple tree in winter.\n出典：英語テストゼミ・「庭づくりと時間」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-subversive",
+          "number": 59,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "subversive",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "既存の秩序・価値観を揺さぶる",
+          "explanation": "subvert（覆す）の形容詞。ここでは速さ重視の価値観への挑戦。\n\n用例：The poem had a quietly subversive message.\n出典：英語テストゼミ・「庭づくりと時間」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-shoddy",
+          "number": 60,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "shoddy",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "作りが粗悪な、質が低い",
+          "explanation": "製品や仕事の仕上がりが安っぽく雑だという否定的な評価。\n\n用例：The handle broke because of shoddy workmanship.\n出典：英語テストゼミ・「アーツ・アンド・クラフツ運動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-vernacular-architecture",
+          "number": 61,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "vernacular architecture",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "土地の風土・材料や伝統に根ざした建築",
+          "explanation": "vernacular はここでは言語でなく、その土地ならではの様式を指す。\n\n用例：The log cabins are examples of vernacular architecture.\n出典：英語テストゼミ・「アーツ・アンド・クラフツ運動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-hands-on",
+          "number": 62,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "hands-on",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "自分で実際に体験する、実地の",
+          "explanation": "知識を聞くだけでなく、文字通り手を使って取り組むイメージ。\n\n用例：The workshop offers hands-on training.\n出典：英語テストゼミ・「海外でのビジネス学習」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-scale",
+          "number": 63,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "scale",
+          "instruction": "文脈：音楽の練習。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（音楽の）音階",
+          "explanation": "重さを量る道具ではない。音楽家が順番に音を並べて弾く練習のこと。\n\n用例：The pianist played a scale with her left hand.\n出典：英語テストゼミ・「学習環境と記憶」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-frock",
+          "number": 64,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "frock",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（とくに女性や子どもの）ワンピース、ドレス",
+          "explanation": "服一般でなく、上下が一続きになった服を指す。\n\n用例：The child wore a cotton frock.\n出典：英語テストゼミ・「子どもの好奇心と職業」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-orthopaedic-surgeon",
+          "number": 65,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "orthopaedic surgeon",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "整形外科医",
+          "explanation": "orthopaedic は骨・関節など運動器に関する語。米綴りは orthopedic。\n\n用例：An orthopaedic surgeon examined his knee.\n出典：英語テストゼミ・「子どもの好奇心と職業」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-patronage",
+          "number": 66,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "patronage",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（芸術家への）注文・資金援助、後援",
+          "explanation": "patron は活動を支える後援者。美術作品の注文にも資金面で支える役割がある。\n\n用例：The workshop depended on royal patronage.\n出典：英語テストゼミ・「ルネサンス美術への需要」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-canon",
+          "number": 67,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "canon",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（芸術・様式などの）規範、基準",
+          "explanation": "ここでは作品の良し悪しを左右する決まり。cannon（大砲）とは別語。\n\n用例：The painter challenged the prevailing canons of beauty.\n出典：英語テストゼミ・「ルネサンス美術への需要」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-ecclesiastical",
+          "number": 68,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "ecclesiastical",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "教会の、教会制度に関する",
+          "explanation": "religious より範囲が狭く、キリスト教会やその制度に結びつく語。\n\n用例：The archive contains ecclesiastical records.\n出典：英語テストゼミ・「ルネサンス美術への需要」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-set-book",
+          "number": 69,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "set book",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "授業などで読むよう指定された本、課題図書",
+          "explanation": "set は「決められた」の意。英国英語で使う。\n\n用例：The novel is a set book for the course.\n出典：英語テストゼミ・「小説が果たす役割」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-viewing-figures",
+          "number": 70,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "viewing figures",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "テレビ番組の視聴者数・視聴データ",
+          "explanation": "figures はここでは人影ではなく数値。\n\n用例：The final episode drew record viewing figures.\n出典：英語テストゼミ・「小説が果たす役割」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-render-a-service",
+          "number": 71,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "render a service",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "人の役に立つ、貢献する",
+          "explanation": "render はここでは「ある状態にする」ではなく「与える、提供する」。\n\n用例：The volunteers rendered a valuable service to the town.\n出典：英語テストゼミ・「小説が果たす役割」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-net-worth",
+          "number": 72,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "net worth",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "純資産",
+          "explanation": "資産の総額から負債を差し引いた金額。売上高の意味ではない。\n\n用例：The debt reduced the company's net worth.\n出典：英語テストゼミ・「何がニュースになるか」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-snapshot",
+          "number": 73,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "snapshot",
+          "instruction": "文脈：報道の比較。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "ある時点を切り取った概観",
+          "explanation": "写真のスナップから、状況を短く示した報告への比喩。\n\n用例：The survey offers a snapshot of local spending.\n出典：英語テストゼミ・「何がニュースになるか」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-prevailing-winds",
+          "number": 74,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "prevailing winds",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "卓越風、その地域でふつう吹く向きの風",
+          "explanation": "prevailing はここでは「最もよく見られる」。強風の意味ではない。\n\n用例：The prevailing winds carry sand inland.\n出典：英語テストゼミ・「酸性雨と環境被害」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-generating-station",
+          "number": 75,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "generating station",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "発電所",
+          "explanation": "generate electricity は電気を生み出すこと。station は設備のある施設。\n\n用例：The old generating station supplied power to three towns.\n出典：英語テストゼミ・「酸性雨と環境被害」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-sulfuric-acid",
+          "number": 76,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "sulfuric acid",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "硫酸",
+          "explanation": "sulfur は硫黄。sulfurous acid（亜硫酸）と区別。\n\n用例：The glossary gives H₂SO₄ as the formula for sulfuric acid.\n出典：英語テストゼミ・「酸性雨と環境被害」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-carbonic-acid",
+          "number": 77,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "carbonic acid",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "炭酸",
+          "explanation": "carbon に関係する酸で、二酸化炭素と水から生じる。\n\n用例：Carbonic acid is a weak acid.\n出典：英語テストゼミ・「酸性雨と環境被害」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-nitric-acid",
+          "number": 78,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "nitric acid",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "硝酸",
+          "explanation": "nitric acid は HNO₃。nitrous acid（亜硝酸）とは別。\n\n用例：Nitric acid has the formula HNO₃.\n出典：英語テストゼミ・「酸性雨と環境被害」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-lingua-franca",
+          "number": 79,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "lingua franca",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "母語の異なる人どうしが使う共通語",
+          "explanation": "特定の一言語の固有名ではなく、意思疎通に果たす役割を指す。\n\n用例：Swahili serves as a lingua franca in parts of East Africa.\n出典：英語テストゼミ・「国語・公用語の選択」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-mothering",
+          "number": 80,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "mothering",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "親が子を温かく世話すること、養育",
+          "explanation": "mother を動詞として使い -ing をつけた形。本文では身体の世話に加え、愛情ある接触も含む。\n\n用例：The passage stresses the emotional side of mothering.\n出典：英語テストゼミ・「乳児に必要な世話」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-ingrained",
+          "number": 81,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "ingrained",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "考えや習慣が深く根づいた",
+          "explanation": "grain（木目など）に染み込むように、取り除きにくいこと。\n\n用例：The habit of checking her work was deeply ingrained.\n出典：英語テストゼミ・「科学理論と実験」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-food-insecurity",
+          "number": 82,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "food insecurity",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "十分な食料を安定して得られない状態",
+          "explanation": "insecurity はここでは心理的不安でなく、食料を確保できる保証がないこと。\n\n用例：The drought increased food insecurity in the valley.\n出典：英語テストゼミ・「食料供給と所得」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-oil-spill",
+          "number": 83,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "oil spill",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "石油の流出事故、流出した油",
+          "explanation": "spill（こぼれること）が名詞として使われ、意図しない流出を表す。\n\n用例：The oil spill closed the harbour.\n出典：英語テストゼミ・「睡眠と健康」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-in-one-sitting",
+          "number": 84,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "in one sitting",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一度のまとまった時間で、一気に",
+          "explanation": "sitting は座る動作そのものではなく、一回の作業のまとまり。\n\n用例：She read the whole play in one sitting.\n出典：英語テストゼミ・「学習環境と記憶」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-proving-ground",
+          "number": 85,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "proving ground",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "力や考えを実際に試す場",
+          "explanation": "prove はここでは性能を試すこと。軍事施設に限らず比喩でも使う。\n\n用例：The small festival became a proving ground for young musicians.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-social-cohesion",
+          "number": 86,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "social cohesion",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "社会や集団をまとめる結びつき、一体性",
+          "explanation": "cohesion はばらばらにならず、まとまっている性質。\n\n用例：Shared meals strengthened social cohesion in the village.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-self-report",
+          "number": 87,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "self-report",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "自分で経験や行動を申告すること、自己申告",
+          "explanation": "self- ＋ report。本人による申告で、他者の観察結果と区別。\n\n用例：The study compared self-reports with direct observations.\n出典：英語テストゼミ・「物語と共感」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-deplore",
+          "number": 88,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "deplore",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "行為などをひどく嘆く、遺憾に思う",
+          "explanation": "ここでは単なる悲しさでなく、他人の行儀を強く非難する含み。\n\n用例：The neighbours deplored the damage to the park.\n出典：英語テストゼミ・「集団と公共のマナー」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-maturity-onset",
+          "number": 89,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "maturity-onset",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "成人期に発症する",
+          "explanation": "maturity は成熟した段階、onset は始まり。本文では病名の旧称の一部。\n\n用例：The historical label included the phrase maturity-onset.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-incidence",
+          "number": 90,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "incidence",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "一定期間に新たに発生する頻度、発生率",
+          "explanation": "病気では新しい症例に注目する。すでに病気を持つ人の割合 prevalence とは違う。\n\n用例：The study compared the incidence of the disease in two cities.\n出典：英語テストゼミ・「糖尿病を説明する文章」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-get-the-facts-straight",
+          "number": 91,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "get the facts straight",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "事実関係を正確に把握する",
+          "explanation": "straight はここでは「曲がっていない」から「正確な」への比喩。\n\n用例：We checked two sources to get the facts straight.\n出典：英語テストゼミ・「何がニュースになるか」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-counter",
+          "number": 92,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "counter",
+          "instruction": "文脈：発言に応じる動詞。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "発言・質問に反論する、切り返す",
+          "explanation": "カウンター台という名詞でなく、相手に応じる動詞。\n\n用例：She countered his claim with a question.\n出典：英語テストゼミ・「異文化と比較の尺度」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-eminently",
+          "number": 93,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "eminently",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "非常に、この上なく",
+          "explanation": "eminently sensible のように、性質を強調する。「著名に」とは訳さない。\n\n用例：That seems an eminently practical solution.\n出典：英語テストゼミ・「国語・公用語の選択」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-slump",
+          "number": 94,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "slump",
+          "instruction": "文脈：景気の話。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "景気の落ち込み、不況",
+          "explanation": "景気の文脈では、姿勢がぐったりすることではない。\n\n用例：Several shops closed during the slump.\n出典：英語テストゼミ・「就業と家計」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-shift-work",
+          "number": 95,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "shift work",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "交替制勤務、シフト勤務",
+          "explanation": "shift は一つの勤務時間帯。work shifts は「交替制で働く」。\n\n用例：Shift work makes her weekly routine variable.\n出典：英語テストゼミ・「睡眠と健康」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-fall-short",
+          "number": 96,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "fall short",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "期待・必要な水準に届かない、不十分である",
+          "explanation": "本文では、ある説明だけでは観察事実を十分に説明できないということ。\n\n用例：The theory falls short when applied to colder regions.\n出典：英語テストゼミ・「氷床に記録された気候変動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-smallpox",
+          "number": 97,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "smallpox",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "天然痘",
+          "explanation": "病気の固有の名前。chickenpox（水ぼうそう）とは別。\n\n用例：The archive contains an old smallpox notice.\n出典：英語テストゼミ・「氷床に記録された気候変動」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-unravel",
+          "number": 98,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "unravel",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "謎や複雑なことを解きほぐす、解明する",
+          "explanation": "もつれた糸をほどくイメージを謎に移した比喩。\n\n用例：The letters helped unravel the mystery.\n出典：英語テストゼミ・「地震をめぐる古代の考え」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-stature",
+          "number": 99,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "stature",
+          "instruction": "文脈：人の肩に乗る比喩。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "身長、背丈",
+          "explanation": "「社会的地位」の意もあるが、ここでは人の肩に乗る比喩で背丈を指す。\n\n用例：The children were close in stature.\n出典：英語テストゼミ・「先人から受け継ぐ知識」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-a-term-of-abuse",
+          "number": 100,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "a term of abuse",
+          "instruction": "文脈：ある政治的な呼称を評して。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "ののしり言葉、侮蔑を表す呼び名",
+          "explanation": "abuse はここでは乱用でなく、相手を悪く言うこと。\n\n用例：The nickname gradually became a term of abuse.\n出典：英語テストゼミ・「歴史上の帝国を比較する」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-outrun",
+          "number": 101,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "outrun",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "限度・能力などを上回る、追い越す",
+          "explanation": "out- は程度で上回ること。走る速さの話とは限らない。\n\n用例：Demand soon outran the city's water supply.\n出典：英語テストゼミ・「食料供給と所得」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-hand-eye-coordination",
+          "number": 102,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "hand-eye coordination",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "目で見た情報と手の動きを連動させる能力",
+          "explanation": "coordination は複数の動作の協調。\n\n用例：Catching a ball requires hand-eye coordination.\n出典：英語テストゼミ・「遊びとゲーム」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-landlocked",
+          "number": 103,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "landlocked",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "海に面していない、内陸にある",
+          "explanation": "land ＋ locked。国が陸に囲まれて港を持たないこと。\n\n用例：The landlocked country imports its fuel by rail.\n出典：英語テストゼミ・「西アフリカでの自転車の旅」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-in-exasperation",
+          "number": 104,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "in exasperation",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "腹立たしさ・いら立ちから",
+          "explanation": "exasperate はひどくいら立たせること。発言時の感情を説明する。\n\n用例：She sighed in exasperation when the chain slipped again.\n出典：英語テストゼミ・「西アフリカでの自転車の旅」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-lag-behind",
+          "number": 105,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "lag behind",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "後れをとる、後方に遅れる",
+          "explanation": "lag はほかの人・物ほど速く進まないこと。\n\n用例：The smallest runners lagged behind on the hill.\n出典：英語テストゼミ・「西アフリカでの自転車の旅」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-giddy",
+          "number": 106,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "giddy",
+          "instruction": "文脈：助けてもらった後の気持ち。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "うれしさや興奮でふわふわした、舞い上がった",
+          "explanation": "「めまいがする」から転じて、気分が高揚している状態。\n\n用例：We were giddy with excitement after the win.\n出典：英語テストゼミ・「西アフリカでの自転車の旅」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-look-like-a-million-dollars",
+          "number": 107,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "look like a million dollars",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "とびきりすてきに見える、見違えるほど格好がよい",
+          "explanation": "実際の値段の話ではない。服装や身なりをほめる会話表現。\n\n用例：You look like a million dollars in that jacket.\n出典：英語テストゼミ・「母と衣料店での出来事」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-wedding-band",
+          "number": 108,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "wedding band",
+          "instruction": "文脈：母親の手元を描写。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "結婚指輪",
+          "explanation": "band は楽団でなく、輪状の帯。ここでは指にはめる輪を指す。\n\n用例：He wore a plain silver wedding band.\n出典：英語テストゼミ・「母と衣料店での出来事」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-trolley",
+          "number": 109,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "trolley",
+          "instruction": "文脈：米国の街で乗るもの。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（米）路面電車",
+          "explanation": "米国の街を走り、乗客を運ぶ文脈。買い物用のカートとは違う。\n\n用例：We rode the trolley to the old market.\n出典：英語テストゼミ・「母と衣料店での出来事」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-garment",
+          "number": 110,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "garment",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "衣料品、衣服一着",
+          "explanation": "衣料産業で製造・販売される個々の衣服を指す。\n\n用例：Each garment was checked before shipment.\n出典：英語テストゼミ・「海外でのビジネス学習」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-thread",
+          "number": 111,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "thread",
+          "instruction": "文脈：縫い物以外の動作を表す動詞。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "縫うように出入りする、通り抜ける",
+          "explanation": "糸という名詞を動詞にした比喩。thread one's way は隙間をぬって進むこと。\n\n用例：The path threads its way between the cottages.\n出典：英語テストゼミ・「小説が果たす役割」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-linguistically-marked",
+          "number": 112,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "linguistically marked",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "言語形式の違いによって示される",
+          "explanation": "mark は印をつけること。本文では敬意や社会的立場の違いが言葉に表れる。\n\n用例：The distinction is linguistically marked by different verb forms.\n出典：英語テストゼミ・「国語・公用語の選択」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-polarize",
+          "number": 113,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "polarize",
+          "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "（意見・方式などを）両極に分ける、二極化する",
+          "explanation": "pole は極。polarized into two groups は対照的な二集団に分かれたこと。\n\n用例：The debate polarized the committee.\n出典：英語テストゼミ・「現代農業のあり方」の本文。"
+        },
+        {
+          "id": "tw26-reading-vocab-the-immediate",
+          "number": 114,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "the immediate",
+          "instruction": "文脈：長い時間を要する物事との対比。日本語の意味を答えてください。同じ意味なら表現の違いは可。",
+          "sampleAnswer": "すぐ目の前にあること、当面の事柄",
+          "explanation": "the ＋ 形容詞で抽象的なものを指す。本文では長い時間を要する物事との対比。\n\n用例：The essay contrasts the immediate with the lasting.\n出典：英語テストゼミ・「庭づくりと時間」の本文。"
+        }
+      ]
+    }
+  ]
+}

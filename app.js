@@ -2739,7 +2739,18 @@ async function initialize() {
           }
         } catch { /* Keep other mathematics exercises available. */ }
       }
-      if (bank.id === 'english') loaded.push(...vocabularyTests, ...affixSets);
+      if (bank.id === 'english') {
+        loaded.push(...vocabularyTests, ...affixSets);
+        const additions = await Promise.all(['english-tw26-exercises.json', 'english-tw26-reading-vocab.json'].map(async file => {
+          try {
+            const response = await fetch('./' + file + '?v=1');
+            if (!response.ok) return [];
+            const { sections } = await response.json();
+            return Array.isArray(sections) && sections.every(s => s.id && Array.isArray(s.questions)) ? sections : [];
+          } catch { return []; }
+        }));
+        additions.forEach(group => loaded.push(...group));
+      }
       if (bank.supplementaryUrl) {
         try {
           const extra = await fetch(bank.supplementaryUrl);
