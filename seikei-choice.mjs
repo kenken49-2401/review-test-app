@@ -14,3 +14,36 @@ export function withSeikeiYear(raw,q){
   return year+'年度の出題時点';
  });
 }
+
+// Display only. Never rewrite the stored statement, variant key, or answer.
+const judicialReviewFamilies=/^s-center-seikei-(?:2020-main-q28|2014-main-q29)-tf-[1-4]$/;
+const tailQuestion=/[か][。？?](?:[（(][^）)]+[）)])?$/;
+export function seikeiDisplayedQuestion(q,isAlternate=Boolean(q?.originalQuestion?.choiceVariant)){
+ const cp=q?.choicePractice;
+ const statement=cp?.statement??q?.prompt;
+ const context=cp?.context?.trim()??'';
+ if(!cp||q.matching||q.choices?.[0]!=='○ 正しい'||q.choices?.[1]!=='× 誤り'){
+  return {statement,context,label:'原題の資料・設問',trueFalse:false};
+ }
+ if(judicialReviewFamilies.test(q.id)){
+  return {statement:isAlternate?statement:'「'+statement.replace(/[。．]$/,'')+'」は、裁判所が違憲審査権を積極的に行使すべきだという立場を支える根拠である。',context:'',trueFalse:true};
+ }
+ if(!isAlternate||!tailQuestion.test(context)){
+  return {statement,context,label:'判定に使う前提・資料',trueFalse:true};
+ }
+ // Keep a scenario or data, not a trailing instruction about what to select.
+ // Only split after a sentence boundary; content in a single mixed sentence
+ // remains as scope unless it is a known standalone instruction.
+ const parts=context.split(/(?<=。)(?=[^）)])/u).map(p=>p.trim()).filter(Boolean);
+ let final=parts.at(-1);
+ const standalone=/^(?:この(?:資料|図|とき|ケース)(?:から|の)?|ここから|資料の|上記の|次の(?:記述|文)|各(?:説明|記述|文)|文(?:そのもの)?|判断(?:の組合せ)?|(?:実際の)?(?:取引量|成立数量)|記述|読み取り|説明|輸出量と輸出額|円換算売上の増減|最初の預金を除く、新たな預金の増加額|\d{4}年の実質成長率|.*に当たる行)/u;
+ // A number or qualification in the tail may be real data, so only remove
+ // recognized instruction clauses that contain no inline data values.
+ if(parts.length>1&&tailQuestion.test(final)&&standalone.test(final)&&(!/\d/.test(final)||/^\d{4}年の実質成長率として正しいか。$/.test(final))){
+  parts.pop();
+ }else if(final){
+  const neutral=final.replace(/(?:に照らして[、,]?(?:次の記述は)?正しい|として正しい|として適切|の説明は正しい|に(?:直接)?当たる|の根拠になる|を支える根拠|に該当する|を説明したもの)か[。？?]/u,'について。');
+  if(final!==neutral)parts[parts.length-1]=neutral;
+ }
+ return {statement,context:parts.join('\n'),label:'判定に使う前提・資料',trueFalse:true};
+}

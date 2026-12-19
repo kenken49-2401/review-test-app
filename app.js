@@ -5,7 +5,7 @@ import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=5';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
-import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=4';
+import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=5';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=2';
@@ -1101,6 +1101,19 @@ function practiceQuestion(question) {
 }
 
 const seikey='review-test-app:politics-choice:run:v1';
+function historicalSeikeiDisplay(q){
+ return seikeiDisplayedQuestion(q,q.choiceDisplayAlternate??[originalSeikeiChoiceById.get(q.id),unmergedSeikeiChoiceById.get(q.id)].some(old=>old?.choiceVariant?.prompt===q.prompt));
+}
+function appendSeikeiDisplayedContext(target,q,displayed){
+ const material=q.choicePractice?.context?renderChoiceMaterial(q.choicePractice):null;
+ if(material||displayed.context){
+   const premise=material||el('p',readableSeikeiText(withSeikeiYear(displayed.context,q)),'seikei-readable');
+   premise.lang='ja';
+   if(premise.tagName==='P')premise.style.whiteSpace='pre-line';
+   target.append(el('p',displayed.label,'muted'),premise);
+ }
+ if(displayed.trueFalse||(!q.matching&&(material||displayed.context)))target.append(el('p',displayed.trueFalse?'今回判定する記述':'今回の設問','muted'));
+}
 function saveSeikei(){if(!session?.choiceRun)return;const s=session;try{sessionStorage.setItem(seikey,JSON.stringify({picks:s.questions.map(q=>[q.id,q.originalQuestion?.choiceVariant?q.prompt:null]),title:s.title,pos:s.position,from:s.fromProgress,answers:[...s.answers],outcomes:[...s.outcomes],drafts:[...s.drafts],times:[...s.solveTime],elapsed:elapsedQuizSeconds()*1000,review:s.reviewFromResults,roundId:s.roundId,endedAt:s.endedAt}));}catch{}}
 // Reconcile only unanswered work. Marked positions and completed rounds retain their actual old IDs and results.
 function migrateSeikeiQueue(d,ids){
@@ -2121,7 +2134,7 @@ function showQuiz(moveFocus) {
     const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
     prompt.append(before, el('strong', target), after || '');
   } else {
-    prompt.textContent = question.choicePractice ? readableSeikeiText(withSeikeiYear(question.choicePractice.statement??question.prompt,question)) : question.prompt;
+    prompt.textContent = question.choicePractice ? readableSeikeiText(withSeikeiYear(seikeiDisplayedQuestion(question).statement,question)) : question.prompt;
     if(question.choicePractice)prompt.classList.add('seikei-readable');
   }
   const options = el('div', null, 'choices');
@@ -2283,12 +2296,8 @@ function showQuiz(moveFocus) {
     ? '文ごとに正誤を判定してください。同じ原題からの問題でも、正しい文や誤った文の数は練習ごとに変わります。'
     : question.instruction ?? instructions[question.kind];
   if (instruction) card.append(el('p', instruction, 'muted'));
-  if (question.choicePractice?.context) {
-    const premise = renderChoiceMaterial(question.choicePractice) || el('p',readableSeikeiText(withSeikeiYear(question.choicePractice.context,question)));
-    premise.lang = 'ja';
-    if(premise.tagName==='P')premise.style.whiteSpace = 'pre-line';
-    card.append(el('p','原題の資料・設問','muted'),premise);
-    if(!question.matching)card.append(el('p',(question.choiceVariant||question.originalQuestion?.choiceVariant)?'今回判定する記述':'今回の設問','muted'));
+  if(question.choicePractice){
+    appendSeikeiDisplayedContext(card,question,seikeiDisplayedQuestion(question));
   }
   if (question.integral) {
     card.append(formula(question,0,el));
@@ -2358,6 +2367,7 @@ function archiveCompletedRound(status) {
   session.endedAt ??= Date.now();saveSeikei();
   const items = session.questions.map((base, index) => {
     const { originalQuestion, practiceVariant, choiceVariant, ...question } = session.answeredVersions?.get(index) ?? effectiveQuestion(base);
+    if(question.choicePractice)question.choiceDisplayAlternate=Boolean(originalQuestion?.choiceVariant);
     return { question, section:titlesByQuestion.get(base.id), response:session.answers.get(index), draft:session.drafts.get(index),
       outcome:session.outcomes.get(index) ?? null, review:Boolean(count(base).review?.marked),
       note:question.note ?? explanations[base.id], solveMs:Math.round(session.solveTime.get(index) ?? 0) };
@@ -2442,7 +2452,7 @@ async function showArchivedRound(path,moveFocus) {
       const list=el('ol',null,'results quiz-result-list');
       items.forEach((item,i)=>{
         const row=el('li',null,'quiz-result-row');
-        row.append(el('span',(i+1)+'問目 · '+mark(item)+'　'+(item.question.label||item.question.prompt||'')),
+        row.append(el('span',(i+1)+'問目 · '+mark(item)+'　'+(item.question.choicePractice?historicalSeikeiDisplay(item.question).statement:(item.question.label||item.question.prompt||''))),
           button('問題を見る',()=>roundLocation(id,i),'secondary'));
         list.append(row);
       });
@@ -2453,9 +2463,10 @@ async function showArchivedRound(path,moveFocus) {
       const review=panel(el('p',(i+1)+' / '+items.length+'問 · '+mark(item),'muted'),
         el('p',item.section || ''),el('p',q.instruction||'','muted'));
       if(seikeiExamYear(q))review.append(el('p',seikeiExamYear(q)+'年度出題','muted'));
-      if(q.choicePractice?.context) {review.append(el('p','原題の資料・設問','muted'),renderChoiceMaterial(q.choicePractice)||el('p',readableSeikeiText(withSeikeiYear(q.choicePractice.context,q)),'seikei-readable'));if(!q.matching)review.append(el('p',(q.choiceVariant||q.originalQuestion?.choiceVariant)?'今回判定する記述':'今回の設問','muted'));}
+      const displayed=historicalSeikeiDisplay(q);
+      if(q.choicePractice)appendSeikeiDisplayedContext(review,q,displayed);
       for(const condition of q.conditions ?? []) review.append(el('p',condition));
-      review.append(el('h2',withSeikeiYear(q.choicePractice?.statement ?? q.prompt,q),'prompt'));
+      review.append(el('h2',withSeikeiYear(displayed.statement,q),'prompt'));
       if(q.example) review.append(el('p',q.example));
       if(q.source) review.append(questionImage(q,q.kind==='source'));
       if(q.integral) review.append(formula(q,0,el));
@@ -2517,7 +2528,7 @@ function showSummary(moveFocus) {
     const label = el('span', outcome === true ? '○ 正解' : outcome === false ? '× 不正解' : '未回答', 'quiz-result-mark');
     label.dataset.result = state;
     const caption = el('div', null, 'quiz-result-caption');
-    const prompt = question.label || question.prompt || titlesByQuestion.get(question.id) || '';
+    const prompt = question.choicePractice?seikeiDisplayedQuestion(question).statement:(question.label || question.prompt || titlesByQuestion.get(question.id) || '');
     const number = String(index + 1);
     if(question.importance)caption.append(el('span','重要度 '+question.importance,'difficulty'));
     if (question.difficulty) caption.append(chemistryBadge(question));

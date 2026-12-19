@@ -98,3 +98,28 @@ test('textbook page links distinguish provenance, topics, and unknown pages',asy
  assert.deepEqual(pages({id:'other',prompt:'地方交付税',explanation:'地方交付税'}),[]);
  assert.deepEqual(pages({choicePractice:{reviewRefs:[{section:18}]},prompt:'地方税',explanation:'地方税'}),[]);
 });
+
+test('true/false prompts and reference material make only the graded proposition the target',async()=>{
+ const {seikeiDisplayedQuestion:disp}=await import('../seikei-choice.mjs');
+ const raw=prepareChoiceSections(get('choice-practice').sections,get('choice-variants'),get('review-refs')).flatMap(x=>x.questions);
+ const id='s-center-seikei-2020-main-q28-tf-1',q=raw.find(q=>q.id===id),a=choosePractice(q,true);
+ assert.equal(q.answer,1);assert.equal(a.answer,0);
+ assert.equal(disp(q).context,'');
+ assert.match(disp(q).statement,/違憲審査権を積極的に行使すべき/);
+ assert.equal(disp(a).context,'');
+ assert.equal(disp(a).statement,a.prompt);
+ let {originalQuestion,choiceVariant,...saved}=a;
+ assert.deepEqual(disp(saved,true),disp(a));
+ for (const prefix of ['2020-main-q28','2014-main-q29']) {
+   for(const q of raw.filter(x=>x.id.startsWith('s-center-seikei-'+prefix+'-tf-'))){
+    assert.equal(disp(q).context,'');
+    assert.equal(disp(choosePractice(q,true)).context,'');
+   }
+ }
+ const econ=raw.find(q=>q.id==='s-center-seikei-2020-follow-q32-tf-1'), currency=disp(choosePractice(econ,true));
+ assert.match(currency.context,/4億ドル.*105円.*115円/);
+ assert.doesNotMatch(currency.context,/増減として正しいか/);
+ const table=all.find(q=>q.id==='s-center-seikei-2019-follow-q25-matching-part-1');
+ assert.equal(disp(table).context,table.choicePractice.context);
+ assert.equal(disp(table).statement,table.prompt);
+});
