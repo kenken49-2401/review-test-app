@@ -1,6 +1,7 @@
 import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=2';
 import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=6';
-import {refineSeikeiTopics,rehomePublicPrinciples,publicPrinciplesCollection} from './seikei-topic-catalog.mjs?v=5';
+import {refineSeikeiTopics,rehomePublicPrinciples,publicPrinciplesCollection} from './seikei-topic-catalog.mjs?v=6';
+import {publicReferenceNavigation,publicReferenceCollection,publicWorkbookReview} from './public-reference-book.mjs?v=1';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=5';
@@ -74,6 +75,7 @@ const sectionsBySubject = new Map();
 const originalSeikeiChoiceById = new Map();
 const unmergedSeikeiChoiceById = new Map();
 const themeSectionsBySubject = new Map();
+let publicWorkbookRefIds = new Map();
 const sectionGroupStates = new Map();
 const chemistryTopics = [
   ['theory', '理論'],
@@ -91,7 +93,7 @@ const collectionOrder = {
     '共通テスト 数学Ⅱ・B', '共通テスト 数学Ⅱ', '共通テスト 旧数学Ⅰ・A',
     '共通テスト 旧数学Ⅱ・B', '共通テスト 旧数学Ⅰ', '共通テスト 旧数学Ⅱ'],
   'politics-economics': civicsCollections,
-  'public-studies': [publicPrinciplesCollection,...civicsCollections],
+  'public-studies': [publicPrinciplesCollection,publicReferenceCollection,...civicsCollections],
 };
 const appliedTextbookOrder = ['local', 'parliament', 'procedure', 'elections', 'rights', 'democracy',
   'externalities', 'finance', 'economics', 'welfare', 'gdp', 'japan-economy', 'consumer',
@@ -2270,6 +2272,8 @@ function showQuiz(moveFocus) {
     else if (!question.integral && question.kind !== 'translation' && !question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
     const textbook=!question.choicePractice&&seikeiTextbookReview(question,el);
     if(textbook){explanation.append(textbook);explanation.hidden=false;}
+    const reference=publicWorkbookReview(question,publicWorkbookRefIds,el);
+    if(reference){explanation.append(reference);explanation.hidden=false;}
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -2537,6 +2541,7 @@ async function showArchivedRound(path,moveFocus) {
       const reason=q.explanation ?? q.answerNote?.summary ?? item.note?.summary;
       if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null){review.append(seikeiFeedback(q,item.response,item.outcome,el));const textbook=seikeiTextbookReview(q,el);if(textbook)review.append(textbook);const refs=importanceSources(q,el);if(refs)review.append(refs)}
       if(!q.choicePractice&&item.outcome!==null){const textbook=seikeiTextbookReview(q,el);if(textbook)review.append(textbook);}
+      if(item.outcome!==null){const reference=publicWorkbookReview(q,publicWorkbookRefIds,el);if(reference)review.append(reference);}
       const next=wrong.find(n=>n>i);
       body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
       if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));
@@ -2894,7 +2899,10 @@ async function initialize() {
     }));
     const civics=rehomePublicPrinciples(sectionsBySubject.get('politics-economics')??[],sectionsBySubject.get('public-studies')??[]);
     sectionsBySubject.set('politics-economics',civics.politics);
-    sectionsBySubject.set('public-studies',civics.publicStudies);
+    const reference=publicReferenceNavigation(civics.publicStudies);
+    sectionsBySubject.set('public-studies',reference.originals);
+    themeSectionsBySubject.set('public-studies',[...(themeSectionsBySubject.get('public-studies')??[]),...reference.themes]);
+    publicWorkbookRefIds=reference.referenceById;
     sections = sectionsBySubject.get(activeSubject);
     try {
       const response = await fetch('./explanations.json?v=6');

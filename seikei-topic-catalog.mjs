@@ -1,7 +1,7 @@
 import {sortQuestionsByConcept} from './seikei-concept-order.mjs?v=1';
 // Catalog based on 公共・政経まとめ 61-section index.
 // Classification changes grouping only; question IDs and objects are preserved.
-const referenceSections = {
+export const referenceSections = {
   "1": {
     "chapter": "公共的な空間を作る私たち",
     "title": "現代社会に生きる青年"

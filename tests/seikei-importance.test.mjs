@@ -144,3 +144,24 @@ test('public principles moves exactly the chapter, preserving IDs and card ident
  assert.equal(added[0].questions[0],catalog.find(s=>s.id===added[0].id).questions[0]);
  assert.ok(p.politics.some(s=>s.title.includes('地方自治制度')));
 });
+
+test('public workbook pages show exact main-book start, with a view instead of duplicate cards',async()=>{
+ const {rehomePublicPrinciples}=await import('../seikei-topic-catalog.mjs');
+ const {publicReferenceNavigation,publicWorkbookReview}=await import('../public-reference-book.mjs');
+ const source=JSON.parse(fs.readFileSync(new URL('../public-studies.json',import.meta.url))).sections.filter(s=>s.collection!=='12月4日 写真教材');
+ const p=rehomePublicPrinciples(catalog,source);
+ const ref=publicReferenceNavigation(p.publicStudies);
+ assert.equal(ref.originals.length,p.publicStudies.length);
+ const target=source.filter(s=>/現代社会から選定|共通テスト対策.*自作/.test(s.collection)).flatMap(s=>s.questions);
+ assert.deepEqual(new Set(ref.themes.flatMap(s=>s.questions)),new Set(target));
+ assert.equal(ref.themes.flatMap(s=>s.questions).length,382);
+ assert.equal(ref.themes.at(-1).questions.length,8);
+ assert.equal(ref.referenceById.has(source.find(s=>s.collection==='教科書').questions[0].id),false);
+ const wb=ref.originals.find(s=>s.id.endsWith('theme-08'));
+ assert.match(wb.title,/本冊 p\.46/);
+ assert.equal(wb.questions[0].workbook.page,11);
+ const fakeEl=(name,value)=>({value,children:[],append(...c){this.children.push(...c);}});
+ const refs=publicWorkbookReview(wb.questions[0],ref.referenceById,fakeEl);
+ assert.match(refs.children[0].value,/本冊 p\.46/);
+ assert.match(refs.children[2].value,/旺文社.*五訂版/);
+});
