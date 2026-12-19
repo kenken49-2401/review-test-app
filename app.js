@@ -2751,6 +2751,15 @@ async function initialize() {
         }));
         additions.forEach(group => loaded.push(...group));
       }
+      if (bank.id === 'chemistry') {
+        try {
+          const response = await fetch('./chem-tw26-review.json?v=1');
+          if (response.ok) {
+            const data = await response.json();
+            if (Array.isArray(data.sections) && data.sections.every(s => s.id && Array.isArray(s.questions))) loaded.push(...data.sections);
+          }
+        } catch { /* Keep the existing chemistry exercises available. */ }
+      }
       if (bank.supplementaryUrl) {
         try {
           const extra = await fetch(bank.supplementaryUrl);
