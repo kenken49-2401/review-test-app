@@ -1,4 +1,4 @@
-import {importanceGroups,importanceRatings} from './seikei-importance-data.mjs?v=5';
+import {importanceGroups,importanceRatings} from './seikei-importance-data.mjs?v=6';
 import {combinationStats} from './seikei-combinations.mjs?v=2';
 const prefix='s-center-seikei-';
 const ranks=new Map(Object.entries(importanceRatings).flatMap(([rank,ids])=>ids.map(id=>[prefix+id,rank])));

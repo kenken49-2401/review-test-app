@@ -67,3 +67,14 @@ test('material questions show option descriptions and preserve source markers an
  }
  for(const q of fiscal)assert.equal(seikeiChoiceLabel(q,'?'),'?');
 });
+
+test('yen/dollar directions test the same conclusion but the exchange-rate arithmetic stays separate',()=>{
+ const prefix='s-center-seikei-2019-main-q15-matching-part-';
+ const arithmetic=all.find(q=>q.id===prefix+'1'), yen=all.find(q=>q.id===prefix+'2'), dollar=byId.get(prefix+'3');
+ assert.ok(arithmetic);assert.equal(arithmetic.choices[arithmetic.answer],'1ドル＝80円');
+ assert.equal(yen.choices[yen.answer],'円高');assert.equal(dollar.choices[dollar.answer],'ドル安');
+ assert.deepEqual(yen.historyAliases,[prefix+'3']);
+ assert.equal(all.find(q=>q.id===prefix+'3'),undefined);
+ assert.match(yen.explanation,/円高・ドル安/);
+ assert.equal(practiceCount(yen,{[prefix+'3']:{attempts:1,correct:1,lastCorrect:true}}).correct,1);
+});
