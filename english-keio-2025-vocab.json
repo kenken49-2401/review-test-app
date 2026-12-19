@@ -2,7 +2,7 @@
   "sections": [
     {
       "id": "s-keio-riko-2025-vocab-1",
-      "title": "慶應理工 2025｜第1問　語彙・空所補充",
+      "title": "慶應理工 2025｜意味確認",
       "collection": "入試英単語・熟語",
       "questions": [
         {
@@ -454,14 +454,7 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "補完的な、互いに補い合う",
           "explanation": "形容詞。complimentary とは異なる。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-vocab-2",
-      "title": "慶應理工 2025｜第1問　発音問題の語彙",
-      "collection": "入試英単語・熟語",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-vocab-coat",
           "number": 3,
@@ -511,14 +504,7 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "緩衝材、緩衝装置、緩衝するもの",
           "explanation": "名詞・動詞。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-vocab-3",
-      "title": "慶應理工 2025｜第2問　同意語問題",
-      "collection": "入試英単語・熟語",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-vocab-impeccable",
           "number": 1,
@@ -608,14 +594,7 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "連続して、立て続けに",
           "explanation": "three years running は3年連続で、の意味。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-vocab-4",
-      "title": "慶應理工 2025｜第3問　会話・熟語",
-      "collection": "入試英単語・熟語",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-vocab-cut-to-the-chase",
           "number": 1,
@@ -935,14 +914,7 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "賛否、長所と短所",
           "explanation": "名詞句。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-vocab-5",
-      "title": "慶應理工 2025｜第4問　理系語彙",
-      "collection": "入試英単語・熟語",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-vocab-supersonic",
           "number": 6,
@@ -1204,7 +1176,7 @@
     },
     {
       "id": "s-keio-riko-2025-original-1-syn",
-      "title": "慶應理工 2025｜第1問 同義語",
+      "title": "慶應理工 2025｜原題",
       "collection": "入試語彙問題（原題）",
       "questions": [
         {
@@ -1326,14 +1298,7 @@
           ],
           "answer": 2,
           "explanation": "impending はまもなく起こる、差し迫った。imminent と同義。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-original-1-blank",
-      "title": "慶應理工 2025｜第1問 語彙・空所補充",
-      "collection": "入試語彙問題（原題）",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-original-6",
           "number": 6,
@@ -1477,14 +1442,7 @@
           ],
           "answer": 3,
           "explanation": "恐怖も現実を合理的に評価した反応だという文脈。intelligent と並ぶ rational（合理的な）。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-original-1-pron",
-      "title": "慶應理工 2025｜第1問 発音",
-      "collection": "入試語彙問題（原題）",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-original-16",
           "number": 16,
@@ -1572,14 +1530,7 @@
           ],
           "answer": 1,
           "explanation": "butcher と bullet の u は /ʊ/。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-original-2-syn",
-      "title": "慶應理工 2025｜第2問 同義語",
-      "collection": "入試語彙問題（原題）",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-original-20",
           "number": 20,
@@ -1699,14 +1650,7 @@
           ],
           "answer": 3,
           "explanation": "regimen は健康維持などのための規則的な行動計画。運動の場合は routine が近い。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-original-3-syn",
-      "title": "慶應理工 2025｜第3問 熟語・同義表現",
-      "collection": "入試語彙問題（原題）",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-original-39",
           "number": 39,
@@ -1794,14 +1738,7 @@
           ],
           "answer": 3,
           "explanation": "throw caution to the wind は用心を捨てて思い切ること。taking a risk が最も近い。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-original-3-blank",
-      "title": "慶應理工 2025｜第3問 熟語・空所補充",
-      "collection": "入試語彙問題（原題）",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-original-43",
           "number": 43,
@@ -2057,14 +1994,7 @@
           ],
           "answer": 2,
           "explanation": "be behind someone は人を支持・応援する。"
-        }
-      ]
-    },
-    {
-      "id": "s-keio-riko-2025-original-4-science",
-      "title": "慶應理工 2025｜第4問 理系語彙",
-      "collection": "入試語彙問題（原題）",
-      "questions": [
+        },
         {
           "id": "keio-riko-2025-original-51",
           "number": 51,
