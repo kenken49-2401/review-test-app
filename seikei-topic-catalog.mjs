@@ -1,125 +1,279 @@
-// Reclassify the published practice bank after combination merging, law review
-// and independent-statement splitting. Question objects and IDs do not change.
-// Topic assignments refer to the original exam question, or to an individual
-// statement when a source question tests several unrelated topics.
-const p = 's-center-seikei-';
-const sectionId = key => 's-center-theme-' + key + '-choice-practice';
-const groups = [
-  // [key, name, chapter, insert after, source IDs]
-  ['pol-foreign', '外国の政治制度・各国比較', '国内政治・法', 'pol-democracy', `
-    2019-main-q17 2018-main-q4 2018-main-q27 2018-follow-q21 2017-main-q4
-    2016-follow-q19 2013-main-q36 2012-main-q30 2011-main-q11
-    2020-main-q30 2019-follow-q11 2012-follow-q25 2013-follow-q34
-  `],
-  ['pol-party-history', '日本の政党史・政権交代', '国内政治・法', 'pol-elections', `
-    2019-follow-q16 2016-main-q13 2013-follow-q3 2012-follow-q31 2011-main-q15
-    2013-follow-q8
-  `],
-  ['pol-parties', '政党・政治資金・政党制度', '国内政治・法', 'pol-elections', ` `],
-  ['pol-participation', '政治参加・世論・利益集団', '国内政治・法', 'pol-elections', `
-    2019-follow-q10 2019-follow-q17 2017-main-q20 2017-main-q24 2016-follow-q18
-    2015-main-q10 2010-main-q24 2013-main-q10 2014-main-q25 2020-main-q34
-  `],
-  ['pol-constitutional-principles', '憲法の成立・基本原理・改正', '国内政治・法', 'pol-constitution', `
-    2020-main-q11 2019-main-q23 2019-follow-q34 2017-main-q5 2017-main-q23 2016-follow-q6
-    2015-follow-q33 2015-follow-q36 2014-main-q24 2012-main-q1 2014-main-q27
-    2014-follow-q28
-  `],
-  ['pol-freedoms', '自由権（精神・人身・経済）', '国内政治・法', 'pol-constitution', `
-    2020-follow-q14 2019-main-q20 2017-main-q21 2017-follow-q21 2015-main-q19
-    2015-follow-q24 2013-follow-q25 2012-main-q27 2015-follow-q32 2012-follow-q29
-  `],
-  ['pol-social-equality', '社会権・法の下の平等', '国内政治・法', 'pol-constitution', `
-    2020-follow-q12 2018-main-q31 2018-main-q32 2015-main-q4 2015-main-q17
-    2015-main-q20 2013-follow-q27 2013-main-q1 2012-follow-q32 2015-main-q22
-  `],
-  ['pol-new-rights', '新しい人権・外国人・人権保障', '国内政治・法', 'pol-constitution', `
-    2020-main-q14 2020-follow-q25 2019-main-q22 2018-follow-q11 2018-follow-q25
-    2014-follow-q34 2014-follow-q35 2013-main-q19 2012-follow-q33 2011-main-q23
-    2017-follow-q18 2012-main-q29
-  `],
-  ['pol-administration', '内閣・行政機関・行政改革', '国内政治・法', 'pol-government', `
-    2020-follow-q7 2020-follow-q9 2019-follow-q13 2018-main-q30 2018-follow-q4
-    2016-follow-q23 2014-main-q2 2013-main-q2 2013-main-q8 2012-follow-q26
-    2010-main-q21 2010-main-q22 2012-main-q8 2016-main-q9
-  `],
-  ['pol-judicial-review', '違憲審査・憲法判例', '国内政治・法', 'pol-law', `
-    2020-main-q12 2020-main-q28 2020-follow-q13 2018-main-q34 2017-main-q17
-    2014-main-q29 2014-follow-q24
-  `],
-  ['econ-demand', '需要・供給・価格の決定', '国内経済', 'econ-markets', `
-    2020-follow-q29 2019-main-q8 2018-main-q7 2017-main-q33 2016-main-q28
-    2016-follow-q32 2015-main-q30 2014-follow-q12 2013-main-q27 2013-follow-q13
-    2012-follow-q12 2010-main-q35
-  `],
-  ['econ-business', '企業・会社法・企業経営', '国内経済', 'econ-markets', `
-    2020-main-q23 2019-main-q10 2019-follow-q2 2019-follow-q14 2017-main-q8
-    2016-main-q11 2014-main-q22 2014-follow-q23 2012-follow-q21 2010-main-q27
-    2016-follow-q16
-  `],
-  ['econ-consumer', '消費者問題・消費者保護', '国内経済', 'econ-markets', `
-    2020-main-q5 2018-follow-q1 2017-main-q9 2016-main-q17 2016-follow-q25
-    2013-main-q26 2012-follow-q16 2010-main-q30 2019-follow-q31
-  `],
-  ['econ-employment', '雇用・賃金・労働法', '国内経済', 'econ-labor', `
-    2020-main-q6 2020-main-q7 2019-main-q16 2019-follow-q4 2019-follow-q5
-    2019-follow-q9 2018-follow-q10 2018-follow-q26 2017-follow-q25 2017-follow-q26
-    2016-main-q23 2016-follow-q12 2015-main-q14 2015-main-q15 2015-follow-q17
-    2014-main-q9 2014-main-q16 2014-follow-q18 2013-main-q11 2013-follow-q7
-    2013-follow-q18 2013-follow-q26 2012-main-q13 2012-main-q15
-    2012-follow-q36 2011-main-q3 2010-main-q23 2010-main-q31 2017-follow-q8
-  `],
-  ['world-exchange', '外国為替・国際通貨制度', '国際経済', 'world-trade', `
-    2020-main-q21 2020-follow-q32 2019-main-q15 2019-follow-q22 2018-main-q12
-    2017-follow-q33 2016-main-q3 2014-follow-q9 2013-follow-q19
-    2012-main-q11 2012-main-q18 2012-follow-q2
-  `],
-  ['world-balance', '国際収支・貿易収支', '国際経済', 'world-trade', `
-    2020-follow-q17 2015-main-q25 2015-follow-q5 2014-main-q6 2012-main-q20
-    2012-follow-q3 2011-main-q4
-  `],
-];
-const overrides = {
-  'pol-foreign': '2014-follow-q32-tf-3 2014-follow-q32-tf-4 2012-main-q37-tf-2 2012-main-q37-tf-3 2012-main-q37-tf-4 2012-main-q38-tf-1 2012-main-q38-tf-3 2012-main-q38-tf-4',
-  'pol-party-history': '2011-main-q13-tf-2 2011-main-q13-tf-4 2014-main-q28-tf-2 2014-main-q28-tf-4 2012-main-q38-tf-2 2018-main-q18-tf-3 2017-main-q24-tf-4',
-  'pol-parties': '2014-follow-q32-tf-2 2011-main-q13-tf-1 2011-main-q13-tf-3 2019-main-q26-tf-3 2019-main-q26-tf-4 2016-follow-q22-tf-1 2016-follow-q22-tf-3 2014-follow-q33-tf-4 2011-main-q9-tf-1 2011-main-q9-tf-3',
-};
-const names = {
-  'pol-democracy':'民主政治・国家・政治思想',
-  'pol-constitution':'基本的人権の分類・総合',
-  'pol-elections':'選挙制度・選挙運動',
-  'pol-government':'国会・議決と統治のしくみ',
-  'pol-law':'裁判所・司法参加・刑事手続',
-  'econ-markets':'市場の失敗・寡占・経済循環',
-  'econ-labor':'社会保障・福祉・格差',
-  'world-trade':'貿易・比較優位と通商政策',
-};
-const sourceTopics=new Map(), questionTopics=new Map();
-const words=s=>s.trim().split(/\s+/).filter(Boolean);
-for(const [key,,,,ids] of groups) for(const id of words(ids)){
-  if(sourceTopics.has(p+id)) throw new Error('Duplicate source topic '+id);
-  sourceTopics.set(p+id,key);
-}
-for(const [key,ids] of Object.entries(overrides)) for(const id of words(ids)){
-  if(questionTopics.has(p+id)) throw new Error('Duplicate statement topic '+id);
-  questionTopics.set(p+id,key);
-}
-export function refineSeikeiTopics(sections){
-  // Partial/mock banks with nonstandard section IDs should stay usable.
-  if(!sections.some(s=>s.id===sectionId('pol-democracy'))) return sections;
-  const result=[], targets=new Map(groups.map(([key,title,chapter])=>[key,{id:sectionId(key),title,chapter,collection:'センター試験 テーマ別・選択肢別',questions:[]}]));
-  for(const s of sections){
-    const key=s.id.replace(/^s-center-theme-/,'').replace(/-choice-practice$/,'');
-    const remaining=[];
-    for(const q of s.questions){
-      const topic=questionTopics.get(q.id)??sourceTopics.get(q.choicePractice?.id);
-      if(topic) targets.get(topic).questions.push(q);
-      else remaining.push(q);
-    }
-    if(remaining.length) result.push({...s,title:names[key]??s.title,questions:remaining});
-    for(const [sub,,,anchor] of groups) if(anchor===key) result.push(targets.get(sub));
+// Catalog based on 公共・政経まとめ 61-section index.
+// Classification changes grouping only; question IDs and objects are preserved.
+const referenceSections = {
+  "1": {
+    "chapter": "公共的な空間を作る私たち",
+    "title": "現代社会に生きる青年"
+  },
+  "2": {
+    "chapter": "公共的な空間を作る私たち",
+    "title": "社会的な関係の中で生きる人間"
+  },
+  "3": {
+    "chapter": "人間のあり方・生き方と倫理",
+    "title": "選択・判断の手掛かりとなる考え方"
+  },
+  "4": {
+    "chapter": "人間のあり方・生き方と倫理",
+    "title": "環境倫理，生命倫理・医療倫理"
+  },
+  "5": {
+    "chapter": "人間のあり方・生き方と倫理",
+    "title": "先哲の思想①―哲学と人間としてのあり方・生き方、世界三大宗教"
+  },
+  "6": {
+    "chapter": "人間のあり方・生き方と倫理",
+    "title": "先哲の思想②―中国の思想、日本の思想"
+  },
+  "7": {
+    "chapter": "人間のあり方・生き方と倫理",
+    "title": "先哲の思想③―西洋の近現代思想"
+  },
+  "8": {
+    "chapter": "公共空間の基本原理",
+    "title": "公共空間における協働と民主主義"
+  },
+  "9": {
+    "chapter": "公共空間の基本原理",
+    "title": "民主政治の確立と社会契約説"
+  },
+  "10": {
+    "chapter": "公共空間の基本原理",
+    "title": "法の支配と立憲主義"
+  },
+  "11": {
+    "chapter": "公共空間の基本原理",
+    "title": "人権保障の発達"
+  },
+  "12": {
+    "chapter": "公共空間の基本原理",
+    "title": "世界の主要な政治体制"
+  },
+  "13": {
+    "chapter": "公共空間の基本原理",
+    "title": "日本国憲法の制定とその基本原理"
+  },
+  "14": {
+    "chapter": "公共空間の基本原理",
+    "title": "基本的人権と新しい人権① 平等権、自由権（精神の自由）"
+  },
+  "15": {
+    "chapter": "公共空間の基本原理",
+    "title": "基本的人権と新しい人権② 自由権（人身の自由と経済の自由）"
+  },
+  "16": {
+    "chapter": "公共空間の基本原理",
+    "title": "基本的人権と新しい人権③ 社会権"
+  },
+  "17": {
+    "chapter": "公共空間の基本原理",
+    "title": "基本的人権と新しい人権④ 基本的人権を確保するための権利と公共の福祉"
+  },
+  "18": {
+    "chapter": "公共空間の基本原理",
+    "title": "基本的人権と新しい人権⑤ 新しい人権と人権の現代的課題"
+  },
+  "19": {
+    "chapter": "政治的な主体",
+    "title": "政治と国家，政治参加と民主主義の変容"
+  },
+  "20": {
+    "chapter": "政治的な主体",
+    "title": "地方自治制度"
+  },
+  "21": {
+    "chapter": "政治的な主体",
+    "title": "地方分権改革と地方自治の新たな動向"
+  },
+  "22": {
+    "chapter": "政治的な主体",
+    "title": "国会の仕組みと役割"
+  },
+  "23": {
+    "chapter": "政治的な主体",
+    "title": "内閣の仕組みと権限"
+  },
+  "24": {
+    "chapter": "政治的な主体",
+    "title": "行政の民主化と行政改革"
+  },
+  "25": {
+    "chapter": "政治的な主体",
+    "title": "選挙①　選挙制度"
+  },
+  "26": {
+    "chapter": "政治的な主体",
+    "title": "選挙②　日本の選挙制度の問題点と世論・圧力団体"
+  },
+  "27": {
+    "chapter": "政治的な主体",
+    "title": "政党"
+  },
+  "28": {
+    "chapter": "法的な主体",
+    "title": "法と社会規範の意義および役割"
+  },
+  "29": {
+    "chapter": "法的な主体",
+    "title": "市民生活と私法，刑事司法"
+  },
+  "30": {
+    "chapter": "法的な主体",
+    "title": "裁判所と国民の司法参加"
+  },
+  "31": {
+    "chapter": "経済主体",
+    "title": "資本主義体制の成立・発展と変容"
+  },
+  "32": {
+    "chapter": "経済主体",
+    "title": "社会主義経済の成立と変容および経済学説"
+  },
+  "33": {
+    "chapter": "経済主体",
+    "title": "経済主体と経済循環"
+  },
+  "34": {
+    "chapter": "経済主体",
+    "title": "現代の企業"
+  },
+  "35": {
+    "chapter": "経済主体",
+    "title": "市場機構"
+  },
+  "36": {
+    "chapter": "経済主体",
+    "title": "市場の寡占化と市場の失敗"
+  },
+  "37": {
+    "chapter": "経済主体",
+    "title": "金融の基礎と現代日本の金融"
+  },
+  "38": {
+    "chapter": "経済主体",
+    "title": "財政"
+  },
+  "39": {
+    "chapter": "経済主体",
+    "title": "現代日本の財政と金融の動向"
+  },
+  "40": {
+    "chapter": "経済主体",
+    "title": "国民所得と経済成長"
+  },
+  "41": {
+    "chapter": "経済主体",
+    "title": "景気変動と物価"
+  },
+  "42": {
+    "chapter": "経済主体",
+    "title": "戦後復興と高度経済成長"
+  },
+  "43": {
+    "chapter": "経済主体",
+    "title": "石油危機以降の日本経済と産業構造の変化"
+  },
+  "44": {
+    "chapter": "経済主体",
+    "title": "中小企業・農業問題"
+  },
+  "45": {
+    "chapter": "経済主体",
+    "title": "公害問題と消費者問題"
+  },
+  "46": {
+    "chapter": "経済主体",
+    "title": "労働問題"
+  },
+  "47": {
+    "chapter": "経済主体",
+    "title": "社会保障制度と福祉の充実"
+  },
+  "48": {
+    "chapter": "国際社会",
+    "title": "国際社会の成立と国際連盟"
+  },
+  "49": {
+    "chapter": "国際社会",
+    "title": "国際連合の役割"
+  },
+  "50": {
+    "chapter": "国際社会",
+    "title": "戦後国際政治の動向①"
+  },
+  "51": {
+    "chapter": "国際社会",
+    "title": "戦後国際政治の動向②"
+  },
+  "52": {
+    "chapter": "国際社会",
+    "title": "国際平和の構築に向けて―軍縮の進展と日本の役割"
+  },
+  "53": {
+    "chapter": "国際社会",
+    "title": "日本の平和主義"
+  },
+  "54": {
+    "chapter": "国際社会",
+    "title": "日本の安全保障をめぐる諸問題"
+  },
+  "55": {
+    "chapter": "国際社会",
+    "title": "貿易と国際収支"
+  },
+  "56": {
+    "chapter": "国際社会",
+    "title": "戦後国際経済の動向"
+  },
+  "57": {
+    "chapter": "国際社会",
+    "title": "経済統合の進展"
+  },
+  "58": {
+    "chapter": "国際社会",
+    "title": "南北問題と国際経済における日本の役割"
+  },
+  "59": {
+    "chapter": "国際社会",
+    "title": "国際経済と日本経済"
+  },
+  "60": {
+    "chapter": "国際社会",
+    "title": "地球環境問題と資源・エネルギー問題"
+  },
+  "61": {
+    "chapter": "課題探究学習",
+    "title": "課題探究学習活動の方法"
   }
-  // Even if a partial data load lacks an anchor, never drop moved questions.
-  for(const target of targets.values()) if(!result.includes(target)) result.push(target);
-  return result.filter(s=>s.questions.length);
+};
+const classifiedIds = {"8":["2020-follow-q24-tf-1","2016-main-q20-tf-1","2016-main-q20-tf-2","2016-main-q20-tf-3","2016-main-q20-tf-4","2011-main-q10-matching","2019-follow-q10-tf-1","2019-follow-q10-tf-3","2016-follow-q18-tf-3","2016-follow-q18-tf-4","2015-main-q10-matching"],"9":["2015-main-q1-tf-1","2015-main-q1-tf-2","2015-main-q1-tf-3","2015-main-q1-tf-4","2012-main-q26-tf-1","2012-main-q26-tf-2","2012-main-q26-tf-3","2012-main-q26-tf-4","2013-main-q17-tf-1","2013-main-q17-tf-2","2013-main-q17-tf-3","2013-main-q17-tf-4","2019-follow-q27-tf-2"],"10":["2020-main-q27-matching-field-1","2018-follow-q9-tf-1","2018-follow-q9-tf-2","2018-follow-q9-tf-3","2018-follow-q9-tf-4","2013-main-q34-tf-1","2013-main-q34-tf-2","2013-main-q34-tf-3","2013-main-q34-tf-4","2013-follow-q30-matching","2019-follow-q28-tf-1","2019-follow-q28-tf-2","2019-follow-q28-tf-3","2019-follow-q28-tf-4","2018-main-q5-tf-1","2018-main-q5-tf-2","2018-main-q5-tf-3","2018-main-q5-tf-4","2018-main-q1-matching-field-2"],"11":["2020-main-q27-matching-field-2","2014-follow-q36-matching","2012-follow-q10-tf-4","2012-follow-q28-tf-3","2016-follow-q7-tf-2","2020-follow-q24-tf-4","2018-follow-q23-tf-1","2018-follow-q23-tf-2","2018-follow-q23-tf-3","2018-follow-q23-tf-4","2017-follow-q20-matching-field-1","2017-follow-q20-matching-field-3","2015-follow-q31-tf-1","2015-follow-q31-tf-2","2015-follow-q31-tf-3","2015-follow-q31-tf-4","2010-main-q12-matching","2016-main-q24-tf-1","2016-main-q24-tf-2","2016-main-q24-tf-3","2016-main-q24-tf-4","2015-main-q34-tf-1","2015-main-q34-tf-2","2015-main-q34-tf-3","2015-main-q34-tf-4","2013-follow-q31-tf-1","2013-follow-q31-tf-2","2013-follow-q31-tf-3","2013-follow-q31-tf-4"],"12":["2014-follow-q32-tf-1","2019-main-q17-tf-1","2019-main-q17-tf-2","2019-main-q17-tf-3","2019-main-q17-tf-4","2018-main-q4-matching-field-1","2018-main-q4-matching-field-2","2018-main-q4-matching-field-3","2018-main-q27-tf-1","2018-main-q27-tf-2","2018-main-q27-tf-3","2018-main-q27-tf-4","2018-follow-q21-tf-1","2018-follow-q21-tf-2","2018-follow-q21-tf-3","2018-follow-q21-tf-4","2017-main-q4-matching","2016-follow-q19-matching","2014-follow-q32-tf-3","2014-follow-q32-tf-4","2013-main-q36-tf-1","2013-main-q36-tf-2","2013-main-q36-tf-3","2013-main-q36-tf-4","2012-main-q30-tf-1","2012-main-q30-tf-2","2012-main-q30-tf-3","2012-main-q30-tf-4","2012-main-q37-tf-2","2012-main-q37-tf-3","2012-main-q37-tf-4","2011-main-q11-matching","2020-main-q30-tf-1","2020-main-q30-tf-2","2020-main-q30-tf-3","2020-main-q30-tf-4","2019-follow-q11-tf-1","2019-follow-q11-tf-2","2019-follow-q11-tf-3","2019-follow-q11-tf-4","2012-follow-q25-matching","2012-main-q38-tf-1","2012-main-q38-tf-3","2012-main-q38-tf-4","2013-follow-q34-tf-1","2013-follow-q34-tf-2","2013-follow-q34-tf-3","2013-follow-q34-tf-4","2020-main-q32-tf-1","2020-main-q32-tf-2","2020-main-q32-tf-3","2020-main-q32-tf-4","2017-main-q19-matching","2010-main-q38-tf-3"],"13":["2017-follow-q20-matching-field-2","2015-main-q33-tf-2","2015-main-q33-tf-4","2015-follow-q34-tf-1","2015-follow-q34-tf-2","2014-main-q27-matching","2012-main-q1-tf-1","2012-main-q1-tf-3","2012-main-q1-tf-4","2020-main-q11-tf-1","2020-main-q11-tf-2","2020-main-q11-tf-3","2020-main-q11-tf-4","2019-main-q23-matching","2019-follow-q34-tf-1","2019-follow-q34-tf-2","2019-follow-q34-tf-3","2019-follow-q34-tf-4","2017-main-q5-tf-1","2017-main-q5-tf-2","2017-main-q5-tf-3","2017-main-q5-tf-4","2017-main-q23-tf-1","2017-main-q23-tf-2","2017-main-q23-tf-3","2017-main-q23-tf-4","2016-follow-q6-tf-1","2016-follow-q6-tf-2","2016-follow-q6-tf-3","2016-follow-q6-tf-4","2015-follow-q33-tf-1","2015-follow-q33-tf-2","2015-follow-q33-tf-4","2015-follow-q36-tf-1","2015-follow-q36-tf-2","2015-follow-q36-tf-3","2015-follow-q36-tf-4","2014-main-q24-tf-1","2014-main-q24-tf-2","2014-main-q24-tf-3","2014-main-q24-tf-4","2014-follow-q28-tf-1","2014-follow-q28-tf-2","2014-follow-q28-tf-3","2014-follow-q28-tf-4","2020-follow-q4-matching-statement-1","2013-main-q21-tf-2","2013-main-q21-tf-4","2019-main-q7-tf-2","2018-follow-q4-tf-3","2012-follow-q38-tf-1"],"14":["2016-main-q19-matching-field-1","2015-main-q33-tf-3","2020-follow-q14-tf-1","2020-follow-q14-tf-2","2020-follow-q14-tf-3","2020-follow-q14-tf-4","2017-main-q21-tf-1","2017-main-q21-tf-3","2017-main-q21-tf-4","2017-follow-q21-tf-1","2017-follow-q21-tf-2","2017-follow-q21-tf-3","2015-main-q19-tf-1","2015-main-q19-tf-4","2012-main-q27-tf-1","2012-main-q27-tf-2","2012-main-q27-tf-4","2015-main-q22-tf-1","2015-main-q22-tf-2","2015-main-q22-tf-3","2015-main-q22-tf-4","2015-main-q4-tf-4","2015-main-q17-tf-1","2015-main-q17-tf-2","2015-main-q17-tf-3","2015-main-q17-tf-4","2012-follow-q32-matching","2020-follow-q25-matching-statement-1","2020-follow-q25-matching-statement-2","2020-follow-q25-matching-statement-3","2012-follow-q33-tf-1","2017-follow-q18-tf-2","2012-main-q29-tf-1","2012-main-q29-tf-3","2012-main-q29-tf-4","2013-main-q21-tf-3","2020-main-q34-tf-4","2011-main-q17-tf-2","2017-main-q1-tf-4","2012-follow-q38-tf-3","2012-follow-q38-tf-4","2018-main-q34-tf-1","2018-main-q34-tf-2","2018-main-q34-tf-3","2018-main-q34-tf-4","2014-follow-q24-tf-1","2015-main-q18-tf-1","2015-main-q18-tf-2","2015-main-q18-tf-3","2015-main-q18-tf-4","2017-follow-q26-tf-2","2010-main-q31-tf-1"],"15":["2013-follow-q24-tf-1","2013-follow-q24-tf-2","2013-follow-q24-tf-3","2013-follow-q24-tf-4","2019-follow-q19-tf-3","2018-main-q3-matching-field-1","2016-follow-q11-tf-1","2016-follow-q11-tf-2","2016-follow-q11-tf-4","2015-main-q33-tf-1","2019-main-q20-tf-1","2019-main-q20-tf-2","2019-main-q20-tf-3","2017-main-q21-tf-2","2015-follow-q24-tf-1","2015-follow-q24-tf-2","2015-follow-q24-tf-3","2015-follow-q24-tf-4","2013-follow-q25-matching","2015-follow-q32-tf-1","2015-follow-q32-tf-2","2015-follow-q32-tf-3","2015-follow-q32-tf-4","2012-follow-q29-tf-1","2012-follow-q29-tf-2","2012-follow-q29-tf-3","2012-follow-q29-tf-4","2014-follow-q34-tf-1","2014-follow-q34-tf-2","2014-follow-q34-tf-3","2014-follow-q34-tf-4","2018-follow-q5-tf-2","2018-follow-q5-tf-4","2014-follow-q27-tf-2","2010-main-q18-tf-2","2020-main-q12-matching-statement-1","2014-follow-q24-tf-4"],"16":["2018-main-q3-matching-field-2","2016-follow-q11-tf-3","2020-follow-q12-matching-statement-1","2020-follow-q12-matching-statement-2","2020-follow-q12-matching-statement-3","2018-main-q31-tf-1","2018-main-q31-tf-2","2018-main-q31-tf-3","2018-main-q31-tf-4","2018-main-q32-tf-1","2018-main-q32-tf-2","2018-main-q32-tf-3","2018-main-q32-tf-4","2015-main-q4-tf-1","2015-main-q4-tf-2","2015-main-q20-tf-1","2015-main-q20-tf-2","2015-main-q20-tf-3","2015-main-q20-tf-4","2013-follow-q27-tf-2","2013-follow-q27-tf-4","2013-main-q1-tf-1","2012-follow-q33-tf-2","2012-follow-q33-tf-3","2017-follow-q18-tf-1","2012-main-q29-tf-2","2020-main-q12-matching-statement-2","2014-follow-q24-tf-3","2015-main-q23-tf-2","2017-follow-q24-tf-3","2013-main-q23-tf-3","2012-main-q10-matching","2018-follow-q26-tf-2","2018-follow-q26-tf-3","2018-follow-q26-tf-4","2017-follow-q25-tf-1","2017-follow-q26-tf-4"],"17":["2018-main-q3-matching-field-3","2016-main-q5-matching","2015-follow-q34-tf-3","2015-follow-q34-tf-4","2013-follow-q27-tf-3","2020-follow-q4-matching-statement-2","2013-main-q10-tf-1","2019-follow-q17-tf-1","2014-main-q25-tf-4","2010-main-q19-tf-4","2014-main-q2-tf-3","2020-main-q33-tf-2","2019-follow-q30-tf-4","2015-follow-q28-tf-3","2013-follow-q28-tf-4","2011-main-q8-tf-4"],"18":["2015-main-q31-tf-1","2015-main-q31-tf-2","2015-main-q31-tf-3","2015-main-q31-tf-4","2012-main-q25-matching","2012-follow-q28-tf-2","2014-main-q4-tf-1","2014-main-q4-tf-2","2014-main-q4-tf-4","2010-main-q6-tf-1","2010-main-q6-tf-2","2010-main-q6-tf-3","2010-main-q6-tf-4","2016-main-q26-matching-field-1","2016-main-q26-matching-field-2","2014-follow-q25-tf-1","2014-follow-q25-tf-2","2014-follow-q25-tf-3","2014-follow-q25-tf-4","2012-main-q28-matching","2017-follow-q21-tf-4","2015-main-q19-tf-2","2015-main-q19-tf-3","2012-main-q27-tf-3","2013-follow-q27-tf-1","2020-main-q14-matching-statement-1","2020-main-q14-matching-statement-2","2020-main-q14-matching-statement-3","2019-main-q22-matching","2018-follow-q11-tf-1","2018-follow-q11-tf-2","2018-follow-q11-tf-3","2018-follow-q11-tf-4","2018-follow-q25-tf-1","2018-follow-q25-tf-2","2018-follow-q25-tf-3","2018-follow-q25-tf-4","2014-follow-q35-tf-1","2014-follow-q35-tf-2","2014-follow-q35-tf-3","2014-follow-q35-tf-4","2013-main-q19-tf-1","2013-main-q19-tf-2","2013-main-q19-tf-3","2013-main-q19-tf-4","2012-follow-q33-tf-4","2011-main-q23-tf-1","2011-main-q23-tf-2","2011-main-q23-tf-4","2017-follow-q18-tf-4","2020-main-q34-tf-2","2011-main-q17-tf-1","2011-main-q17-tf-3","2011-main-q17-tf-4","2017-follow-q22-tf-3","2014-main-q10-tf-2","2012-follow-q38-tf-2","2011-main-q8-tf-2","2011-main-q8-tf-3","2017-main-q26-tf-2","2017-main-q26-tf-4","2013-main-q23-tf-1","2013-main-q23-tf-4"],"19":["2020-main-q1-tf-1","2020-main-q1-tf-2","2020-main-q1-tf-3","2020-main-q1-tf-4","2020-main-q31-tf-1","2020-main-q31-tf-2","2020-main-q31-tf-3","2020-main-q31-tf-4","2020-follow-q24-tf-2","2016-main-q1-tf-1","2016-main-q1-tf-2","2016-main-q1-tf-3","2016-main-q1-tf-4","2015-main-q36-matching","2019-follow-q27-tf-1","2014-follow-q33-tf-1","2020-main-q34-tf-3","2019-follow-q17-tf-4","2014-main-q25-tf-1","2018-main-q1-matching-field-1"],"20":["2013-main-q15-tf-1","2015-main-q4-tf-3","2020-main-q2-matching-statement-3","2014-follow-q29-tf-1","2014-follow-q29-tf-2","2014-follow-q29-tf-3","2014-follow-q29-tf-4","2011-main-q18-tf-1","2011-main-q18-tf-2","2011-main-q18-tf-3","2011-main-q18-tf-4","2010-main-q9-tf-1","2010-main-q9-tf-2","2010-main-q9-tf-3","2010-main-q9-tf-4","2010-main-q22-tf-4","2014-main-q10-tf-3","2014-follow-q30-tf-1","2014-follow-q30-tf-2","2014-follow-q30-tf-3","2014-follow-q30-tf-4","2020-main-q9-matching-statement-1","2020-main-q9-matching-statement-2","2020-main-q18-matching-field-1","2020-follow-q5-tf-2","2019-main-q25-matching-field-1","2019-main-q25-matching-field-2","2019-main-q25-matching-field-3","2019-follow-q24-tf-1","2019-follow-q24-tf-4","2018-main-q29-matching-field-1","2018-main-q29-matching-field-2","2018-main-q29-matching-field-3","2018-follow-q3-tf-1","2018-follow-q3-tf-4","2017-main-q26-tf-1","2017-main-q26-tf-3","2016-main-q8-tf-2","2016-main-q8-tf-3","2016-main-q16-tf-1","2016-main-q16-tf-2","2016-main-q16-tf-3","2016-main-q16-tf-4","2016-follow-q24-tf-1","2016-follow-q24-tf-2","2016-follow-q24-tf-3","2015-main-q23-tf-1","2015-main-q23-tf-3","2015-follow-q26-tf-1","2015-follow-q26-tf-2","2015-follow-q26-tf-3","2015-follow-q26-tf-4","2015-follow-q29-tf-2","2015-follow-q29-tf-3","2015-follow-q29-tf-4","2013-follow-q9-matching","2012-main-q2-tf-1","2012-main-q2-tf-2","2012-main-q2-tf-3","2012-main-q2-tf-4","2012-follow-q37-tf-1","2012-follow-q37-tf-2","2012-follow-q37-tf-4"],"21":["2013-main-q15-tf-3","2019-main-q33-matching-field-1","2019-main-q33-matching-field-2","2019-follow-q19-tf-1","2019-follow-q19-tf-2","2013-main-q10-tf-3","2014-main-q25-tf-2","2016-main-q9-tf-2","2016-main-q9-tf-4","2020-main-q9-matching-statement-3","2020-main-q18-matching-field-2","2020-follow-q5-tf-1","2020-follow-q5-tf-3","2020-follow-q5-tf-4","2019-follow-q24-tf-2","2019-follow-q24-tf-3","2018-main-q24-tf-1","2018-main-q24-tf-2","2018-main-q24-tf-3","2018-main-q24-tf-4","2018-follow-q3-tf-3","2017-follow-q14-tf-1","2017-follow-q14-tf-2","2017-follow-q14-tf-3","2017-follow-q14-tf-4","2017-follow-q15-tf-1","2017-follow-q15-tf-2","2017-follow-q15-tf-3","2017-follow-q15-tf-4","2017-follow-q16-tf-1","2017-follow-q16-tf-2","2017-follow-q16-tf-3","2017-follow-q16-tf-4","2016-main-q8-tf-1","2016-main-q8-tf-4","2016-follow-q24-tf-4","2015-follow-q29-tf-1","2014-main-q13-tf-1","2014-main-q13-tf-2","2014-main-q13-tf-3","2014-main-q13-tf-4","2014-follow-q21-tf-1","2014-follow-q21-tf-2","2014-follow-q21-tf-3","2014-follow-q21-tf-4","2013-main-q9-matching","2012-main-q6-tf-1","2012-main-q6-tf-2","2012-main-q6-tf-3","2012-main-q6-tf-4","2012-follow-q37-tf-3","2011-main-q24-tf-1","2011-main-q24-tf-2","2011-main-q24-tf-3","2011-main-q24-tf-4","2010-main-q1-matching","2010-main-q10-tf-2","2010-main-q10-tf-3","2010-main-q10-tf-4","2010-main-q20-tf-1","2010-main-q20-tf-2","2010-main-q20-tf-3","2010-main-q20-tf-4","2020-follow-q6-tf-1","2020-follow-q6-tf-2","2019-follow-q25-matching","2016-main-q34-matching","2015-main-q5-tf-1","2015-main-q5-tf-2","2015-main-q5-tf-3","2015-follow-q19-matching","2012-main-q9-tf-1","2012-main-q9-tf-2","2012-main-q9-tf-3","2012-main-q9-tf-4","2010-main-q8-tf-1","2010-main-q8-tf-2","2010-main-q8-tf-3","2010-main-q8-tf-4","2017-main-q34-matching-field-1"],"22":["2012-main-q7-tf-1","2012-main-q7-tf-2","2012-main-q7-tf-3","2012-main-q7-tf-4","2020-follow-q3-matching-statement-1","2020-follow-q3-matching-statement-2","2020-follow-q3-matching-statement-3","2019-main-q24-tf-1","2019-main-q24-tf-2","2019-main-q24-tf-3","2019-main-q24-tf-4","2019-follow-q6-matching-field-1","2019-follow-q6-matching-field-2","2019-follow-q6-matching-field-3","2018-main-q6-tf-1","2018-main-q6-tf-2","2018-main-q6-tf-3","2018-main-q6-tf-4","2018-main-q28-matching","2017-main-q6-tf-2","2017-main-q6-tf-4","2017-main-q13-tf-2","2017-main-q13-tf-3","2017-main-q13-tf-4","2017-follow-q12-tf-1","2017-follow-q12-tf-3","2016-main-q7-tf-1","2016-main-q7-tf-2","2016-main-q7-tf-3","2016-main-q7-tf-4","2016-follow-q15-tf-1","2016-follow-q15-tf-2","2016-follow-q15-tf-3","2016-follow-q15-tf-4","2015-follow-q27-tf-1","2015-follow-q27-tf-2","2015-follow-q27-tf-4","2013-main-q22-tf-3","2013-main-q22-tf-4","2012-follow-q27-tf-1","2012-follow-q27-tf-2","2012-follow-q27-tf-3","2012-follow-q27-tf-4","2011-main-q12-tf-1","2011-main-q12-tf-2","2011-main-q12-tf-3","2011-main-q12-tf-4","2011-main-q16-tf-1","2011-main-q16-tf-2","2011-main-q16-tf-3","2011-main-q16-tf-4","2010-main-q7-tf-1","2010-main-q7-tf-2","2010-main-q7-tf-3","2010-main-q7-tf-4","2010-main-q19-tf-1","2010-main-q19-tf-3","2018-follow-q4-tf-1","2015-main-q21-tf-4","2013-follow-q20-tf-2"],"23":["2011-main-q9-tf-3","2020-main-q2-matching-statement-1","2019-main-q7-tf-1","2019-main-q7-tf-3","2017-main-q6-tf-1","2017-follow-q12-tf-2","2015-follow-q27-tf-3","2013-main-q22-tf-1","2013-main-q22-tf-2","2010-main-q19-tf-2","2012-main-q8-tf-1","2012-main-q8-tf-2","2012-main-q8-tf-3","2012-main-q8-tf-4","2019-follow-q13-matching","2018-follow-q4-tf-4","2010-main-q21-tf-2","2010-main-q21-tf-4","2016-follow-q20-tf-1","2013-follow-q29-tf-1","2013-follow-q29-tf-2","2013-follow-q29-tf-3","2013-follow-q29-tf-4"],"24":["2011-main-q9-tf-2","2011-main-q9-tf-4","2020-follow-q7-tf-1","2020-follow-q7-tf-2","2020-follow-q7-tf-3","2020-follow-q7-tf-4","2020-follow-q9-tf-1","2020-follow-q9-tf-2","2020-follow-q9-tf-3","2020-follow-q9-tf-4","2018-main-q30-tf-1","2018-main-q30-tf-2","2018-main-q30-tf-3","2018-main-q30-tf-4","2016-follow-q23-tf-1","2016-follow-q23-tf-2","2016-follow-q23-tf-3","2016-follow-q23-tf-4","2014-main-q2-tf-1","2014-main-q2-tf-2","2014-main-q2-tf-4","2013-main-q2-tf-1","2013-main-q2-tf-2","2013-main-q2-tf-3","2013-main-q2-tf-4","2013-main-q8-tf-1","2013-main-q8-tf-2","2013-main-q8-tf-3","2013-main-q8-tf-4","2012-follow-q26-tf-1","2012-follow-q26-tf-2","2012-follow-q26-tf-3","2012-follow-q26-tf-4","2010-main-q21-tf-1","2010-main-q21-tf-3","2010-main-q22-tf-1","2010-main-q22-tf-2","2010-main-q22-tf-3","2016-main-q9-tf-1","2016-main-q9-tf-3","2015-main-q21-tf-2","2015-main-q23-tf-4","2019-follow-q3-tf-2","2016-main-q14-tf-1","2016-main-q14-tf-2","2016-main-q14-tf-3","2016-main-q14-tf-4"],"25":["2020-main-q29-tf-1","2020-main-q29-tf-2","2020-main-q29-tf-3","2020-main-q29-tf-4","2020-follow-q4-matching-statement-3","2019-main-q26-tf-1","2018-follow-q2-tf-1","2018-follow-q2-tf-2","2018-follow-q2-tf-3","2018-follow-q2-tf-4","2017-main-q22-tf-1","2017-main-q22-tf-2","2017-main-q22-tf-3","2017-main-q22-tf-4","2016-main-q6-tf-1","2016-main-q6-tf-2","2016-main-q6-tf-3","2016-main-q6-tf-4","2014-main-q26-tf-1","2014-main-q26-tf-2","2014-main-q26-tf-3","2014-main-q26-tf-4","2014-main-q28-tf-1","2014-main-q28-tf-3","2014-follow-q33-tf-2","2013-main-q21-tf-1","2013-follow-q6-tf-1","2013-follow-q6-tf-2","2013-follow-q6-tf-3","2013-follow-q6-tf-4","2011-main-q14-tf-1","2011-main-q14-tf-2","2011-main-q14-tf-3","2011-main-q14-tf-4"],"26":["2012-main-q14-tf-1","2012-main-q14-tf-2","2012-main-q14-tf-3","2012-main-q14-tf-4","2010-main-q28-tf-1","2010-main-q28-tf-2","2010-main-q28-tf-3","2010-main-q28-tf-4","2017-follow-q19-matching-field-1","2017-follow-q19-matching-field-2","2019-main-q26-tf-2","2017-follow-q23-tf-1","2017-follow-q23-tf-2","2017-follow-q23-tf-3","2017-follow-q23-tf-4","2016-follow-q22-tf-2","2016-follow-q22-tf-4","2015-follow-q35-matching","2014-follow-q33-tf-3","2013-main-q18-tf-1","2013-main-q18-tf-2","2013-main-q18-tf-3","2013-main-q18-tf-4","2014-follow-q33-tf-4","2013-main-q10-tf-2","2013-main-q10-tf-4","2019-follow-q10-tf-2","2019-follow-q10-tf-4","2019-follow-q17-tf-2","2019-follow-q17-tf-3","2017-main-q20-tf-1","2017-main-q20-tf-2","2017-main-q20-tf-3","2017-main-q20-tf-4","2017-main-q24-tf-1","2017-main-q24-tf-2","2017-main-q24-tf-3","2016-follow-q18-tf-1","2016-follow-q18-tf-2","2010-main-q24-tf-1","2010-main-q24-tf-2","2010-main-q24-tf-4","2014-main-q25-tf-3","2014-main-q10-tf-4","2016-main-q32-tf-1","2016-main-q32-tf-2","2016-main-q32-tf-3","2016-main-q32-tf-4"],"27":["2020-follow-q24-tf-3","2011-main-q13-tf-2","2011-main-q13-tf-4","2019-follow-q16-tf-1","2019-follow-q16-tf-2","2019-follow-q16-tf-3","2019-follow-q16-tf-4","2017-main-q24-tf-4","2016-main-q13-tf-1","2016-main-q13-tf-2","2016-main-q13-tf-3","2016-main-q13-tf-4","2014-main-q28-tf-2","2014-main-q28-tf-4","2013-follow-q3-tf-1","2013-follow-q3-tf-2","2013-follow-q3-tf-3","2013-follow-q3-tf-4","2012-follow-q31-tf-1","2012-follow-q31-tf-2","2012-follow-q31-tf-3","2012-follow-q31-tf-4","2011-main-q15-tf-1","2011-main-q15-tf-2","2011-main-q15-tf-3","2011-main-q15-tf-4","2013-follow-q8-tf-1","2013-follow-q8-tf-2","2013-follow-q8-tf-3","2013-follow-q8-tf-4","2018-main-q18-tf-3","2012-main-q38-tf-2","2014-follow-q32-tf-2","2011-main-q13-tf-1","2011-main-q13-tf-3","2019-main-q26-tf-3","2019-main-q26-tf-4","2016-follow-q22-tf-1","2016-follow-q22-tf-3","2011-main-q9-tf-1","2020-main-q34-tf-1","2010-main-q24-tf-3","2020-main-q25-tf-4"],"28":["2018-follow-q5-tf-1","2017-main-q1-tf-1","2017-main-q1-tf-2","2017-main-q1-tf-3","2015-follow-q28-tf-1","2015-follow-q28-tf-4","2016-follow-q14-tf-1","2016-follow-q14-tf-2","2016-follow-q14-tf-3","2016-follow-q14-tf-4"],"29":["2019-main-q20-tf-4","2020-main-q33-tf-3","2019-follow-q30-tf-1","2019-follow-q30-tf-3","2014-follow-q27-tf-1","2014-follow-q27-tf-4","2010-main-q18-tf-1","2010-main-q18-tf-3","2010-main-q18-tf-4"],"30":["2012-follow-q28-tf-1","2020-main-q2-matching-statement-2","2019-main-q7-tf-4","2017-main-q6-tf-3","2017-follow-q12-tf-4","2018-follow-q4-tf-2","2020-main-q33-tf-1","2020-main-q33-tf-4","2020-follow-q15-tf-2","2020-follow-q15-tf-3","2020-follow-q15-tf-4","2019-main-q1-tf-1","2019-main-q1-tf-2","2019-main-q1-tf-3","2019-main-q1-tf-4","2019-follow-q30-tf-2","2018-follow-q5-tf-3","2018-follow-q24-tf-1","2018-follow-q24-tf-2","2018-follow-q24-tf-3","2018-follow-q24-tf-4","2017-main-q10-tf-1","2017-main-q10-tf-2","2017-main-q10-tf-3","2017-main-q10-tf-4","2017-follow-q22-tf-1","2017-follow-q22-tf-2","2017-follow-q22-tf-4","2016-follow-q20-tf-2","2016-follow-q20-tf-3","2016-follow-q20-tf-4","2016-follow-q21-tf-1","2016-follow-q21-tf-2","2016-follow-q21-tf-3","2016-follow-q21-tf-4","2016-follow-q26-matching","2015-main-q2-tf-1","2015-main-q2-tf-2","2015-main-q2-tf-3","2015-main-q2-tf-4","2015-main-q21-tf-3","2015-follow-q28-tf-2","2014-main-q10-tf-1","2014-follow-q27-tf-3","2013-follow-q28-tf-1","2013-follow-q28-tf-2","2013-follow-q28-tf-3","2012-main-q31-tf-1","2012-main-q31-tf-2","2012-main-q31-tf-3","2012-main-q31-tf-4","2012-follow-q30-tf-1","2012-follow-q30-tf-2","2012-follow-q30-tf-3","2012-follow-q30-tf-4","2011-main-q8-tf-1","2020-main-q28-tf-1","2020-main-q28-tf-2","2020-main-q28-tf-3","2020-main-q28-tf-4","2020-follow-q13-tf-1","2020-follow-q13-tf-2","2020-follow-q13-tf-3","2020-follow-q13-tf-4","2017-main-q17-tf-1","2017-main-q17-tf-2","2017-main-q17-tf-3","2017-main-q17-tf-4","2014-main-q29-tf-1","2014-main-q29-tf-2","2014-main-q29-tf-3","2014-main-q29-tf-4"],"31":["2011-main-q25-tf-1","2011-main-q25-tf-2","2011-main-q25-tf-3","2011-main-q25-tf-4","2018-main-q2-matching","2017-main-q11-matching","2017-follow-q11-tf-1","2017-follow-q11-tf-2","2017-follow-q11-tf-3","2017-follow-q11-tf-4","2012-main-q17-tf-1","2012-main-q17-tf-2","2012-main-q17-tf-3","2012-main-q17-tf-4","2010-main-q26-tf-4","2018-main-q19-matching-field-1","2015-follow-q22-tf-2","2011-main-q28-tf-1","2011-main-q28-tf-2","2011-main-q28-tf-3","2011-main-q28-tf-4","2014-follow-q17-tf-1","2014-follow-q17-tf-2","2014-follow-q17-tf-3","2014-follow-q17-tf-4","2011-main-q30-tf-1","2011-main-q30-tf-2","2011-main-q30-tf-3","2011-main-q30-tf-4","2013-main-q28-tf-3"],"32":["2020-main-q3-tf-1","2020-main-q3-tf-2","2020-main-q3-tf-3","2020-main-q3-tf-4","2019-follow-q1-matching","2018-main-q23-tf-1","2018-main-q23-tf-2","2018-main-q23-tf-3","2018-main-q23-tf-4","2015-follow-q1-tf-1","2015-follow-q1-tf-2","2015-follow-q1-tf-3","2015-follow-q1-tf-4","2014-follow-q19-matching","2013-follow-q11-tf-1","2013-follow-q11-tf-2","2013-follow-q11-tf-3","2013-follow-q11-tf-4","2012-main-q16-tf-1","2012-main-q16-tf-2","2012-main-q16-tf-3","2012-main-q16-tf-4","2011-main-q26-tf-1","2011-main-q26-tf-2","2011-main-q26-tf-3","2011-main-q26-tf-4","2013-main-q14-tf-4","2010-main-q26-tf-1","2010-main-q26-tf-2","2013-main-q29-tf-3","2016-follow-q1-tf-1","2016-follow-q1-tf-2","2013-main-q3-tf-2"],"33":["2014-main-q18-matching-statement-1","2014-main-q18-matching-statement-2","2014-main-q18-matching-statement-3","2012-follow-q11-matching","2016-main-q27-tf-3","2015-main-q9-tf-2","2018-follow-q30-tf-2","2017-main-q3-matching","2010-main-q25-matching"],"34":["2013-follow-q2-tf-4","2011-main-q1-tf-3","2019-main-q10-matching-statement-1","2019-main-q10-matching-statement-2","2019-main-q10-matching-statement-3","2019-follow-q2-tf-1","2019-follow-q2-tf-2","2019-follow-q2-tf-3","2019-follow-q2-tf-4","2019-follow-q14-tf-1","2019-follow-q14-tf-2","2019-follow-q14-tf-3","2019-follow-q14-tf-4","2017-main-q8-tf-1","2017-main-q8-tf-2","2017-main-q8-tf-4","2016-main-q11-tf-1","2016-main-q11-tf-3","2016-main-q11-tf-4","2014-main-q22-tf-1","2014-main-q22-tf-2","2014-main-q22-tf-3","2014-main-q22-tf-4","2014-follow-q23-tf-1","2014-follow-q23-tf-2","2014-follow-q23-tf-3","2014-follow-q23-tf-4","2012-follow-q21-tf-1","2012-follow-q21-tf-2","2012-follow-q21-tf-3","2012-follow-q21-tf-4","2010-main-q27-tf-1","2010-main-q27-tf-2","2010-main-q27-tf-3","2010-main-q27-tf-4","2016-follow-q16-tf-1","2016-follow-q16-tf-2","2016-follow-q16-tf-3","2016-follow-q16-tf-4","2012-main-q13-tf-1","2020-follow-q34-matching","2014-main-q23-tf-2","2014-main-q23-tf-3","2018-follow-q32-tf-1","2018-follow-q32-tf-2","2018-follow-q32-tf-3","2018-follow-q32-tf-4","2013-follow-q15-tf-1","2015-main-q11-tf-3","2015-main-q29-tf-3"],"35":["2017-main-q2-tf-3","2017-main-q2-tf-4","2013-main-q25-tf-2","2020-follow-q29-matching","2019-main-q8-matching","2018-main-q7-tf-1","2018-main-q7-tf-2","2018-main-q7-tf-3","2018-main-q7-tf-4","2017-main-q33-tf-1","2017-main-q33-tf-2","2017-main-q33-tf-3","2017-main-q33-tf-4","2016-main-q28-tf-1","2016-main-q28-tf-2","2016-main-q28-tf-3","2016-main-q28-tf-4","2016-follow-q32-tf-1","2016-follow-q32-tf-2","2016-follow-q32-tf-3","2016-follow-q32-tf-4","2015-main-q30-tf-1","2015-main-q30-tf-2","2015-main-q30-tf-3","2015-main-q30-tf-4","2014-follow-q12-matching","2013-main-q27-tf-1","2013-main-q27-tf-2","2013-main-q27-tf-3","2013-main-q27-tf-4","2013-follow-q13-tf-1","2013-follow-q13-tf-2","2013-follow-q13-tf-3","2013-follow-q13-tf-4","2012-follow-q12-tf-1","2012-follow-q12-tf-2","2012-follow-q12-tf-3","2012-follow-q12-tf-4","2010-main-q35-tf-1","2010-main-q35-tf-2","2010-main-q35-tf-3","2010-main-q35-tf-4","2010-main-q35-tf-5","2010-main-q35-tf-6","2016-main-q27-tf-1","2016-main-q27-tf-2","2019-follow-q9-matching","2011-main-q3-matching"],"36":["2018-follow-q27-tf-1","2018-follow-q27-tf-2","2018-follow-q27-tf-3","2018-follow-q27-tf-4","2019-follow-q19-tf-4","2020-main-q19-tf-1","2020-main-q19-tf-2","2020-main-q19-tf-3","2020-main-q19-tf-4","2020-main-q4-tf-1","2020-main-q4-tf-2","2020-main-q4-tf-3","2020-main-q4-tf-4","2020-follow-q1-tf-1","2020-follow-q1-tf-2","2020-follow-q1-tf-3","2020-follow-q1-tf-4","2019-main-q28-matching-statement-2","2019-main-q29-tf-1","2019-main-q29-tf-2","2019-main-q29-tf-3","2019-main-q29-tf-4","2019-follow-q3-tf-1","2019-follow-q18-tf-1","2019-follow-q18-tf-2","2019-follow-q18-tf-3","2019-follow-q18-tf-4","2017-main-q2-tf-1","2017-main-q2-tf-2","2017-follow-q31-tf-1","2017-follow-q31-tf-2","2017-follow-q31-tf-3","2017-follow-q31-tf-4","2016-main-q30-tf-1","2016-main-q30-tf-2","2016-main-q30-tf-3","2016-main-q30-tf-4","2015-main-q3-tf-1","2015-main-q3-tf-2","2015-main-q3-tf-3","2015-main-q3-tf-4","2015-follow-q12-tf-1","2014-follow-q15-matching","2013-main-q25-tf-3","2013-main-q25-tf-4","2013-follow-q2-tf-1","2013-follow-q2-tf-2","2013-follow-q2-tf-3","2013-follow-q12-tf-1","2013-follow-q12-tf-2","2013-follow-q12-tf-3","2013-follow-q12-tf-4","2012-follow-q13-tf-1","2012-follow-q13-tf-2","2012-follow-q13-tf-3","2012-follow-q13-tf-4","2011-main-q5-tf-1","2011-main-q5-tf-2","2011-main-q5-tf-3","2011-main-q5-tf-4","2010-main-q29-tf-1","2010-main-q29-tf-2","2010-main-q29-tf-3","2010-main-q29-tf-4","2010-main-q32-tf-1","2010-main-q32-tf-2","2010-main-q32-tf-3","2010-main-q32-tf-4","2013-main-q28-tf-2"],"37":["2019-follow-q20-matching","2020-main-q23-tf-1","2020-main-q23-tf-2","2020-main-q23-tf-3","2020-main-q23-tf-4","2017-main-q8-tf-3","2016-follow-q30-tf-2","2016-follow-q30-tf-3","2020-follow-q31-tf-1","2020-follow-q31-tf-2","2020-follow-q31-tf-3","2020-follow-q31-tf-4","2019-main-q9-tf-1","2019-main-q9-tf-4","2019-main-q14-tf-1","2019-main-q14-tf-2","2019-main-q14-tf-3","2019-main-q14-tf-4","2018-follow-q30-tf-1","2018-follow-q30-tf-3","2018-follow-q30-tf-4","2017-main-q27-tf-1","2017-main-q27-tf-2","2017-main-q27-tf-3","2017-main-q27-tf-4","2017-main-q28-tf-1","2017-main-q28-tf-3","2017-main-q28-tf-4","2016-follow-q34-tf-1","2016-follow-q34-tf-2","2016-follow-q34-tf-3","2016-follow-q34-tf-4","2015-follow-q23-tf-1","2015-follow-q23-tf-2","2015-follow-q23-tf-3","2015-follow-q23-tf-4","2014-main-q20-tf-1","2014-main-q20-tf-2","2014-main-q20-tf-3","2014-main-q20-tf-4","2013-main-q6-tf-3","2013-main-q6-tf-4","2013-main-q24-tf-1","2013-main-q24-tf-2","2013-main-q24-tf-3","2013-main-q24-tf-4","2013-follow-q10-tf-2","2013-follow-q10-tf-3","2013-follow-q10-tf-4","2012-main-q23-tf-1","2012-main-q23-tf-2","2012-main-q23-tf-3","2012-main-q23-tf-4","2012-follow-q22-tf-1","2012-follow-q22-tf-2","2011-main-q29-tf-1","2011-main-q29-tf-2","2011-main-q29-tf-3","2011-main-q29-tf-4","2011-main-q34-tf-1","2011-main-q34-tf-3","2010-main-q4-tf-2","2010-main-q4-tf-3","2016-main-q3-tf-1","2016-main-q3-tf-3","2016-main-q3-tf-4","2014-main-q5-tf-4"],"38":["2017-main-q13-tf-1","2014-follow-q22-tf-1","2014-follow-q22-tf-2","2014-follow-q22-tf-3","2014-follow-q22-tf-4","2019-main-q28-matching-statement-3","2018-main-q8-tf-1","2018-main-q8-tf-2","2018-main-q8-tf-3","2018-main-q8-tf-4","2020-main-q15-matching","2020-follow-q18-matching","2019-follow-q21-matching","2019-follow-q23-tf-1","2019-follow-q23-tf-2","2019-follow-q23-tf-3","2019-follow-q23-tf-4","2018-follow-q7-tf-1","2018-follow-q7-tf-2","2017-main-q14-tf-1","2017-main-q14-tf-2","2017-main-q30-tf-1","2017-main-q30-tf-2","2017-main-q30-tf-3","2017-main-q30-tf-4","2017-follow-q13-matching-field-1","2017-follow-q13-matching-field-2","2016-main-q31-tf-1","2016-main-q31-tf-2","2016-main-q31-tf-3","2016-main-q31-tf-4","2016-follow-q17-tf-1","2016-follow-q17-tf-2","2016-follow-q17-tf-3","2016-follow-q17-tf-4","2016-follow-q31-tf-1","2016-follow-q31-tf-3","2016-follow-q31-tf-4","2015-main-q5-tf-4","2015-main-q6-tf-1","2015-main-q6-tf-2","2015-main-q6-tf-3","2015-main-q6-tf-4","2015-main-q8-tf-1","2015-main-q8-tf-2","2015-main-q8-tf-3","2015-main-q8-tf-4","2015-follow-q20-tf-1","2015-follow-q20-tf-3","2015-follow-q20-tf-4","2014-main-q11-tf-1","2014-main-q11-tf-2","2014-main-q11-tf-3","2014-main-q11-tf-4","2014-main-q19-tf-1","2014-main-q19-tf-2","2014-main-q19-tf-3","2014-main-q19-tf-4","2014-follow-q26-tf-1","2014-follow-q26-tf-2","2014-follow-q26-tf-3","2014-follow-q26-tf-4","2013-main-q7-tf-1","2013-main-q7-tf-3","2013-main-q7-tf-4","2013-follow-q17-tf-1","2013-follow-q20-tf-3","2013-follow-q20-tf-4","2013-follow-q21-matching","2012-main-q22-tf-1","2012-main-q22-tf-2","2012-main-q22-tf-3","2012-main-q22-tf-4","2012-main-q24-tf-1","2012-main-q24-tf-2","2012-main-q24-tf-3","2012-main-q24-tf-4","2012-follow-q17-matching","2012-follow-q34-tf-1","2012-follow-q34-tf-2","2012-follow-q34-tf-3","2012-follow-q34-tf-4","2011-main-q38-tf-1","2011-main-q38-tf-2","2011-main-q38-tf-3","2011-main-q38-tf-4","2016-follow-q33-tf-1","2016-follow-q33-tf-2","2016-follow-q33-tf-3","2016-follow-q33-tf-4","2015-main-q16-tf-1"],"39":["2011-main-q32-tf-2","2019-main-q9-tf-3","2018-follow-q34-matching-field-1","2018-follow-q34-matching-field-2","2017-main-q28-tf-2","2013-main-q6-tf-1","2013-main-q6-tf-2","2013-main-q30-tf-2","2013-follow-q10-tf-1","2012-follow-q22-tf-3","2012-follow-q22-tf-4","2020-follow-q6-tf-3","2020-follow-q6-tf-4","2019-main-q30-matching-statement-1","2019-main-q30-matching-statement-2","2019-main-q30-matching-statement-3","2018-follow-q7-tf-4","2018-follow-q33-tf-1","2018-follow-q33-tf-2","2018-follow-q33-tf-3","2018-follow-q33-tf-4","2017-main-q14-tf-3","2017-main-q14-tf-4","2016-main-q4-matching","2016-main-q33-matching","2016-follow-q31-tf-2","2015-follow-q20-tf-2","2013-main-q7-tf-2","2013-follow-q20-tf-1","2011-main-q34-tf-2","2011-main-q34-tf-4","2013-follow-q14-matching","2010-main-q4-tf-1","2015-follow-q15-tf-1","2015-follow-q15-tf-2","2015-follow-q15-tf-3"],"40":["2016-main-q11-tf-2","2020-main-q16-matching-statement-1","2020-main-q16-matching-statement-2","2020-follow-q28-tf-1","2020-follow-q28-tf-2","2020-follow-q28-tf-3","2020-follow-q28-tf-4","2020-follow-q30-tf-1","2020-follow-q30-tf-2","2020-follow-q30-tf-3","2020-follow-q30-tf-4","2019-main-q3-matching","2019-main-q5-matching","2018-follow-q29-tf-1","2018-follow-q29-tf-2","2018-follow-q29-tf-3","2018-follow-q29-tf-4","2017-follow-q27-tf-1","2017-follow-q27-tf-2","2017-follow-q27-tf-3","2017-follow-q27-tf-4","2016-main-q12-tf-1","2016-main-q12-tf-2","2016-main-q12-tf-3","2016-main-q12-tf-4","2016-follow-q28-tf-1","2016-follow-q28-tf-2","2016-follow-q28-tf-3","2016-follow-q28-tf-4","2015-main-q9-tf-1","2015-main-q9-tf-3","2015-main-q9-tf-4","2015-main-q27-matching","2014-main-q8-tf-1","2014-main-q8-tf-2","2014-main-q8-tf-3","2014-main-q8-tf-4","2013-main-q4-matching","2013-main-q16-matching","2013-follow-q1-tf-1","2013-follow-q1-tf-2","2013-follow-q1-tf-3","2013-follow-q1-tf-4","2013-follow-q22-matching","2012-follow-q20-tf-1","2012-follow-q20-tf-2","2012-follow-q20-tf-3","2012-follow-q20-tf-4","2011-main-q31-tf-1","2011-main-q31-tf-2","2011-main-q31-tf-3","2011-main-q31-tf-4","2017-main-q7-tf-1","2017-main-q7-tf-2","2017-main-q7-tf-3","2017-main-q7-tf-4"],"41":["2019-main-q28-matching-statement-1","2018-follow-q28-tf-1","2018-follow-q28-tf-2","2018-follow-q28-tf-3","2018-follow-q28-tf-4","2020-main-q17-tf-1","2020-main-q17-tf-2","2020-main-q17-tf-3","2020-main-q17-tf-4","2018-follow-q6-tf-1","2018-follow-q6-tf-2","2018-follow-q6-tf-3","2018-follow-q6-tf-4","2017-main-q29-tf-1","2017-main-q29-tf-2","2017-main-q29-tf-3","2017-main-q29-tf-4","2016-follow-q30-tf-1","2016-follow-q30-tf-4","2015-main-q13-tf-1","2015-main-q13-tf-2","2015-main-q13-tf-3","2015-main-q13-tf-4","2012-follow-q19-tf-1","2012-follow-q19-tf-2","2012-follow-q19-tf-3","2012-follow-q19-tf-4","2013-main-q29-tf-4","2013-main-q28-tf-4"],"42":["2020-follow-q11-tf-1","2020-follow-q11-tf-2","2020-follow-q11-tf-3","2020-follow-q11-tf-4","2010-main-q33-tf-1","2010-main-q33-tf-2","2010-main-q33-tf-3","2010-main-q33-tf-4","2013-main-q30-tf-1","2015-follow-q22-tf-1","2015-follow-q22-tf-3","2018-main-q13-matching","2010-main-q3-tf-1","2010-main-q3-tf-2","2010-main-q3-tf-3","2010-main-q3-tf-4","2020-main-q25-tf-1","2018-main-q14-tf-1","2018-main-q14-tf-2","2018-main-q14-tf-3","2018-main-q14-tf-4","2016-follow-q27-tf-1","2016-follow-q27-tf-2","2016-follow-q27-tf-3","2016-follow-q27-tf-4","2015-follow-q11-tf-1","2015-follow-q11-tf-2","2015-follow-q11-tf-3","2015-follow-q11-tf-4","2014-main-q3-matching","2012-main-q5-tf-1","2012-main-q5-tf-3","2012-main-q5-tf-4","2010-main-q2-tf-2","2010-main-q5-tf-1","2010-main-q5-tf-2","2010-main-q5-tf-3","2010-main-q5-tf-4","2010-main-q14-tf-1","2010-main-q14-tf-2","2010-main-q14-tf-3","2010-main-q14-tf-4","2014-main-q5-tf-1","2014-main-q5-tf-2"],"43":["2016-follow-q29-tf-1","2016-follow-q29-tf-2","2016-follow-q29-tf-3","2016-follow-q29-tf-4","2013-main-q14-tf-1","2013-main-q14-tf-2","2011-main-q1-tf-1","2018-main-q15-tf-1","2018-main-q15-tf-2","2018-main-q15-tf-3","2018-main-q15-tf-4","2011-main-q32-tf-4","2020-follow-q8-tf-1","2020-follow-q8-tf-2","2020-follow-q8-tf-3","2020-follow-q8-tf-4","2020-follow-q8-tf-5","2020-follow-q8-tf-6","2012-main-q21-tf-1","2012-main-q21-tf-2","2012-main-q21-tf-3","2012-main-q21-tf-4","2020-follow-q16-tf-1","2020-follow-q16-tf-2","2020-follow-q16-tf-3","2020-follow-q16-tf-4","2019-follow-q12-matching","2017-follow-q30-matching-field-1","2017-follow-q30-matching-field-2","2017-follow-q32-tf-1","2017-follow-q32-tf-3","2015-follow-q13-matching","2013-main-q29-tf-1","2012-main-q5-tf-2","2011-main-q36-tf-1","2011-main-q36-tf-2","2011-main-q36-tf-3","2011-main-q36-tf-4","2010-main-q2-tf-4","2014-main-q12-tf-1","2014-main-q12-tf-2","2014-main-q12-tf-3","2014-main-q12-tf-4","2013-follow-q19-tf-1","2015-follow-q2-tf-4","2012-follow-q24-tf-3"],"44":["2014-follow-q7-tf-1","2014-follow-q7-tf-2","2015-follow-q12-tf-3","2015-follow-q12-tf-4","2013-main-q25-tf-1","2011-main-q27-tf-1","2011-main-q27-tf-2","2011-main-q27-tf-3","2011-main-q27-tf-4","2016-main-q27-tf-4","2013-main-q30-tf-3","2011-main-q35-tf-1","2011-main-q35-tf-2","2011-main-q35-tf-3","2011-main-q35-tf-4","2020-main-q25-tf-2","2020-main-q25-tf-3","2019-follow-q15-matching","2018-follow-q16-matching","2017-main-q34-matching-field-2","2017-follow-q29-tf-1","2017-follow-q29-tf-2","2017-follow-q29-tf-3","2017-follow-q29-tf-4","2017-follow-q30-matching-field-3","2017-follow-q34-tf-1","2017-follow-q34-tf-2","2017-follow-q34-tf-3","2017-follow-q34-tf-4","2016-main-q10-matching","2015-follow-q16-tf-1","2015-follow-q16-tf-2","2015-follow-q16-tf-3","2015-follow-q16-tf-4","2015-follow-q30-matching","2014-main-q15-tf-1","2014-main-q15-tf-2","2014-main-q15-tf-3","2014-main-q15-tf-4","2015-follow-q4-tf-1","2015-follow-q4-tf-2","2015-follow-q4-tf-3","2015-follow-q4-tf-4","2015-follow-q15-tf-4","2013-follow-q23-tf-1","2013-follow-q23-tf-2","2013-follow-q23-tf-3","2013-follow-q23-tf-4"],"45":["2020-follow-q27-tf-1","2020-follow-q27-tf-2","2020-follow-q27-tf-3","2019-main-q31-tf-1","2019-main-q31-tf-2","2019-main-q31-tf-3","2019-main-q31-tf-4","2019-main-q34-tf-4","2016-main-q15-tf-2","2016-main-q15-tf-3","2016-main-q15-tf-4","2015-follow-q25-tf-1","2015-follow-q25-tf-2","2015-follow-q25-tf-3","2015-follow-q25-tf-4","2014-main-q4-tf-3","2014-follow-q7-tf-3","2014-follow-q7-tf-4","2014-follow-q16-tf-1","2014-follow-q16-tf-2","2014-follow-q16-tf-3","2014-follow-q16-tf-4","2012-follow-q15-tf-1","2012-follow-q15-tf-2","2012-follow-q15-tf-3","2012-follow-q15-tf-4","2010-main-q10-tf-1","2019-follow-q3-tf-3","2015-follow-q12-tf-2","2011-main-q1-tf-2","2011-main-q1-tf-4","2010-main-q34-tf-1","2010-main-q34-tf-2","2010-main-q34-tf-3","2010-main-q34-tf-4","2019-follow-q31-tf-1","2019-follow-q31-tf-2","2019-follow-q31-tf-3","2019-follow-q31-tf-4","2020-main-q5-tf-1","2020-main-q5-tf-2","2020-main-q5-tf-3","2020-main-q5-tf-4","2018-follow-q1-matching","2017-main-q9-tf-1","2017-main-q9-tf-2","2017-main-q9-tf-3","2017-main-q9-tf-4","2016-main-q17-matching","2016-follow-q25-tf-1","2016-follow-q25-tf-2","2016-follow-q25-tf-3","2016-follow-q25-tf-4","2013-main-q26-matching","2012-follow-q16-tf-1","2012-follow-q16-tf-2","2012-follow-q16-tf-3","2012-follow-q16-tf-4","2010-main-q30-tf-1","2010-main-q30-tf-2","2010-main-q30-tf-3","2010-main-q30-tf-4","2019-follow-q32-tf-1","2019-follow-q32-tf-2","2019-follow-q32-tf-3","2019-follow-q32-tf-4","2014-main-q23-tf-1"],"46":["2019-follow-q3-tf-4","2013-follow-q17-tf-3","2013-follow-q17-tf-4","2013-main-q23-tf-2","2020-main-q6-tf-1","2020-main-q6-tf-2","2020-main-q6-tf-3","2020-main-q6-tf-4","2020-main-q7-tf-1","2020-main-q7-tf-2","2020-main-q7-tf-3","2020-main-q7-tf-4","2019-main-q16-tf-1","2019-main-q16-tf-2","2019-main-q16-tf-3","2019-main-q16-tf-4","2019-follow-q4-matching-statement-1","2019-follow-q4-matching-statement-2","2019-follow-q4-matching-statement-3","2019-follow-q5-tf-1","2019-follow-q5-tf-2","2019-follow-q5-tf-3","2019-follow-q5-tf-4","2018-follow-q10-tf-1","2018-follow-q10-tf-2","2018-follow-q10-tf-3","2018-follow-q10-tf-4","2018-follow-q26-tf-1","2017-follow-q25-tf-2","2017-follow-q25-tf-3","2017-follow-q25-tf-4","2017-follow-q26-tf-1","2017-follow-q26-tf-3","2016-main-q23-tf-1","2016-main-q23-tf-2","2016-main-q23-tf-3","2016-main-q23-tf-4","2016-follow-q12-matching-field-1","2016-follow-q12-matching-field-2","2015-main-q14-matching","2015-main-q15-matching","2015-follow-q17-tf-1","2015-follow-q17-tf-2","2015-follow-q17-tf-3","2015-follow-q17-tf-4","2014-main-q9-tf-1","2014-main-q9-tf-2","2014-main-q9-tf-3","2014-main-q9-tf-4","2014-main-q16-tf-1","2014-main-q16-tf-2","2014-main-q16-tf-3","2014-main-q16-tf-4","2014-follow-q18-tf-1","2014-follow-q18-tf-2","2014-follow-q18-tf-3","2014-follow-q18-tf-4","2013-main-q11-tf-1","2013-main-q11-tf-3","2013-follow-q7-tf-1","2013-follow-q7-tf-2","2013-follow-q7-tf-3","2013-follow-q7-tf-4","2013-follow-q18-matching","2013-follow-q26-tf-1","2013-follow-q26-tf-2","2013-follow-q26-tf-3","2013-follow-q26-tf-4","2012-main-q13-tf-2","2012-main-q13-tf-3","2012-main-q13-tf-4","2012-main-q15-matching","2012-follow-q36-tf-1","2012-follow-q36-tf-2","2012-follow-q36-tf-3","2012-follow-q36-tf-4","2010-main-q23-tf-2","2010-main-q23-tf-3","2010-main-q23-tf-4","2010-main-q31-tf-2","2010-main-q31-tf-3","2010-main-q31-tf-4","2017-follow-q8-tf-1","2017-follow-q8-tf-2","2017-follow-q8-tf-3","2017-follow-q8-tf-4","2010-main-q4-tf-4"],"47":["2018-follow-q18-matching","2013-main-q15-tf-2","2013-main-q15-tf-4","2013-main-q1-tf-2","2013-main-q1-tf-3","2013-main-q1-tf-4","2017-follow-q18-tf-3","2018-follow-q3-tf-2","2020-follow-q33-tf-1","2020-follow-q33-tf-2","2020-follow-q33-tf-3","2020-follow-q33-tf-4","2015-main-q12-tf-1","2015-main-q12-tf-2","2015-main-q12-tf-3","2015-main-q12-tf-4","2013-main-q30-tf-4","2018-main-q19-matching-field-2","2018-follow-q7-tf-3","2015-follow-q21-tf-1","2015-follow-q21-tf-2","2015-follow-q21-tf-3","2015-follow-q21-tf-4","2015-follow-q22-tf-4","2020-main-q13-matching","2020-follow-q2-tf-1","2020-follow-q2-tf-2","2020-follow-q2-tf-3","2020-follow-q2-tf-4","2020-follow-q10-tf-1","2020-follow-q10-tf-2","2020-follow-q10-tf-3","2020-follow-q10-tf-4","2019-main-q21-tf-1","2019-main-q21-tf-2","2019-main-q21-tf-3","2019-main-q21-tf-4","2019-follow-q26-tf-1","2019-follow-q26-tf-2","2019-follow-q26-tf-3","2019-follow-q26-tf-4","2018-main-q25-tf-1","2018-main-q25-tf-2","2018-main-q25-tf-3","2018-main-q25-tf-4","2018-main-q26-tf-1","2018-main-q26-tf-2","2018-main-q26-tf-3","2018-main-q26-tf-4","2018-follow-q8-tf-1","2018-follow-q8-tf-2","2018-follow-q8-tf-3","2018-follow-q8-tf-4","2017-main-q12-tf-1","2017-main-q12-tf-2","2017-main-q12-tf-3","2017-main-q12-tf-4","2017-main-q25-tf-1","2017-main-q25-tf-2","2017-main-q25-tf-3","2017-main-q25-tf-4","2017-follow-q4-tf-1","2017-follow-q4-tf-2","2017-follow-q4-tf-3","2017-follow-q4-tf-4","2017-follow-q5-tf-1","2017-follow-q5-tf-2","2017-follow-q5-tf-3","2017-follow-q5-tf-4","2017-follow-q24-tf-1","2017-follow-q24-tf-2","2017-follow-q24-tf-4","2016-main-q29-matching","2016-follow-q13-tf-1","2016-follow-q13-tf-2","2016-follow-q13-tf-3","2016-follow-q13-tf-4","2015-main-q7-matching","2015-main-q16-tf-2","2015-main-q16-tf-3","2015-main-q16-tf-4","2015-follow-q18-tf-1","2015-follow-q18-tf-2","2015-follow-q18-tf-3","2015-follow-q18-tf-4","2014-main-q14-matching","2014-main-q17-tf-1","2014-main-q17-tf-2","2014-main-q17-tf-3","2014-main-q17-tf-4","2014-follow-q20-tf-1","2014-follow-q20-tf-2","2014-follow-q20-tf-3","2014-follow-q20-tf-4","2013-main-q5-tf-1","2013-main-q5-tf-2","2013-main-q5-tf-3","2013-main-q5-tf-4","2013-main-q13-tf-1","2013-main-q13-tf-2","2013-main-q13-tf-3","2013-main-q13-tf-4","2012-main-q3-tf-1","2012-main-q3-tf-2","2012-main-q3-tf-3","2012-main-q3-tf-4","2012-main-q4-matching","2012-follow-q35-matching","2011-main-q37-matching","2013-main-q11-tf-2","2013-main-q11-tf-4","2010-main-q23-tf-1","2018-main-q18-tf-1","2011-main-q33-tf-1","2011-main-q33-tf-2","2011-main-q33-tf-3","2011-main-q33-tf-4"],"48":["2016-main-q19-matching-field-2","2016-follow-q7-tf-4","2019-follow-q27-tf-3","2019-follow-q27-tf-4","2019-main-q4-tf-1","2019-main-q4-tf-2","2019-main-q4-tf-3","2019-main-q4-tf-4","2019-main-q6-tf-1","2019-main-q6-tf-2","2019-main-q6-tf-3","2019-main-q6-tf-4","2018-follow-q19-matching-field-1","2014-follow-q31-tf-1","2014-follow-q31-tf-3","2013-follow-q35-tf-1","2013-follow-q35-tf-2","2013-follow-q35-tf-3","2013-follow-q35-tf-4","2012-main-q32-tf-1","2012-main-q32-tf-2","2012-main-q32-tf-3","2012-main-q32-tf-4","2019-follow-q33-tf-4","2015-follow-q7-tf-4","2012-follow-q6-tf-3","2010-main-q16-tf-1","2010-main-q16-tf-2","2010-main-q16-tf-3","2010-main-q16-tf-4","2018-follow-q20-tf-3","2018-follow-q20-tf-4","2013-main-q31-tf-1","2013-main-q31-tf-2","2013-main-q31-tf-3","2013-main-q31-tf-4","2013-main-q35-tf-1","2013-main-q35-tf-2","2013-main-q35-tf-3","2013-main-q35-tf-4","2015-main-q35-tf-1","2015-main-q35-tf-2","2015-main-q35-tf-3","2015-main-q35-tf-4","2013-follow-q32-tf-1","2013-follow-q32-tf-4"],"49":["2012-follow-q10-tf-1","2016-follow-q8-tf-1","2016-follow-q8-tf-2","2016-follow-q8-tf-3","2016-follow-q8-tf-4","2020-main-q10-tf-1","2020-main-q10-tf-2","2020-main-q10-tf-3","2020-main-q10-tf-4","2020-follow-q20-tf-1","2020-follow-q20-tf-2","2020-follow-q20-tf-3","2020-follow-q20-tf-4","2019-main-q2-matching","2019-follow-q29-tf-1","2019-follow-q29-tf-2","2019-follow-q29-tf-3","2019-follow-q29-tf-4","2018-follow-q22-tf-1","2018-follow-q22-tf-2","2018-follow-q22-tf-4","2017-main-q15-tf-1","2017-main-q15-tf-2","2017-main-q15-tf-3","2017-main-q15-tf-4","2016-main-q22-tf-1","2016-main-q22-tf-2","2016-main-q22-tf-3","2016-main-q22-tf-4","2016-follow-q2-tf-1","2016-follow-q2-tf-4","2015-follow-q6-tf-1","2015-follow-q6-tf-2","2015-follow-q6-tf-3","2015-follow-q6-tf-4","2014-main-q34-tf-1","2014-main-q34-tf-2","2014-main-q34-tf-3","2014-main-q34-tf-4","2014-main-q35-tf-1","2014-main-q35-tf-2","2014-main-q35-tf-3","2014-main-q35-tf-4","2014-follow-q31-tf-2","2014-follow-q31-tf-4","2012-follow-q1-tf-1","2012-follow-q1-tf-2","2012-follow-q1-tf-3","2012-follow-q1-tf-4","2011-main-q20-tf-1","2011-main-q20-tf-2","2011-main-q20-tf-3","2011-main-q20-tf-4","2010-main-q13-tf-2","2019-follow-q33-tf-3","2018-follow-q13-tf-1","2018-follow-q13-tf-2","2018-follow-q13-tf-3","2018-follow-q13-tf-4","2018-follow-q14-tf-1","2018-follow-q14-tf-2","2018-follow-q14-tf-3","2018-follow-q14-tf-4","2017-main-q16-tf-1","2017-main-q16-tf-2","2017-main-q16-tf-3","2017-main-q16-tf-4","2017-follow-q9-tf-3","2017-follow-q9-tf-4","2014-main-q36-tf-1","2014-main-q36-tf-2","2014-main-q36-tf-3","2014-main-q36-tf-4","2012-main-q33-tf-1","2012-main-q33-tf-2","2012-main-q33-tf-3","2012-main-q33-tf-4","2012-follow-q6-tf-4","2011-main-q22-tf-1","2011-main-q22-tf-2","2011-main-q22-tf-3","2011-main-q22-tf-4","2018-follow-q20-tf-2","2013-follow-q32-tf-3"],"50":["2019-main-q13-tf-1","2019-main-q13-tf-2","2019-main-q13-tf-4","2017-follow-q7-tf-3","2012-main-q36-tf-1","2010-main-q11-tf-1","2010-main-q11-tf-3","2010-main-q11-tf-4","2020-follow-q22-tf-1","2020-follow-q22-tf-2","2020-follow-q22-tf-3","2020-follow-q22-tf-4","2018-main-q11-matching-field-1","2018-main-q11-matching-field-2"],"51":["2012-follow-q28-tf-4","2014-main-q23-tf-4","2016-main-q25-matching","2020-follow-q21-matching-field-1","2020-follow-q21-matching-field-2","2019-main-q13-tf-3","2019-main-q18-matching","2017-follow-q7-tf-2","2012-main-q36-tf-3","2012-follow-q5-tf-1","2012-follow-q5-tf-2","2012-follow-q5-tf-3","2012-follow-q5-tf-4","2012-follow-q6-tf-1","2012-follow-q6-tf-2","2019-main-q11-tf-1","2019-main-q11-tf-2","2019-main-q11-tf-3","2019-main-q11-tf-4","2019-main-q12-tf-1","2019-main-q12-tf-2","2019-main-q12-tf-3","2019-main-q12-tf-4","2016-main-q21-matching","2016-follow-q1-tf-3","2016-follow-q1-tf-4","2015-main-q28-tf-1","2015-main-q28-tf-2","2015-main-q28-tf-3","2015-main-q28-tf-4","2014-main-q33-matching","2014-follow-q6-tf-1","2014-follow-q6-tf-2","2014-follow-q6-tf-3","2014-follow-q6-tf-4","2013-main-q20-matching","2013-follow-q36-matching","2010-main-q17-matching"],"52":["2012-follow-q10-tf-3","2016-follow-q7-tf-3","2018-follow-q22-tf-3","2016-follow-q2-tf-2","2015-follow-q10-tf-1","2015-follow-q10-tf-2","2015-follow-q10-tf-3","2015-follow-q10-tf-4","2010-main-q13-tf-1","2010-main-q13-tf-3","2020-follow-q26-tf-1","2020-follow-q26-tf-2","2020-follow-q26-tf-3","2020-follow-q26-tf-4","2018-main-q16-tf-1","2018-main-q16-tf-3","2018-main-q16-tf-4","2018-main-q17-tf-1","2018-main-q17-tf-2","2018-main-q17-tf-3","2018-main-q17-tf-4","2018-follow-q12-matching-field-1","2018-follow-q12-matching-field-2","2017-follow-q9-tf-1","2017-follow-q9-tf-2","2017-follow-q10-tf-4","2014-main-q32-tf-1","2014-main-q32-tf-2","2014-main-q32-tf-3","2014-follow-q2-tf-1","2014-follow-q2-tf-2","2014-follow-q2-tf-3","2014-follow-q2-tf-4","2012-main-q36-tf-2","2012-main-q36-tf-4","2011-main-q21-tf-1","2011-main-q21-tf-2","2011-main-q21-tf-3","2011-main-q21-tf-4","2018-follow-q20-tf-1","2014-follow-q3-tf-2","2014-follow-q3-tf-4"],"53":["2012-main-q1-tf-2","2014-follow-q24-tf-2","2018-follow-q19-matching-field-2","2016-follow-q2-tf-3","2019-main-q19-tf-1","2019-main-q19-tf-2","2019-main-q19-tf-4","2019-follow-q33-tf-1","2019-follow-q33-tf-2","2018-main-q10-tf-3","2017-follow-q10-tf-1","2015-follow-q7-tf-1","2015-follow-q7-tf-2","2015-follow-q7-tf-3","2014-main-q1-tf-1","2014-main-q30-tf-1","2014-main-q30-tf-2","2014-main-q30-tf-3","2012-follow-q4-tf-1","2012-follow-q4-tf-2","2012-follow-q4-tf-3","2010-main-q11-tf-2"],"54":["2015-main-q21-tf-1","2019-main-q19-tf-3","2018-main-q10-tf-1","2018-main-q10-tf-2","2018-main-q10-tf-4","2018-main-q18-tf-4","2017-follow-q7-tf-1","2017-follow-q7-tf-4","2017-follow-q10-tf-2","2017-follow-q10-tf-3","2015-follow-q8-tf-1","2015-follow-q8-tf-2","2015-follow-q8-tf-3","2015-follow-q8-tf-4","2015-follow-q9-matching","2014-main-q1-tf-2","2014-main-q1-tf-4","2013-follow-q4-tf-1","2013-follow-q4-tf-2","2013-follow-q4-tf-3","2013-follow-q4-tf-4"],"55":["2019-main-q27-tf-1","2019-main-q27-tf-2","2019-main-q27-tf-3","2019-main-q27-tf-4","2017-follow-q1-tf-1","2017-follow-q1-tf-2","2017-follow-q1-tf-3","2017-follow-q1-tf-4","2012-follow-q18-matching","2014-follow-q8-tf-1","2014-follow-q8-tf-2","2014-follow-q8-tf-3","2014-follow-q8-tf-4","2010-main-q26-tf-3","2019-main-q9-tf-2","2018-follow-q31-matching","2013-main-q29-tf-2","2013-main-q28-tf-1","2020-main-q8-tf-1","2020-main-q8-tf-2","2020-main-q8-tf-3","2020-main-q8-tf-4","2019-main-q32-tf-1","2019-main-q32-tf-2","2019-main-q32-tf-3","2019-main-q32-tf-4","2018-follow-q17-tf-1","2018-follow-q17-tf-2","2018-follow-q17-tf-3","2018-follow-q17-tf-4","2017-follow-q28-tf-1","2017-follow-q28-tf-2","2017-follow-q28-tf-3","2017-follow-q28-tf-4","2015-follow-q14-tf-1","2015-follow-q14-tf-2","2015-follow-q14-tf-3","2015-follow-q14-tf-4","2014-main-q21-tf-1","2014-main-q21-tf-2","2014-main-q21-tf-3","2014-main-q21-tf-4","2013-follow-q5-tf-1","2013-follow-q5-tf-2","2013-follow-q5-tf-3","2013-follow-q5-tf-4","2011-main-q7-matching","2020-main-q21-matching","2020-follow-q32-tf-1","2020-follow-q32-tf-2","2020-follow-q32-tf-3","2020-follow-q32-tf-4","2019-main-q15-matching","2017-follow-q33-tf-1","2017-follow-q33-tf-2","2017-follow-q33-tf-3","2017-follow-q33-tf-4","2016-main-q3-tf-2","2014-follow-q9-tf-1","2014-follow-q9-tf-2","2014-follow-q9-tf-3","2014-follow-q9-tf-4","2013-follow-q19-tf-2","2013-follow-q19-tf-4","2012-main-q11-matching","2012-main-q18-tf-1","2012-main-q18-tf-2","2012-main-q18-tf-3","2012-main-q18-tf-4","2020-follow-q17-matching","2015-main-q25-tf-1","2015-main-q25-tf-2","2015-main-q25-tf-3","2015-main-q25-tf-4","2014-main-q6-tf-1","2014-main-q6-tf-2","2014-main-q6-tf-3","2014-main-q6-tf-4","2012-main-q20-tf-1","2012-main-q20-tf-2","2012-main-q20-tf-3","2012-main-q20-tf-4","2012-follow-q3-matching"],"56":["2011-main-q32-tf-1","2015-main-q24-tf-1","2015-main-q24-tf-2","2015-main-q24-tf-3","2015-main-q24-tf-4","2017-follow-q32-tf-2","2010-main-q13-tf-4","2017-main-q31-tf-4","2017-follow-q2-tf-1","2017-follow-q2-tf-2","2017-follow-q2-tf-3","2017-follow-q2-tf-4","2017-follow-q17-tf-1","2017-follow-q17-tf-2","2017-follow-q17-tf-3","2017-follow-q17-tf-4","2016-follow-q3-tf-1","2016-follow-q3-tf-2","2016-follow-q3-tf-3","2016-follow-q3-tf-4","2013-main-q3-tf-1","2013-main-q3-tf-4","2010-main-q15-tf-3","2019-follow-q22-tf-3","2019-follow-q22-tf-4","2018-main-q12-tf-1","2018-main-q12-tf-2","2018-main-q12-tf-3","2018-main-q12-tf-4","2012-follow-q2-tf-1","2012-follow-q2-tf-2","2012-follow-q2-tf-3","2012-follow-q2-tf-4","2020-main-q22-tf-1","2020-main-q22-tf-2","2020-main-q22-tf-3","2020-main-q22-tf-4","2018-main-q21-tf-1","2018-main-q21-tf-2","2018-main-q21-tf-3","2018-main-q21-tf-4","2016-follow-q4-matching","2015-main-q11-tf-4","2015-follow-q2-tf-1","2015-follow-q2-tf-3","2014-main-q5-tf-3","2014-follow-q1-tf-1","2014-follow-q1-tf-2","2014-follow-q1-tf-3","2014-follow-q1-tf-4","2014-follow-q4-tf-1","2014-follow-q4-tf-2","2014-follow-q4-tf-3","2014-follow-q4-tf-4","2014-follow-q5-matching","2013-main-q32-tf-1","2013-main-q32-tf-2","2013-main-q32-tf-4","2013-main-q33-tf-2","2012-follow-q24-tf-1","2012-follow-q24-tf-2","2011-main-q2-tf-1","2011-main-q2-tf-2","2011-main-q2-tf-3","2011-main-q2-tf-4"],"57":["2011-main-q23-tf-3","2013-main-q14-tf-3","2017-follow-q32-tf-4","2013-main-q3-tf-3","2010-main-q15-tf-1","2020-follow-q23-tf-1","2020-follow-q23-tf-2","2020-follow-q23-tf-3","2020-follow-q23-tf-4","2018-follow-q15-tf-1","2018-follow-q15-tf-2","2018-follow-q15-tf-3","2018-follow-q15-tf-4","2017-main-q32-tf-1","2017-main-q32-tf-2","2017-main-q32-tf-3","2017-main-q32-tf-4","2017-follow-q3-tf-1","2017-follow-q3-tf-2","2017-follow-q3-tf-3","2017-follow-q3-tf-4","2017-follow-q6-tf-1","2017-follow-q6-tf-2","2017-follow-q6-tf-3","2017-follow-q6-tf-4","2016-main-q2-matching","2015-follow-q2-tf-2","2014-main-q31-tf-1","2014-main-q31-tf-2","2014-main-q31-tf-3","2014-main-q31-tf-4","2014-follow-q10-matching","2013-main-q32-tf-3","2013-main-q33-tf-4","2013-follow-q32-tf-2","2012-main-q19-tf-1","2012-main-q19-tf-2","2012-main-q19-tf-3","2012-main-q19-tf-4","2012-follow-q8-tf-1","2012-follow-q8-tf-2","2012-follow-q8-tf-3","2012-follow-q8-tf-4","2011-main-q6-tf-1","2011-main-q6-tf-2","2011-main-q6-tf-3","2011-main-q6-tf-4","2010-main-q38-tf-1","2010-main-q38-tf-2","2010-main-q38-tf-4","2012-main-q35-tf-1","2012-main-q35-tf-2","2012-main-q35-tf-3","2012-main-q35-tf-4"],"58":["2012-follow-q10-tf-2","2016-follow-q10-matching","2012-main-q34-tf-1","2012-main-q34-tf-2","2012-main-q34-tf-3","2012-main-q34-tf-4","2020-follow-q19-tf-1","2020-follow-q19-tf-2","2020-follow-q19-tf-3","2020-follow-q19-tf-4","2017-main-q31-tf-1","2010-main-q15-tf-4","2013-main-q33-tf-3","2020-main-q20-tf-1","2020-main-q20-tf-2","2020-main-q20-tf-3","2020-main-q20-tf-4","2020-main-q26-matching","2018-main-q20-tf-1","2018-main-q20-tf-2","2018-main-q20-tf-3","2018-main-q20-tf-4","2016-follow-q9-tf-1","2016-follow-q9-tf-2","2016-follow-q9-tf-3","2016-follow-q9-tf-4","2015-main-q26-tf-2","2015-main-q26-tf-3","2015-main-q29-tf-4","2014-follow-q3-tf-1","2014-follow-q3-tf-3","2013-follow-q33-tf-1","2013-follow-q33-tf-2","2013-follow-q33-tf-3","2013-follow-q33-tf-4","2012-follow-q7-matching"],"59":["2011-main-q32-tf-3","2014-main-q7-matching","2013-main-q12-tf-1","2013-main-q12-tf-2","2013-main-q12-tf-3","2013-main-q12-tf-4","2010-main-q2-tf-1","2010-main-q2-tf-3","2018-main-q18-tf-2","2019-follow-q7-matching","2017-main-q31-tf-2","2017-main-q31-tf-3","2015-follow-q3-tf-1","2015-follow-q3-tf-2","2015-follow-q3-tf-3","2015-follow-q3-tf-4","2013-follow-q15-tf-2","2013-follow-q15-tf-3","2013-follow-q15-tf-4","2010-main-q15-tf-2","2019-follow-q22-tf-1","2019-follow-q22-tf-2","2013-follow-q19-tf-3","2015-follow-q5-matching","2011-main-q4-tf-1","2011-main-q4-tf-2","2011-main-q4-tf-3","2015-main-q11-tf-1","2015-main-q11-tf-2","2012-follow-q23-tf-1","2012-follow-q23-tf-2","2012-follow-q23-tf-3","2012-follow-q23-tf-4","2012-follow-q24-tf-4","2015-main-q29-tf-1","2015-main-q29-tf-2"],"60":["2020-main-q24-matching-statement-1","2020-main-q24-matching-statement-2","2020-main-q24-matching-statement-3","2020-follow-q27-tf-4","2019-main-q34-tf-1","2019-main-q34-tf-2","2019-main-q34-tf-3","2017-main-q18-tf-1","2017-main-q18-tf-2","2017-main-q18-tf-3","2017-main-q18-tf-4","2016-main-q15-tf-1","2016-main-q18-tf-1","2016-main-q18-tf-2","2016-main-q18-tf-3","2016-main-q18-tf-4","2016-follow-q7-tf-1","2015-main-q32-tf-1","2015-main-q32-tf-2","2015-main-q32-tf-3","2015-main-q32-tf-4","2014-follow-q11-tf-1","2014-follow-q11-tf-2","2014-follow-q11-tf-3","2014-follow-q11-tf-4","2014-follow-q13-matching","2014-follow-q14-tf-1","2014-follow-q14-tf-2","2014-follow-q14-tf-3","2014-follow-q14-tf-4","2013-follow-q16-tf-1","2013-follow-q16-tf-2","2013-follow-q16-tf-3","2013-follow-q16-tf-4","2012-main-q12-tf-1","2012-main-q12-tf-2","2012-main-q12-tf-3","2012-main-q12-tf-4","2012-follow-q9-tf-1","2012-follow-q9-tf-2","2012-follow-q9-tf-3","2012-follow-q9-tf-4","2012-follow-q14-tf-1","2012-follow-q14-tf-2","2012-follow-q14-tf-3","2012-follow-q14-tf-4","2011-main-q19-tf-1","2011-main-q19-tf-2","2011-main-q19-tf-3","2011-main-q19-tf-4","2010-main-q36-tf-1","2010-main-q36-tf-2","2010-main-q36-tf-3","2010-main-q36-tf-4","2010-main-q37-matching","2018-main-q9-tf-1","2018-main-q9-tf-2","2018-main-q9-tf-3","2018-main-q9-tf-4","2018-main-q22-matching","2016-follow-q5-tf-1","2016-follow-q5-tf-2","2016-follow-q5-tf-3","2016-follow-q5-tf-4","2013-main-q33-tf-1"]};
+const assignment = new Map();
+for (const [n, ids] of Object.entries(classifiedIds)) for (const id of ids) {
+ const key='s-center-seikei-'+id;
+ if (assignment.has(key)) throw new Error('Duplicate reference classification '+key);
+ assignment.set(key,Number(n));
+}
+function questionOrder(a,b){
+ const parse=q=>{const m=/(\d{4})-(main|follow)-q(\d+)/.exec(q.choicePractice?.id??q.id);return m?[ -Number(m[1]),m[2]==='main'?0:1,Number(m[3]) ]:[0,0,0]};
+ const x=parse(a),y=parse(b);
+ return x[0]-y[0]||x[1]-y[1]||x[2]-y[2]||a.id.localeCompare(b.id,'en',{numeric:true});
+}
+export function refineSeikeiTopics(sections) {
+ if (!sections.some(s=>s.id==='s-center-theme-pol-democracy-choice-practice')) return sections;
+ const groups=new Map(),remaining=[];
+ for (const s of sections) {
+  const unclassified=[];
+  for (const q of s.questions) {
+   const fallback=Number(/^第(\d+)節/u.exec(q.reviewRefs?.[0]??'')?.[1]);
+   const n=assignment.get(q.id)??fallback;
+   if(!referenceSections[n]) {unclassified.push(q);continue;}
+   if(!groups.has(n)){
+    const {chapter,title}=referenceSections[n];
+    groups.set(n,{id:'s-center-reference-'+String(n).padStart(2,'0')+'-choice-practice',title:'第'+n+'節 '+title,chapter,collection:s.collection,questions:[]});
+   }
+   groups.get(n).questions.push(q);
+  }
+  if(unclassified.length) remaining.push({...s,questions:unclassified});
+ }
+ return [...groups].sort(([a],[b])=>a-b).map(([,s])=>({...s,questions:s.questions.sort(questionOrder)})).concat(remaining);
 }
