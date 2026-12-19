@@ -1433,6 +1433,19 @@ function appendChemistryNote(container, question) {
   container.append(el('h4', title), el('p', note));
 }
 
+function appendVocabularyExplanation(container, text) {
+  const label = '【語構成・覚え方】';
+  const marker = text.indexOf(label);
+  if (marker < 0) {
+    container.append(el('p', text));
+    return;
+  }
+  const rationale = text.slice(0, marker).trim();
+  if (rationale) container.append(el('p', rationale));
+  const learning = text.slice(marker + label.length).trim();
+  if (learning) container.append(el('h4', '語構成・覚え方'), el('p', learning));
+}
+
 function selfGradedAnswerForm(question, position, submit, unknown) {
   const form = el('form', null, 'stack');
   const fieldset = el('fieldset', null, 'exam-fields');
@@ -1458,7 +1471,8 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
   } else if (question.workbook) showWorkbookExplanation(example, question);
   else example.append(el('h3', '模範解答'), el('p', question.sampleAnswer, 'sample-answer'));
   if (hasExplanation) {
-    example.append(el('h3', '解説'), el('p', question.explanation));
+    example.append(el('h3', '解説'));
+    appendVocabularyExplanation(example, question.explanation);
     appendChemistryNote(example, question);
   }
   if (!question.workbook) appendCivicsNote(example, question);
@@ -1751,7 +1765,8 @@ function showQuestionExplanation(explanation, question, original, english = fals
     }
     if (note.point) {
       const point = el('div', null, 'stack');
-      point.append(el('h4', '判断のポイント'), el('p', note.point));
+      point.append(el('h4', '判断のポイント'));
+      appendVocabularyExplanation(point, note.point);
       explanation.append(point);
     }
     if (note.review) {
