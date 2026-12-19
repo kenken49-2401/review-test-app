@@ -265,7 +265,7 @@ export function refineSeikeiTopics(sections) {
   const unclassified=[];
   for (const q of s.questions) {
    const fallback=Number(/^第(\d+)節/u.exec(q.reviewRefs?.[0]??'')?.[1]);
-   const n=assignment.get(q.id)??fallback;
+   const n=assignment.get(q.id)??assignment.get(q.splitParentId)??fallback;
    if(!referenceSections[n]) {unclassified.push(q);continue;}
    if(!groups.has(n)){
     const {chapter,title}=referenceSections[n];

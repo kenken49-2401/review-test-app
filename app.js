@@ -1,9 +1,9 @@
-import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=2';
-import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=2';
+import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=3';
+import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=3';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=4';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
-import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=3';
+import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=4';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=2';
