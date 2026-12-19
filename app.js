@@ -1,3 +1,4 @@
+import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=1';
 import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=6';
 import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=4';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
@@ -2189,6 +2190,7 @@ function showQuiz(moveFocus) {
       if (!question.matching && question.explanation) explanation.append(el('p', withSeikeiYear(question.explanation,question)));
       if (question.choicePractice) {
         const source = question.choicePractice; explanation.append(seikeiFeedback(question,response,correct,el));
+        const textbook=seikeiTextbookReview(question,el);if(textbook)explanation.append(textbook);
         const refs=importanceSources(question,el);if(refs)explanation.append(refs);
         if (source.url) {
           const link = el('a', source.label);
@@ -2213,6 +2215,8 @@ function showQuiz(moveFocus) {
       if (question.structure) explanation.prepend(el('strong', '正解の構造　' + question.compound), solution(question.structure));
     }
     else if (!question.integral && question.kind !== 'translation' && !question.provenance) showQuestionExplanation(explanation, question, note, activeSubject === 'english');
+    const textbook=!question.choicePractice&&seikeiTextbookReview(question,el);
+    if(textbook){explanation.append(textbook);explanation.hidden=false;}
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -2471,7 +2475,8 @@ async function showArchivedRound(path,moveFocus) {
       if(q.structure) review.append(solution(q.structure));
       if(q.integral) solutionPanel(review,q,el);
       const reason=q.explanation ?? q.answerNote?.summary ?? item.note?.summary;
-      if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null){review.append(seikeiFeedback(q,item.response,item.outcome,el));const refs=importanceSources(q,el);if(refs)review.append(refs)}
+      if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null){review.append(seikeiFeedback(q,item.response,item.outcome,el));const textbook=seikeiTextbookReview(q,el);if(textbook)review.append(textbook);const refs=importanceSources(q,el);if(refs)review.append(refs)}
+      if(!q.choicePractice&&item.outcome!==null){const textbook=seikeiTextbookReview(q,el);if(textbook)review.append(textbook);}
       const next=wrong.find(n=>n>i);
       body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
       if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));

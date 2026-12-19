@@ -78,3 +78,21 @@ test('yen/dollar directions test the same conclusion but the exchange-rate arith
  assert.match(yen.explanation,/円高・ドル安/);
  assert.equal(practiceCount(yen,{[prefix+'3']:{attempts:1,correct:1,lastCorrect:true}}).correct,1);
 });
+
+test('textbook page links distinguish provenance, topics, and unknown pages',async()=>{
+ const {seikeiTextbookPages:pages}=await import('../seikei-textbook-pages.mjs');
+ const fromBook=JSON.parse(fs.readFileSync(new URL('../politics-economics.json',import.meta.url))).sections.filter(s=>s.collection==='教科書').flatMap(s=>s.questions);
+ assert.equal(fromBook.length,345);
+ assert.equal(fromBook.filter(q=>pages(q).length===1).length,345);
+ assert.deepEqual(pages(fromBook.find(q=>q.id.includes('-8254-'))),['16–17']);
+ const pide=id=>'s-center-seikei-'+id;
+ const ck=id=>all.find(q=>q.id===pide(id));
+ assert.deepEqual(pages(ck('2019-follow-q25-matching-part-1')),['18']);
+ assert.deepEqual(pages(ck('2012-main-q9-tf-2')),['18']);
+ assert.deepEqual(pages(ck('2016-main-q8-tf-4')),['18']);
+ assert.deepEqual(pages(special),['49']);
+ assert.deepEqual(pages(ck('2019-main-q15-matching-part-1')),[]);
+ assert.deepEqual(pages(ck('2019-main-q15-matching-part-2')),['165']);
+ assert.deepEqual(pages({id:'other',prompt:'地方交付税',explanation:'地方交付税'}),[]);
+ assert.deepEqual(pages({choicePractice:{reviewRefs:[{section:18}]},prompt:'地方税',explanation:'地方税'}),[]);
+});
