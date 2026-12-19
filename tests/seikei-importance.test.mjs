@@ -14,10 +14,10 @@ const special=all.find(q=>q.mergedSources?.some(x=>x.id==='s-center-seikei-2018-
 test('all 2615 IDs covered exactly once; order stays stable; repeated material has all source labels and correct references',()=>{
  assert.equal(rr.length,2615);assert.equal(Object.values(importanceRatings).flat().length,2615);assert.equal(catalog.length,raw.length);
  assert.equal(new Set(Object.values(importanceRatings).flat()).size,2615);
- const ordered=all.map(q=>q.id);assert.deepEqual(rr.filter(q=>ordered.includes(q.id)).map(q=>q.id),ordered);
+ const ordered=all.map(q=>q.id);const vote='s-center-seikei-2016-main-q8-tf-4',example='s-center-seikei-2010-main-q10-tf-4';assert.deepEqual(rr.filter(q=>q.id!==vote&&(ordered.includes(q.id)||q.id===example)).map(q=>q.id===example?vote:q.id),ordered);
  const included=all.flatMap(q=>[q.id,...(q.historyAliases??[])]);assert.equal(included.length,rr.length);assert.deepEqual(new Set(included),new Set(byId.keys()));
  for(const q of all){assert.match(q.importance,/^[SABC]$/);assert.equal(q.answer,byId.get(q.id).answer);assert.equal(q.prompt,byId.get(q.id).prompt);assert.ok(q.explanation.startsWith(byId.get(q.id).explanation));if(q.choiceVariant)assert.equal(choosePractice(q,true).importance,q.importance);
- if(q.mergedSources){const member=q.mergedSources.map(s=>s.id);assert.equal(member[0],q.id);for(const source of q.mergedSources){const src=byId.get(source.id).choicePractice;assert.equal(source.label,src.label);assert.equal(source.url,src.url)}assert.equal(rr.find(x=>member.includes(x.id)).id,q.id)}}
+ if(q.mergedSources){const member=q.mergedSources.map(s=>s.id);assert.equal(member[0],q.id);for(const source of q.mergedSources){const src=byId.get(source.id).choicePractice;assert.equal(source.label,src.label);assert.equal(source.url,src.url)}if(q.id!==vote)assert.equal(rr.find(x=>member.includes(x.id)).id,q.id)}}
  assert.equal(special.importance,'S');assert.deepEqual(special.mergedSources.map(s=>s.label.match(/\d{4}/)[0]).sort(),['2010','2014','2016','2018']);
  assert.equal(importanceGroups.length,all.filter(q=>q.mergedSources).length); console.log('active/counts',all.length,Object.fromEntries('SABC'.split('').map(k=>[k,all.filter(q=>q.importance===k).length])));
 });
@@ -44,4 +44,12 @@ test('broader local allocation tax question retains the narrow variants and hist
  }
  assert.ok(all.find(q=>q.id===p+'2020-follow-q6-tf-2'));
  assert.match(alt.explanation,/財源を調整.*所得税・法人税/s);
+});
+
+test('usual ordinance referendum uses a single true/false card; constitutional referendum stays separate',()=>{
+ const p='s-center-seikei-', rep=all.find(q=>q.id===p+'2016-main-q8-tf-4');
+ assert.equal(rep.importance,'S');assert.equal(rep.answer,1);assert.equal(choosePractice(rep,true).answer,0);
+ assert.match(choosePractice(rep,true).explanation,/吉野川.*憲法95条/);
+ assert.deepEqual(new Set(rep.historyAliases),new Set([p+'2010-main-q10-tf-4',p+'2020-main-q18-matching-field-2']));
+ assert.notEqual(rep.id,special.id);assert.equal(special.importance,'S');
 });
