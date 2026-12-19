@@ -48,3 +48,28 @@ export function renderChoiceMaterial(cp) {
   scroll.append(table);section.append(scroll);if(after&&!cp.tableContext)section.append(el('p',after));return section;
 }
 export const renderSeikeiContext = question => renderChoiceMaterial(question?.choicePractice);
+
+// Source-provided choice descriptions not visible in an extracted table/figure.
+// Keep the original marker, answer index, and archived choice data intact.
+const choiceTextBySource=Object.freeze({
+ 's-center-seikei-2019-follow-q25':{
+  'ア':'自治体の借入。発行を増やしすぎないよう注意が必要。',
+  'イ':'国税を原資に自治体間の財政格差を調整する、使い道が指定されない財源。',
+  'ウ':'自治体が発行した債券の元金と利子の支払い。',
+  'エ':'職員数の削減などで抑えられる経費。'
+ },
+ 's-center-seikei-2014-follow-q5':{
+  'ア':'X国とY国の自由貿易協定（FTA）',
+  'イ':'発展途上国Xへの特恵関税',
+  'ウ':'3か国間の最恵国待遇'
+ },
+ 's-center-seikei-2014-follow-q10':{
+  'ア':'日本（EPA相手国との貿易）',
+  'イ':'米国（当時のNAFTA相手国との貿易）',
+  'ウ':'ドイツ（EU相手国との貿易）'
+ }
+});
+export function seikeiChoiceLabel(q,choice){
+ const description=choiceTextBySource[q?.choicePractice?.id]?.[choice];
+ return description?choice+'：'+description:choice;
+}

@@ -2,7 +2,7 @@ import {mergePractice,practiceCount,importanceSources,importanceLabel} from './s
 import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=4';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
-import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=4';
+import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=5';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear} from './seikei-choice.mjs?v=4';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
@@ -2237,7 +2237,7 @@ function showQuiz(moveFocus) {
     const pick = button(null, () => submit(index), 'choice');
     const letter = el('span', question.choiceLabels?.[index] ?? String.fromCharCode(65 + index), 'choice-letter');
     letter.setAttribute('aria-hidden', 'true');
-    const choiceText = el('span', choice);
+    const choiceText = el('span', seikeiChoiceLabel(question,choice));
     if (/^[\x20-\x7e]+$/.test(choice)) choiceText.lang = 'en';
     if (!question.choicePractice && !workbookTrueFalse && question.kind !== 'exam-mark' && !question.booklet && (!imageOnly || choice !== letter.textContent)) pick.append(letter);
     pick.append(choiceText);
@@ -2462,7 +2462,7 @@ async function showArchivedRound(path,moveFocus) {
       }
       if(q.matching) for(const field of q.answerFields ?? []) review.append(el('p',field.label+'：'+(field.symbols??[]).join(' ／ ')));
       if(q.chunks) review.append(el('p','語群：'+q.chunks.join(' / ')));
-      for(const text of q.choices ?? q.choiceSet?.options ?? []) review.append(el('p',text));
+      for(const text of q.choices ?? q.choiceSet?.options ?? []) review.append(el('p',seikeiChoiceLabel(q,text)));
       review.append(el('h3','当時の解答'),el('p',archivedResponse(q,item)));
       if(q.structure && item.response?.atoms) review.append(solution(item.response));
       review.append(el('h3','模範解答'),el('p',archivedModel(q)));

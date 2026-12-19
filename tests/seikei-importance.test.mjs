@@ -53,3 +53,17 @@ test('usual ordinance referendum uses a single true/false card; constitutional r
  assert.deepEqual(new Set(rep.historyAliases),new Set([p+'2010-main-q10-tf-4',p+'2020-main-q18-matching-field-2']));
  assert.notEqual(rep.id,special.id);assert.equal(special.importance,'S');
 });
+
+test('material questions show option descriptions and preserve source markers and answer indexes',async()=>{
+ const {seikeiChoiceLabel}=await import('../seikei-material-tables.mjs');
+ const fiscal=all.filter(q=>q.choicePractice?.id==='s-center-seikei-2019-follow-q25');
+ assert.deepEqual(fiscal.map(q=>q.choices[q.answer]),['イ','ア','エ','ウ']);
+ for(const [id,n] of [['2019-follow-q25',4],['2014-follow-q5',3],['2014-follow-q10',3]]){
+  const cards=all.filter(q=>q.choicePractice?.id==='s-center-seikei-'+id);assert.equal(cards.length,n);
+  for(const q of cards)for(const marker of q.choices){
+   assert.match(marker,/^[ア-エ]$/);
+   assert.ok(seikeiChoiceLabel(q,marker).startsWith(marker+'：'));
+  }
+ }
+ for(const q of fiscal)assert.equal(seikeiChoiceLabel(q,'?'),'?');
+});
