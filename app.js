@@ -1,4 +1,4 @@
-import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=3';
+import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=4';
 import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=4';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
