@@ -25,6 +25,7 @@ export function seikeiDisplayedQuestion(q,isAlternate=Boolean(q?.originalQuestio
  if(!cp||q.matching||q.choices?.[0]!=='○ 正しい'||q.choices?.[1]!=='× 誤り'){
   return {statement,context,label:'原題の資料・設問',trueFalse:false};
  }
+ const ordinal=ordinalDisplay(q,isAlternate,statement);if(ordinal)return ordinal;
  if(judicialReviewFamilies.test(q.id)){
   return {statement:isAlternate?statement:'「'+statement.replace(/[。．]$/,'')+'」は、裁判所が違憲審査権を積極的に行使すべきだという立場を支える根拠である。',context:'',trueFalse:true};
  }
@@ -51,4 +52,93 @@ export function seikeiDisplayedQuestion(q,isAlternate=Boolean(q?.originalQuestio
  while(tailQuestion.test(parts.at(-1)??''))references.unshift(parts.pop());
  const reference=references.join('\n')||null;
  return {statement,context:parts.join('\n'),reference,label:'判定に使う前提・資料',trueFalse:true};
+}
+
+const ordinalFamilies = {
+ "2014-follow-q17": [
+  "マイクロエレクトロニクスによる工場・事務の自動化",
+  "鉄鋼などの重工業の発展と、企業の大規模化・株式会社化",
+  "繊維産業の機械化",
+  "耐久消費財の大量生産・大量消費"
+ ],
+ "2020-follow-q27": [
+  "環境基本法の制定",
+  "環境省の発足",
+  "公害対策基本法の制定",
+  "循環型社会形成推進基本法の制定"
+ ],
+ "2015-follow-q25": [
+  "環境庁の発足",
+  "公害対策基本法の制定",
+  "日本の京都議定書批准",
+  "環境基本法の制定"
+ ],
+ "2015-follow-q36": [
+  "国会による改正の発議",
+  "天皇による公布",
+  "国会議員による改正原案の提出",
+  "国民投票による承認"
+ ],
+ "2017-follow-q14": [
+  "地方分権一括法の成立",
+  "平成の大合併で市町村数が1,700台に減少",
+  "戦後初の知事公選",
+  "革新自治体の広がり"
+ ],
+ "2015-main-q5": [
+  "税率3％の消費税導入",
+  "地方分権一括法の施行",
+  "シャウプ勧告",
+  "戦後初の特例国債発行"
+ ],
+ "2015-follow-q22": [
+  "日本の三公社の民営化",
+  "米国のニューディール政策",
+  "日本の国民所得倍増計画",
+  "英国のベヴァリッジ報告に基づく社会保障改革"
+ ],
+ "2015-main-q18": [
+  "日本の障害者権利条約批准",
+  "児童福祉法の制定",
+  "アイヌ文化振興法の制定",
+  "公害健康被害補償法の制定"
+ ],
+ "2020-follow-q22": [
+  "ソ連のアフガニスタン侵攻",
+  "キューバ危機",
+  "ジュネーブ四巨頭会談",
+  "全欧安全保障協力会議の発足"
+ ],
+ "2015-follow-q15": [
+  "日本の郵政民営化",
+  "日本版金融ビッグバンの開始",
+  "日本の変動相場制への移行",
+  "コメのミニマム・アクセス受入れ合意"
+ ],
+ "2018-main-q21": [
+  "GATT発効",
+  "WTO発足",
+  "ケネディ・ラウンド妥結",
+  "ドーハ・ラウンド開始"
+ ],
+ "2017-main-q32": [
+  "EEC発足",
+  "ECB設立",
+  "ユーロ紙幣・硬貨の流通開始",
+  "EU発足"
+ ],
+ "2013-main-q32": [
+  "ウルグアイ・ラウンドの妥結",
+  "GATT発効",
+  "日本初のEPA発効",
+  "第1回UNCTAD総会"
+ ]
+};
+const altEvent={'2014-follow-q17-tf-4':0,'2015-main-q5-tf-1':3,'2015-main-q18-tf-3':3,'2020-follow-q22-tf-4':1};
+function ordinalDisplay(q,alt,statement){
+ const id=q.id.replace(/^s-center-seikei-/,''); const m=/^(.+)-tf-([1-4])$/.exec(id);const values=m&&ordinalFamilies[m[1]]; if(!values)return null;
+ if(alt&&!(id in altEvent))return {statement,context:'',trueFalse:true};
+ const index=alt?altEvent[id]:Number(m[2])-1,n=m[1]==='2020-follow-q27'?2:3;
+ const order=m[1]==='2015-follow-q36'?'手続が行われる順':'年代の古い順';
+ return {statement:'この4つを'+order+'に並べると、'+n+'番目に来るのは「'+values[index]+'」である。',context:values.map(t=>'・'+t).join('\n'),label:'比較する4項目（順不同）',trueFalse:true};
 }
