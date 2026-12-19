@@ -4,7 +4,7 @@ import {refineSeikeiTopics,rehomePublicPrinciples,publicPrinciplesCollection} fr
 import {publicReferenceNavigation,publicReferenceCollection,publicWorkbookReview} from './public-reference-book.mjs?v=1';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
-import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=5';
+import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=6';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=3';
 import {choiceDisplayOrder} from './choice-display-order.mjs?v=1';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=7';
@@ -1175,7 +1175,7 @@ function historicalSeikeiDisplay(q){
  return seikeiDisplayedQuestion(q,q.choiceDisplayAlternate??[originalSeikeiChoiceById.get(q.id),unmergedSeikeiChoiceById.get(q.id)].some(old=>old?.choiceVariant?.prompt===q.prompt));
 }
 function appendSeikeiDisplayedContext(target,q,displayed){
- const material=q.choicePractice?.context?renderChoiceMaterial(q.choicePractice):null;
+ const material=q.choicePractice?.context?renderChoiceMaterial(q.choicePractice,q):null;
  if(material||displayed.context){
    const premise=material||el('p',readableSeikeiText(withSeikeiYear(displayed.context,q)),'seikei-readable');
    premise.lang='ja';

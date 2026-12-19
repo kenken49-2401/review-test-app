@@ -1,7 +1,10 @@
 import tables from './seikei-material-data.mjs';
 import figures from './seikei-figure-data.mjs?v=1';
+import {renderSeikeiFlow,flowChoiceLabels} from './seikei-flow-diagrams.mjs?v=1';
 const el = (name, text) => { const node=document.createElement(name); if(text!=null) node.textContent=text;return node; };
-export function renderChoiceMaterial(cp) {
+export function renderChoiceMaterial(cp,q) {
+  const flow=renderSeikeiFlow(cp,q);
+  if(flow) return flow;
   if (cp?.id === 's-center-seikei-2019-main-q30') {
     const section=el('figure');
     section.className='seikei-fiscal-chart';
@@ -47,7 +50,7 @@ export function renderChoiceMaterial(cp) {
     if(/^(?:約|[−＋+-])?\d[\d,.％%年月度末頃歳万人円倍～〜−＋台弱強超（）\s-]*$/u.test(v))td.className='seikei-mt-num';tr.append(td);});}
   scroll.append(table);section.append(scroll);if(after&&!cp.tableContext)section.append(el('p',after));return section;
 }
-export const renderSeikeiContext = question => renderChoiceMaterial(question?.choicePractice);
+export const renderSeikeiContext = question => renderChoiceMaterial(question?.choicePractice,question);
 
 // Source-provided choice descriptions not visible in an extracted table/figure.
 // Keep the original marker, answer index, and archived choice data intact.
@@ -70,6 +73,7 @@ const choiceTextBySource=Object.freeze({
  }
 });
 export function seikeiChoiceLabel(q,choice){
- const description=choiceTextBySource[q?.choicePractice?.id]?.[choice];
+ const id=q?.choicePractice?.id;
+ const description=(flowChoiceLabels(id)??choiceTextBySource[id])?.[choice];
  return description?choice+'：'+description:choice;
 }
