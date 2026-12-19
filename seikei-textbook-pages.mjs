@@ -38,6 +38,22 @@ const verifiedConcepts=[
  [167,/最恵国待遇|北米自由貿易協定|南米南部共同市場|アジア太平洋経済協力会議|環太平洋パートナーシップ|地域的な包括的経済連携|経済連携協定|自由貿易協定/],
 ];
 const verifiedSpecialCases={
+ // Relevant term but an unverified fact, a different meaning, or a different
+ // topic entirely (e.g. recall of merchandise vs. recall of an official).
+ 's-center-seikei-2020-follow-q6-tf-2':[],
+ 's-center-seikei-2020-main-q5-tf-4':[],
+ 's-center-seikei-2017-main-q26-tf-2':[],
+ 's-center-seikei-2016-follow-q18-tf-4':[],
+ 's-center-seikei-2016-main-q24-tf-2':[],
+ 's-center-seikei-2019-follow-q11-tf-4':[],
+ 's-center-seikei-2020-follow-q24-tf-2':[],
+ 's-center-seikei-2017-follow-q14-tf-4':[],
+ 's-center-seikei-2011-main-q15-tf-2':[],
+ 's-center-seikei-2012-follow-q5-tf-4':[],
+ 's-center-seikei-2020-follow-q26-tf-1':[],
+ 's-center-seikei-2014-main-q5-tf-3':[],
+ 's-center-seikei-2013-main-q32-tf-4':[],
+ 's-center-seikei-2019-follow-q22-tf-4':[],
  's-center-seikei-2012-main-q9-tf-2':[18],
  's-center-seikei-2016-main-q8-tf-4':[18],
  's-center-seikei-2020-main-q18-matching-field-2':[18],

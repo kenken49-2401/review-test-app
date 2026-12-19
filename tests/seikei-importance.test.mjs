@@ -89,6 +89,8 @@ test('textbook page links distinguish provenance, topics, and unknown pages',asy
  const ck=id=>all.find(q=>q.id===pide(id));
  assert.deepEqual(pages(ck('2019-follow-q25-matching-part-1')),['18']);
  assert.deepEqual(pages(ck('2012-main-q9-tf-2')),['18']);
+ assert.deepEqual(pages(ck('2020-follow-q6-tf-2')),[]);
+ assert.deepEqual(pages(ck('2020-main-q5-tf-4')),[]);
  assert.deepEqual(pages(ck('2016-main-q8-tf-4')),['18']);
  assert.deepEqual(pages(special),['49']);
  assert.deepEqual(pages(ck('2019-main-q15-matching-part-1')),[]);
