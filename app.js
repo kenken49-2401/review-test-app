@@ -1,5 +1,5 @@
 import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=3';
-import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=3';
+import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=4';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=4';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
