@@ -1,9 +1,11 @@
-import {importanceGroups,importanceRatings} from './seikei-importance-data.mjs?v=2';
+import {importanceGroups,importanceRatings} from './seikei-importance-data.mjs?v=3';
 import {combinationStats} from './seikei-combinations.mjs?v=2';
 const prefix='s-center-seikei-';
 const ranks=new Map(Object.entries(importanceRatings).flatMap(([rank,ids])=>ids.map(id=>[prefix+id,rank])));
 const groups=new Map();
 for(const g of importanceGroups){const ids=g.map(id=>prefix+id);for(const id of ids){if(groups.has(id))throw Error('Duplicate importance group membership: '+id);groups.set(id,ids)}}
+const localTaxId=prefix+'2012-main-q9-tf-2';
+const localTaxNote=' 原資には所得税・法人税などの国税の一部が使われ、財政力の強い自治体が弱い自治体へ直接渡す制度ではない。';
 export function mergePractice(sections) {
  const qs=new Map(sections.flatMap(s=>s.questions.map(q=>[q.id,q]))),seen=new Set();
  return sections.map(s=>({...s,questions:s.questions.flatMap(q=>{
@@ -13,7 +15,8 @@ export function mergePractice(sections) {
   const members=group?[q,...group.filter(id=>id!==q.id&&qs.has(id)).map(id=>qs.get(id))]:[q];
   const importance=ranks.get(q.id);
   if(members.length===1)return [{...q,importance}];
-  return [{...q,importance,mergedSources:members.map(m=>({id:m.id,label:m.choicePractice.label,url:m.choicePractice.url,context:m.choicePractice.context,prompt:m.prompt,answerText:m.choices?.[m.answer],explanation:m.explanation})),historyAliases:members.slice(1).map(m=>m.id),
+  const study=q.id===localTaxId?{...q,explanation:q.explanation+localTaxNote,choiceVariant:q.choiceVariant&&{...q.choiceVariant,explanation:q.choiceVariant.explanation+localTaxNote}}:q;
+  return [{...study,importance,mergedSources:members.map(m=>({id:m.id,label:m.choicePractice.label,url:m.choicePractice.url,context:m.choicePractice.context,prompt:m.prompt,answerText:m.choices?.[m.answer],explanation:m.explanation})),historyAliases:members.slice(1).map(m=>m.id),
    inheritedQuestions:members.map(m=>({id:m.id,splitParentId:m.splitParentId,comboSourceIds:m.comboSourceIds})),
    reviewRefs:[...new Set(members.flatMap(m=>m.reviewRefs??[]))]}];
  })})).filter(s=>s.questions.length);

@@ -16,7 +16,7 @@ test('all 2615 IDs covered exactly once; order stays stable; repeated material h
  assert.equal(new Set(Object.values(importanceRatings).flat()).size,2615);
  const ordered=all.map(q=>q.id);assert.deepEqual(rr.filter(q=>ordered.includes(q.id)).map(q=>q.id),ordered);
  const included=all.flatMap(q=>[q.id,...(q.historyAliases??[])]);assert.equal(included.length,rr.length);assert.deepEqual(new Set(included),new Set(byId.keys()));
- for(const q of all){assert.match(q.importance,/^[SABC]$/);assert.equal(q.answer,byId.get(q.id).answer);assert.equal(q.prompt,byId.get(q.id).prompt);assert.equal(q.explanation,byId.get(q.id).explanation);if(q.choiceVariant)assert.equal(choosePractice(q,true).importance,q.importance);
+ for(const q of all){assert.match(q.importance,/^[SABC]$/);assert.equal(q.answer,byId.get(q.id).answer);assert.equal(q.prompt,byId.get(q.id).prompt);assert.ok(q.explanation.startsWith(byId.get(q.id).explanation));if(q.choiceVariant)assert.equal(choosePractice(q,true).importance,q.importance);
  if(q.mergedSources){const member=q.mergedSources.map(s=>s.id);assert.equal(member[0],q.id);for(const source of q.mergedSources){const src=byId.get(source.id).choicePractice;assert.equal(source.label,src.label);assert.equal(source.url,src.url)}assert.equal(rr.find(x=>member.includes(x.id)).id,q.id)}}
  assert.equal(special.importance,'S');assert.deepEqual(special.mergedSources.map(s=>s.label.match(/\d{4}/)[0]).sort(),['2010','2014','2016','2018']);
  assert.equal(importanceGroups.length,all.filter(q=>q.mergedSources).length); console.log('active/counts',all.length,Object.fromEntries('SABC'.split('').map(k=>[k,all.filter(q=>q.importance===k).length])));
@@ -27,4 +27,21 @@ test('view-only history aggregates real attempts once, latest flag wins, unresol
  assert.equal(practiceCount(special,{[alias]:h[alias]}).correct,2);
  assert.equal(practiceCount(special,{}),undefined);
  const other={id:'outside',prompt:'一つの自治体のみに適用する特別法'};assert.equal(mergePractice([{id:'x',questions:[other]}])[0].questions[0],other);
+});
+
+test('broader local allocation tax question retains the narrow variants and historical identifiers',()=>{
+ const p='s-center-seikei-',rep=all.find(q=>q.id===p+'2012-main-q9-tf-2');
+ assert.equal(rep.importance,'S');
+ assert.match(rep.prompt,/国税の一部.*財政力の弱い自治体.*使い道は指定しない/);
+ const alt=choosePractice(rep,true);
+ assert.match(alt.prompt,/国税の一部.*財政力の弱い自治体.*使い道は個別の補助事業に限定して指定する/);
+ assert.equal(alt.prompt,choosePractice(byId.get(rep.id),true).prompt);
+ assert.equal(alt.answer,1);
+ for(const id of ['2012-main-q9-tf-3','2014-follow-q21-tf-1','2014-main-q13-tf-1']){
+  assert.equal(all.find(q=>q.id===p+id),undefined);
+  assert.ok(rep.mergedSources.find(s=>s.id===p+id));
+  assert.equal(practiceCount(rep,{[p+id]:{attempts:1,correct:1,lastCorrect:true}}).correct,1);
+ }
+ assert.ok(all.find(q=>q.id===p+'2020-follow-q6-tf-2'));
+ assert.match(alt.explanation,/財源を調整.*所得税・法人税/s);
 });
