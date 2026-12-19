@@ -18,7 +18,7 @@ import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=5';
 import structureSets from './structure-sets.mjs?v=2';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs?v=5';
+  syncHistory, syncSettings } from './github-sync.mjs?v=6';
 
 import { englishExplanation } from './english-explanation.mjs?v=2';
 
