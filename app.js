@@ -5,7 +5,8 @@ import {publicReferenceNavigation,publicReferenceCollection,publicWorkbookReview
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=5';
-import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
+import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=3';
+import {choiceDisplayOrder} from './choice-display-order.mjs?v=1';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=7';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
@@ -1599,7 +1600,8 @@ function choiceSetForm({ options, legend }, position, submit) {
   const fieldset = el('fieldset', null, 'exam-fields');
   const entries = el('div', null, 'stack');
   const draft = session.drafts.get(position) ?? [];
-  const inputs = options.map(option => {
+  const inputs = choiceDisplayOrder(options).map(index => {
+    const option = options[index];
     const label = el('label', null, 'choice set-choice');
     const input = el('input');
     input.type = 'checkbox';
@@ -1645,7 +1647,8 @@ function markSheetForm(fields, symbols, position, submit) {
   rows.append(...slots);
   const check = el('button', '採点する', 'primary');
   check.type = 'submit';
-  for (const symbol of symbols) {
+  for (const index of choiceDisplayOrder(symbols)) {
+    const symbol = symbols[index];
     keypad.append(button(symbol, () => mark(symbol), 'secondary'));
   }
   keypad.append(button('消去', () => mark(''), 'secondary'));
@@ -2085,13 +2088,16 @@ function answerEditButton(original, question) {
     };
     if (type === 'choice') {
       const select = el('select');
-      question.choices.forEach((choice, index) => select.append(new Option(choice, String(index))));
+      for (const index of choiceDisplayOrder(question.choices, question.choiceLabels)) {
+        select.append(new Option(seikeiChoiceLabel(question, question.choices[index]), String(index)));
+      }
       select.value = String(question.answer);
       field('正解の選択肢', select);
     } else if (type === 'set') {
       const options = question.choiceSet.choices ?? question.choiceSet.options;
       if (!Array.isArray(options) || !options.every(x=>typeof x === 'string')) return;
-      for (const option of options) {
+      for (const index of choiceDisplayOrder(options)) {
+        const option = options[index];
         const input = el('input');
         input.type = 'checkbox'; input.value = option; input.checked = question.choiceSet.answers.includes(option);
         field(option, input);
@@ -2317,7 +2323,7 @@ function showQuiz(moveFocus) {
       ? markSheetForm(answerFields, question.markSymbols, position, submit)
     : question.chunks ? reorderForm(question, position, submit)
     : question.matching ? matchingForm(question,position,submit,session,el) : answerFields && examAnswerForm(answerFields, position, submit);
-  options.append(...choices);
+  options.append(...choiceDisplayOrder(question.choices ?? [], question.choiceLabels).map(index => choices[index]));
   feedback.hidden = true;
   const premiseDetails = question.premise ? el('details') : null;
   if (premiseDetails) {
@@ -2530,9 +2536,13 @@ async function showArchivedRound(path,moveFocus) {
       if(q.figure || q.diagram){
         const img=el('img',null,'question-figure');img.src='./question-diagrams/'+(q.diagram ?? q.figure.file)+'.svg';img.alt=q.figure?.alt??'問題の図';review.append(img);
       }
-      if(q.matching) for(const field of q.answerFields ?? []) review.append(el('p',field.label+'：'+(field.symbols??[]).join(' ／ ')));
+      if(q.matching) for(const field of q.answerFields ?? []) {
+        const symbols=field.symbols??[];
+        review.append(el('p',field.label+'：'+choiceDisplayOrder(symbols).map(index=>symbols[index]).join(' ／ ')));
+      }
       if(q.chunks) review.append(el('p','語群：'+q.chunks.join(' / ')));
-      for(const text of q.choices ?? q.choiceSet?.options ?? []) review.append(el('p',seikeiChoiceLabel(q,text)));
+      const archivedChoices=q.choices ?? q.choiceSet?.options ?? [];
+      for(const index of choiceDisplayOrder(archivedChoices,q.choiceLabels)) review.append(el('p',seikeiChoiceLabel(q,archivedChoices[index])));
       review.append(el('h3','当時の解答'),el('p',archivedResponse(q,item)));
       if(q.structure && item.response?.atoms) review.append(solution(item.response));
       review.append(el('h3','模範解答'),el('p',archivedModel(q)));
