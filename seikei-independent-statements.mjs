@@ -524,5 +524,248 @@ function unpackCondition(q) {
 }
 
 export function splitIndependentStatements(sections){
- return sections.map(s=>({...s,questions:s.questions.flatMap(splitOne).flatMap(splitIndependentChoices).flatMap(unpackCondition)}));
+ return sections.map(s=>({...s,questions:s.questions.flatMap(splitOne).flatMap(splitIndependentChoices).flatMap(unpackCondition).flatMap(convertRemaining)}));
 }
+
+// Per-slot editorial prompts. Sequential/relative chronology is a single question.
+const slotPrompts={
+ "s-center-seikei-2014-follow-q36-matching": "年代順",
+ "s-center-seikei-2012-main-q25-matching": "事例@は積極的自由と消極的自由のどちらに当たるか。",
+ "s-center-seikei-2014-follow-q13-matching": "条約@の目的はどれか。",
+ "s-center-seikei-2010-main-q37-matching": "CO₂排出量の系列@はどの国か。",
+ "s-center-seikei-2017-main-q4-matching": "@の議場に当てはまる特徴はどれか。",
+ "s-center-seikei-2016-follow-q19-matching": "@の政府と議会の関係を正しく説明するものはどれか。",
+ "s-center-seikei-2013-follow-q30-matching": "資料の思想家@が示した、国家権力を制限する考え方はどれか。",
+ "s-center-seikei-2011-main-q10-matching": [
+  "自国の得点だけを最大化すると、両国が選ぶ戦略はどうなるか。",
+  "単発のゲームで双方の協調を安定させるには、別の仕組みが必要か。"
+ ],
+ "s-center-seikei-2011-main-q11-matching": "特徴@に該当する議院はどれか。",
+ "s-center-seikei-2019-main-q22-matching": "権利@の例はどれか。",
+ "s-center-seikei-2016-main-q5-matching": "権利の分類@に該当するものはどれか。",
+ "s-center-seikei-2012-main-q28-matching": "二群を「@」という基準で分類したのはどの例か。",
+ "s-center-seikei-2010-main-q12-matching": "@が掲げた理念はどれか。",
+ "s-center-seikei-2015-follow-q35-matching": "改革案@によって期待される効果はどれか。",
+ "s-center-seikei-2018-main-q28-matching": "@を開く条件はどれか。",
+ "s-center-seikei-2016-follow-q26-matching": [
+  "裁判員はどの単位で選ばれるか。",
+  "職業裁判官も評議に加わるか。",
+  "裁判員は量刑も判断するか。"
+ ],
+ "s-center-seikei-2010-main-q1-matching": "1人当たり地方税収と歳出の組合せ@はどの種類の自治体か。",
+ "s-center-seikei-2019-follow-q1-matching": "経済思想家@の著書はどれか。",
+ "s-center-seikei-2019-follow-q20-matching": "事例@に表れている貨幣の機能はどれか。",
+ "s-center-seikei-2018-main-q2-matching": [
+  "「第三の道」を掲げた英国首相は誰か。",
+  "新自由主義的な改革を進めた英国首相は誰か。"
+ ],
+ "s-center-seikei-2017-main-q11-matching": [
+  "労働者への搾取を批判した思想家は誰か。",
+  "市場での個人の選択を重んじ、政府の裁量を抑えようとした人物は誰か。"
+ ],
+ "s-center-seikei-2014-follow-q19-matching": "資料の経済思想家@の主張はどれか。",
+ "s-center-seikei-2012-follow-q18-matching": [
+  "マルクスの思想が生まれた背景にある労働の問題はどれか。",
+  "リカードの自由貿易論の背景はどれか。",
+  "リストが保護貿易を唱えた背景はどれか。"
+ ],
+ "s-center-seikei-2020-follow-q29-matching": [
+  "原料が値下がりした直後の均衡点はどこか。",
+  "原料の値下がりに加え、製品の人気が落ちた後の均衡点はどこか。"
+ ],
+ "s-center-seikei-2019-main-q8-matching": [
+  "製品の人気が上がると需要曲線はどこへ移るか。",
+  "人気の上昇による取引量の増加幅を図の記号で表すとどうなるか。"
+ ],
+ "s-center-seikei-2018-follow-q1-matching": "@に当てはまる消費行動の説明はどれか。",
+ "s-center-seikei-2016-main-q17-matching": "@が対処する問題はどれか。",
+ "s-center-seikei-2014-follow-q12-matching": [
+  "生産者が公害防止費用を追加で負担すると、まず均衡点はどこに移るか。",
+  "公害防止の費用を負担する状態で人気も高まると均衡点はどこに移るか。"
+ ],
+ "s-center-seikei-2013-main-q26-matching": "権利@に特に関係の深い事例はどれか。",
+ "s-center-seikei-2012-follow-q11-matching": [
+  "経済主体Xは何か。",
+  "経済主体Yは何か。",
+  "XからYへの流れAはどれか。",
+  "政府からYへの流れBはどれか。"
+ ],
+ "s-center-seikei-2019-main-q3-matching": [
+  "GNPからNNPを求めるには何を引くか。",
+  "GNPからGDPを求めるには何を引くか。"
+ ],
+ "s-center-seikei-2019-main-q5-matching": [
+  "ロシアの米ドル換算GDP指数を示す曲線はどれか。",
+  "ロシアについて述べた説明はどれか。"
+ ],
+ "s-center-seikei-2013-main-q4-matching": [
+  "国民純生産はいくらか。",
+  "国民総生産はいくらか。",
+  "要素費用表示の国民所得はいくらか。"
+ ],
+ "s-center-seikei-2018-follow-q31-matching": "@に計上される項目はどれか。",
+ "s-center-seikei-2020-main-q15-matching": "租税原則@が重視するものはどれか。",
+ "s-center-seikei-2020-follow-q18-matching": "一般会計歳出の系列@に当てはまる費目はどれか。",
+ "s-center-seikei-2019-follow-q21-matching": [
+  "納税者と負担者が一致するのは何税か。",
+  "納税者と負担者が異なるのは何税か。",
+  "消費税は直接税か、間接税か。",
+  "消費税負担の所得に対する割合は、所得が高い層と低い層のどちらで大きくなりやすいか。"
+ ],
+ "s-center-seikei-2019-follow-q25-matching": "2017年度の地方財政計画の項目@は、どの説明に当たるか。",
+ "s-center-seikei-2017-main-q3-matching": "矢印@に対応する所得や資源の流れはどれか。",
+ "s-center-seikei-2016-main-q4-matching": [
+  "この期間にギリシャの政府債務比率は日本より高いか、低いか。",
+  "経常赤字を新たな対外借入で賄うと対外債務はどうなるか。"
+ ],
+ "s-center-seikei-2016-main-q33-matching": [
+  "ほかの項目を一定とすると、歳入面から基礎的財政収支の赤字を縮小する手段はどれか。",
+  "ほかの項目を一定とすると、歳出面から基礎的財政収支の赤字を縮小する手段はどれか。"
+ ],
+ "s-center-seikei-2016-main-q34-matching": "市町村の歳出の系列@はどの費目か。",
+ "s-center-seikei-2015-follow-q19-matching": "国庫支出金の系列@はどの費目か。",
+ "s-center-seikei-2013-follow-q21-matching": "一般会計歳出の系列@はどの費目か。",
+ "s-center-seikei-2012-follow-q17-matching": "財政の「@」に該当するのはどの活動か。",
+ "s-center-seikei-2010-main-q25-matching": "矢印@に当てはまる所得や支出の流れはどれか。",
+ "s-center-seikei-2020-main-q13-matching": "租税負担と社会保障負担の組合せから、@に当てはまる国はどれか。",
+ "s-center-seikei-2019-follow-q9-matching": "労働移動が自由になった後、@国内の雇用量を示す点はどこか。",
+ "s-center-seikei-2018-main-q13-matching": "年代順",
+ "s-center-seikei-2016-main-q29-matching": "@が社会保障の歴史で果たした役割はどれか。",
+ "s-center-seikei-2016-follow-q10-matching": "@の経済・雇用の特徴に当てはまる国はどこか。",
+ "s-center-seikei-2015-main-q7-matching": "社会保障の規模と財源構成から、@に当てはまる国はどこか。",
+ "s-center-seikei-2015-main-q14-matching": "「@」を定める法律はどれか。",
+ "s-center-seikei-2015-main-q15-matching": [
+  "男性の正規雇用者数の系列はどれか。",
+  "女性の正規雇用者数の系列はどれか。"
+ ],
+ "s-center-seikei-2014-main-q14-matching": "負担率と高齢化率から、@に当てはまる国の記号はどれか。",
+ "s-center-seikei-2013-follow-q18-matching": "系列@に当てはまる労働指標はどれか。",
+ "s-center-seikei-2012-main-q4-matching": "高齢化率と公的社会支出から、@に当てはまる国はどこか。",
+ "s-center-seikei-2012-main-q10-matching": "@を具体化する制度はどれか。",
+ "s-center-seikei-2012-main-q15-matching": "@の仕組みを説明するものはどれか。",
+ "s-center-seikei-2012-follow-q35-matching": "資料の特徴@に当てはまる年金の方式と財源はどれか。",
+ "s-center-seikei-2011-main-q3-matching": "労働移動の自由化後に@国内で達成される雇用量はどの点か。",
+ "s-center-seikei-2011-main-q37-matching": [
+  "日本の公共投資のGDP比を表す系列はどれか。",
+  "日本の2005年の公的社会支出のGDP比はどの記号か。"
+ ],
+ "s-center-seikei-2020-follow-q34-matching": "工程@が災害で止まる例はどれか。",
+ "s-center-seikei-2019-follow-q12-matching": "就業者割合の系列@はどの産業か。",
+ "s-center-seikei-2018-main-q22-matching": "2014年の一次エネルギー構成から、@に当てはまる国はどこか。",
+ "s-center-seikei-2018-follow-q16-matching": "年代順",
+ "s-center-seikei-2016-main-q10-matching": "@に当てはまる地域の取組はどれか。",
+ "s-center-seikei-2015-follow-q13-matching": "GDP構成比の系列@はどの産業か。",
+ "s-center-seikei-2014-main-q3-matching": "景気拡大期@に起きた出来事はどれか。",
+ "s-center-seikei-2014-main-q7-matching": "年代順",
+ "s-center-seikei-2013-follow-q14-matching": "年代順",
+ "s-center-seikei-2016-main-q25-matching": "@の主な活動はどれか。",
+ "s-center-seikei-2019-main-q18-matching": "年代順",
+ "s-center-seikei-2015-follow-q9-matching": "@に対応する内容はどれか。",
+ "s-center-seikei-2017-main-q19-matching": [
+  "開発独裁が民主化より優先する目標は何か。",
+  "2010年代初頭に中東・北アフリカに広がった民主化運動は何か。"
+ ],
+ "s-center-seikei-2016-main-q21-matching": "@の紛争の背景・特徴はどれか。",
+ "s-center-seikei-2014-main-q33-matching": "地域@に関係する出来事はどれか。",
+ "s-center-seikei-2013-main-q20-matching": "資料の国@で起きた出来事はどれか。",
+ "s-center-seikei-2013-follow-q36-matching": "資料の地域@に当てはまる民主化をめぐる出来事はどれか。",
+ "s-center-seikei-2010-main-q17-matching": "地域@に関係する紛争の背景はどれか。",
+ "s-center-seikei-2020-main-q21-matching": "取引の流れ@に当てはまるものはどれか。",
+ "s-center-seikei-2020-follow-q17-matching": "経常収支の系列@に当てはまる項目はどれか。",
+ "s-center-seikei-2019-main-q15-matching": [
+  "価格変化後の購買力平価は1ドル何円か。",
+  "円の対ドル価値は当初と比べてどう変化したか。",
+  "ドルの対円価値は当初と比べてどう変化したか。"
+ ],
+ "s-center-seikei-2019-follow-q7-matching": "年代順",
+ "s-center-seikei-2015-follow-q5-matching": [
+  "日本の対中国貿易収支を示す系列はどれか。",
+  "日本の対中国輸出の変化を述べた説明はどれか。"
+ ],
+ "s-center-seikei-2012-main-q11-matching": "貿易の決済で、矢印@のように動くものはどれか。",
+ "s-center-seikei-2012-follow-q3-matching": "経常収支と実質成長率の特徴@に当てはまる国はどこか。",
+ "s-center-seikei-2011-main-q7-matching": [
+  "A国の労働生産性は、両財についてB国より高いか、低いか。",
+  "農産品の生産1単位をA国からB国に移すと、工業製品を両国合計で何単位多く生産できるか。"
+ ],
+ "s-center-seikei-2016-main-q2-matching": "2013年の加盟国数・人口・GDPから、@に当てはまる経済圏はどれか。",
+ "s-center-seikei-2016-follow-q4-matching": "@はどんな国際合意・通貨制度か。",
+ "s-center-seikei-2014-follow-q5-matching": "関税のかけ方@に当てはまる貿易上の仕組みはどれか。",
+ "s-center-seikei-2014-follow-q10-matching": "貿易総額と協定国比率の組合せ@はどの国か。",
+ "s-center-seikei-2020-main-q26-matching": [
+  "表の指標Aは何か。",
+  "表の国Bはどこか。",
+  "表の国Cはどこか。",
+  "表の国Dはどこか。"
+ ],
+ "s-center-seikei-2012-follow-q7-matching": "ODA純受取額の系列@に当てはまる地域はどこか。"
+};
+const specificReasons={
+ "s-center-seikei-2012-main-q25-matching": {
+  "2": "自分と異なる価値観に干渉せず、各人が私的な生き方を選べる領域を守るので消極的自由。",
+  "3": "集団が自ら決めた目的への参加を求める論理は、干渉の不在でなく集団による自己決定を根拠とする。ここで問われる分類は積極的自由。"
+ },
+ "s-center-seikei-2016-follow-q19-matching": {
+  "1": "英国では政府の存立が下院の信任にかかる。下院多数派を率いる人物が通常首相となる点が、大統領を議会と別に選ぶ米国との違い。"
+ },
+ "s-center-seikei-2011-main-q11-matching": {
+  "0": "人口によらず一州二名という州単位の平等な代表は米国上院の特徴。人口に比例して議席を配分する下院とは違う。"
+ },
+ "s-center-seikei-2016-main-q5-matching": {
+  "0": "信仰するかしないかや宗教の選択に国が介入しないことを求めるので、信教の自由は自由権である（憲法20条）。",
+  "1": "公務員の不法行為で損害を受けた人が、国・公共団体に賠償という具体的な対応を求めるのが国家賠償請求権（憲法17条）。",
+  "2": "選挙で代表者を選ぶのは、国民が国家の意思決定に参加する行為。選挙権は参政権に分類される（憲法15条）。"
+ },
+ "s-center-seikei-2010-main-q1-matching": {
+  "0": "Aは人口当たりの地方税収が最も少ないのに、歳出は最大。少ない人口でも行政サービスを維持する費用を賄う必要がある小規模町村の特徴に合う。",
+  "1": "Bは指定都市ほど税収や移管事務が大きくなく、小規模町村ほど1人当たり歳出も大きくない。この組合せは中規模市。"
+ },
+ "s-center-seikei-2013-main-q4-matching": {
+  "1": "国内で生産したGDP500に、海外からの純所得20を加えると、国民の生産を示すGNPは520。固定資本減耗は「総」から「純」に直す場合に引く。"
+ },
+ "s-center-seikei-2019-follow-q21-matching": {
+  "0": "所得税のように、法律上の納税者自身が負担することを予定する税は直接税である。",
+  "1": "消費税のように、納税する事業者とは別の者が価格を通じて負担することを予定する税は間接税である。",
+  "2": "消費者は価格の一部として税を負担し、納税するのは事業者。両者が異なるため、間接税に分類する。"
+ },
+ "s-center-seikei-2016-main-q4-matching": {
+  "0": "ギリシャの最大値148.3％でも、日本の最小値183.0％を下回る。どの年を比べてもギリシャのほうが低い。",
+  "1": "外国から借りた資金は返済義務を伴う。赤字分を新たに借り入れれば、他の条件が同じなら外国への債務残高は増える。"
+ },
+ "s-center-seikei-2016-main-q34-matching": {
+  "1": "職員への給与などは経常的な人件費で、建設投資ほど年々大きく動きにくい。資料では約11兆円から9兆円へ緩やかに減るBに当たる。"
+ },
+ "s-center-seikei-2012-main-q4-matching": {
+  "0": "2005年の高齢化率が候補3か国で最も低い16％のAは英国。日本の20％・ドイツの19％より低く、公的社会支出もドイツより小さい。",
+  "1": "候補のうち公的社会支出の対GDP比が最大の27％で、高齢化率は日本より少し低い19％。Bがドイツに当たる。",
+  "2": "Cは高齢化率が候補で最高の20％なのに、公的社会支出は18％で3か国中最低。当時の日本に当たる。"
+ },
+ "s-center-seikei-2020-follow-q34-matching": {
+  "0": "Aは製造に必要な原料の調達段階。原料が仕入先から届かなければ、製品を作り始められない。"
+ },
+ "s-center-seikei-2018-main-q22-matching": {
+  "1": "Bでは天然ガスが28.2％で石炭19.5％を上回る。石炭に強く依存していた中国Aではなく、天然ガスの利用が大きい米国に当たる。"
+ },
+ "s-center-seikei-2016-main-q2-matching": {
+  "2": "2013年当時、東南アジア諸国連合の加盟10か国による自由貿易地域がAFTA。資料では加盟国数10・人口6.12億人のCに当たる。"
+ },
+ "s-center-seikei-2014-follow-q10-matching": {
+  "1": "協定国との域内取引が突出するドイツはA、2001年時点で発効済みEPAがない日本はC。貿易額の最も大きいBが米国になる。"
+ }
+};
+function convertRemaining(q){
+ const spec=slotPrompts[q.id]; if(!q.matching||!spec)return [q];
+ const fs=q.answerFields,origin=q.choicePractice,ref=origin.context??'';
+ const {matching,answerFields,comboSourceIds,choiceVariant,...rest}=q;
+ const shared={...rest,kind:'multiple',splitParentId:q.id,comboSourceIds:[q.id,...(comboSourceIds??[])],instruction:'当てはまるものを一つ選んでください。'};
+ const build=(suffix,prompt,choices,gold,explanation,subLabel)=>({...shared,id:q.id+suffix,prompt,choices,answer:choices.indexOf(gold),explanation,label:origin.label+' · '+subLabel,choicePractice:{...origin,statement:prompt,label:origin.label+' · '+subLabel,context:neutralPremise(ref),tableContext:origin.tableContext??ref}});
+ if(spec==='年代順'){
+ const [a,b,c]=fs.map(f=>f.answer),opts=[[a,b,c],[a,c,b],[b,a,c],[b,c,a],[c,a,b],[c,b,a]].map(v=>v.join(' → '));
+ const order=opts.slice().sort((a,b)=>a.localeCompare(b,'ja'));return [build('-sequence','次の出来事・文書を古いものから並べた順序はどれか。',order,opts[0],[...new Set(fs.map(f=>f.why.trim()))].join(' '),'年代順')];}
+ return fs.map((f,i)=>{let prompt=(Array.isArray(spec)?spec[i]:spec).replaceAll('@',f.label);
+ if(q.id.endsWith('2012-follow-q11-matching'))prompt=['Xは生産要素を提供し、Yから商品を購入する。Xはどの経済主体か。','Yは生産要素を受け取り商品を生産する。Yはどの経済主体か。','Xが家計、Yが企業のとき、矢印Aに当てはまる流れはどれか。','Yが企業のとき、矢印Bに当てはまる流れはどれか。'][i];
+ const named=v=>q.id.endsWith('2019-follow-q21-matching')&&i===2?({'前者':'直接税','後者':'間接税'}[v]??v):v;
+ const reason=(specificReasons[q.id]?.[i]??f.why).trim();return build('-part-'+(i+1),prompt,f.symbols.map(named),named(f.answer),reason,f.label);});
+}
+
+function neutralPremise(ref){return ref.replace(/(?:^|(?<=。))[^。]{0,40}(?:対応は(?:正しい|合う)|対応している|正しい(?:対応|割当て|組合せ)|図の割当ては正しい|古い順|正しい順番|三系列の対応は正しい|組合せは正しい|発生が古い順|費目の対応は(?:正しい|合う))か。/gu,'').trim();}

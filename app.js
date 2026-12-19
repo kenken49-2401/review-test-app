@@ -1,5 +1,5 @@
 import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=3';
-import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=4';
+import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial} from './seikei-material-tables.mjs?v=4';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
@@ -1095,7 +1095,18 @@ function practiceQuestion(question) {
 
 const seikey='review-test-app:politics-choice:run:v1';
 function saveSeikei(){if(!session?.choiceRun)return;const s=session;try{sessionStorage.setItem(seikey,JSON.stringify({picks:s.questions.map(q=>[q.id,q.originalQuestion?.choiceVariant?q.prompt:null]),title:s.title,pos:s.position,from:s.fromProgress,answers:[...s.answers],outcomes:[...s.outcomes],drafts:[...s.drafts],times:[...s.solveTime],elapsed:elapsedQuizSeconds()*1000,review:s.reviewFromResults,roundId:s.roundId,endedAt:s.endedAt}));}catch{}}
-function restoreSeikei(){try{const d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));const qs=d.picks.map(([id,p])=>{let q=ids.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
+// Reconcile only unanswered work. Marked positions and completed rounds retain their actual old IDs and results.
+function migrateSeikeiQueue(d,ids){
+ if(d.endedAt||d.review||d.pos>=d.picks.length)return d;
+ const children=new Map();for(const q of ids.values()){for(const id of new Set([q.splitParentId,...(q.comboSourceIds??[])].filter(x=>x&&x.endsWith('-matching')))){if(!children.has(id))children.set(id,[]);children.get(id).push(q);}}
+ const outcomes=new Map(d.outcomes),answers=new Map(d.answers),idx=new Map(),picks=[];let changed=false;
+ for(const [i,pick] of d.picks.entries()){const [id]=pick;idx.set(i,picks.length);const fresh=!ids.has(id)&&!outcomes.has(i)&&!answers.has(i)?children.get(id):null;
+ if(fresh?.length){changed=true;for(const q of fresh)picks.push([q.id,null]);}else picks.push(pick);}
+ if(!changed)return d;idx.set(d.picks.length,picks.length);
+ const remap=(a,dropReplaced=false)=>(a??[]).filter(([i])=>idx.has(i)&&(!dropReplaced||picks[idx.get(i)]?.[0]===d.picks[i]?.[0])).map(([i,x])=>[idx.get(i),x]);
+ return {...d,picks,pos:idx.get(d.pos),answers:remap(d.answers),outcomes:remap(d.outcomes),drafts:remap(d.drafts,true),times:remap(d.times)};
+}
+function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));d=migrateSeikeiQueue(d,ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
 function saveIntegralDraft() { saveSeikei();
   if (!session?.integralRun) return true;
   updateQuizTimer();
@@ -2265,7 +2276,7 @@ function showQuiz(moveFocus) {
     premise.lang = 'ja';
     if(premise.tagName==='P')premise.style.whiteSpace = 'pre-line';
     card.append(el('p','原題の資料・設問','muted'),premise);
-    if(!question.matching)card.append(el('p','今回判定する記述','muted'));
+    if(!question.matching)card.append(el('p',(question.choiceVariant||question.originalQuestion?.choiceVariant)?'今回判定する記述':'今回の設問','muted'));
   }
   if (question.integral) {
     card.append(formula(question,0,el));
@@ -2430,7 +2441,7 @@ async function showArchivedRound(path,moveFocus) {
       const review=panel(el('p',(i+1)+' / '+items.length+'問 · '+mark(item),'muted'),
         el('p',item.section || ''),el('p',q.instruction||'','muted'));
       if(seikeiExamYear(q))review.append(el('p',seikeiExamYear(q)+'年度出題','muted'));
-      if(q.choicePractice?.context) {review.append(el('p','原題の資料・設問','muted'),renderChoiceMaterial(q.choicePractice)||el('p',readableSeikeiText(withSeikeiYear(q.choicePractice.context,q)),'seikei-readable'));if(!q.matching)review.append(el('p','今回判定する記述','muted'));}
+      if(q.choicePractice?.context) {review.append(el('p','原題の資料・設問','muted'),renderChoiceMaterial(q.choicePractice)||el('p',readableSeikeiText(withSeikeiYear(q.choicePractice.context,q)),'seikei-readable'));if(!q.matching)review.append(el('p',(q.choiceVariant||q.originalQuestion?.choiceVariant)?'今回判定する記述':'今回の設問','muted'));}
       for(const condition of q.conditions ?? []) review.append(el('p',condition));
       review.append(el('h2',withSeikeiYear(q.choicePractice?.statement ?? q.prompt,q),'prompt'));
       if(q.example) review.append(el('p',q.example));
