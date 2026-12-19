@@ -119,6 +119,12 @@ test('true/false prompts and reference material make only the graded proposition
  const econ=raw.find(q=>q.id==='s-center-seikei-2020-follow-q32-tf-1'), currency=disp(choosePractice(econ,true));
  assert.match(currency.context,/4億ドル.*105円.*115円/);
  assert.doesNotMatch(currency.context,/増減として正しいか/);
+ const variants=raw.filter(q=>q.choiceVariant).map(q=>choosePractice(q,true));
+ assert.ok(variants.some(q=>disp(q).reference?.includes('どの')));
+ for(const q of variants.filter(q=>disp(q).reference)){
+   assert.ok(disp(q).reference.split('\n').every(line=>q.choicePractice.context.includes(line)));
+   assert.doesNotMatch(disp(q).context,/[か][。？?]$/);
+ }
  const table=all.find(q=>q.id==='s-center-seikei-2019-follow-q25-matching-part-1');
  assert.equal(disp(table).context,table.choicePractice.context);
  assert.equal(disp(table).statement,table.prompt);

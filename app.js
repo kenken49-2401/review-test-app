@@ -5,7 +5,7 @@ import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
 import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=5';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=2';
-import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=5';
+import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=6';
 import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=2';
@@ -1126,6 +1126,12 @@ function practiceQuestion(question) {
 }
 
 const seikey='review-test-app:politics-choice:run:v1';
+function appendSeikeiOptionalReference(target,q,displayed){
+ if(!displayed.reference)return;
+ const ref=el('details',null,'seikei-readable');
+ ref.append(el('summary','原題の前提を補足で見る（判定対象ではありません）'),el('p',readableSeikeiText(withSeikeiYear(displayed.reference,q))));
+ target.append(ref);
+}
 function historicalSeikeiDisplay(q){
  return seikeiDisplayedQuestion(q,q.choiceDisplayAlternate??[originalSeikeiChoiceById.get(q.id),unmergedSeikeiChoiceById.get(q.id)].some(old=>old?.choiceVariant?.prompt===q.prompt));
 }
@@ -2337,6 +2343,7 @@ function showQuiz(moveFocus) {
       card.append(conditions);
     }
     card.append(prompt);
+    if(question.choicePractice)appendSeikeiOptionalReference(card,question,seikeiDisplayedQuestion(question));
   }
   if (question.kind === 'affix') {
     const example = el('p');
@@ -2492,6 +2499,7 @@ async function showArchivedRound(path,moveFocus) {
       if(q.choicePractice)appendSeikeiDisplayedContext(review,q,displayed);
       for(const condition of q.conditions ?? []) review.append(el('p',condition));
       review.append(el('h2',withSeikeiYear(displayed.statement,q),'prompt'));
+      if(q.choicePractice)appendSeikeiOptionalReference(review,q,displayed);
       if(q.example) review.append(el('p',q.example));
       if(q.source) review.append(questionImage(q,q.kind==='source'));
       if(q.integral) review.append(formula(q,0,el));

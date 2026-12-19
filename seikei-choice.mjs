@@ -45,5 +45,10 @@ export function seikeiDisplayedQuestion(q,isAlternate=Boolean(q?.originalQuestio
   const neutral=final.replace(/(?:に照らして[、,]?(?:次の記述は)?正しい|として正しい|として適切|の説明は正しい|に(?:直接)?当たる|の根拠になる|を支える根拠|に該当する|を説明したもの)か[。？?]/u,'について。');
   if(final!==neutral)parts[parts.length-1]=neutral;
  }
- return {statement,context:parts.join('\n'),label:'判定に使う前提・資料',trueFalse:true};
+ // If a clause still asks the old question, keep access to it without
+ // competing with the current statement. Do not silently discard its facts.
+ const references=[];
+ while(tailQuestion.test(parts.at(-1)??''))references.unshift(parts.pop());
+ const reference=references.join('\n')||null;
+ return {statement,context:parts.join('\n'),reference,label:'判定に使う前提・資料',trueFalse:true};
 }
