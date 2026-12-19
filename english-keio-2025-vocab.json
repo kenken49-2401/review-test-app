@@ -1054,14 +1054,7 @@
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "性質、特性",
           "explanation": "quality は品質の良し悪しだけでなく、物や人が持つ個々の特性も表す。"
-        }
-      ]
-    },
-    {
-      "id": "s-english-user-vocab-20261219",
-      "title": "追加英単語",
-      "collection": "入試英単語・熟語",
-      "questions": [
+        },
         {
           "id": "english-user-vocab-pane",
           "number": 1,
