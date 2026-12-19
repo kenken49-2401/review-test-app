@@ -83,9 +83,10 @@ export function deviceHistory(local, paper) {
   const subtractPaper = paperIncluded(local, paper);
   const results = {};
   for (const [id, entry] of Object.entries(local)) {
-    // Structure and Toshin questions use their original q-prefixed IDs.
-    const trackedQuestion = id.startsWith('s') || /^q-(?:structure|toshin-qa)-\d+-\d+$/.test(id);
-    if (!(trackedQuestion || (entry?.days && id.startsWith('q-toshin-'))) || !Number.isInteger(entry?.attempts) || entry.attempts < 1) continue;
+    // Question IDs are opaque; new banks need not share a prefix. Ignore metadata,
+    // but preserve every valid question-history record across local and remote views.
+    if (id.startsWith('__') || !Number.isInteger(entry?.attempts) || entry.attempts < 1
+        || !Number.isInteger(entry?.correct) || entry.correct < 0 || entry.correct > entry.attempts) continue;
     const paperEntry = subtractPaper && paper.results[id];
     const attempts = entry.attempts - Number(Boolean(paperEntry));
     if (attempts > 0) {
