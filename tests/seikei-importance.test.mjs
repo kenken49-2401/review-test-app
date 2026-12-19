@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import fs from 'node:fs';
+import {mergePractice,practiceCount} from '../seikei-importance.mjs';
+import {importanceGroups,importanceRatings} from '../seikei-importance-data.mjs';
+import {prepareChoiceSections,choosePractice} from '../seikei-choice.mjs';
+import {applyLawReview} from '../seikei-law-review.mjs';
+import {splitIndependentStatements} from '../seikei-independent-statements.mjs';
+import {refineSeikeiTopics} from '../seikei-topic-catalog.mjs';
+const get=k=>JSON.parse(fs.readFileSync(new URL('../politics-economics-'+k+'.json',import.meta.url)));
+const raw=refineSeikeiTopics(splitIndependentStatements(applyLawReview(prepareChoiceSections(get('choice-practice').sections,get('choice-variants'),get('review-refs')))));
+const catalog=mergePractice(raw),all=catalog.flatMap(s=>s.questions),rr=raw.flatMap(s=>s.questions),byId=new Map(rr.map(q=>[q.id,q]));
+const special=all.find(q=>q.mergedSources?.some(x=>x.id==='s-center-seikei-2018-follow-q3-tf-1'));
+test('all 2615 IDs covered exactly once; order stays stable; repeated material has all source labels and correct references',()=>{
+ assert.equal(rr.length,2615);assert.equal(Object.values(importanceRatings).flat().length,2615);assert.equal(catalog.length,raw.length);
+ assert.equal(new Set(Object.values(importanceRatings).flat()).size,2615);
+ const ordered=all.map(q=>q.id);assert.deepEqual(rr.filter(q=>ordered.includes(q.id)).map(q=>q.id),ordered);
+ const included=all.flatMap(q=>[q.id,...(q.historyAliases??[])]);assert.equal(included.length,rr.length);assert.deepEqual(new Set(included),new Set(byId.keys()));
+ for(const q of all){assert.match(q.importance,/^[SABC]$/);assert.equal(q.answer,byId.get(q.id).answer);assert.equal(q.prompt,byId.get(q.id).prompt);assert.equal(q.explanation,byId.get(q.id).explanation);if(q.choiceVariant)assert.equal(choosePractice(q,true).importance,q.importance);
+ if(q.mergedSources){const member=q.mergedSources.map(s=>s.id);assert.equal(member[0],q.id);for(const source of q.mergedSources){const src=byId.get(source.id).choicePractice;assert.equal(source.label,src.label);assert.equal(source.url,src.url)}assert.equal(rr.find(x=>member.includes(x.id)).id,q.id)}}
+ assert.equal(special.importance,'S');assert.deepEqual(special.mergedSources.map(s=>s.label.match(/\d{4}/)[0]).sort(),['2010','2014','2016','2018']);
+ assert.equal(importanceGroups.length,all.filter(q=>q.mergedSources).length); console.log('active/counts',all.length,Object.fromEntries('SABC'.split('').map(k=>[k,all.filter(q=>q.importance===k).length])));
+});
+test('view-only history aggregates real attempts once, latest flag wins, unresolved ancestors do not destroy attempts; not merged outside this collection',()=>{
+ const alias=special.historyAliases[0];const h={[special.id]:{attempts:1,correct:0,lastCorrect:false,lastAt:22,review:{marked:false,at:25}},[alias]:{attempts:2,correct:2,lastCorrect:true,lastAt:15,review:{marked:true,at:17}}};const snapshot=JSON.stringify(h);
+ assert.deepEqual(practiceCount(special,h),{attempts:3,correct:2,lastCorrect:false,lastAt:22,review:{marked:false,at:25}});assert.equal(JSON.stringify(h),snapshot);
+ assert.equal(practiceCount(special,{[alias]:h[alias]}).correct,2);
+ assert.equal(practiceCount(special,{}),undefined);
+ const other={id:'outside',prompt:'一つの自治体のみに適用する特別法'};assert.equal(mergePractice([{id:'x',questions:[other]}])[0].questions[0],other);
+});

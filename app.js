@@ -1,3 +1,4 @@
+import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=1';
 import {refineSeikeiTopics} from './seikei-topic-catalog.mjs?v=4';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
@@ -70,6 +71,7 @@ const subjectBanks = [
 ];
 const sectionsBySubject = new Map();
 const originalSeikeiChoiceById = new Map();
+const unmergedSeikeiChoiceById = new Map();
 const themeSectionsBySubject = new Map();
 const sectionGroupStates = new Map();
 const chemistryTopics = [
@@ -116,6 +118,7 @@ let chemistryLevel = 0;
 const levelNames = ['すべて', '★1 センター・共通テスト', '★2 東大二次 基本〜標準', '★3 発展・難問'];
 
 function levelText(question) {
+  if(question.importance)return '重要度 '+question.importance+'　';
   return question.difficulty ? '★' + question.difficulty + '　' : '';
 }
 
@@ -243,7 +246,7 @@ function readHistory() {
 }
 
 function count(question) {
-  return combinationStats(question,history) ?? { attempts: 0, correct: 0, lastCorrect: null };
+  return practiceCount(question,history) ?? { attempts: 0, correct: 0, lastCorrect: null };
 }
 
 function updateHistory(local) {
@@ -346,9 +349,10 @@ function reviewButton(question, refreshProgress) {
         storageFailed = true;
       }
     }
-    const entry = local[question.id] ?? localHistory[question.id];
+    const recordId = local[question.id]?.attempts ? question.id : (question.historyAliases??[]).find(id=>local[id]?.attempts)??question.id;
+    const entry = local[recordId] ?? localHistory[recordId];
     if (!entry) return;
-    local[question.id] = {
+    local[recordId] = {
       ...entry,
       review: { marked: !count(question).review?.marked, at: Date.now() },
     };
@@ -819,7 +823,7 @@ function dailyPanel(previous) {
   let days;
   function loadDays() {
     const entries = scope.value === 'all' ? Object.values(history)
-      : [...new Set(sectionsBySubject.get(scope.value).flatMap(s => s.questions.flatMap(q=>[q.id,...(q.comboSourceIds??[])])))].map(id => history[id]);
+      : [...new Set(sectionsBySubject.get(scope.value).flatMap(s => s.questions.flatMap(q=>[q.id,...(q.historyAliases??[]),...(q.comboSourceIds??[]),...(q.inheritedQuestions??[]).flatMap(m=>m.comboSourceIds??[])])))].map(id => history[id]);
     days = summarizeDays(entries);
     refresh();
   }
@@ -1106,7 +1110,7 @@ function migrateSeikeiQueue(d,ids){
  const remap=(a,dropReplaced=false)=>(a??[]).filter(([i])=>idx.has(i)&&(!dropReplaced||picks[idx.get(i)]?.[0]===d.picks[i]?.[0])).map(([i,x])=>[idx.get(i),x]);
  return {...d,picks,pos:idx.get(d.pos),answers:remap(d.answers),outcomes:remap(d.outcomes),drafts:remap(d.drafts,true),times:remap(d.times)};
 }
-function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));d=migrateSeikeiQueue(d,ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
+function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=new Map(sectionsBySubject.get('politics-economics').flatMap(s=>s.questions.map(q=>[q.id,q])));d=migrateSeikeiQueue(d,ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id)??unmergedSeikeiChoiceById.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:'politics-economics',structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject='politics-economics';sections=sectionsBySubject.get(activeSubject)}}catch{}}
 function saveIntegralDraft() { saveSeikei();
   if (!session?.integralRun) return true;
   updateQuizTimer();
@@ -2183,6 +2187,7 @@ function showQuiz(moveFocus) {
       if (!question.matching && question.explanation) explanation.append(el('p', withSeikeiYear(question.explanation,question)));
       if (question.choicePractice) {
         const source = question.choicePractice; explanation.append(seikeiFeedback(question,response,correct,el));
+        const refs=importanceSources(question,el);if(refs)explanation.append(refs);
         if (source.url) {
           const link = el('a', source.label);
           link.href = source.url;
@@ -2259,6 +2264,7 @@ function showQuiz(moveFocus) {
   const edit = answerEditButton(original, question);
   if (edit) edit.hidden = true;
   if (answers.has(position)) showAnswer(answers.get(position));
+  if(question.importance){const b=el('span','重要度 '+question.importance,'difficulty');b.title=importanceLabel[question.importance];context.prepend(b,' ')}
   if (question.difficulty) context.prepend(chemistryBadge(question));
   const questionHeader = el('div', null, 'controls');
   const examYear=seikeiExamYear(question);
@@ -2463,7 +2469,7 @@ async function showArchivedRound(path,moveFocus) {
       if(q.structure) review.append(solution(q.structure));
       if(q.integral) solutionPanel(review,q,el);
       const reason=q.explanation ?? q.answerNote?.summary ?? item.note?.summary;
-      if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null)review.append(seikeiFeedback(q,item.response,item.outcome,el));
+      if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null){review.append(seikeiFeedback(q,item.response,item.outcome,el));const refs=importanceSources(q,el);if(refs)review.append(refs)}
       const next=wrong.find(n=>n>i);
       body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
       if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));
@@ -2506,6 +2512,7 @@ function showSummary(moveFocus) {
     const caption = el('div', null, 'quiz-result-caption');
     const prompt = question.label || question.prompt || titlesByQuestion.get(question.id) || '';
     const number = String(index + 1);
+    if(question.importance)caption.append(el('span','重要度 '+question.importance,'difficulty'));
     if (question.difficulty) caption.append(chemistryBadge(question));
     caption.append(el('strong', number + '問目'), label, el('span', prompt, 'quiz-result-prompt'));
     const view = button('問題を見る', () => openResultQuestion(index), 'secondary quiz-result-review');
@@ -2761,7 +2768,7 @@ async function initialize() {
             const { sections: practice } = await response.json();
             if (Array.isArray(practice)){
               const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
-              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=4'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of [...original,...splitIndependentStatements(original)])for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);loaded.push(...refineSeikeiTopics(splitIndependentStatements(applyLawReview(original))));}
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=4'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of [...original,...splitIndependentStatements(original)])for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);const sorted=refineSeikeiTopics(splitIndependentStatements(applyLawReview(original)));for(const s of sorted)for(const q of s.questions)unmergedSeikeiChoiceById.set(q.id,q); loaded.push(...mergePractice(sorted));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
