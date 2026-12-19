@@ -13,7 +13,7 @@
           "prompt": "alleged",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（真偽は未確認だが）～とされる、～だと主張されている",
-          "explanation": "形容詞。alleged strength は「強いとされていること」。断定とは異なる。"
+          "explanation": "形容詞。alleged strength は「強いとされていること」。断定とは異なる。\n\n【語構成・覚え方】allege（根拠が示されていないことを主張する）＋ -ed（～された）。allegation（主張・申し立て）も同じ語族。事実だと断定する語ではない。"
         },
         {
           "id": "keio-riko-2025-vocab-conclusive",
@@ -23,7 +23,7 @@
           "prompt": "conclusive",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "決定的な、疑う余地のない",
-          "explanation": "形容詞。conclusive evidence は決定的証拠。"
+          "explanation": "形容詞。conclusive evidence は決定的証拠。\n\n【語構成・覚え方】conclude（結論を出す）と同語族。clus- はラテン語 claudere（閉じる）に由来し、-ive は性質を表す。「議論を終わらせるほど確かな」証拠と考える。conclusion（結論）、inconclusive（決め手に欠ける）。"
         },
         {
           "id": "keio-riko-2025-vocab-elusive",
@@ -33,7 +33,7 @@
           "prompt": "elusive",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "とらえにくい、手に入れにくい",
-          "explanation": "形容詞。物理的に捕まえにくい場合にも、理解しにくい場合にも使う。"
+          "explanation": "形容詞。物理的に捕まえにくい場合にも、理解しにくい場合にも使う。\n\n【語構成・覚え方】elude（逃れる、巧みにかわす）と同語族。-ive は性質を表す。捕まえようとしても逃げるというイメージ。elusive answer（なかなか得られない答え）。"
         },
         {
           "id": "keio-riko-2025-vocab-lucrative",
@@ -43,7 +43,7 @@
           "prompt": "lucrative",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "もうかる、利益の大きい",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】lucr- はラテン語 lucrum（利益）に由来し、-ative は性質を表す形容詞語尾。lucrative business（もうかる事業）で覚える。"
         },
         {
           "id": "keio-riko-2025-vocab-self-evident",
@@ -53,7 +53,7 @@
           "prompt": "self-evident",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "自明の、明白な",
-          "explanation": "形容詞。それ自体で明らかなこと。"
+          "explanation": "形容詞。それ自体で明らかなこと。\n\n【語構成・覚え方】self-（自身・それ自体）＋ evident（明らかな）。evidence（証拠）と同語族。別の証明を要しないほど明らか、という意味。"
         },
         {
           "id": "keio-riko-2025-vocab-supposed",
@@ -63,7 +63,7 @@
           "prompt": "supposed",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～とされている、～と思われている",
-          "explanation": "形容詞。alleged に近い。"
+          "explanation": "形容詞。alleged に近い。\n\n【語構成・覚え方】suppose（～だと思う、仮定する）＋ -ed（～された）。supposedly（～とされているところでは）も覚える。be supposed to do（～することになっている）とは区別。"
         },
         {
           "id": "keio-riko-2025-vocab-antagonist",
@@ -73,7 +73,7 @@
           "prompt": "antagonist",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "敵対者、対立者",
-          "explanation": "名詞。"
+          "explanation": "名詞。\n\n【語構成・覚え方】ant- は anti-（対抗）の形、-agon- はギリシャ語 agōn（競争・闘い）に由来。-ist は人を表す。protagonist（主人公）と対比すると覚えやすい。"
         },
         {
           "id": "keio-riko-2025-vocab-champion",
@@ -83,7 +83,7 @@
           "prompt": "champion",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "擁護者、支持者；優勝者",
-          "explanation": "名詞。advocate に近いのは擁護者の意味。"
+          "explanation": "名詞。advocate に近いのは擁護者の意味。\n\n【語構成・覚え方】単純な接辞分解より、「優勝者・戦う者」から「ある主張のために戦う人」への意味の広がりを覚える。champion a cause（大義を擁護する）と動詞でも使える。"
         },
         {
           "id": "keio-riko-2025-vocab-dire",
@@ -93,7 +93,7 @@
           "prompt": "dire",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "深刻な、切迫した、悲惨な",
-          "explanation": "形容詞。dire danger は非常に深刻な危険。"
+          "explanation": "形容詞。dire danger は非常に深刻な危険。\n\n【語構成・覚え方】無理に接辞で分けない語。dire consequences（深刻な結果）、in dire need of（～を切実に必要として）をひとかたまりで覚える。"
         },
         {
           "id": "keio-riko-2025-vocab-decadent",
@@ -103,7 +103,7 @@
           "prompt": "decadent",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "退廃的な、堕落した",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】de-（下へ）＋ cad-（ラテン語 cadere「落ちる」由来）。衰え落ちるイメージから退廃的。decadence（退廃）、decay（衰退・腐敗）も関連。"
         },
         {
           "id": "keio-riko-2025-vocab-demanding",
@@ -113,7 +113,7 @@
           "prompt": "demanding",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "要求が厳しい、骨の折れる",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】demand（要求する）＋ -ing（～する性質）。要求が多く、時間や労力がかかる→骨の折れる。"
         },
         {
           "id": "keio-riko-2025-vocab-derisive",
@@ -123,7 +123,7 @@
           "prompt": "derisive",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "あざけるような、嘲笑的な",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】deride（あざける）と同語族、-ive は性質。語根 ris- はラテン語 ridēre（笑う）に由来する。derision（嘲笑）、ridicule（嘲笑する）との関連で覚える。"
         },
         {
           "id": "keio-riko-2025-vocab-despicable",
@@ -133,7 +133,7 @@
           "prompt": "despicable",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "卑劣な、軽蔑すべき",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】despise（軽蔑する）と同語族＋ -able（～に値する、～し得る）。語源の de-（下に）と spec-/spic-（見る）から「見下す」→軽蔑すべき。spectator（観客）も「見る」の語根。"
         },
         {
           "id": "keio-riko-2025-vocab-blurred",
@@ -143,7 +143,7 @@
           "prompt": "blurred",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "ぼやけた、曖昧な",
-          "explanation": "形容詞。blur は輪郭・区別を曖昧にすること。"
+          "explanation": "形容詞。blur は輪郭・区別を曖昧にすること。\n\n【語構成・覚え方】blur（ぼかす）＋ -ed。形容詞 blurry（ぼやけた）とセット。人間の記憶や物事の境界が曖昧な場合にも使う。"
         },
         {
           "id": "keio-riko-2025-vocab-eradicated",
@@ -153,7 +153,7 @@
           "prompt": "eradicated",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "根絶された",
-          "explanation": "動詞 eradicate の過去分詞。"
+          "explanation": "動詞 eradicate の過去分詞。\n\n【語構成・覚え方】語源の e-（ex-「外へ」の形）＋ radic-（根）→根ごと取り除く。-ate は動詞語尾、-ed は過去分詞。radical（根本的な）と語根が共通。"
         },
         {
           "id": "keio-riko-2025-vocab-obliterated",
@@ -163,7 +163,7 @@
           "prompt": "obliterated",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "完全に消された、跡形もなく破壊された",
-          "explanation": "動詞 obliterate の過去分詞。"
+          "explanation": "動詞 obliterate の過去分詞。\n\n【語構成・覚え方】obliterate ＋ -ed。語源はラテン語 ob- と littera（文字）。書いた文字を塗り消すイメージから「跡形もなく消す」。obliteration（完全な消去）。"
         },
         {
           "id": "keio-riko-2025-vocab-impending",
@@ -173,7 +173,7 @@
           "prompt": "impending",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "差し迫った、間近に迫った",
-          "explanation": "形容詞。特に危険・災害などに使われる。"
+          "explanation": "形容詞。特に危険・災害などに使われる。\n\n【語構成・覚え方】語源は im-（in-「～の上に」の形）＋ pend-（つるす）で、頭上に迫るイメージ。-ing は分詞形。pendulum（振り子）にも同じ「つるす」の語根がある。"
         },
         {
           "id": "keio-riko-2025-vocab-belated",
@@ -183,7 +183,7 @@
           "prompt": "belated",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "遅れた、時機を逸した",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】late（遅い）が核。belated は時期を過ぎたことを示す。a belated apology（遅ればせながらの謝罪）、belatedly（遅れて）。単なる late より「本来の時機を逃した」を強調。"
         },
         {
           "id": "keio-riko-2025-vocab-imminent",
@@ -193,7 +193,7 @@
           "prompt": "imminent",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "今にも起こりそうな、差し迫った",
-          "explanation": "形容詞。impending と近い。"
+          "explanation": "形容詞。impending と近い。\n\n【語構成・覚え方】語源のラテン語 imminere は「上に張り出す、迫る」。im- はここでは否定ではない。imminent danger（差し迫った危険）と eminent（著名な）を区別。"
         },
         {
           "id": "keio-riko-2025-vocab-discontent",
@@ -203,7 +203,7 @@
           "prompt": "discontent",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "不満、不平",
-          "explanation": "名詞。"
+          "explanation": "名詞。\n\n【語構成・覚え方】dis-（否定・反対）＋ content（満足している）。満足していない状態。contentment（満足感）、discontented（不満な）。"
         },
         {
           "id": "keio-riko-2025-vocab-diversion",
@@ -213,7 +213,7 @@
           "prompt": "diversion",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "気晴らし、転換、注意をそらすこと",
-          "explanation": "名詞。"
+          "explanation": "名詞。\n\n【語構成・覚え方】di-（dis-「離れて」の形）＋ vers-（向きを変える）＋ -ion（行為・結果）。divert（そらす）、reverse（逆転させる）にも向きを変える語根。注意・進路が別方向へ向く。"
         },
         {
           "id": "keio-riko-2025-vocab-domain",
@@ -223,7 +223,7 @@
           "prompt": "domain",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "領域、分野、範囲",
-          "explanation": "名詞。domain of knowledge は知識の領域。"
+          "explanation": "名詞。domain of knowledge は知識の領域。\n\n【語構成・覚え方】語源は支配・所有を表す語族（dominion「支配領域」と関連）。領地から活動・知識などの範囲へ意味が広がった。数学では定義域。"
         },
         {
           "id": "keio-riko-2025-vocab-duplicity",
@@ -233,7 +233,7 @@
           "prompt": "duplicity",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "二枚舌、欺瞞、不誠実さ",
-          "explanation": "名詞。"
+          "explanation": "名詞。\n\n【語構成・覚え方】duplic-（二重の）＋ -ity（性質・状態）。duplicate（二重にする、複製）と関連。表向きと裏の顔がある→二枚舌。"
         },
         {
           "id": "keio-riko-2025-vocab-arithmetical",
@@ -243,7 +243,7 @@
           "prompt": "arithmetical",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "算術の、計算の",
-          "explanation": "形容詞。arithmetic は算術。"
+          "explanation": "形容詞。arithmetic は算術。\n\n【語構成・覚え方】arithmetic（算術）＋ -al（～に関する）。-arithm- はギリシャ語 arithmos（数）に由来する。arithmetic mean（算術平均）。"
         },
         {
           "id": "keio-riko-2025-vocab-commendable",
@@ -253,7 +253,7 @@
           "prompt": "commendable",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "称賛に値する、立派な",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】commend（称賛する）＋ -able（～に値する・できる）。recommend（推薦する）と語形を関連づけ、commendable effort（称賛すべき努力）で覚える。"
         },
         {
           "id": "keio-riko-2025-vocab-consensual",
@@ -263,7 +263,7 @@
           "prompt": "consensual",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "合意に基づく",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】consensus（合意）と同語族。con-（共に）＋ sens-（感じる、考える）を含む。皆が同じ考えを持つ→合意に基づく。consent（同意）とも関連。"
         },
         {
           "id": "keio-riko-2025-vocab-in-command-of",
@@ -273,7 +273,7 @@
           "prompt": "in command of",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を指揮している、～をコントロールしている",
-          "explanation": "熟語。感情などを制御する意味でも使う。"
+          "explanation": "熟語。感情などを制御する意味でも使う。\n\n【語構成・覚え方】command（指揮・支配）を核に in command of A＝Aを掌握して。take command of A（Aの指揮を取る）も一緒に覚える。"
         },
         {
           "id": "keio-riko-2025-vocab-in-favour-of",
@@ -283,7 +283,7 @@
           "prompt": "in favour of",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～に賛成して、～を支持して",
-          "explanation": "熟語。米式は in favor of。"
+          "explanation": "熟語。米式は in favor of。\n\n【語構成・覚え方】favour（支持・好意）を核に in favour of A＝Aに賛成して。favourable（好意的な）、favour A over B（BよりAを支持する）。"
         },
         {
           "id": "keio-riko-2025-vocab-in-praise-of",
@@ -293,7 +293,7 @@
           "prompt": "in praise of",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を称賛して",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】praise（称賛）＋ of（対象）。in praise of A＝Aを称える形で。praiseworthy（称賛に値する）も関連。"
         },
         {
           "id": "keio-riko-2025-vocab-in-quest-of",
@@ -303,7 +303,7 @@
           "prompt": "in quest of",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を求めて",
-          "explanation": "熟語。quest は探索・探求。"
+          "explanation": "熟語。quest は探索・探求。\n\n【語構成・覚え方】quest（探求）＋ of（対象）。request（要請）、question（質問）に共通する「求める・尋ねる」の語族。in search of と同様。"
         },
         {
           "id": "keio-riko-2025-vocab-according-to",
@@ -313,7 +313,7 @@
           "prompt": "according to",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～によれば、～に従って",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】accord（合致・一致する）＋ -ing。～と一致する形で→～によれば、～に従い。according to the report（報告によれば）。"
         },
         {
           "id": "keio-riko-2025-vocab-attending-to",
@@ -323,7 +323,7 @@
           "prompt": "attending to",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～に注意を向けて、～の世話をして",
-          "explanation": "attend to の動名詞・分詞形。"
+          "explanation": "attend to の動名詞・分詞形。\n\n【語構成・覚え方】attend to A（Aに注意を向ける・対処する）＋ -ing。語源は at-（ad-「～へ」の形）＋ tend-（伸ばす）で注意を向ける。attention（注意）も関連。"
         },
         {
           "id": "keio-riko-2025-vocab-compared-to",
@@ -333,7 +333,7 @@
           "prompt": "compared to",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～と比較すると、～にたとえると",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】compare（比較する）＋ -ed。語源 com-（共に）＋ par（等しい）が関連する。compared with もよく用いる。"
         },
         {
           "id": "keio-riko-2025-vocab-complementary-to",
@@ -343,7 +343,7 @@
           "prompt": "complementary to",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を補完する、～と相互に補い合う",
-          "explanation": "形容詞句。complimentary（無料の・称賛の）と区別。"
+          "explanation": "形容詞句。complimentary（無料の・称賛の）と区別。\n\n【語構成・覚え方】complement（補完するもの）＋ -ary（～に関係する）。comple- は満たすイメージ（complete と関係）。互いに足りない点を補う。compliment（称賛）との綴りの違いに注意。"
         },
         {
           "id": "keio-riko-2025-vocab-contrary-to",
@@ -353,7 +353,7 @@
           "prompt": "contrary to",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～に反して",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】contra-/contr-（反対）由来。contrary to A＝Aに反して。contradict（反論する、矛盾する）にも同じ接頭辞。"
         },
         {
           "id": "keio-riko-2025-vocab-by-contrast",
@@ -363,7 +363,7 @@
           "prompt": "by contrast",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "対照的に、それとは反対に",
-          "explanation": "接続表現。"
+          "explanation": "接続表現。\n\n【語構成・覚え方】contrast は対比。contra-（反対）由来で、違いを目立たせる。in contrast to A（Aとは対照的に）もセット。"
         },
         {
           "id": "keio-riko-2025-vocab-for-instance",
@@ -373,7 +373,7 @@
           "prompt": "for instance",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "例えば",
-          "explanation": "接続表現。for example と同義。"
+          "explanation": "接続表現。for example と同義。\n\n【語構成・覚え方】instance（例、具体的な事例）が核。for instance＝for example。an instance of A（Aの一例）。"
         },
         {
           "id": "keio-riko-2025-vocab-nevertheless",
@@ -383,7 +383,7 @@
           "prompt": "nevertheless",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "それにもかかわらず、それでも",
-          "explanation": "接続副詞。"
+          "explanation": "接続副詞。\n\n【語構成・覚え方】never＋the less（それによって少なくなるわけでない）が一語になった形。前の事情があっても結論を変えない→それにもかかわらず。"
         },
         {
           "id": "keio-riko-2025-vocab-still",
@@ -393,7 +393,7 @@
           "prompt": "Still, ...",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "それでも、とはいえ",
-          "explanation": "文頭で逆接の接続副詞として用いる still。時間の「まだ」とは別の用法。"
+          "explanation": "文頭で逆接の接続副詞として用いる still。時間の「まだ」とは別の用法。\n\n【語構成・覚え方】通常の「まだ」の意味から、前の事情にもかかわらずなお成り立つ→「とはいえ」。文頭の Still, では逆接を示す。"
         },
         {
           "id": "keio-riko-2025-vocab-that-said",
@@ -403,7 +403,7 @@
           "prompt": "that said",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "そうは言っても、とはいえ",
-          "explanation": "接続表現。"
+          "explanation": "接続表現。\n\n【語構成・覚え方】that（今言ったこと）＋ said（言われた）。「それは言った上で」→そうは言っても。Having said that とも言える。"
         },
         {
           "id": "keio-riko-2025-vocab-catastrophic",
@@ -413,7 +413,7 @@
           "prompt": "catastrophic",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "壊滅的な、悲惨な",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】catastrophe（大災害）＋ -ic（～に関する、～の性質）。catastrophically（壊滅的に）ともつながる。"
         },
         {
           "id": "keio-riko-2025-vocab-multicultural",
@@ -423,7 +423,7 @@
           "prompt": "multicultural",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "多文化の",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】multi-（多くの）＋ cultural（文化の）。culture ＋ -al。multilingual（多言語の）、multinational（多国籍の）も同じ接頭辞。"
         },
         {
           "id": "keio-riko-2025-vocab-command",
@@ -433,7 +433,7 @@
           "prompt": "command（a good command of English）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（言語などの）使いこなし、習熟",
-          "explanation": "command は命令・指揮のほか、a good command of English で英語を使いこなす能力を表す。"
+          "explanation": "command は命令・指揮のほか、a good command of English で英語を使いこなす能力を表す。\n\n【語構成・覚え方】command は指揮・掌握のイメージ。a good command of A はAを自由に扱える能力。a good command of English を句で覚える。"
         },
         {
           "id": "keio-riko-2025-vocab-quest",
@@ -443,7 +443,7 @@
           "prompt": "quest",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "探求、探索",
-          "explanation": "名詞。in quest of は～を求めて。"
+          "explanation": "名詞。in quest of は～を求めて。\n\n【語構成・覚え方】「求める・尋ねる」語族。question（質問）、request（要請）、inquest（調査）と関連づける。冒険物語では探索・使命の意味もある。"
         },
         {
           "id": "keio-riko-2025-vocab-complementary",
@@ -453,7 +453,7 @@
           "prompt": "complementary",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "補完的な、互いに補い合う",
-          "explanation": "形容詞。complimentary とは異なる。"
+          "explanation": "形容詞。complimentary とは異なる。\n\n【語構成・覚え方】complement（補完するもの）＋ -ary。complete（完全にする）と関連。complementary colours（補色）のように一方が他方を補う。"
         },
         {
           "id": "keio-riko-2025-vocab-coat",
@@ -463,7 +463,7 @@
           "prompt": "coat（a protective coat）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "覆い、塗膜、被膜",
-          "explanation": "coat は衣服だけでなく、物体表面を覆う層も表す。"
+          "explanation": "coat は衣服だけでなく、物体表面を覆う層も表す。\n\n【語構成・覚え方】衣服が体を覆うイメージを物の表面に広げる。coat of paint（塗料の一層）、coating（被覆、コーティング）。"
         },
         {
           "id": "keio-riko-2025-vocab-thaw",
@@ -473,7 +473,7 @@
           "prompt": "thaw",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "解凍する、雪や氷が解ける",
-          "explanation": "動詞・名詞。"
+          "explanation": "動詞・名詞。\n\n【語構成・覚え方】単純に接辞分解しない。freeze（凍る）の反対。thaw out（完全に解凍する）、a thaw（雪解け）をまとめる。"
         },
         {
           "id": "keio-riko-2025-vocab-race",
@@ -483,7 +483,7 @@
           "prompt": "race（人について）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "人種",
-          "explanation": "race は競走という意味のほか、人間の集団区分を指す語として使われる。"
+          "explanation": "race は競走という意味のほか、人間の集団区分を指す語として使われる。\n\n【語構成・覚え方】意味の異なる race を使い分ける。racial（人種の）の -al は「～に関する」。racial discrimination（人種差別）。"
         },
         {
           "id": "keio-riko-2025-vocab-butcher",
@@ -493,7 +493,7 @@
           "prompt": "butcher",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "肉屋、食肉処理業者",
-          "explanation": "名詞。"
+          "explanation": "名詞。\n\n【語構成・覚え方】肉屋を指す語で、単純な接辞分解を覚えるより butcher's（肉屋の店）、動詞 butcher（食肉処理する）と関連づける。"
         },
         {
           "id": "keio-riko-2025-vocab-buffer",
@@ -503,7 +503,7 @@
           "prompt": "buffer",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "緩衝材、緩衝装置、緩衝するもの",
-          "explanation": "名詞・動詞。"
+          "explanation": "名詞・動詞。\n\n【語構成・覚え方】衝撃を受け止めるもの→緩衝材、隔てる役割。buffer zone（緩衝地帯）、buffer solution（緩衝液）。語形だけで buff と結びつけない。"
         },
         {
           "id": "keio-riko-2025-vocab-impeccable",
@@ -513,7 +513,7 @@
           "prompt": "impeccable",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "非の打ちどころのない、完璧な",
-          "explanation": "形容詞。impeccable health は申し分のない健康状態。"
+          "explanation": "形容詞。impeccable health は申し分のない健康状態。\n\n【語構成・覚え方】im-（in-「否定」の形）＋ ラテン語 peccare（罪を犯す・誤る）＋ -able（可能）。誤りを犯し得ない→非の打ちどころがない。impeccably（完璧に）。"
         },
         {
           "id": "keio-riko-2025-vocab-sedentary",
@@ -523,7 +523,7 @@
           "prompt": "sedentary",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "座りがちの、体を動かさない",
-          "explanation": "形容詞。sedentary lifestyle は運動不足の生活。"
+          "explanation": "形容詞。sedentary lifestyle は運動不足の生活。\n\n【語構成・覚え方】sed- はラテン語 sedere（座る）由来。-ary は性質を表す。座って過ごす→活動量が少ない。sedentary work（座り仕事）。"
         },
         {
           "id": "keio-riko-2025-vocab-potent",
@@ -533,7 +533,7 @@
           "prompt": "potent",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "効力の強い、強力な",
-          "explanation": "形容詞。薬や働きなどの効果が大きいこと。"
+          "explanation": "形容詞。薬や働きなどの効果が大きいこと。\n\n【語構成・覚え方】pot- は「力がある」の語根。potential（潜在能力）、omnipotent（全能の：omni-＝すべて）や potency（効力）に関連する。"
         },
         {
           "id": "keio-riko-2025-vocab-documented",
@@ -543,7 +543,7 @@
           "prompt": "documented（a well-documented fact）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "証拠や記録によって裏付けられた",
-          "explanation": "document は動詞として記録する・証拠で裏付ける。"
+          "explanation": "document は動詞として記録する・証拠で裏付ける。\n\n【語構成・覚え方】document（文書・記録する）＋ -ed。documentary（記録に基づく）とも関連。well-（十分に）を伴うと、裏付けの確かさを強調。"
         },
         {
           "id": "keio-riko-2025-vocab-standardized",
@@ -553,7 +553,7 @@
           "prompt": "standardized",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "標準化された",
-          "explanation": "動詞 standardize の過去分詞。"
+          "explanation": "動詞 standardize の過去分詞。\n\n【語構成・覚え方】standard（標準）＋ -ize（～にする）＋ -ed（された）。standardization（標準化）、standardize（標準化する）を一緒に。"
         },
         {
           "id": "keio-riko-2025-vocab-regimen",
@@ -563,7 +563,7 @@
           "prompt": "regimen",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（健康・訓練のための）計画的な日課、療法、生活管理法",
-          "explanation": "名詞。regime（政体・体制）と区別。"
+          "explanation": "名詞。regime（政体・体制）と区別。\n\n【語構成・覚え方】reg- はラテン語 regere（導く、統治する）由来。regime（体制）、regulate（規制・調整する）と関連。regimen は健康・訓練などの規則的な計画。"
         },
         {
           "id": "keio-riko-2025-vocab-discipline",
@@ -573,7 +573,7 @@
           "prompt": "discipline（an academic discipline）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "学問分野",
-          "explanation": "規律・訓練だけでなく、専門的な学問分野を指す。"
+          "explanation": "規律・訓練だけでなく、専門的な学問分野を指す。\n\n【語構成・覚え方】disciple（弟子）と同じ「学ぶ・教える」語族。訓練→体系的に学ぶ分野。disciplinary（規律・学問分野に関する）、interdisciplinary（学際的な）。"
         },
         {
           "id": "keio-riko-2025-vocab-resting",
@@ -583,7 +583,7 @@
           "prompt": "resting（resting heart rate）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "安静時の",
-          "explanation": "resting heart rate は安静時心拍数。"
+          "explanation": "resting heart rate は安静時心拍数。\n\n【語構成・覚え方】rest（休む）＋ -ing（休んでいる状態）。resting heart rate と maximum heart rate（最大心拍数）を対比。"
         },
         {
           "id": "keio-riko-2025-vocab-running",
@@ -593,7 +593,7 @@
           "prompt": "running（three years running）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "連続して、立て続けに",
-          "explanation": "three years running は3年連続で、の意味。"
+          "explanation": "three years running は3年連続で、の意味。\n\n【語構成・覚え方】run（走る）＋ -ing。走り続けるイメージから「途中で切れず続く」。three days running＝three consecutive days。"
         },
         {
           "id": "keio-riko-2025-vocab-cut-to-the-chase",
@@ -603,7 +603,7 @@
           "prompt": "cut to the chase",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "前置きを省いて本題に入る",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】cut は切り詰める、chase は追跡。映画の追跡場面へすぐ切り替えるように、前置きを飛ばすイメージ。"
         },
         {
           "id": "keio-riko-2025-vocab-dodge-the-question",
@@ -613,7 +613,7 @@
           "prompt": "dodge the question",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "質問をはぐらかす",
-          "explanation": "熟語。dodge は避ける・かわす。"
+          "explanation": "熟語。dodge は避ける・かわす。\n\n【語構成・覚え方】dodge（身をかわす）＋ question。質問から逃げる比喩。evade the question も同義。"
         },
         {
           "id": "keio-riko-2025-vocab-drag-this-on",
@@ -623,7 +623,7 @@
           "prompt": "drag this on",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "これを長引かせる",
-          "explanation": "drag on は長引く、drag ～ on は～を長引かせる。"
+          "explanation": "drag on は長引く、drag ～ on は～を長引かせる。\n\n【語構成・覚え方】drag（引きずる）＋ on（継続）。drag on＝だらだら続く、目的語を入れると「～を長引かせる」。"
         },
         {
           "id": "keio-riko-2025-vocab-get-to-the-point",
@@ -633,7 +633,7 @@
           "prompt": "get to the point",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "要点に入る、核心に触れる",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】get to（～に到達する）＋ point（要点）。話の核心にたどり着く。come to the point も近い。"
         },
         {
           "id": "keio-riko-2025-vocab-sit-on-this",
@@ -643,7 +643,7 @@
           "prompt": "sit on this",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "これを保留にする、放っておく",
-          "explanation": "熟語。sit on ～ は判断・措置を先送りする。"
+          "explanation": "熟語。sit on ～ は判断・措置を先送りする。\n\n【語構成・覚え方】sit on は文字どおり「～の上に座る」。ここでは情報や提案を抱え込んで、対応しないイメージ。"
         },
         {
           "id": "keio-riko-2025-vocab-beat-around-the-bush",
@@ -653,7 +653,7 @@
           "prompt": "beat around the bush",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "遠回しに言う、核心を避ける",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】bush は茂み。茂みの周囲をたたいても核心に入り込まないイメージ→遠回しに話す。around は「周囲を」。"
         },
         {
           "id": "keio-riko-2025-vocab-avoid-the-main-topic",
@@ -663,7 +663,7 @@
           "prompt": "avoid the main topic",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "主要な話題を避ける",
-          "explanation": "語句。"
+          "explanation": "語句。\n\n【語構成・覚え方】avoid（避ける）＋ main topic（主要な話題）。avoidance（回避）、avoidable（避けられる）と関連。"
         },
         {
           "id": "keio-riko-2025-vocab-bark-up-the-wrong-tree",
@@ -673,7 +673,7 @@
           "prompt": "bark up the wrong tree",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "見当違いのことをする、誤った相手や方法を追う",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】bark（ほえる）＋ up the wrong tree（間違った木に向かって）。獲物がいない木に犬がほえるイメージ→見当違い。"
         },
         {
           "id": "keio-riko-2025-vocab-get-angry",
@@ -683,7 +683,7 @@
           "prompt": "get angry",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "怒る、腹を立てる",
-          "explanation": "語句。"
+          "explanation": "語句。\n\n【語構成・覚え方】get ＋ 形容詞は状態の変化。get angry＝怒った状態になる、be angry＝怒っている。anger（怒り）、angrily（怒って）。"
         },
         {
           "id": "keio-riko-2025-vocab-miss-the-forest-for-the-trees",
@@ -693,7 +693,7 @@
           "prompt": "miss the forest for the trees",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "細部にとらわれ全体を見失う",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】forest（全体の森）と trees（個々の木）の対比。木ばかり見て森全体が見えない→細部にとらわれる。"
         },
         {
           "id": "keio-riko-2025-vocab-give-it-to-me-straight",
@@ -703,7 +703,7 @@
           "prompt": "give it to me straight",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "私にはっきり言う、率直に伝える",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】straight はここでは「まっすぐに」から「率直に」。straightforward（率直な、明快な）と関連。"
         },
         {
           "id": "keio-riko-2025-vocab-give-me-the-short-version",
@@ -713,7 +713,7 @@
           "prompt": "give me the short version",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "手短に説明する、要約して話す",
-          "explanation": "語句。"
+          "explanation": "語句。\n\n【語構成・覚え方】version（版、説明の形）を short（短い）で修飾。「短い版をくれ」→要点だけを伝えて。"
         },
         {
           "id": "keio-riko-2025-vocab-let-me-down-easy",
@@ -723,7 +723,7 @@
           "prompt": "let me down easy",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "悪い知らせをやんわり伝える、傷つけないように断る",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】let down（失望させる）＋ easy（ここではやわらかく）。ショックを与え過ぎないように知らせるイメージ。"
         },
         {
           "id": "keio-riko-2025-vocab-tell-me-honestly",
@@ -733,7 +733,7 @@
           "prompt": "tell me honestly",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "正直に言う、率直に話す",
-          "explanation": "語句。"
+          "explanation": "語句。\n\n【語構成・覚え方】honest（正直な）＋ -ly（副詞）。honesty（正直さ）。率直に話すよう求める。"
         },
         {
           "id": "keio-riko-2025-vocab-water-it-down",
@@ -743,7 +743,7 @@
           "prompt": "water it down",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "内容を薄める、調子を弱める",
-          "explanation": "熟語。water down ～ は弱めたり骨抜きにしたりすること。"
+          "explanation": "熟語。water down ～ は弱めたり骨抜きにしたりすること。\n\n【語構成・覚え方】water（ここでは水を加える動詞）＋ down（程度を下げる）。水で薄める→内容・表現の強さを弱める。"
         },
         {
           "id": "keio-riko-2025-vocab-throw-caution-to-the-wind",
@@ -753,7 +753,7 @@
           "prompt": "throw caution to the wind",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "慎重さを捨てて思い切る、危険を顧みず行動する",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】caution（用心）を風に投げ捨てる比喩。cautious（慎重な）、cautiously（慎重に）。"
         },
         {
           "id": "keio-riko-2025-vocab-give-in-to-fate",
@@ -763,7 +763,7 @@
           "prompt": "give in to fate",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "運命に屈する、運命に身を任せる",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】give in（屈する・譲歩する）＋ to（相手・対象）。抵抗をやめて運命に委ねる。give up（諦める）との違いにも注意。"
         },
         {
           "id": "keio-riko-2025-vocab-sit-on-the-fence",
@@ -773,7 +773,7 @@
           "prompt": "sit on the fence",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "どちらにもつかない、態度を決めず中立を保つ",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】fence（境界の柵）の上に座り、どちらにも降りないイメージ→態度を決めかねる。"
         },
         {
           "id": "keio-riko-2025-vocab-take-a-breather",
@@ -783,7 +783,7 @@
           "prompt": "take a breather",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "一息つく、少し休む",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】breath（息）、breathe（呼吸する）から breather（息をつくための短い休憩）。take a break に近い。"
         },
         {
           "id": "keio-riko-2025-vocab-take-a-risk",
@@ -793,7 +793,7 @@
           "prompt": "take a risk",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "リスクを取る、危険を冒す",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】take（引き受ける）＋ risk（危険）。risky（危険な）では -y が性質を表す。take the risk of doing（～する危険を冒す）。"
         },
         {
           "id": "keio-riko-2025-vocab-weigh",
@@ -803,7 +803,7 @@
           "prompt": "weigh（weigh the evidence）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（証拠などを）慎重に比較・検討する",
-          "explanation": "重量を量るだけでなく、判断材料の重要性を考慮する意味。"
+          "explanation": "重量を量るだけでなく、判断材料の重要性を考慮する意味。\n\n【語構成・覚え方】weigh（重さを量る）から、天秤にかけて価値や重要性を比較する比喩。weight（重さ）、weigh up（比較検討する）。"
         },
         {
           "id": "keio-riko-2025-vocab-peace-of-mind",
@@ -813,7 +813,7 @@
           "prompt": "peace of mind",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "安心、心の平穏",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】peace（平穏）＋ of mind（心の）。心配事がない状態。peaceful（平和な・穏やかな）、mindful（気を配る）と関係づける。"
         },
         {
           "id": "keio-riko-2025-vocab-rush-into-something",
@@ -823,7 +823,7 @@
           "prompt": "rush into something",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～に性急に取りかかる、早まって～をする",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】rush（急ぐ）＋ into（～の中へ）。考える前に飛び込むイメージ。rush into a decision（早まって決める）。"
         },
         {
           "id": "keio-riko-2025-vocab-think-something-over",
@@ -833,7 +833,7 @@
           "prompt": "think something over",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～をよく考える、熟考する",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】think ＋ over（対象全体を見渡すイメージ）。一度だけでなくよく考える。代名詞なら think it over の語順。"
         },
         {
           "id": "keio-riko-2025-vocab-weigh-up-the-pros-and-cons",
@@ -843,7 +843,7 @@
           "prompt": "weigh up the pros and cons",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "長所と短所を比較検討する",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】weigh up（天秤にかけるように比較する）。pro（賛成）と con（反対）を両方検討。pros and cons は決まった表現。"
         },
         {
           "id": "keio-riko-2025-vocab-get-in-the-way-of",
@@ -853,7 +853,7 @@
           "prompt": "get in the way of",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～の邪魔をする、妨げる",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】get in the way（通り道に入り込む）＋ of（妨げる対象）。物理的な邪魔から抽象的な妨害にも使う。"
         },
         {
           "id": "keio-riko-2025-vocab-come-far",
@@ -863,7 +863,7 @@
           "prompt": "come far",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "大きく進歩する、ここまで進んでくる",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】come（来る）＋ far（遠くまで）。距離の比喩として大きく進歩する。come a long way（大きく成長した）も同義。"
         },
         {
           "id": "keio-riko-2025-vocab-keep-one-s-eye-on-the-prize",
@@ -873,7 +873,7 @@
           "prompt": "keep one's eye on the prize",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "目標から目を離さない、目標に集中する",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】keep one's eye on（目を離さない）＋ prize（賞・目標）。目標に意識を集中させる比喩。"
         },
         {
           "id": "keio-riko-2025-vocab-be-behind-someone",
@@ -883,7 +883,7 @@
           "prompt": "be behind someone",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～を支持する、応援する",
-          "explanation": "熟語。"
+          "explanation": "熟語。\n\n【語構成・覚え方】behind（後ろから支える位置）から「人を支持する」。stand behind someone も同様。"
         },
         {
           "id": "keio-riko-2025-vocab-dodge",
@@ -893,7 +893,7 @@
           "prompt": "dodge",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "避ける、かわす、はぐらかす",
-          "explanation": "動詞。"
+          "explanation": "動詞。\n\n【語構成・覚え方】身をかわすという具体的な意味から、質問や責任を回避する意味に広がる。dodge a blow（攻撃をかわす）。"
         },
         {
           "id": "keio-riko-2025-vocab-breather",
@@ -903,7 +903,7 @@
           "prompt": "breather",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "一休み、息抜き",
-          "explanation": "名詞。"
+          "explanation": "名詞。\n\n【語構成・覚え方】breathe（息をする）＋ -er。ここでは人ではなく、一息つく休み。breath（名詞）との綴り・発音にも注意。"
         },
         {
           "id": "keio-riko-2025-vocab-pros-and-cons",
@@ -913,7 +913,7 @@
           "prompt": "pros and cons",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "賛否、長所と短所",
-          "explanation": "名詞句。"
+          "explanation": "名詞句。\n\n【語構成・覚え方】pro は「～に賛成」、con は contra（反対）に由来。賛成理由と反対理由→長所と短所。proponent（支持者）や contrary（反対の）と関連。"
         },
         {
           "id": "keio-riko-2025-vocab-supersonic",
@@ -923,7 +923,7 @@
           "prompt": "supersonic",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "超音速の",
-          "explanation": "形容詞。ultrasonic（超音波の）と異なる。"
+          "explanation": "形容詞。ultrasonic（超音波の）と異なる。\n\n【語構成・覚え方】super-（超える）＋ sonic（音の：son-＝音、-ic＝～の）。音速を超える。ultrasonic は周波数が可聴域より高い音。"
         },
         {
           "id": "keio-riko-2025-vocab-validated",
@@ -933,7 +933,7 @@
           "prompt": "validated",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "妥当性が確認された、有効と認められた",
-          "explanation": "動詞 validate の過去分詞。"
+          "explanation": "動詞 validate の過去分詞。\n\n【語構成・覚え方】valid（妥当な、有効な）＋ -ate（動詞化）＋ -ed。validation（妥当性の確認）、invalid（無効な：in-＝否定）。"
         },
         {
           "id": "keio-riko-2025-vocab-augment",
@@ -943,7 +943,7 @@
           "prompt": "augment",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "増やす、増大させる",
-          "explanation": "動詞。"
+          "explanation": "動詞。\n\n【語構成・覚え方】aug- はラテン語 augere（増やす）に由来。augmentation（増大）と関連。augmented reality（拡張現実）を手掛かりに。"
         },
         {
           "id": "keio-riko-2025-vocab-damp",
@@ -953,7 +953,7 @@
           "prompt": "damp",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "湿らせる、弱める；湿った",
-          "explanation": "動詞・形容詞。"
+          "explanation": "動詞・形容詞。\n\n【語構成・覚え方】damp（湿った）から「勢いや振幅を弱める」用法も覚える。dampen（湿らせる、弱める）、damping（減衰）。"
         },
         {
           "id": "keio-riko-2025-vocab-extract",
@@ -963,7 +963,7 @@
           "prompt": "extract（an extract from a novel）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "抜粋",
-          "explanation": "名詞 extract は文章などから取り出した一部分。動詞では抽出する。"
+          "explanation": "名詞 extract は文章などから取り出した一部分。動詞では抽出する。\n\n【語構成・覚え方】ex-（外へ）＋ tract-（引っ張る）。外へ引き出す→抽出する／抜粋。attract（引きつける）、subtract（引く）にも同語根。"
         },
         {
           "id": "keio-riko-2025-vocab-trap",
@@ -973,7 +973,7 @@
           "prompt": "trap（trap heat）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（熱などを）閉じ込める",
-          "explanation": "温室効果などの説明では、熱が逃げにくくなることを表す。"
+          "explanation": "温室効果などの説明では、熱が逃げにくくなることを表す。\n\n【語構成・覚え方】罠で捕まえるイメージ→熱・気体などを逃さない。trapped（閉じ込められた）、heat-trapping gas（熱を閉じ込める気体）。"
         },
         {
           "id": "keio-riko-2025-vocab-aeroacoustic",
@@ -983,7 +983,7 @@
           "prompt": "aeroacoustic",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "空力音響の、空気の流れによる音に関する",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】aero-（空気）＋ acoustic（音響の：ギリシャ語の「聞く」に由来、-ic＝～に関する）。aerodynamics（空気力学）にも aero-。"
         },
         {
           "id": "keio-riko-2025-vocab-electromagnetic",
@@ -993,7 +993,7 @@
           "prompt": "electromagnetic",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "電磁気の、電磁的な",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】electro-（電気）＋ magnetic（磁気の、magnet ＋ -ic）。electricity（電気）と magnetism（磁気）を合わせた語。"
         },
         {
           "id": "keio-riko-2025-vocab-gravitational",
@@ -1003,7 +1003,7 @@
           "prompt": "gravitational",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "重力の、万有引力の",
-          "explanation": "形容詞。"
+          "explanation": "形容詞。\n\n【語構成・覚え方】gravitation（引力）＋ -al。grav- は「重い」の語根。gravity（重力）、gravitational field（重力場）を関連づける。"
         },
         {
           "id": "keio-riko-2025-vocab-longitudinal",
@@ -1013,7 +1013,7 @@
           "prompt": "longitudinal",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "縦方向の、縦の",
-          "explanation": "形容詞。longitudinal wave は縦波。"
+          "explanation": "形容詞。longitudinal wave は縦波。\n\n【語構成・覚え方】longitude（経度・長さ）と同族＋ -al（～に関する）。long（長い）を手掛かりに、長手方向と覚える。transverse と対になる。"
         },
         {
           "id": "keio-riko-2025-vocab-seismic",
@@ -1023,7 +1023,7 @@
           "prompt": "seismic",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "地震の、地震に関する",
-          "explanation": "形容詞。seismic wave は地震波。"
+          "explanation": "形容詞。seismic wave は地震波。\n\n【語構成・覚え方】seism-（地震・揺れ、ギリシャ語由来）＋ -ic（～に関する）。seismology（地震学：-logy＝学問）、seismograph（地震計）。"
         },
         {
           "id": "keio-riko-2025-vocab-transverse",
@@ -1033,7 +1033,7 @@
           "prompt": "transverse",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "横方向の、横切る",
-          "explanation": "形容詞。transverse wave は横波。"
+          "explanation": "形容詞。transverse wave は横波。\n\n【語構成・覚え方】trans-（横切る）＋ vers-（向きを変える）。横切る向き→横方向。transfer（移す）にも trans-、reverse に vers- がある。"
         },
         {
           "id": "keio-riko-2025-vocab-dimensions",
@@ -1043,7 +1043,7 @@
           "prompt": "dimensions",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "次元、寸法",
-          "explanation": "名詞 dimension の複数形。物理量の次元は質量・長さ・時間などで表す。"
+          "explanation": "名詞 dimension の複数形。物理量の次元は質量・長さ・時間などで表す。\n\n【語構成・覚え方】dimension ＋ -s（複数）。語源はラテン語「測る」に由来し、寸法・次元の意味。dimensional（次元の）、three-dimensional（三次元の：-al）。"
         },
         {
           "id": "keio-riko-2025-vocab-qualities",
@@ -1053,7 +1053,7 @@
           "prompt": "qualities（physical qualities）",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "性質、特性",
-          "explanation": "quality は品質の良し悪しだけでなく、物や人が持つ個々の特性も表す。"
+          "explanation": "quality は品質の良し悪しだけでなく、物や人が持つ個々の特性も表す。\n\n【語構成・覚え方】quality（性質）を複数形にすると y が -ies に変わる。-ity は性質・状態を表す名詞語尾。quantity（量）との区別。"
         },
         {
           "id": "english-user-vocab-pane",
@@ -1063,7 +1063,7 @@
           "prompt": "pane",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "窓ガラス（の1枚）、板ガラス",
-          "explanation": "名詞。a window pane は窓にはめ込まれたガラス1枚。"
+          "explanation": "名詞。a window pane は窓にはめ込まれたガラス1枚。\n\n【語構成・覚え方】単純な接辞分解より、a pane of glass（ガラス板1枚）で覚える。windowpane（窓ガラス）は window＋pane の複合語。"
         },
         {
           "id": "english-user-vocab-terrestrial",
@@ -1073,7 +1073,7 @@
           "prompt": "terrestrial",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "地球の、陸上の、陸生の",
-          "explanation": "形容詞。terrestrial animals は陸生動物。aquatic（水生の）と対比できる。"
+          "explanation": "形容詞。terrestrial animals は陸生動物。aquatic（水生の）と対比できる。\n\n【語構成・覚え方】terr-（ラテン語 terra「地、大地」）を含む形容詞。territory（領土）、extraterrestrial（地球外の：extra-＝外）も同じ語根。"
         },
         {
           "id": "english-user-vocab-crust",
@@ -1083,7 +1083,7 @@
           "prompt": "crust",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "外皮、硬い表面、地殻",
-          "explanation": "名詞。the Earth's crust は地殻、bread crust はパンの耳・皮。"
+          "explanation": "名詞。the Earth's crust は地殻、bread crust はパンの耳・皮。\n\n【語構成・覚え方】硬い表面・外側という共通イメージ。bread crust（パンの皮）→earth's crust（地殻）。crustacean（甲殻類）とも関連。"
         },
         {
           "id": "english-user-vocab-dichotomy",
@@ -1093,7 +1093,7 @@
           "prompt": "dichotomy",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "二分法、二つの対立・区分",
-          "explanation": "名詞。a dichotomy between theory and practice は理論と実践の二分・対立。"
+          "explanation": "名詞。a dichotomy between theory and practice は理論と実践の二分・対立。\n\n【語構成・覚え方】dicho-（二つに）＋ -tomy（切る：ギリシャ語由来）。二つに切り分ける→二分法。anatomy（解剖学）の -tomy も「切る」。"
         },
         {
           "id": "english-user-vocab-segregation",
@@ -1103,7 +1103,7 @@
           "prompt": "segregation",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "分離、隔離（特に人種隔離）",
-          "explanation": "名詞。racial segregation は人種隔離。動詞は segregate（分離する）。"
+          "explanation": "名詞。racial segregation は人種隔離。動詞は segregate（分離する）。\n\n【語構成・覚え方】se-（離れて）＋ greg-（群れ）に由来する segregate（隔離する）＋ -ion（行為・状態）。gregarious（群れを好む）、aggregate（集める）も「群れ」の語根。"
         },
         {
           "id": "english-user-vocab-exhort",
@@ -1113,7 +1113,7 @@
           "prompt": "exhort",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "～に強く勧める、～を励ます、～に促す",
-          "explanation": "動詞。exhort A to do は A に～するよう強く促す。"
+          "explanation": "動詞。exhort A to do は A に～するよう強く促す。\n\n【語構成・覚え方】ex-（強意の働き）＋ ラテン語 hortari（励ます・促す）由来。「強く促す」。exhortation（勧告、励まし）とセット。"
         },
         {
           "id": "english-user-vocab-warfare",
@@ -1123,7 +1123,7 @@
           "prompt": "warfare",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "戦争、戦闘、戦い",
-          "explanation": "名詞。通常不可算。war は個々の戦争も指すが warfare は戦闘行為・戦争の遂行を指すことが多い。"
+          "explanation": "名詞。通常不可算。war は個々の戦争も指すが warfare は戦闘行為・戦争の遂行を指すことが多い。\n\n【語構成・覚え方】war（戦争）＋ fare（行く・行動することに由来）。戦争を遂行する行為。modern warfare（現代の戦闘）など、戦闘の様式を述べる語。"
         },
         {
           "id": "english-user-vocab-aftermath",
@@ -1133,7 +1133,7 @@
           "prompt": "aftermath",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "（災害・戦争などの）余波、後に生じる影響",
-          "explanation": "名詞。in the aftermath of ～ は～の直後・余波の中で。"
+          "explanation": "名詞。in the aftermath of ～ は～の直後・余波の中で。\n\n【語構成・覚え方】after（後）＋ 古語 math（草刈り）。元は草刈り後に伸びる草→出来事の後に生じる影響。mathematics の math とは無関係。"
         },
         {
           "id": "english-user-vocab-chamber",
@@ -1143,7 +1143,7 @@
           "prompt": "chamber",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "部屋、室、（議会の）議院、（心臓などの）腔",
-          "explanation": "名詞。the upper chamber は上院、a heart chamber は心腔。"
+          "explanation": "名詞。the upper chamber は上院、a heart chamber は心腔。\n\n【語構成・覚え方】単純な接辞分解より「囲まれた空間」を核に覚える。部屋→議院→心臓の腔。chamber music（室内楽）。"
         },
         {
           "id": "english-user-vocab-erratically",
@@ -1153,7 +1153,7 @@
           "prompt": "erratically",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "不規則に、むらがあって、予測不能に",
-          "explanation": "副詞。形容詞 erratic は不規則な、予測しにくい。"
+          "explanation": "副詞。形容詞 erratic は不規則な、予測しにくい。\n\n【語構成・覚え方】erratic（不規則な）＋ -ally（副詞化）。語源 err- は「さまよう、誤る」。err（誤る）、error（誤り）と関係する。規則から外れて動くイメージ。"
         },
         {
           "id": "english-user-vocab-cardiac",
@@ -1163,7 +1163,7 @@
           "prompt": "cardiac",
           "instruction": "日本語の意味を答えてください。同じ意味なら表現の違いは可。",
           "sampleAnswer": "心臓の、心臓病に関する",
-          "explanation": "形容詞。cardiac muscle は心筋、cardiac arrest は心停止。"
+          "explanation": "形容詞。cardiac muscle は心筋、cardiac arrest は心停止。\n\n【語構成・覚え方】cardi-（ギリシャ語 kardia＝心臓）＋ -ac（～に関する）。cardiology（循環器学：-logy＝学問）、cardiovascular（心血管の）も同じ語根。"
         }
       ]
     },
@@ -1194,7 +1194,7 @@
             "5"
           ],
           "answer": 4,
-          "explanation": "alleged は真実か未確認ながら「〜とされている」。supposed が最も近い。"
+          "explanation": "alleged は真実か未確認ながら「〜とされている」。supposed が最も近い。\n\n【語構成・覚え方】allege（未確認のことを主張する）＋ -ed。suppose（思う、仮定する）＋ -ed。どちらも事実確定ではなく「～とされる」。conclusive は conclude（結論を出す）と同語族で、決定的という反対のニュアンス。"
         },
         {
           "id": "keio-riko-2025-original-2",
@@ -1218,7 +1218,7 @@
             "5"
           ],
           "answer": 1,
-          "explanation": "名詞の advocate は主義・考えの擁護者。champion も何かを強く支持する人。"
+          "explanation": "名詞の advocate は主義・考えの擁護者。champion も何かを強く支持する人。\n\n【語構成・覚え方】advocate の語源は ad-（～へ）＋ voc-（呼ぶ）。voice や vocal と関連する語根。ある主義のために声を上げる人。antagonist は ant-（対抗）を含む敵対者で、champion は擁護者。"
         },
         {
           "id": "keio-riko-2025-original-3",
@@ -1242,7 +1242,7 @@
             "5"
           ],
           "answer": 3,
-          "explanation": "dire は極めて深刻な、切迫した。desperate が最も近い。"
+          "explanation": "dire は極めて深刻な、切迫した。desperate が最も近い。\n\n【語構成・覚え方】dire＝切迫して深刻な。desperate（絶望的・必死の）は語源 de-（離れて）＋ sper-（希望）。despicable は despise（軽蔑する）と同語族で「卑劣な」、意味が違う。"
         },
         {
           "id": "keio-riko-2025-original-4",
@@ -1266,7 +1266,7 @@
             "5"
           ],
           "answer": 4,
-          "explanation": "blurred は輪郭・区別が曖昧になった状態。obscured（不明瞭になった）が近い。消滅したという意味ではない。"
+          "explanation": "blurred は輪郭・区別が曖昧になった状態。obscured（不明瞭になった）が近い。消滅したという意味ではない。\n\n【語構成・覚え方】blur（ぼかす）＋ -ed と obscure（不明瞭にする）＋ -ed はいずれも明瞭さを失った状態。eradicate は e-（外へ）＋ radic-（根）で根絶、obliterate は文字を消すことに由来し「完全に消す」。blurred は存在が消えたことまでは示さない。"
         },
         {
           "id": "keio-riko-2025-original-5",
@@ -1290,7 +1290,7 @@
             "5"
           ],
           "answer": 2,
-          "explanation": "impending はまもなく起こる、差し迫った。imminent と同義。"
+          "explanation": "impending はまもなく起こる、差し迫った。imminent と同義。\n\n【語構成・覚え方】impend の語源は im-（上に）＋ pend-（つるす）。imminent も語源では上から迫るイメージ。belated（late＝遅い）は時機を逃したことを意味し反対方向。"
         },
         {
           "id": "keio-riko-2025-original-6",
@@ -1314,7 +1314,7 @@
             "5"
           ],
           "answer": 3,
-          "explanation": "男女で知性と感情の役割を分ける考えが背景。domain は領域・活動範囲。"
+          "explanation": "男女で知性と感情の役割を分ける考えが背景。domain は領域・活動範囲。\n\n【語構成・覚え方】語源は支配・所有を表す語族（dominion「支配領域」と関連）。領地から活動・知識などの範囲へ意味が広がった。数学では定義域。"
         },
         {
           "id": "keio-riko-2025-original-8",
@@ -1338,7 +1338,7 @@
             "5"
           ],
           "answer": 4,
-          "explanation": "男女の役割に関する固定観念が問題。stereotypical は型にはまった、固定観念に基づく。"
+          "explanation": "男女の役割に関する固定観念が問題。stereotypical は型にはまった、固定観念に基づく。\n\n【語構成・覚え方】stereotype（固定観念）に形容詞語尾 -ical（～の性質）。stereo- はギリシャ語で「固い」、type は型。固定された型というイメージから stereotypical＝固定観念に基づく。"
         },
         {
           "id": "keio-riko-2025-original-9",
@@ -1362,7 +1362,7 @@
             "5"
           ],
           "answer": 0,
-          "explanation": "in command of ～ は～を掌握して、制御して。感情を制御できるという主張。"
+          "explanation": "in command of ～ は～を掌握して、制御して。感情を制御できるという主張。\n\n【語構成・覚え方】command（指揮・支配）を核に in command of A＝Aを掌握して。take command of A（Aの指揮を取る）も一緒に覚える。"
         },
         {
           "id": "keio-riko-2025-original-10",
@@ -1386,7 +1386,7 @@
             "5"
           ],
           "answer": 0,
-          "explanation": "according to which で「その見解によれば」。which は先行する view を指す。"
+          "explanation": "according to which で「その見解によれば」。which は先行する view を指す。\n\n【語構成・覚え方】accord（合致・一致する）＋ -ing。～と一致する形で→～によれば、～に従い。according to the report（報告によれば）。"
         },
         {
           "id": "keio-riko-2025-original-11",
@@ -1410,7 +1410,7 @@
             "5"
           ],
           "answer": 1,
-          "explanation": "後半は前の一般論の具体例なので、For instance（例えば）が適切。"
+          "explanation": "後半は前の一般論の具体例なので、For instance（例えば）が適切。\n\n【語構成・覚え方】instance（例、具体的な事例）が核。for instance＝for example。an instance of A（Aの一例）。"
         },
         {
           "id": "keio-riko-2025-original-12",
@@ -1434,7 +1434,7 @@
             "5"
           ],
           "answer": 3,
-          "explanation": "恐怖も現実を合理的に評価した反応だという文脈。intelligent と並ぶ rational（合理的な）。"
+          "explanation": "恐怖も現実を合理的に評価した反応だという文脈。intelligent と並ぶ rational（合理的な）。\n\n【語構成・覚え方】rational は reason（理性・理由）と同語族で、-al は「～に関する」。rationality（合理性：-ity＝性質）、irrational（非合理的な：ir-＝否定）も関連。"
         },
         {
           "id": "keio-riko-2025-original-16",
@@ -1456,7 +1456,7 @@
             "4"
           ],
           "answer": 3,
-          "explanation": "taught の au と thaw の aw は /ɔː/。"
+          "explanation": "taught の au と thaw の aw は /ɔː/。\n\n【語構成・覚え方】綴り au・aw と音は必ずしも一対一でない。taught（teach の過去・過去分詞）と thaw（解ける）は同じ母音。語源・接辞より発音を単語単位で覚える。"
         },
         {
           "id": "keio-riko-2025-original-17",
@@ -1478,7 +1478,7 @@
             "4"
           ],
           "answer": 1,
-          "explanation": "rationality の最初の a と cat の a は /æ/。"
+          "explanation": "rationality の最初の a と cat の a は /æ/。\n\n【語構成・覚え方】rational（合理的な）＋ -ity（性質・状態）で rationality（合理性）。この問題では接尾辞ではなく最初の母音 /æ/ に着目。"
         },
         {
           "id": "keio-riko-2025-original-18",
@@ -1500,7 +1500,7 @@
             "4"
           ],
           "answer": 2,
-          "explanation": "thus、clothe の th は有声 /ð/。aesthetic と breath は /θ/、Thailand は /t/。"
+          "explanation": "thus、clothe の th は有声 /ð/。aesthetic と breath は /θ/、Thailand は /t/。\n\n【語構成・覚え方】th の綴りは無声 /θ/ と有声 /ð/ がある。breath（息）と breathe（息をする）も無声・有声が対照的。clothe は cloth と異なる発音。"
         },
         {
           "id": "keio-riko-2025-original-19",
@@ -1522,7 +1522,7 @@
             "4"
           ],
           "answer": 1,
-          "explanation": "butcher と bullet の u は /ʊ/。"
+          "explanation": "butcher と bullet の u は /ʊ/。\n\n【語構成・覚え方】butcher（肉屋）と bullet（弾丸）の u は /ʊ/。綴りが似た buffer は別の母音なので、語形の類似だけで発音を判断しない。"
         },
         {
           "id": "keio-riko-2025-original-20",
@@ -1546,7 +1546,7 @@
             "5"
           ],
           "answer": 3,
-          "explanation": "impeccable は非の打ちどころのない。perfect が最も近い。"
+          "explanation": "impeccable は非の打ちどころのない。perfect が最も近い。\n\n【語構成・覚え方】im-（in-「否定」の形）＋ ラテン語 peccare（罪を犯す・誤る）＋ -able（可能）。誤りを犯し得ない→非の打ちどころがない。impeccably（完璧に）。"
         },
         {
           "id": "keio-riko-2025-original-21",
@@ -1570,7 +1570,7 @@
             "5"
           ],
           "answer": 0,
-          "explanation": "sedentary は座りがちで活動量の少ない。inactive が最も近い。"
+          "explanation": "sedentary は座りがちで活動量の少ない。inactive が最も近い。\n\n【語構成・覚え方】sed- はラテン語 sedere（座る）由来。-ary は性質を表す。座って過ごす→活動量が少ない。sedentary work（座り仕事）。 inactive は in-（否定）＋ active（活動的な）。"
         },
         {
           "id": "keio-riko-2025-original-22",
@@ -1594,7 +1594,7 @@
             "5"
           ],
           "answer": 3,
-          "explanation": "potent は強い効力のある。ここでは運動の効果の強さを表すので powerful。"
+          "explanation": "potent は強い効力のある。ここでは運動の効果の強さを表すので powerful。\n\n【語構成・覚え方】pot- は「力がある」の語根。potential（潜在能力）、omnipotent（全能の：omni-＝すべて）や potency（効力）に関連する。 powerful は power（力）＋ -ful（～に満ちた）。"
         },
         {
           "id": "keio-riko-2025-original-23",
@@ -1618,7 +1618,7 @@
             "5"
           ],
           "answer": 4,
-          "explanation": "documented は記録・証拠によって裏付けられた。verified（確認された）が最も近い。"
+          "explanation": "documented は記録・証拠によって裏付けられた。verified（確認された）が最も近い。\n\n【語構成・覚え方】document（文書・記録する）＋ -ed。documentary（記録に基づく）とも関連。well-（十分に）を伴うと、裏付けの確かさを強調。 verify は ver-（真実）由来で「確かめる」。"
         },
         {
           "id": "keio-riko-2025-original-24",
@@ -1642,7 +1642,7 @@
             "5"
           ],
           "answer": 3,
-          "explanation": "regimen は健康維持などのための規則的な行動計画。運動の場合は routine が近い。"
+          "explanation": "regimen は健康維持などのための規則的な行動計画。運動の場合は routine が近い。\n\n【語構成・覚え方】reg- はラテン語 regere（導く、統治する）由来。regime（体制）、regulate（規制・調整する）と関連。regimen は健康・訓練などの規則的な計画。 routine（日課）と結びつける。"
         },
         {
           "id": "keio-riko-2025-original-39",
@@ -1664,7 +1664,7 @@
             "4"
           ],
           "answer": 2,
-          "explanation": "cut to the chase は前置きを省いて本題に入る。get to the point が同義。"
+          "explanation": "cut to the chase は前置きを省いて本題に入る。get to the point が同義。\n\n【語構成・覚え方】cut は切り詰める、chase は追跡。映画の追跡場面へすぐ切り替えるように、前置きを飛ばすイメージ。"
         },
         {
           "id": "keio-riko-2025-original-40",
@@ -1686,7 +1686,7 @@
             "4"
           ],
           "answer": 0,
-          "explanation": "beat around the bush は核心を避けて遠回しに話す。avoid the main topic が近い。"
+          "explanation": "beat around the bush は核心を避けて遠回しに話す。avoid the main topic が近い。\n\n【語構成・覚え方】bush は茂み。茂みの周囲をたたいても核心に入り込まないイメージ→遠回しに話す。around は「周囲を」。"
         },
         {
           "id": "keio-riko-2025-original-41",
@@ -1708,7 +1708,7 @@
             "4"
           ],
           "answer": 2,
-          "explanation": "give it to me straight は隠さず率直に言ってほしいという表現。tell me honestly が近い。"
+          "explanation": "give it to me straight は隠さず率直に言ってほしいという表現。tell me honestly が近い。\n\n【語構成・覚え方】straight はここでは「まっすぐに」から「率直に」。straightforward（率直な、明快な）と関連。 honestly は honest（正直な）＋ -ly（副詞）。"
         },
         {
           "id": "keio-riko-2025-original-42",
@@ -1730,7 +1730,7 @@
             "4"
           ],
           "answer": 3,
-          "explanation": "throw caution to the wind は用心を捨てて思い切ること。taking a risk が最も近い。"
+          "explanation": "throw caution to the wind は用心を捨てて思い切ること。taking a risk が最も近い。\n\n【語構成・覚え方】caution（用心）を風に投げ捨てる比喩。cautious（慎重な）、cautiously（慎重に）。"
         },
         {
           "id": "keio-riko-2025-original-43",
@@ -1762,7 +1762,7 @@
             "9"
           ],
           "answer": 4,
-          "explanation": "peace of mind は安心感、心の平穏。"
+          "explanation": "peace of mind は安心感、心の平穏。\n\n【語構成・覚え方】peace（平穏）＋ of mind（心の）。心配事がない状態。peaceful（平和な・穏やかな）、mindful（気を配る）と関係づける。"
         },
         {
           "id": "keio-riko-2025-original-44",
@@ -1794,7 +1794,7 @@
             "9"
           ],
           "answer": 7,
-          "explanation": "rush into ～ はあわてて～を始める。not rushing into things は性急な判断をしないこと。"
+          "explanation": "rush into ～ はあわてて～を始める。not rushing into things は性急な判断をしないこと。\n\n【語構成・覚え方】rush（急ぐ）＋ into（～の中へ）。考える前に飛び込むイメージ。rush into a decision（早まって決める）。"
         },
         {
           "id": "keio-riko-2025-original-45",
@@ -1826,7 +1826,7 @@
             "9"
           ],
           "answer": 5,
-          "explanation": "think something over は～をよく考える、熟考する。"
+          "explanation": "think something over は～をよく考える、熟考する。\n\n【語構成・覚え方】think ＋ over（対象全体を見渡すイメージ）。一度だけでなくよく考える。代名詞なら think it over の語順。"
         },
         {
           "id": "keio-riko-2025-original-46",
@@ -1858,7 +1858,7 @@
             "9"
           ],
           "answer": 8,
-          "explanation": "weigh up は比較して慎重に判断する。pros and cons は長所と短所。"
+          "explanation": "weigh up は比較して慎重に判断する。pros and cons は長所と短所。\n\n【語構成・覚え方】weigh up（天秤にかけるように比較する）。pro（賛成）と con（反対）を両方検討。pros and cons は決まった表現。"
         },
         {
           "id": "keio-riko-2025-original-47",
@@ -1890,7 +1890,7 @@
             "9"
           ],
           "answer": 8,
-          "explanation": "get in the way of ～ は～の邪魔をする。"
+          "explanation": "get in the way of ～ は～の邪魔をする。\n\n【語構成・覚え方】get in the way（通り道に入り込む）＋ of（妨げる対象）。物理的な邪魔から抽象的な妨害にも使う。"
         },
         {
           "id": "keio-riko-2025-original-48",
@@ -1922,7 +1922,7 @@
             "9"
           ],
           "answer": 4,
-          "explanation": "how far you've come はここまでどれほど進歩したか。come が適切。"
+          "explanation": "how far you've come はここまでどれほど進歩したか。come が適切。\n\n【語構成・覚え方】come（来る）＋ far（遠くまで）。距離の比喩として大きく進歩する。come a long way（大きく成長した）も同義。"
         },
         {
           "id": "keio-riko-2025-original-49",
@@ -1954,7 +1954,7 @@
             "9"
           ],
           "answer": 5,
-          "explanation": "keep one's eye on the prize は目標から目を離さない、目標に集中する。"
+          "explanation": "keep one's eye on the prize は目標から目を離さない、目標に集中する。\n\n【語構成・覚え方】keep one's eye on（目を離さない）＋ prize（賞・目標）。目標に意識を集中させる比喩。"
         },
         {
           "id": "keio-riko-2025-original-50",
@@ -1986,7 +1986,7 @@
             "9"
           ],
           "answer": 2,
-          "explanation": "be behind someone は人を支持・応援する。"
+          "explanation": "be behind someone は人を支持・応援する。\n\n【語構成・覚え方】behind（後ろから支える位置）から「人を支持する」。stand behind someone も同様。"
         },
         {
           "id": "keio-riko-2025-original-51",
@@ -2012,7 +2012,7 @@
             "6"
           ],
           "answer": 1,
-          "explanation": "宇宙が不変という旧来の考えと対比して、膨張している（expanding）。"
+          "explanation": "宇宙が不変という旧来の考えと対比して、膨張している（expanding）。\n\n【語構成・覚え方】expand は ex-（外へ）と pand-（ラテン語で広げる）に由来。-ing は進行の形で、外へ広がり続ける。expansion（膨張）、shrink（縮む）と対比。"
         },
         {
           "id": "keio-riko-2025-original-52",
@@ -2038,7 +2038,7 @@
             "6"
           ],
           "answer": 0,
-          "explanation": "実験結果によって仮説と矛盾する結果が出ていないことを表す contradicted。"
+          "explanation": "実験結果によって仮説と矛盾する結果が出ていないことを表す contradicted。\n\n【語構成・覚え方】contradict は contra-（反対）＋ dict-（言う）由来。反対のことを述べる→仮説と矛盾する。contradiction（矛盾）、predict（pre-「前もって」＋ dict-）と関連。"
         },
         {
           "id": "keio-riko-2025-original-53",
@@ -2064,7 +2064,7 @@
             "6"
           ],
           "answer": 5,
-          "explanation": "温室効果ガスが地表からの長波放射を吸収・再放射し、熱を逃がしにくくする。trap（閉じ込める）が適切。"
+          "explanation": "温室効果ガスが地表からの長波放射を吸収・再放射し、熱を逃がしにくくする。trap（閉じ込める）が適切。\n\n【語構成・覚え方】罠で捕まえるイメージ→熱・気体などを逃さない。trapped（閉じ込められた）、heat-trapping gas（熱を閉じ込める気体）。 terrestrial は terr-（地、大地）を含み、地表からの放射という文脈をつかめる。"
         },
         {
           "id": "keio-riko-2025-original-54",
@@ -2090,7 +2090,7 @@
             "6"
           ],
           "answer": 4,
-          "explanation": "地球内部の構造は地震波の伝わる速さや経路から調べる。seismic waves が正解。"
+          "explanation": "地球内部の構造は地震波の伝わる速さや経路から調べる。seismic waves が正解。\n\n【語構成・覚え方】seism-（地震・揺れ、ギリシャ語由来）＋ -ic（～に関する）。seismology（地震学：-logy＝学問）、seismograph（地震計）。"
         },
         {
           "id": "keio-riko-2025-original-55",
@@ -2116,7 +2116,7 @@
             "6"
           ],
           "answer": 1,
-          "explanation": "質量・長さ・時間は物理量の基本次元（dimensions）。"
+          "explanation": "質量・長さ・時間は物理量の基本次元（dimensions）。\n\n【語構成・覚え方】dimension ＋ -s（複数）。語源はラテン語「測る」に由来し、寸法・次元の意味。dimensional（次元の）、three-dimensional（三次元の：-al）。"
         }
       ]
     }
