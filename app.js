@@ -20,7 +20,7 @@ import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=5';
 import structureSets from './structure-sets.mjs?v=2';
 import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs?v=6';
+  syncHistory, syncSettings } from './github-sync.mjs?v=7';
 
 import { englishExplanation } from './english-explanation.mjs?v=2';
 
@@ -261,9 +261,28 @@ function showSyncStatus(message) {
   if (status) status.textContent = message;
 }
 
+let syncTimer;
+let lastPulledAt = 0;
+const refreshSyncedView = () => {
+  if (location.hash !== '#quiz' && !location.hash.startsWith('#round/') && !isAnkiPage(location.hash)) route(false);
+};
+function queueSync(delay = 800) {
+  if (!syncSettings() || storageFailed) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(() => { syncTimer = null; void requestSync(); }, delay);
+}
+function pullVisibleHistory() {
+  if (document.visibilityState !== 'visible' || Date.now() - lastPulledAt < 15000 || !syncSettings()) return;
+  const before = remoteHistory;
+  void requestSync().then(success => {
+    if (success && JSON.stringify(before) !== JSON.stringify(remoteHistory)) refreshSyncedView();
+  });
+}
 function requestSync() {
   const settings = syncSettings();
   if (!settings || !device || storageFailed) return Promise.resolve(false);
+  clearTimeout(syncTimer);
+  syncTimer = null;
   syncRequested = true;
   if (syncing) return syncing;
   syncing = (async () => {
@@ -271,8 +290,13 @@ function requestSync() {
       while (syncRequested) {
         syncRequested = false;
         showSyncStatus('GitHubと同期中…');
-        remoteHistory = await syncHistory(settings, device, readHistory);
-        cacheHistory(remoteHistory);
+        const received = await syncHistory(settings, device, readHistory);
+        const active = syncSettings();
+        if (!active || active.token !== settings.token || active.recoveryKey !== settings.recoveryKey) return false;
+        remoteHistory = received;
+        lastPulledAt = Date.now();
+        cacheHistory(received);
+        // A background pull with no remote changes must not reset scroll or filters.
         updateHistory(readHistory());
       }
       showSyncStatus('GitHubに同期しました。');
@@ -328,6 +352,7 @@ function record(question, correct, ms) {
     lastAt: now.getTime(),
   };
   saveHistory(local);
+  queueSync();
 }
 
 function saveHistory(local) {
@@ -1035,7 +1060,7 @@ function syncSettingsPanel() {
     }
   });
   return panel(el('h2', 'GitHub同期'),
-    el('p', '接続中はセクションの最後の問題に答えるたびに、暗号化した成績を同期します。ブラウザを閉じた後は再接続してください。', 'muted'),
+    el('p', '接続中は各回答を保存し、暗号化した成績を順次同期します。別端末や新しいタブを開いた場合は、同じ復号キーで接続してください。過去の演習結果の一覧はこの端末にのみ保存されます。', 'muted'),
     form, controls, syncStatus());
 }
 
@@ -2853,7 +2878,13 @@ async function initialize() {
     if (syncSettings()) void requestSync().then(success => {
       if (success && location.hash !== '#quiz' && !isAnkiPage(location.hash)) route(false);
     });
-    window.addEventListener('online', () => { void requestSync(); });
+    window.addEventListener('online', () => { void requestSync().then(success => { if (success) refreshSyncedView(); }); });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') pullVisibleHistory();
+      else if (syncTimer) { clearTimeout(syncTimer); void requestSync(); }
+    });
+    window.addEventListener('focus', pullVisibleHistory);
+    setInterval(pullVisibleHistory, 90000);
     document.addEventListener('visibilitychange', updateQuizTimer);
     window.addEventListener('blur', updateQuizTimer);
     window.addEventListener('focus', updateQuizTimer);
