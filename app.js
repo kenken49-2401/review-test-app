@@ -2743,7 +2743,7 @@ async function initialize() {
         loaded.push(...vocabularyTests, ...affixSets);
         const additions = await Promise.all(['english-tw26-exercises.json', 'english-tw26-reading-vocab.json'].map(async file => {
           try {
-            const response = await fetch('./' + file + '?v=1');
+            const response = await fetch('./' + file + '?v=2');
             if (!response.ok) return [];
             const { sections } = await response.json();
             return Array.isArray(sections) && sections.every(s => s.id && Array.isArray(s.questions)) ? sections : [];
