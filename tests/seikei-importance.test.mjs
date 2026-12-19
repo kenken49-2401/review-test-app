@@ -129,3 +129,18 @@ test('true/false prompts and reference material make only the graded proposition
  assert.equal(disp(table).context,table.choicePractice.context);
  assert.equal(disp(table).statement,table.prompt);
 });
+
+test('public principles moves exactly the chapter, preserving IDs and card identity',async()=>{
+ const {rehomePublicPrinciples,publicPrinciplesCollection,publicPrinciplesChapter}=await import('../seikei-topic-catalog.mjs');
+ const other=[{id:'public-original',questions:[{id:'pub-1'}]}];
+ const p=rehomePublicPrinciples(catalog,other);
+ const added=p.publicStudies.slice(1), count=ss=>ss.flatMap(s=>s.questions);
+ assert.equal(added.length,11);assert.equal(count(added).length,377);
+ assert.equal(p.publicStudies[0],other[0]);
+ assert.ok(added.every(s=>s.chapter===publicPrinciplesChapter&&s.collection===publicPrinciplesCollection));
+ assert.ok(p.politics.every(s=>s.chapter!=='公共空間の基本原理'));
+ assert.deepEqual(new Set(count([...p.politics,...added])),new Set(all));
+ assert.equal(count(p.politics).length+count(added).length,all.length);
+ assert.equal(added[0].questions[0],catalog.find(s=>s.id===added[0].id).questions[0]);
+ assert.ok(p.politics.some(s=>s.title.includes('地方自治制度')));
+});

@@ -278,3 +278,15 @@ export function refineSeikeiTopics(sections) {
  }
  return [...groups].sort(([a],[b])=>a-b).map(([n,s])=>({...s,questions:sortQuestionsByConcept(n,s.questions,questionOrder)})).concat(remaining);
 }
+
+export const publicPrinciplesCollection='公共の扉';
+export const publicPrinciplesChapter='公共的な空間における基本的原理';
+export function rehomePublicPrinciples(politics,publicStudies){
+ const moved=[],remaining=[];
+ for(const s of politics){
+  if(s.chapter==='公共空間の基本原理'&&/^s-center-reference-(?:0[89]|1[0-8])-choice-practice$/.test(s.id)){
+   moved.push({...s,collection:publicPrinciplesCollection,chapter:publicPrinciplesChapter});
+  }else remaining.push(s);
+ }
+ return {politics:remaining,publicStudies:[...publicStudies,...moved]};
+}
