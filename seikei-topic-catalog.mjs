@@ -1,3 +1,4 @@
+import {sortQuestionsByConcept} from './seikei-concept-order.mjs?v=1';
 // Catalog based on 公共・政経まとめ 61-section index.
 // Classification changes grouping only; question IDs and objects are preserved.
 const referenceSections = {
@@ -275,5 +276,5 @@ export function refineSeikeiTopics(sections) {
   }
   if(unclassified.length) remaining.push({...s,questions:unclassified});
  }
- return [...groups].sort(([a],[b])=>a-b).map(([,s])=>({...s,questions:s.questions.sort(questionOrder)})).concat(remaining);
+ return [...groups].sort(([a],[b])=>a-b).map(([n,s])=>({...s,questions:sortQuestionsByConcept(n,s.questions,questionOrder)})).concat(remaining);
 }
