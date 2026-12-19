@@ -1,4 +1,4 @@
-import os, sys
+import os, re, sys
 from playwright.sync_api import sync_playwright, expect
 assert sys.argv[1].startswith(('http://127.0.0.1:', 'http://localhost:'))
 with sync_playwright() as pw:
@@ -6,6 +6,15 @@ with sync_playwright() as pw:
     for width, mode in [(360,'dark'), (1280,'light')]:
         p = b.new_page(viewport=dict(width=width,height=800),color_scheme=mode)
         p.set_default_timeout(8000)
+        # The confirmation test is archived publicly. Verify the unchanged
+        # practice flow with the archive entry lifted in this test tab only.
+        def restore_for_test(route):
+            response = route.fetch()
+            body = response.text()
+            setting = "english: new Set(['鉄壁 確認テスト'])"
+            assert setting in body
+            route.fulfill(response=response, body=body.replace(setting, 'english: new Set()', 1))
+        p.route(re.compile(r'/app[.]js[?]'), restore_for_test)
         p.goto(sys.argv[1])
         chapters = p.evaluate("async () => (await import('./vocabulary-tests.mjs?v=2')).vocabularyTests")
         assert len(chapters)==50

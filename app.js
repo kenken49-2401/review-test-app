@@ -73,6 +73,11 @@ const subjectBanks = [
   { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=2', optional: true },
 ];
 const sectionsBySubject = new Map();
+// Archived collections keep their questions, IDs and history, but cannot
+// start a new round. Removing this entry restores the existing collection.
+const archivedCollections = { english: new Set(['鉄壁 確認テスト']) };
+const archivedSectionsBySubject = new Map();
+const archivedQuestionIds = new Set();
 const originalSeikeiChoiceById = new Map();
 const unmergedSeikeiChoiceById = new Map();
 const themeSectionsBySubject = new Map();
@@ -852,7 +857,7 @@ function dailyPanel(previous) {
   let days;
   function loadDays() {
     const entries = scope.value === 'all' ? Object.values(history)
-      : [...new Set(sectionsBySubject.get(scope.value).flatMap(s => s.questions.flatMap(q=>[q.id,...(q.historyAliases??[]),...(q.comboSourceIds??[]),...(q.inheritedQuestions??[]).flatMap(m=>m.comboSourceIds??[])])))].map(id => history[id]);
+      : [...new Set([...sectionsBySubject.get(scope.value), ...(archivedSectionsBySubject.get(scope.value) ?? [])].flatMap(s => s.questions.flatMap(q=>[q.id,...(q.historyAliases??[]),...(q.comboSourceIds??[]),...(q.inheritedQuestions??[]).flatMap(m=>m.comboSourceIds??[])])))].map(id => history[id]);
     days = summarizeDays(entries);
     refresh();
   }
@@ -927,7 +932,7 @@ function showStats(moveFocus) {
     line.append(el(tag, title), el('small', stats.correct + ' / ' + questions.length + '問'));
     return line;
   }
-  function sectionRow(section) {
+  function sectionRow(section, readOnly = false) {
     const details = el('details', null, 'score-section');
     details.append(caption(section.title, section.questions, 'h2'));
     function populate() {
@@ -938,14 +943,15 @@ function showStats(moveFocus) {
       for (const question of section.questions) {
         const current = count(question);
         const row = el('li', null, 'result-row');
-        const launch = button(null, () => openQuiz([question], section.title, {
+        const launch = readOnly ? el('div', null, 'score-launch') : button(null, () => openQuiz([question], section.title, {
           subject: activeSubject, range: range.value, section: section.id, question: question.id,
           date: body.querySelector('.daily input').value, scope: body.querySelector('.daily select').value,
         }), 'score-launch');
         if (restore?.section === section.id && restore.question === question.id) opener = launch;
         const name = levelText(question) + (question.label || question.prompt || '問題 ' + question.number);
         launch.append(el('span', name + (current.review?.marked ? ' · 要復習' : ''), 'stat-name'), el('span', current.attempts
-          ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'), el('strong', '解く'));
+          ? rate(current) + '（' + current.correct + '/' + current.attempts + '）' : '未回答', 'muted'));
+        if (!readOnly) launch.append(el('strong', '解く'));
         row.append(launch);
         results.append(row);
       }
@@ -968,7 +974,7 @@ function showStats(moveFocus) {
       const questions = [...new Map(selected.flatMap(s => s.questions.map(q => [q.id, q]))).values()];
       for (const q of questions) ids.set(q.id, q);
       const group = el('details', null, 'score-group');
-      group.append(caption(name, questions, 'strong'), ...selected.map(sectionRow));
+      group.append(caption(name, questions, 'strong'), ...selected.map(section => sectionRow(section)));
       group.open = filtered || selected.some(s => s.id === restore?.section);
       if (filtered) group.querySelector('details').open = true;
       list.append(group);
@@ -989,6 +995,27 @@ function showStats(moveFocus) {
     restore = null;
   }
   body.append(top, roundArchivePanel(), daily, sync, block);
+  const archive = archivedSectionsBySubject.get(activeSubject) ?? [];
+  if (archive.length) {
+    const shelf = el('details', null, 'panel score-section');
+    shelf.append(el('summary', 'アーカイブ済みの教材'));
+    shelf.addEventListener('toggle', () => {
+      if (!shelf.open || shelf.childElementCount > 1) return;
+      const groups = new Map();
+      for (const section of archive) {
+        const collection = section.collection;
+        if (!groups.has(collection)) groups.set(collection, []);
+        groups.get(collection).push(section);
+      }
+      for (const [name, items] of groups) {
+        const group = el('details', null, 'score-group');
+        group.append(caption(name, items.flatMap(s => s.questions), 'strong'),
+          ...items.map(section => sectionRow(section, true)));
+        shelf.append(group);
+      }
+    });
+    body.append(shelf);
+  }
   render(body, moveFocus);
   if (opener) requestAnimationFrame(() => {
     if (!opener.isConnected) return;
@@ -2479,6 +2506,8 @@ async function showArchivedRound(path,moveFocus) {
     const {items} = round;
     const wrong = items.flatMap((r,i)=>r.outcome===false?[i]:[]);
     const unanswered = items.flatMap((r,i)=>r.outcome===null?[i]:[]);
+    const retryWrong = wrong.filter(i => !archivedQuestionIds.has(items[i].question.id));
+    const retryUnanswered = unanswered.filter(i => !archivedQuestionIds.has(items[i].question.id));
     const marked = items.filter(r => r.review).length;
     const mark = item => (item.outcome===true?'○ 正解':item.outcome===false?'× 不正解':'未回答') + (item.review?' · 要復習':'');
     const retry = indexes => {
@@ -2504,9 +2533,9 @@ async function showArchivedRound(path,moveFocus) {
       const stats=panel(el('h2',rate({correct:round.correct,attempts:round.attempted})),
         el('p',round.correct+' / '+round.total+'問正解 · 未回答 '+unanswered.length+'問 · 要復習 '+marked+'問'),
         el('p','所要時間 '+formatQuizDuration(round.duration)));
-      if(wrong.length) stats.append(button('誤答を順に見る（'+wrong.length+'問）',()=>roundLocation(id,wrong[0])),
-        button('誤答を再練習',()=>retry(wrong),'secondary'));
-      if(unanswered.length) stats.append(button('未回答を再練習',()=>retry(unanswered),'secondary'));
+      if(wrong.length) stats.append(button('誤答を順に見る（'+wrong.length+'問）',()=>roundLocation(id,wrong[0])));
+      if(retryWrong.length) stats.append(button('誤答を再練習',()=>retry(retryWrong),'secondary'));
+      if(retryUnanswered.length) stats.append(button('未回答を再練習',()=>retry(retryUnanswered),'secondary'));
       const list=el('ol',null,'results quiz-result-list');
       items.forEach((item,i)=>{
         const row=el('li',null,'quiz-result-row');
@@ -2576,11 +2605,13 @@ function showSummary(moveFocus) {
   const summary = panel(el('h2', rate(stats)), el('p', correct + ' / ' + stats.attempts + '問正解' + (pending.length ? ' · 未回答 ' + pending.length + '問' : '')),
     el('p', '所要時間 ' + formatQuizDuration(elapsedQuizSeconds())));
   summary.append(saved);
-  if (pending.length) summary.append(button('未回答の' + pending.length + '問を練習', () => openQuiz(pending, '今回の未回答')));
+  const pendingPractice = pending.filter(q => !archivedQuestionIds.has(q.id));
+  if (pendingPractice.length) summary.append(button('未回答の' + pendingPractice.length + '問を練習', () => openQuiz(pendingPractice, '今回の未回答')));
   if (syncSettings()) summary.append(syncStatus());
   if (missed.length) {
     summary.append(button('誤答を順に見る（' + missed.length + '問）', () => openResultQuestion(nextWrongIndex(-1)), 'secondary'));
-    summary.append(button('間違えた' + missed.length + '問を練習', () => openQuiz(missed, '今回の間違い')));
+    const missedPractice = missed.filter(q => !archivedQuestionIds.has(q.id));
+    if (missedPractice.length) summary.append(button('間違えた' + missedPractice.length + '問を練習', () => openQuiz(missedPractice, '今回の間違い')));
   }
   summary.append(button(session.structure ? '構造決定に戻る' : '問題一覧に戻る',
     () => { location.hash = session.structure ? 'structure' : 'home'; }, 'secondary'));
@@ -2892,9 +2923,16 @@ async function initialize() {
         }
       }
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
-      sectionsBySubject.set(bank.id, loaded);
+      const isArchived = section => archivedCollections[bank.id]?.has(section.collection);
+      const practiceSections = loaded.filter(section => !isArchived(section));
+      const archivedSections = loaded.filter(isArchived);
+      sectionsBySubject.set(bank.id, practiceSections);
+      if (archivedSections.length) {
+        archivedSectionsBySubject.set(bank.id, archivedSections);
+        for (const section of archivedSections) for (const q of section.questions) archivedQuestionIds.add(q.id);
+      }
       if (themeSections?.length) {
-        const questions = new Map(loaded.flatMap(section => section.questions.map(question => [question.id, question])));
+        const questions = new Map(practiceSections.flatMap(section => section.questions.map(question => [question.id, question])));
         themeSectionsBySubject.set(bank.id, themeSections.map(({ questionIds, ...section }) => ({
           ...section, questions: questionIds.map(id => questions.get(id)).filter(Boolean),
         })).filter(section => section.questions.length));
