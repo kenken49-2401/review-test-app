@@ -103,12 +103,27 @@ export function deviceHistory(local, paper) {
   return results;
 }
 
+// A local snapshot is a cumulative contribution, not an independent copy of
+// its already uploaded history. Preserve more complete server records.
+export function mergeDeviceContribution(stored = {}, local = {}) {
+  const out = { ...stored };
+  for (const [id, entry] of Object.entries(local)) {
+    const prior = Object.hasOwn(stored, id) ? stored[id] : null;
+    if (!prior) { Object.defineProperty(out, id, {value:entry, enumerable:true, writable:true, configurable:true}); continue; }
+    const newer = entry.attempts > prior.attempts ||
+      (entry.attempts === prior.attempts && (entry.lastAt ?? 0) > (prior.lastAt ?? 0)) ? entry : prior;
+    const review = (entry.review?.at ?? -1) > (prior.review?.at ?? -1) ? entry.review : prior.review;
+    out[id] = { ...newer, ...(review && {review}) };
+  }
+  return out;
+}
+
 export function combinedHistory(local, remote, id) {
   if (!remote) return local;
   const results = {};
   const contributions = [remote.paper.results,
     ...Object.entries(remote.devices).filter(([device]) => device !== id).map(([, records]) => records),
-    deviceHistory(local, remote.paper)];
+    mergeDeviceContribution(remote.devices[id], deviceHistory(local, remote.paper))];
   for (const contribution of contributions) {
     for (const [question, entry] of Object.entries(contribution)) {
       const previous = results[question];
@@ -140,7 +155,7 @@ export async function syncHistory(settings, id, getLocal) {
     const file = await response.json();
     const raw = JSON.parse(decoder.decode(decode(file.content)));
     const snapshot = await decryptHistory(raw, settings.recoveryKey);
-    const mine = deviceHistory(getLocal(), snapshot.paper);
+    const mine = mergeDeviceContribution(snapshot.devices[id], deviceHistory(getLocal(), snapshot.paper));
     if (JSON.stringify(snapshot.devices[id] ?? {}) === JSON.stringify(mine)) return snapshot;
     snapshot.devices[id] = mine;
     const encrypted = await encryptHistory(snapshot, settings.recoveryKey);
