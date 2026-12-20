@@ -1,0 +1,478 @@
+{
+  "sections": [
+    {
+      "id": "s-target1000-context-01",
+      "collection": "ターゲット 語彙・熟語",
+      "title": "英熟語ターゲット1000（5訂版）",
+      "questions": [
+        {
+          "id": "target1000-context-09",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The editor 【looked over】 my draft before lunch.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "ざっと目を通した",
+          "explanation": "look over はひととおり見て確かめること。look up（単語・情報を調べる）とは違う。"
+        },
+        {
+          "id": "target1000-context-13",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "We can use the old printer 【for now】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "当面は／とりあえず今は",
+          "explanation": "今のところはそれで間に合うが、あとで変える可能性がある。"
+        },
+        {
+          "id": "target1000-context-14",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "From far away, I 【mistook the statue for a person】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "その像を人と見間違えた",
+          "explanation": "mistake A for B は、実際はAなのにBだと思う。ここでは像がA、人がB。"
+        },
+        {
+          "id": "target1000-context-16",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "【Watch out for】 loose gravel on the path.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "浮き砂利に気をつけて",
+          "explanation": "watch out 単独なら「危ない、気をつけて」。具体的な危険は for の後に置く。"
+        },
+        {
+          "id": "target1000-context-17",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "【All in all】, the trip was worth the effort.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "全体としては／総合的に見れば",
+          "explanation": "よい点も悪い点も合わせて判断する。in all は数を「全部で」と合計するときにも使う。"
+        },
+        {
+          "id": "target1000-context-18",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "A bus stop is 【close at hand】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "すぐ近くにある／手近にある",
+          "explanation": "手が届きそうなほど近い、という感覚。締切などが近いことにも使える。"
+        },
+        {
+          "id": "target1000-context-19",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "These two beams 【hold up】 the roof.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "支えている",
+          "explanation": "ここでは梁が屋根を下から支える。Traffic held us up. のように進行を「遅らせる」場合もある。"
+        },
+        {
+          "id": "target1000-context-20",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "A rescue team is 【standing by】 in case the weather gets worse.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "待機している／出動に備えている",
+          "explanation": "ここでは必要になったら動ける状態。stand by a friend なら「友人を支える」という別の用法。"
+        },
+        {
+          "id": "target1000-context-22",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Our washing machine 【broke down】 last night.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "故障した／動かなくなった",
+          "explanation": "機械が主語の自動詞用法。break a problem down into steps なら「問題を手順に分ける」。"
+        },
+        {
+          "id": "target1000-context-23",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I’ll 【leave the choice up to you】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "どれにするかはあなたに任せる",
+          "explanation": "任せるものが choice、決める人が you。It's up to you. は「あなた次第だ」。"
+        },
+        {
+          "id": "target1000-context-24",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The coach 【attributed the win to】 better teamwork.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "勝因を～だと考えた／勝利は～のおかげだとした",
+          "explanation": "attribute A to B は、結果Aの原因や由来をBに求める。ここでAは勝利、Bは連携の改善。"
+        },
+        {
+          "id": "target1000-context-25",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She 【likened the brain to a library】 full of unfinished books.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "脳を図書館にたとえた",
+          "explanation": "liken A to B は、似ている点を見つけてAをBにたとえること。"
+        },
+        {
+          "id": "target1000-context-30",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "For a short trip, a small bag is 【preferable to】 a suitcase.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "～より望ましい／～よりよい",
+          "explanation": "比較の相手は than ではなく to の後に置く。ここではスーツケースより小さなかばんがよい。"
+        },
+        {
+          "id": "target1000-context-32",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "A short walk might 【do you some good】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "あなたのためになる／気分や体調をよくする",
+          "explanation": "do 人 good の good は「よい効果」。some good のほか、do you no good（何の役にも立たない）も使える。"
+        },
+        {
+          "id": "target1000-context-33",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "They kept prices low 【at the expense of】 product quality.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "製品の品質を犠牲にして",
+          "explanation": "得たものは低価格、引き換えに失ったものは品質。「～の費用で」と直訳すると関係が見えにくい。"
+        },
+        {
+          "id": "target1000-context-37",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Try it 【the way I showed you】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "私が見せたやり方で／教えたとおりに",
+          "explanation": "the way の後ろが「どんなやり方か」を示す。目的地への「道」ではなく方法を表す。"
+        },
+        {
+          "id": "target1000-context-38",
+          "number": 17,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "【No wonder】 your hands are cold—you left your gloves at home.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "手が冷たいのも無理はない／どうりで手が冷たいわけだ",
+          "explanation": "手袋を忘れたという理由を知り、冷たいのも当然だと納得する表現。I wonder（～だろうか）とは違う。"
+        },
+        {
+          "id": "target1000-context-39",
+          "number": 18,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "【It wasn’t until the rain stopped that】 we left the café.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "雨がやんで初めて／雨がやむまでは出なかった",
+          "explanation": "強調されているのは出た時点。雨がやむ前には出ていない、という時間関係を押さえる。"
+        },
+        {
+          "id": "target1000-context-40",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I wrote down the address 【lest I forget it】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "住所を忘れないように／忘れるといけないので",
+          "explanation": "lest 自体に「～しないように」の意味があるため、forget の前に not は不要。やや硬い表現。"
+        },
+        {
+          "id": "target1000-context-41",
+          "number": 20,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Nina said the exam was canceled, but she was 【pulling my leg】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "私をからかっていた／冗談でだましていた",
+          "explanation": "相手にうその話を信じさせてからかうこと。実際に脚を引く意味ではない。"
+        },
+        {
+          "id": "target1000-context-42",
+          "number": 21,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I need to 【attend to】 an urgent email before I leave.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "対処する／対応する",
+          "explanation": "attend to は問題や人に注意を向けて対応すること。attend a meeting なら「会議に出席する」。"
+        },
+        {
+          "id": "target1000-context-45",
+          "number": 22,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "He tends to 【shy away from】 difficult conversations.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "避けがちだ／気後れして遠ざける",
+          "explanation": "不安や気まずさから関わることを避ける。単に物理的に立ち去ることを言うのではない。"
+        },
+        {
+          "id": "target1000-context-46",
+          "number": 23,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I sat with my uncle to 【keep him company】 while he waited.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "付き添う／一人にならないようそばにいる",
+          "explanation": "この company は「会社」でなく「人がそばにいること」。keep 人 company の順番にも注意。"
+        },
+        {
+          "id": "target1000-context-48",
+          "number": 24,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The pilot program 【paved the way for】 a citywide rollout.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "～への道を開いた／～の下地を作った",
+          "explanation": "pave は道を舗装すること。比喩では、あとに続く計画が実現しやすくなる条件を整える。"
+        }
+      ]
+    },
+    {
+      "id": "s-target1900-context-01",
+      "collection": "ターゲット 語彙・熟語",
+      "title": "英単語ターゲット1900（6訂版）",
+      "questions": [
+        {
+          "id": "target1900-context-02",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The hikers 【advanced】 slowly through the snow.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "前進した／進んだ",
+          "explanation": "ここでは人が前へ進む動詞。advance a proposal なら「提案を持ち出す」、名詞の an advance なら「進歩」など。"
+        },
+        {
+          "id": "target1900-context-08",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I 【appreciate】 your taking the time to read this.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "～をありがたく思う／～に感謝する",
+          "explanation": "感謝の対象は読んでくれたこと。appreciate the risk では「危険性を十分理解する」という意味になる。"
+        },
+        {
+          "id": "target1900-context-10",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "We had a 【brief】 chat before the train arrived.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "短い／手短な",
+          "explanation": "brief は時間や文章が短いという形容詞。briefly は「手短に／少しの間」。"
+        },
+        {
+          "id": "target1900-context-13",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Their 【mission】 was to deliver medicine to the village.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "任務／使命",
+          "explanation": "ここでは何を達成するよう任されたかを表す。単に自分が望む目標より、引き受けた役割に重心がある。"
+        },
+        {
+          "id": "target1900-context-15",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She shook hands with her 【opponent】 after the match.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "対戦相手",
+          "explanation": "oppose（反対する）と同系。試合では対戦相手、議論や政策では反対する人。"
+        },
+        {
+          "id": "target1900-context-18",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Costs continued to 【mount】 during the repairs.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "増えた／かさんだ",
+          "explanation": "費用や緊張が主語なら「増大する」。mount a horse では「馬に乗る」、mount a camera では「カメラを取り付ける」。"
+        },
+        {
+          "id": "target1900-context-22",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The city will 【implement】 the new parking rules in May.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "実施する／施行する",
+          "explanation": "規則を作るだけでなく、実際に適用する段階。plan（計画する）と区別する。"
+        },
+        {
+          "id": "target1900-context-23",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She is a 【competent】 engineer who can work independently.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "有能な／十分な能力のある",
+          "explanation": "仕事を任せられるだけの力があること。最高に優秀だとまで言う必要はない。"
+        },
+        {
+          "id": "target1900-context-24",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The fake ticket was meant to 【deceive】 buyers.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "だます／欺く",
+          "explanation": "うそを信じさせること。名詞は deception、形容詞は deceptive。"
+        },
+        {
+          "id": "target1900-context-25",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The ad tried to 【manipulate】 viewers into buying the product.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "（巧みに）操る／思いどおりに誘導する",
+          "explanation": "manipulate 人 into -ing は、人をうまく操って～させる形。機器や材料を扱う意味でも使う。"
+        },
+        {
+          "id": "target1900-context-28",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The hospital reported an 【outbreak】 of measles.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "（麻疹の）集団発生／流行の発生",
+          "explanation": "outbreak は病気や戦争などが急に始まること。動詞句 break out と結びつけて覚える。"
+        },
+        {
+          "id": "target1900-context-31",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The town 【designated】 the hall as an emergency shelter.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "指定した／定めた",
+          "explanation": "designate A as B は「AをBと指定する」。ここではホールに避難所としての役割を与えている。"
+        },
+        {
+          "id": "target1900-context-32",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "He let out a 【sigh】 of relief when he found his wallet.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "ため息／ほっとしてつく息",
+          "explanation": "a sigh of relief は安堵のため息。sign（しるし・署名する）と綴りを混同しない。"
+        },
+        {
+          "id": "target1900-context-34",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Someone 【dumped】 old tires beside the road.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "投げ捨てた／不要物を捨てた",
+          "explanation": "dump はここでは不要な物をまとめて捨てること。単に片付ける、とは違う。"
+        },
+        {
+          "id": "target1900-context-39",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She 【steered】 the boat away from the rocks.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "操縦した／進む方向を変えた",
+          "explanation": "舵を取って進路を決める動詞。物理的な進路だけでなく、steer a conversation のように話の方向を変えるのにも使う。"
+        },
+        {
+          "id": "target1900-context-41",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "We crossed the beach while the 【tide】 was low.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "潮／潮の満ち引き",
+          "explanation": "low tide は引き潮・干潮。high tide は満潮。wave（個々の波）とは別。"
+        },
+        {
+          "id": "target1900-context-44",
+          "number": 17,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I caught a 【glimpse】 of the moon between the clouds.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "ちらっと見えること／一瞬見ること",
+          "explanation": "catch a glimpse of ～で「～がちらっと見える」。長く眺める意味ではない。"
+        },
+        {
+          "id": "target1900-context-45",
+          "number": 18,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The 【glossary】 at the back explains the technical terms.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "用語集",
+          "explanation": "本の中で使った用語をまとめて説明する一覧。辞書全体や単なる索引とは違う。"
+        },
+        {
+          "id": "target1900-context-46",
+          "number": 19,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "As an 【extrovert】, Maya enjoys meeting people she doesn’t know.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "外向的な人",
+          "explanation": "extro- は「外向き」のイメージ。対義語は introvert（内向的な人）。"
+        },
+        {
+          "id": "target1900-context-47",
+          "number": 20,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The researchers 【contend】 that the policy needs to change.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "主張する／強く言う",
+          "explanation": "contend that ～ は「～と主張する」。contend with ～ は「～に対処する／～と争う」。"
+        },
+        {
+          "id": "target1900-context-49",
+          "number": 21,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Lab staff must follow a safety 【protocol】 when handling samples.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "手順／手続き上の決まり",
+          "explanation": "研究室では守るべき取り決めを指す。文脈によって外交の儀礼や通信規約という意味もある。"
+        },
+        {
+          "id": "target1900-context-50",
+          "number": 22,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Measles is highly 【contagious】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "感染しやすい／人にうつりやすい",
+          "explanation": "病気が人から人へ広がりやすいこと。a contagious laugh のように「つられて広がる」ことにも使う。"
+        }
+      ]
+    }
+  ]
+}

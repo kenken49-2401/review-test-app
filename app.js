@@ -2846,7 +2846,7 @@ async function initialize() {
       }
       if (bank.id === 'english') {
         loaded.push(...vocabularyTests, ...affixSets);
-        const additions = await Promise.all(['english-tw26-exercises.json', 'english-tw26-reading-vocab.json', 'english-context-idioms.json'].map(async file => {
+        const additions = await Promise.all(['english-tw26-exercises.json', 'english-tw26-reading-vocab.json', 'english-context-idioms.json', 'english-target-context.json'].map(async file => {
           try {
             const response = await fetch('./' + file + '?v=2');
             if (!response.ok) return [];
