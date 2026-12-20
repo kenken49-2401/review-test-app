@@ -1,0 +1,171 @@
+{
+  "sections": [
+    {
+      "id": "s-english-todai-december-review",
+      "collection": "復習",
+      "title": "東大必勝12月",
+      "questions": [
+        {
+          "id": "todai-dec-review-as-put-it",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "【As our coach put it】, “A slow start isn’t a bad start.”",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "コーチの言葉を借りれば／コーチの言い方では",
+          "explanation": "as 人 puts it（過去なら put it）は「人の言い方を借りれば」。続く発言の出どころを示す。"
+        },
+        {
+          "id": "todai-dec-review-cut-corners",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Don’t 【cut corners】 when you check the figures.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "手を抜く／必要な手順を端折る",
+          "explanation": "曲がり角を斜めに進んで近道するイメージ。単に効率化するのではなく、必要な手順を省くという批判的な言い方。"
+        },
+        {
+          "id": "todai-dec-review-work-up-into",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She 【worked the sketch up into a poster】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "下絵に手を加えてポスターに仕上げた",
+          "explanation": "work A up into B は、元のAを練り上げてBにする形。AとBの順番に注意。"
+        },
+        {
+          "id": "todai-dec-review-arguably",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "This is 【arguably】 the simplest solution.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "最も簡単な解決策だと言ってよい／そう考える十分な理由がある",
+          "explanation": "argue（根拠を挙げて論じる）から。「そう言っても筋が通る」という含みで、almost certainly（ほぼ間違いなく）ほど断定しない。"
+        },
+        {
+          "id": "todai-dec-review-fall-short-of",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The donations 【fell short of】 our goal.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "寄付金が目標額に届かなかった／目標に及ばなかった",
+          "explanation": "原形は fall short of。基準や必要量に達しないこと。後ろに名詞や動名詞を取れる。"
+        },
+        {
+          "id": "todai-dec-review-ubiquitous",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "QR codes are now 【ubiquitous】 on restaurant menus.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "どこにでもある／至る所で見かける",
+          "explanation": "広い範囲で当たり前のように見かけること。関連語 ubiquity は「至る所にあること」。"
+        },
+        {
+          "id": "todai-dec-review-subsequent",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The first trial failed, but 【subsequent】 trials went well.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "その後の／後に続く",
+          "explanation": "subsequent は基準となる出来事より後。previous（前の）と対比。subsequently は「その後」。"
+        },
+        {
+          "id": "todai-dec-review-menstruate",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Not everyone who 【menstruates】 has a regular cycle.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "月経がある／生理がある",
+          "explanation": "menstruate は動詞。名詞なら menstruation（月経）。"
+        },
+        {
+          "id": "todai-dec-review-curvy",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The portrait shows a 【curvy】 woman in a red dress.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "体の曲線がはっきりした／曲線美のある",
+          "explanation": "curve（曲線）＋ -y（～の特徴がある）。体型だけでなく、道などが曲がりくねっていることにも使える。"
+        },
+        {
+          "id": "todai-dec-review-petite",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "This coat is made for 【petite】 adults.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "小柄な／背丈が小さめの",
+          "explanation": "人の背丈について使い、衣服では小柄な人向けのサイズを指す。必ずしも「やせている」意味ではない。"
+        },
+        {
+          "id": "todai-dec-review-avenue",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Let’s explore another 【avenue】 for funding the project.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "手段／方法",
+          "explanation": "avenue は文字どおりには通り・大通り。比喩では目標に向かう一つの道筋。"
+        },
+        {
+          "id": "todai-dec-review-give-oneself-up",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The suspect 【gave himself up】 to the police.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "警察に自首した／自ら出頭した",
+          "explanation": "give oneself up (to the police) は自分の身を警察に引き渡すこと。主語に合わせて himself / herself / themselves などに変わる。"
+        },
+        {
+          "id": "todai-dec-review-publicity",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The award brought the little museum a lot of 【publicity】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "広く知られること／世間の注目や報道",
+          "explanation": "public（公の・一般の人々）と同系。宣伝だけでなく、新聞などで広く取り上げられることも含む。"
+        },
+        {
+          "id": "todai-dec-review-otherwise",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "You say the two reports agree, but the facts 【are otherwise】.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "実際はそうではない／事実はそれと異なる",
+          "explanation": "be otherwise では be の後ろで状態を表し、「事情が（述べたとおりではなく）異なる」。接続的な「さもないと」とは別。"
+        },
+        {
+          "id": "todai-dec-review-jaunty",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She whistled a 【jaunty】 tune on her way home.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "陽気な／軽快な",
+          "explanation": "曲・話し方・足取りなどが元気で弾んだ感じ。upbeat（明るく元気な）に近い。"
+        },
+        {
+          "id": "todai-dec-review-for-a-laugh",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "We made a fake award 【for a laugh】 and gave it to our friend.",
+          "instruction": "【　】の語句は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "面白半分で／冗談で",
+          "explanation": "for fun に近く、大まじめではなく笑いを狙ってしたこと。laugh at ～（～を笑う）とは別の形。"
+        }
+      ]
+    }
+  ]
+}

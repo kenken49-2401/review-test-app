@@ -2777,6 +2777,14 @@ function route(moveFocus) {
   else if (page === 'structure') showStructures(moveFocus);
   else if (page === 'stats' || page === 'stats-rounds') showStats(moveFocus);
   else if (page.startsWith('round/')) void showArchivedRound(page, moveFocus);
+  else if (page === 'english-review-todai-december') {
+    activeSubject = 'english';
+    sections = sectionsBySubject.get(activeSubject);
+    const section = sections?.find(entry => entry.id === 's-english-todai-december-review');
+    window.history.replaceState(window.history.state, '', '#home');
+    showHome(moveFocus);
+    if (section) openSection(section);
+  }
   else if (page === 'quiz' && session) showQuiz(moveFocus);
   else showHome(moveFocus);
 }
@@ -2846,7 +2854,7 @@ async function initialize() {
       }
       if (bank.id === 'english') {
         loaded.push(...vocabularyTests, ...affixSets);
-        const additions = await Promise.all(['english-tw26-exercises.json', 'english-tw26-reading-vocab.json', 'english-context-idioms.json', 'english-target-context.json'].map(async file => {
+        const additions = await Promise.all(['english-tw26-exercises.json', 'english-tw26-reading-vocab.json', 'english-context-idioms.json', 'english-target-context.json', 'english-todai-december-review.json'].map(async file => {
           try {
             const response = await fetch('./' + file + '?v=2');
             if (!response.ok) return [];
