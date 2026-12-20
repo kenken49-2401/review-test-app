@@ -1,0 +1,171 @@
+{
+  "sections": [
+    {
+      "id": "s-context-idioms-01",
+      "collection": "英熟語・イディオム",
+      "title": "文脈で意味をつかむ",
+      "questions": [
+        {
+          "id": "ctx-idiom-strength",
+          "number": 1,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She got the job 【on the strength of】 her portfolio.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "作品集が評価されて／作品集の出来を根拠に",
+          "explanation": "採用の決め手になった材料が作品集。目的（作品集のために）ではなく、判断の根拠を表す。"
+        },
+        {
+          "id": "ctx-idiom-put-off",
+          "number": 2,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The extra cost 【put me off buying】 the camera.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "（私の）カメラを買う気をそいだ",
+          "explanation": "put 人 off -ing では「人」がやる気をなくす。put off buying the camera のように人が入らなければ「購入を延期する」とも読める。"
+        },
+        {
+          "id": "ctx-idiom-granted",
+          "number": 3,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I 【took it for granted】 that he would agree.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "彼が賛成するのを当然だと思っていた",
+          "explanation": "it の中身を後ろの that 節が示す。「ありがたく思う」のではなく、疑わず当然視すること。"
+        },
+        {
+          "id": "ctx-idiom-make-out",
+          "number": 4,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "I can't 【make out】 what he's saying over the noise.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "（何と言っているのか）聞き取る",
+          "explanation": "雑音の中からことばを判別する場面。can't を含めると「聞き取れない」。霧の中の姿なら「見分ける」と訳せる。"
+        },
+        {
+          "id": "ctx-idiom-brush-off",
+          "number": 5,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "He 【brushed off】 my concerns and changed the subject.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "私の懸念をまともに取り合わなかった／軽くあしらった",
+          "explanation": "服のほこりをさっと払うように、心配を重要でないものとして退けた。話題を変えたことが手がかり。"
+        },
+        {
+          "id": "ctx-idiom-allow-for",
+          "number": 6,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The estimate 【allows for】 delays caused by snow.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "雪による遅れを見込んでいる／考慮に入れている",
+          "explanation": "見積もりに遅れが織り込まれている。allow A to do（Aに～を許す）とは違う。"
+        },
+        {
+          "id": "ctx-idiom-come-by",
+          "number": 7,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Clean drinking water was 【hard to come by】 after the storm.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "手に入りにくかった",
+          "explanation": "come by ＋ 物 は「手に入れる」。誰かが立ち寄った話ではなく、飲み水の入手しやすさを述べている。"
+        },
+        {
+          "id": "ctx-idiom-come-down",
+          "number": 8,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "In the end, our choice 【came down to】 cost.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "結局は費用で決まった／決め手は費用だった",
+          "explanation": "複数の要因を考えた末、最後に残った判断基準が cost。価格が下がったという意味ではない。"
+        },
+        {
+          "id": "ctx-idiom-bring-out",
+          "number": 9,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The new lighting 【brings out】 the blue in the painting.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "絵の青を際立たせる／引き立てる",
+          "explanation": "色は元から絵の中にある。照明によって、もとの特徴がいっそう目に見えるようになる。"
+        },
+        {
+          "id": "ctx-idiom-pass-up",
+          "number": 10,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "She couldn't afford to 【pass up】 the chance to study abroad.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "留学の機会を見送る／逃す",
+          "explanation": "pass up は、目の前の機会をあえて取らないこと。couldn't afford to まで含めると「逃すわけにはいかなかった」。"
+        },
+        {
+          "id": "ctx-idiom-at-odds",
+          "number": 11,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "Her account is 【at odds with】 the video evidence.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "映像の証拠と食い違っている／矛盾する",
+          "explanation": "証言と映像を比べているので、人同士が不仲なのではなく、内容が両立しないという意味。"
+        },
+        {
+          "id": "ctx-idiom-wear-off",
+          "number": 12,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "By lunchtime, the effect of the painkiller had 【worn off】.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "薬の効果が薄れて切れていた",
+          "explanation": "すり減るように作用が時間とともに消える。薬を使い切ったわけではない。"
+        },
+        {
+          "id": "ctx-idiom-make-for",
+          "number": 13,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The clear diagrams 【make for】 easier reading.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "より読みやすくしている／読みやすさにつながる",
+          "explanation": "図が原因、読みやすさが結果。make for the exit（出口に向かう）のような移動ではない。"
+        },
+        {
+          "id": "ctx-idiom-rule-out",
+          "number": 14,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "A normal result does not 【rule out】 an infection.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "感染の可能性を否定する／除外する",
+          "explanation": "対象は感染という可能性。does not まで含めると「正常な結果でも感染は否定できない」となる。"
+        },
+        {
+          "id": "ctx-idiom-live-up",
+          "number": 15,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "The play didn't 【live up to】 the glowing reviews.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "絶賛された前評判に見合う／応える",
+          "explanation": "評判が作った期待が基準。didn't を含めれば、舞台は評判ほどよくなかったということ。"
+        },
+        {
+          "id": "ctx-idiom-go-through",
+          "number": 16,
+          "kind": "translation",
+          "language": "en",
+          "prompt": "They 【went through with】 the outdoor concert despite the rain.",
+          "instruction": "【　】の表現は、この文でどういう意味？ 日本語で答えよう。言い換えも可。",
+          "sampleAnswer": "雨でも予定どおり野外公演を実行した／決行した",
+          "explanation": "through with の後ろは、迷いながらも実行した計画。go through the notes（ノートに目を通す）とは区別する。"
+        }
+      ]
+    }
+  ]
+}
