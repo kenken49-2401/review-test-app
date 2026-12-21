@@ -6,10 +6,10 @@ import {refineSeikeiTopics,rehomePublicPrinciples,publicPrinciplesCollection} fr
 import {publicReferenceNavigation,publicReferenceCollection,publicWorkbookReview} from './public-reference-book.mjs?v=1';
 import {splitIndependentStatements} from './seikei-independent-statements.mjs?v=5';
 import {applyLawReview} from './seikei-law-review.mjs?v=3';
-import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=6';
+import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.mjs?v=7';
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=3';
 import {choiceDisplayOrder} from './choice-display-order.mjs?v=1';
-import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=9';
+import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=10';
 import { saveRound, saveRoundIfMissing, listRounds, readRound } from './round-archive.mjs?v=2';
 import { syncRounds } from './round-sync.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';

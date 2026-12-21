@@ -27,6 +27,13 @@ export function renderChoiceMaterial(cp,q) {
   if(diagram){
     const figure=el('figure');figure.className='seikei-source-figure';figure.style.cssText='margin:0;min-width:0';
     const caption=el('figcaption',diagram.caption);caption.style.cssText='white-space:pre-line;margin:0 0 .65rem;line-height:1.6';figure.append(caption);
+    if(q?.graphGuide?.terms?.length){
+      const guide=el('section');guide.className='seikei-graph-candidates';
+      guide.style.cssText='margin:0 0 .7rem;line-height:1.5';
+      const ul=el('ul');ul.style.cssText='margin:.2rem 0;padding-inline-start:1.5rem';
+      for(const term of q.graphGuide.terms)ul.append(el('li',term));
+      guide.append(el('strong',q.graphGuide.labels+'の候補（順不同）'),ul);figure.append(guide);
+    }
     const [x1,y1,x2,y2]=diagram.box,dx=x2-x1,dy=y2-y1,[w,h]=diagram.size;
     const frame=el('div');frame.style.cssText='position:relative;overflow:hidden;background:#fff;border-radius:6px;width:100%;max-width:760px;aspect-ratio:'+(w*dx)+' / '+(h*dy);
     const img=el('img');img.src=new URL('./'+diagram.path,import.meta.url).href;img.alt='原題の図・グラフ（軸・凡例を含む）';img.style.cssText='position:absolute;display:block;max-width:none;height:auto;width:'+(10000/dx)+'%;left:'+(-100*x1/dx)+'%;top:'+(-100*y1/dy)+'%;';img.decoding='async';
