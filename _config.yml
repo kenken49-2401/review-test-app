@@ -1,0 +1,20 @@
+# The old Pages site only publishes the link to the protected quiz. The
+# development index, original questions, scripts and scans stay out of Pages.
+# Keep the repo private as well. This file only controls the Pages artifact.
+exclude:
+  - index.html
+  - "*.css"
+  - "*.js"
+  - "*.json"
+  - "*.md"
+  - "*.mjs"
+  - "*.svg"
+  - "*.webp"
+  - docs
+  - exam-booklets
+  - math-explanations
+  - question-diagrams
+  - question-pages
+  - tests
+  - tools
+  - workbook-dec04
