@@ -66,6 +66,10 @@ const flat=sections=>sections.flatMap(s=>s.questions);
 const oldWorkbook=flat(priorBank),freshWorkbook=flat(newBank);
 const previousIds=['s-workbook-261204-theme-20-q11','s-workbook-261204-theme-35-q6','s-workbook-261204-theme-47-q2'];
 const corrections={
+ 's-workbook-261204-theme-37-q11':['中金利が上昇し、出し量','基準割引率および基準貸付利率','借入需要は減る'],
+ 's-workbook-261204-theme-50-q5':['東西ベルりン','1961年にベルリンの壁','直接戦闘には至らず'],
+ 's-workbook-261204-theme-51-q3':['連帯」が自由選挙で勝利','自由に争えた議席','下院全体で自由選挙を行ったわけではない'],
+ 's-workbook-261204-theme-27-q8':['90年代に派閥はすべて解散','1990年代のうちに自民党の派閥','2024年にも自民党は'],
  's-workbook-261204-theme-35-q3':['超過しが一致','価格が均衡価格まで上昇','この状態は超過供給'],
  's-workbook-261204-theme-36-q10':['飛んで部経済','収穫が増えるのは外部経済','第三者に便益'],
  's-workbook-261204-theme-39-q7':['「渡り」','「貸し渋り」','融資を控える'],

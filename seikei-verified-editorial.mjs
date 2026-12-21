@@ -77,6 +77,30 @@ const laterTranscriptions={
    '日本では1994年に65歳以上の人口割合が14％を超え、「高齢化社会」に入った。正か誤か。',
    '×\nこの教材の区分では、65歳以上が7％を超えた段階を「高齢化社会」、14％を超えた段階を「高齢社会」という。1994年は14.1％なので、正しくは高齢社会。日本は1970年に7.1％に達していた。'],
 };
+// The four exact printed answers were verified against workbook-dec04.
+// Third-party primary references authorize the date/context qualifications:
+// BoJ: https://www.boj.or.jp/about/education/oshiete/seisaku/b38.htm
+// Berlin: https://history.state.gov/milestones/1953-1960/berlin-crises
+// Poland: https://archiwa.gov.pl/wp-content/uploads/2022/03/Na_drodze_do_wolnosci_katalog_wystawy.pdf#page=191
+// LDP: https://www.jimin.jp/news/information/207435.html
+const lastWorkbookCorrections={
+ 's-workbook-261204-theme-37-q11':[48,2,1,
+   '中金利が上昇し、出し量が増大することが期待できる。正か誤か。','×\n量が増大すること',
+   '日銀が基準割引率および基準貸付利率を引き上げると、市中金利が上昇し、貸出量が増えると期待できる。正か誤か。',
+   '×\n一般に、市中金利が上がると企業や家計の利払い負担が重くなり、他の条件が同じなら借入需要は減る。「貸出量が増える」が逆。なお、1994年に金利自由化が完了したため、旧公定歩合と各市中金利が機械的に連動するわけではない。'],
+ 's-workbook-261204-theme-50-q5':[64,1,1,
+   '1960年代に、ベルリンの壁が構築されたことを発端として、東西ベルりンにおいて米ソ両軍による直接的な軍事街突が発生した。正か誤か。','×\n冷戦期に米ソの直接的な軍事衝突はなかった。',
+   '1961年にベルリンの壁が築かれた後、米ソ両軍がベルリンで直接戦闘を行った。正か誤か。',
+   '×\n米ソ両軍はベルリンで対峙したが、直接戦闘には至らず双方が引いた。軍同士が向き合う「対峙」と、実際に戦う「交戦」は異なる。'],
+ 's-workbook-261204-theme-51-q3':[65,2,0,
+   '1989年にポーランドで、自主管理労組「連帯」が自由選挙で勝利したことで、非共産勢力主導の政権が成立し、東欧の民主化が進んだ。正か誤か。','○\n1989年にポーランドで共産党政権が崩壊し，それを機に東欧の民主化が拡大していった。',
+   '1989年のポーランドで、自主管理労組「連帯」が自由に争えた議席で圧勝し、非共産勢力が主導する政権が成立した。正か誤か。',
+   '○\n円卓会議の合意では、上院全議席と下院議席の35％が自由に争える枠だった。「連帯」側は上院100議席中99、下院の自由競争枠161議席すべてを得た。この支持を足場に非共産勢力が政権を主導したが、下院全体で自由選挙を行ったわけではない。'],
+ 's-workbook-261204-theme-27-q8':[34,4,1,
+   '1994年の選挙制度改革により、小選挙区制が導入されたため、自由民主党内の派閥の影響力が失われ、90年代に派閥はすべて解散した。正か誤か。','×\n派閥はまだ存在している。ただし、派閥の政治資金問題を背景に，2024年に入って自由民主党内で派閥解消の動きが起こった。',
+   '1994年に衆議院の選挙制度に小選挙区制が導入され、1990年代のうちに自民党の派閥はすべて解散した。正か誤か。',
+   '×\n選挙制度の変更と党内の派閥の解散は別。2024年にも自民党は派閥の政治資金問題を受けて党内集団のあり方を見直した。この事実だけでも「1990年代にすべて解散した」とは言えない。'],
+};
 // Only these current booklet supplements were independently matched to the
 // exact existing page, answer, original explanation and numbered choices.
 export const bookletCorrections={
@@ -119,6 +143,11 @@ export function isVerifiedObsoleteBooklet(q){
 export function applyVerifiedWorkbookTranscription(sections){
   return sections.map(section=>({...section,questions:section.questions.map(q=>{
     const w=q.workbook;
+    const lastEdit=lastWorkbookCorrections[q.id];
+    if(lastEdit){
+      const [page,index,answer,before,oldAnswerText,prompt,answerText]=lastEdit;
+      if(w?.page===page&&w.index===index&&q.answer===answer&&q.prompt===before&&w.answerText===oldAnswerText)return {...q,prompt,workbook:{...w,answerText}};
+    }
     const edit=laterTranscriptions[q.id];
     if(edit){
       const [page,index,answer,before,prompt,answerText]=edit;
