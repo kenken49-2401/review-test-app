@@ -1,3 +1,4 @@
+import {indexContrast} from './seikei-index-contrasts.mjs?v=1';
 // Optional, post-answer teaching text. These keys do not identify attempts or grade answers.
 export function statementKey(q) {
   const fields=[q.prompt??null,q.answer??null,q.choices??null,q.sampleAnswer??null,q.choicePractice?.context??q.context??''];
@@ -7,12 +8,15 @@ export function statementKey(q) {
   return (h>>>0).toString(16).padStart(8,'0');
 }
 export function principleFor(pack,q){
-  if(pack?.version!==1||!q||!Object.hasOwn(pack.items??{},q.id))return null;
-  const text=pack.items[q.id]?.[statementKey(q)];
-  return typeof text==='string'&&text.trim()?text:null;
+  const text=pack?.version===1&&q&&Object.hasOwn(pack.items??{},q.id)?pack.items[q.id]?.[statementKey(q)]:null;
+  const principle=typeof text==='string'?text.trim():'';
+  const contrast=indexContrast(q);
+  return [principle,contrast?'あわせて区別：'+contrast:''].filter(Boolean).join('\n\n')||null;
 }
 export function appendPrinciple(target,text,el){
   if(!text)return;
   const box=el('section',null,'seikei-principle');
-  box.append(el('h3','なぜそうなる？'),el('p',text));target.append(box);target.hidden=false;
+  box.append(el('h3','なぜそうなる？'));
+  for(const paragraph of text.split('\n\n'))box.append(el('p',paragraph));
+  target.append(box);target.hidden=false;
 }
