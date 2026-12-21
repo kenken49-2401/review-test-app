@@ -3024,7 +3024,7 @@ async function initialize() {
         }
       }
       if (bank.choicePracticeUrl) {
-        try { const r=await fetch('./seikei-principles.json?v=3');if(r.ok)seikeiPrinciples=await r.json(); } catch { /* Offline or old deploy: keep the original explanations. */ }
+        try { const r=await fetch('./seikei-principles.json?v=4');if(r.ok)seikeiPrinciples=await r.json(); } catch { /* Offline or old deploy: keep the original explanations. */ }
         try {
           const result = await fetch('./politics-economics-dec18-check.json?v=1');
           if (result.ok) {

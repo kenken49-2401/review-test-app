@@ -46,3 +46,19 @@ test('invisible characters are removed; source/log fragments are held out',()=>{
  assert.equal(principleFor(write('UN\u200bCED').pack,q),'UNCED');
  assert.deepEqual(write('理由。 https://example.org/a').pack.items,{});
 });
+
+test('alternate-only publication requires opt in, exact two keys and independently certified current base explanation',()=>{
+ const base={id:'example',prompt:'本文',explanation:'根拠つきの既存本文。',answer:0},alt={...base,prompt:'別の命題',answer:1};
+ const catalog=new Map([[base.id,{q:base,alt,changedBase:true,changedAlt:true}]]);
+ const row={id:base.id,status:'add',base:null,alt:'反転で決め手になる理由。',baseKey:statementKey(base),altKey:statementKey(alt),
+  baseIndependentlyCertified:true,baseCertificationText:base.explanation,note:'既存説明が判断理由を直接説明していることを確認。'};
+ const options={allowCertifiedAlternateOnly:true};
+ assert.equal(compile([row],catalog).report.missingAlt.length,1);
+ const {pack}=compile([row],catalog,options);
+ assert.equal(principleFor(pack,base),null);
+ assert.equal(principleFor(pack,alt),row.alt);
+ for(const tweak of [{baseKey:'stale'},{altKey:'stale'},{baseIndependentlyCertified:false},{note:''},{baseCertificationText:'前回の解説'}]){
+   assert.equal(compile([{...row,...tweak}],catalog,options).report.publishedForms,0);
+ }
+ assert.equal(compile([{...row,status:'verify'}],catalog,options).report.publishedForms,0);
+});
