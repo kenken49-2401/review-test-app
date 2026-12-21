@@ -25,6 +25,14 @@ export const alternateCorrections = Object.freeze({
     prompt:'制定された規則に基づき、役職に与えられた権限を正当だと認めて従うのは、伝統的支配である。',
     explanation:'正しくは合法的支配。従う理由が規則に従って与えられた権限だから。伝統的支配では、昔から続くしきたりそのものに正当性を認める。',
   },
+  // Original graph: exam-booklets/2011-main/20.webp, printed p.94.
+  's-center-seikei-2011-main-q27-tf-3': {
+    before:'図によると、売上の小さい方から80％までの製造業の企業が、全体の約90％の売上を占める。',
+    fingerprint:'a0c978bf',answer:1,
+    prompt:'製造業全体で、資本金の小さい方から数えて80％の企業が、売上高全体の約90％を占める。',
+    explanation:'横軸は売上順ではなく、資本金の小さい企業から数えた累積企業数の割合。横の80％から製造業全体の点線をたどって縦の累積売上高を読むと約10％。約90％を占めるのは、残りの資本金が大きい側の約20％。',
+    afterOriginal:'横軸は資本金の小さい順に並べたときの累積企業数の割合。横80％から製造業全体の点線まで進み、縦軸の累積売上高割合を読むと約10％。企業数の割合と売上高の割合は別。',
+  },
   // Primary records: history.state.gov/historicaldocuments/frus1955-57v24/d29
   's-center-seikei-2010-main-q11-tf-3': {
     before:'ソ連のゴルバチョフは、米国との対立の中で平和共存を掲げた。',
@@ -46,7 +54,7 @@ export function applyVerifiedEditorialAlternates(sections){
   return sections.map(s=>({...s,questions:s.questions.map(q=>{
     const r=alternateCorrections[q.id],v=q.choiceVariant;
     if(!r||!v||v.base!==r.fingerprint||v.prompt!==r.before||v.answer!==r.answer||q.answer!==1-r.answer)return q;
-    return {...q,choiceVariant:{...v,prompt:r.prompt,explanation:r.explanation,...(r.context?{context:r.context}:{})}};
+    return {...q,...(r.afterOriginal?{explanation:q.explanation+'\n\n'+r.afterOriginal}:{}),choiceVariant:{...v,prompt:r.prompt,explanation:r.explanation,...(r.context?{context:r.context}:{})}};
   })}));
 }
 
@@ -69,6 +77,43 @@ const laterTranscriptions={
    '日本では1994年に65歳以上の人口割合が14％を超え、「高齢化社会」に入った。正か誤か。',
    '×\nこの教材の区分では、65歳以上が7％を超えた段階を「高齢化社会」、14％を超えた段階を「高齢社会」という。1994年は14.1％なので、正しくは高齢社会。日本は1970年に7.1％に達していた。'],
 };
+// Only these current booklet supplements were independently matched to the
+// exact existing page, answer, original explanation and numbered choices.
+export const bookletCorrections={
+ 's-center-seikei-2019-main-q14':['2019-main',10,2,4,'預金創造は本源的預金を準備率で割った額が上限となり、元本源的預金を含めて計算する。',
+   '③の8,000万円。各銀行が預金の20％を準備に回して残りを貸し、貸出額が全額次の銀行に預けられるという設定。新たに増える預金は1,600万円＋1,280万円＋…＝1,600万円÷（1−0.8）＝8,000万円。最初の2,000万円まで含めた預金残高の合計1億円とは区別する。'],
+ 's-center-seikei-2019-main-q18':['2019-main',13,0,6,'PKO参加は1992年、パリ協定は2015年、G20首脳会議初開催は2008年の順。',
+   '①のア→イ→ウ。冷戦後の1992年に自衛隊が初の国連PKO参加でカンボジアへ派遣され、2008年の世界金融危機を受けてG20首脳会議が初開催された。パリ協定がCOP21で採択されたのは2015年。採択と2016年の発効は別。'],
+ 's-center-seikei-2019-main-q34':['2019-main',26,2,4,'ラムサール条約は湿地の保全・賢明な利用を扱い、渡り鳥保護を目的とする条約ではない。',
+   '誤りは③。水鳥などの生息地となる湿地の保全・賢明な利用を扱うのはラムサール条約。バーゼル条約は有害廃棄物の国境を越える移動と処分を規制する。守る対象が湿地なのか、廃棄物の移動・処分を管理するのかで見分ける。'],
+ 's-center-seikei-2010-main-q25':['2010-main',19,0,6,'企業が家計へ賃金を払い、政府が家計へ社会保障・補助金を出し、政府が企業から財・サービスを購入する関係を図に当てはめる。',
+   '①（A＝ア、B＝イ、C＝ウ）。企業からXに向かうAは賃金・地代など、生産要素の対価なのでXは家計。残るYは政府。Bは政府から家計へ向かう社会保障給付などで、Cは政府から企業に向かう補助金や調達代金。「誰が誰に渡すか」で振り分ける。'],
+ 's-center-seikei-2020-main-q23':['2020-main',21,1,4,'表の構成比を年次・国別に比較し、米国の資金調達で株式等の比率が高まった変化を確認。',
+   '②。企業が銀行を仲介して借りる資金調達は間接金融。表では米国の銀行等借入が1999年末の12.1％から2017年3月末の6.2％に下がった。株式・出資金は資金の出し手が企業に直接出資する形であり、米国ではこちらの比率も66.6％から56.5％に下がった。'],
+ 's-center-seikei-2010-main-q13':['2010-main',11,2,4,'日本の国連復帰（1956年）当時に合う記述を選ぶ。NPTは1968年採択、UNDPは開発支援機関、変動相場制の追認は1976年のキングストン体制である。',
+   '③。核兵器廃絶を科学者らが訴えたのはパグウォッシュ会議。1957年に初会合を開いた。設問の下線は戦後の国際政治の舞台を指し、日本の国連加盟と同じ1956年の出来事に限っていない。UNDPは開発支援の組織で、ブレトンウッズ体制では固定相場が基本だった。'],
+};
+export function applyVerifiedBookletExplanations(sections){
+ return sections.map(section=>({...section,questions:section.questions.map(q=>{
+  const edit=bookletCorrections[q.id];if(!edit)return q;
+  const [book,page,answer,choiceCount,before,summary]=edit;
+  if(q.booklet?.id!==book||q.booklet?.page!==page||q.answer!==answer||q.answerNote?.summary!==before||
+     q.choices?.join('')!=='①②③④⑤⑥⑦⑧⑨')return q;
+  return {...q,choices:q.choices.slice(0,choiceCount),answerNote:{...q.answerNote,summary}};
+ })}));
+}
+
+// No valid unique answer under today's eligibility rules. The exact old
+// questions and all history stay accessible, but not eligible for new practice.
+export const verifiedObsoleteBooklets={
+ 's-center-seikei-2012-main-q37':['2012-main',28,1],
+ 's-center-seikei-2020-follow-q15':['2020-follow',10,0],
+};
+export function isVerifiedObsoleteBooklet(q){
+ const edit=verifiedObsoleteBooklets[q.id];
+ return !!(edit&&q.booklet?.id===edit[0]&&q.booklet.page===edit[1]&&q.answer===edit[2]);
+}
+
 // Matched visually to the corresponding workbook-dec04 prompt and answer images.
 // Amend only our previously inaccurate transcription, never the source assets.
 export function applyVerifiedWorkbookTranscription(sections){

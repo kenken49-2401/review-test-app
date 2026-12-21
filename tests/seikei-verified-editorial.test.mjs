@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
-import {applyVerifiedEditorialAlternates,alternateCorrections,applyVerifiedWorkbookTranscription,upgradePendingEditorialPicks} from '../seikei-verified-editorial.mjs';
+import {applyVerifiedEditorialAlternates,alternateCorrections,applyVerifiedWorkbookTranscription,applyVerifiedBookletExplanations,bookletCorrections,isVerifiedObsoleteBooklet,upgradePendingEditorialPicks} from '../seikei-verified-editorial.mjs';
 const dir=process.argv[2]??new URL('..',import.meta.url).pathname;
 const from=async p=>import(pathToFileURL(resolve(dir,p)).href);
 const load=f=>JSON.parse(fs.readFileSync(resolve(dir,f),'utf8'));
@@ -26,7 +26,8 @@ for(const [id,before] of old){
  if(!patch){assert.deepEqual(after,before);continue;}
  const {choiceVariant,...base}=after;
  const {choiceVariant:oldAlt,...oldBase}=before;
- assert.deepEqual(base,oldBase);
+ if(patch.afterOriginal){assert.equal(base.explanation,oldBase.explanation+"\n\n"+patch.afterOriginal);assert.deepEqual({...base,explanation:oldBase.explanation},oldBase);}
+ else assert.deepEqual(base,oldBase);
  assert.equal(choiceVariant.answer,oldAlt.answer);
  assert.equal(choiceVariant.base,oldAlt.base);
  assert.equal(oldAlt.prompt,patch.before);
@@ -35,7 +36,7 @@ for(const [id,before] of old){
  const display=seikeiDisplayedQuestion(choosePractice(after,true));
  assert.equal(display.statement,patch.prompt);
  assert.equal(display.trueFalse,true);
- assert.ok(display.context.includes(id.includes('2020')?'ウェーバー':id.includes('2018')?'エ10／50／40':'国際政治'));
+ assert.ok(display.context.includes(id.includes('2020')?'ウェーバー':id.includes('2018')?'エ10／50／40':id.includes('q27')?'資本金':'国際政治'));
  if(id.includes('2020')){
   const concept={'1':'伝統的支配','3':'カリスマ的支配','4':'合法的支配'}[id.at(-1)];
   assert.ok(patch.explanation.startsWith('正しくは'+concept));
@@ -53,7 +54,7 @@ for(const [id,before] of old){
  assert.equal(choosePractice(replay,true).prompt,stored[1]);
  matches[id]={answer:choiceVariant.answer,display};
 }
-assert.equal(Object.keys(matches).length,5);
+assert.equal(Object.keys(matches).length,6);
 const changedGuard=applyVerifiedEditorialAlternates([{questions:[{
  ...old.get(Object.keys(alternateCorrections)[0]),
  choiceVariant:{...old.get(Object.keys(alternateCorrections)[0]).choiceVariant, base:'not-it'},
@@ -104,3 +105,17 @@ assert.deepEqual(migrated.outcomes,d.outcomes);
 assert.equal(upgradePendingEditorialPicks({...d,endedAt:1},fresh).picks,d.picks);
 
 assert.deepEqual(upgradePendingEditorialPicks({picks:[[id,before]],pos:0},fresh).picks,[[id,alternateCorrections[id].prompt]]);
+
+const bookBefore=flat(priorBank),bookAfter=flat(applyVerifiedBookletExplanations(priorBank)),fixedBooks=[];
+for(const [i,q] of bookAfter.entries()){
+ const prior=bookBefore[i];
+ assert.equal(prior.id,q.id);assert.equal(prior.answer,q.answer);
+ if(prior===q)continue;
+ fixedBooks.push(q.id);
+ const [book,page,answer,choiceCount,oldSummary,summary]=bookletCorrections[q.id];
+ assert.equal(prior.answerNote.summary,oldSummary);assert.equal(q.answerNote.summary,summary);
+ assert.deepEqual(q.booklet,{...prior.booklet,id:book,page});assert.equal(q.choices.length,choiceCount);
+ assert.deepEqual({...q,choices:prior.choices,answerNote:{...q.answerNote,summary:oldSummary}},prior);
+}
+assert.deepEqual(fixedBooks.sort(),Object.keys(bookletCorrections).sort());
+assert.deepEqual(bookBefore.filter(isVerifiedObsoleteBooklet).map(q=>q.id).sort(),['s-center-seikei-2012-main-q37','s-center-seikei-2020-follow-q15']);

@@ -1,4 +1,4 @@
-import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription} from '../seikei-verified-editorial.mjs';
+import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,applyVerifiedBookletExplanations,isVerifiedObsoleteBooklet} from '../seikei-verified-editorial.mjs';
 // node tools/build-seikei-principles.mjs [--inventory=PATH] [--report=PATH] [--out=PATH] [--previous=PATH] [--allow-certified-alternate-only] review*.jsonl
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -16,8 +16,8 @@ export function activeCatalog(){
   const rawById=new Map(raw.flatMap(s=>s.questions.map(q=>[q.id,q])));
   const prepared=prepareChoiceSections(raw,variants,bank('politics-economics-review-refs'));
   const choice=mergePractice(refineSeikeiTopics(splitIndependentStatements(applyVerifiedEditorialAlternates(applyLawReview(prepared)))));
-  const sections=[...applyVerifiedWorkbookTranscription(source.sections).filter(s=>s.collection!=='12月4日 写真教材'),...extra.sections,...check.sections,...choice];
-  return new Map(rehomePublicPrinciples(sections,[]).politics.flatMap(s=>s.questions.map(q=>{
+  const sections=[...applyVerifiedBookletExplanations(applyVerifiedWorkbookTranscription(source.sections)).filter(s=>s.collection!=='12月4日 写真教材'),...extra.sections,...check.sections,...choice];
+  return new Map(rehomePublicPrinciples(sections,[]).politics.flatMap(s=>s.questions.filter(q=>!isVerifiedObsoleteBooklet(q)).map(q=>{
     const raw=rawById.get(q.id),rawAlt=variants.variants[q.id],alt=q.choiceVariant?choosePractice(q,true):null;
     const changedBase=raw&&statementKey(q)!==statementKey(raw);
     const changedAlt=raw&&alt&&(!rawAlt||statementKey(alt)!==statementKey(choosePractice({...raw,choiceVariant:rawAlt},true)));

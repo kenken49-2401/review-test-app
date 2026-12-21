@@ -1,4 +1,4 @@
-import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,upgradePendingEditorialPicks} from './seikei-verified-editorial.mjs?v=2';
+import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,applyVerifiedBookletExplanations,isVerifiedObsoleteBooklet,upgradePendingEditorialPicks} from './seikei-verified-editorial.mjs?v=3';
 import {statementKey,principleFor,appendPrinciple} from './seikei-principles.mjs?v=1';
 import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=2';
 import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=6';
@@ -2976,7 +2976,7 @@ async function initialize() {
         throw new Error('No questions');
       }
       // Keep the bank and saved history intact, but retire this duplicate collection from practice.
-      const sourceSections=bank.id==='politics-economics'?applyVerifiedWorkbookTranscription(bankSections):bankSections;
+      const sourceSections=bank.id==='politics-economics'?applyVerifiedBookletExplanations(applyVerifiedWorkbookTranscription(bankSections)):bankSections;
       const loaded = sourceSections.filter(section => section.collection !== '12月4日 写真教材')
         .map(section => withTextbookDisplayTitle(section, bank.id));
       if (bank.id === 'mathematics') {
@@ -3061,8 +3061,16 @@ async function initialize() {
       }
       for (const [id, booklet] of Object.entries(documents ?? {})) booklets.set(id, booklet);
       const isArchived = section => archivedCollections[bank.id]?.has(section.collection);
-      const practiceSections = loaded.filter(section => !isArchived(section));
-      const archivedSections = loaded.filter(isArchived);
+      const isObsolete = bank.id==='politics-economics' ? isVerifiedObsoleteBooklet : () => false;
+      const practiceSections = loaded.filter(section => !isArchived(section)).map(section=>{
+        if(!section.questions.some(isObsolete))return section;
+        return {...section,questions:section.questions.filter(q=>!isObsolete(q))};
+      }).filter(section=>section.questions.length);
+      const archivedSections = loaded.flatMap(section=>{
+        if(isArchived(section))return [section];
+        const questions=section.questions.filter(isObsolete);
+        return questions.length?[{...section,id:section.id+'-old-rules',collection:'出題休止（制度変更）',questions}]:[];
+      });
       sectionsBySubject.set(bank.id, practiceSections);
       if (archivedSections.length) {
         archivedSectionsBySubject.set(bank.id, archivedSections);
