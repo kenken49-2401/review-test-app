@@ -8,7 +8,8 @@ import {renderChoiceMaterial,seikeiChoiceLabel} from './seikei-material-tables.m
 import {combinationStats,matchingForm,slotMatches} from './seikei-combinations.mjs?v=3';
 import {choiceDisplayOrder} from './choice-display-order.mjs?v=1';
 import {prepareChoiceSections,choosePractice,readableSeikeiText,seikeiFeedback,seikeiExamYear,withSeikeiYear,seikeiDisplayedQuestion} from './seikei-choice.mjs?v=8';
-import { saveRound, listRounds, readRound } from './round-archive.mjs?v=1';
+import { saveRound, saveRoundIfMissing, listRounds, readRound } from './round-archive.mjs?v=2';
+import { syncRounds } from './round-sync.mjs?v=1';
 import { civicsNotes } from './civics-notes.mjs?v=1';
 import { chemistryNotes } from './chemistry-notes.mjs?v=2';
 import { affixSets } from './affixes.mjs?v=1';
@@ -21,8 +22,11 @@ import { prepareInorganic, drawInorganic } from './inorganic.mjs?v=hydrogen2';
 import { structureEditor, equivalent, solution } from './structure.mjs?v=1';
 import chemistryLevels from './chemistry-levels.mjs?v=5';
 import structureSets from './structure-sets.mjs?v=2';
-import { cachedHistory, cacheHistory, combinedHistory, currentDevice, saveSyncSettings,
-  syncHistory, syncSettings } from './github-sync.mjs?v=7';
+import { cachedHistory, cacheHistory, dropOfflineCache, baselineForAnswer, combinedHistory, currentDevice, saveSyncSettings,
+  syncHistory, syncSettings } from './github-sync.mjs?v=8';
+
+import { forgetSyncConnection, rememberSyncConnection, restoreSyncConnection,
+  revokeSyncEpoch, syncEpoch, syncEpochKey } from './sync-device-vault.mjs?v=1';
 
 import { englishExplanation } from './english-explanation.mjs?v=2';
 
@@ -298,16 +302,20 @@ function requestSync() {
       while (syncRequested) {
         syncRequested = false;
         showSyncStatus('GitHubと同期中…');
-        const received = await syncHistory(settings, device, readHistory);
+        const received = await syncHistory(settings, device, readHistory, () => {
+          const current = syncSettings();
+          return current?.token === settings.token && current?.recoveryKey === settings.recoveryKey;
+        });
         const active = syncSettings();
         if (!active || active.token !== settings.token || active.recoveryKey !== settings.recoveryKey) return false;
         remoteHistory = received;
         lastPulledAt = Date.now();
-        cacheHistory(received);
+        cacheHistory(received); // Optional offline cache must never block applying the received scores.
         // A background pull with no remote changes must not reset scroll or filters.
         updateHistory(readHistory());
       }
       showSyncStatus('GitHubに同期しました。');
+      void requestRoundSync();
       return true;
     } catch (error) {
       showSyncStatus(error.message + ' この端末の成績は保存済みです。');
@@ -347,7 +355,7 @@ function record(question, correct, ms) {
       storageFailed = true;
     }
   }
-  const previous = local[question.id];
+  const previous = baselineForAnswer(local, remoteHistory, device, question.id);
   const now = new Date();
   const days = { ...previous?.days };
   addDay(days, dayKey(now), [1, Number(correct), ms]);
@@ -368,7 +376,14 @@ function saveHistory(local) {
   if (storageFailed) return;
   try {
     localStorage.setItem(storageKey, JSON.stringify(local));
-  } catch {
+  } catch (error) {
+    if (error?.name === 'QuotaExceededError') {
+      try {
+        dropOfflineCache(); // Derived from GitHub. Never evict local answer records.
+        localStorage.setItem(storageKey, JSON.stringify(local));
+        return;
+      } catch {}
+    }
     storageFailed = true;
   }
 }
@@ -385,9 +400,9 @@ function reviewButton(question, refreshProgress) {
     }
     const recordId = local[question.id]?.attempts ? question.id : (question.historyAliases??[]).find(id=>local[id]?.attempts)??question.id;
     const entry = local[recordId] ?? localHistory[recordId];
-    if (!entry) return;
+    if (!entry && !count(question).attempts) return;
     local[recordId] = {
-      ...entry,
+      ...(entry ?? {attempts:0,correct:0,lastAt:0}),
       review: { marked: !count(question).review?.marked, at: Date.now() },
     };
     saveHistory(local);
@@ -916,7 +931,7 @@ function showStats(moveFocus) {
   const top = el('div', null, 'row');
   top.append(heading('成績'), ankiSourceLink(true));
   const sync = el('details', null, 'score-sync');
-  sync.append(el('summary', 'GitHub同期 · ' + (syncSettings() ? '接続中' : '設定')), syncSettingsPanel());
+  sync.append(el('summary', 'GitHub同期 · ' + (syncSettings() ? '接続中' : '未接続（この端末のみ）')), syncSettingsPanel());
   const block = el('section', null, 'panel score-progress');
   const fields = el('div', null, 'score-fields');
   const groups = sectionGroups();
@@ -1048,13 +1063,18 @@ function syncSettingsPanel() {
     field.append(input);
     form.append(field);
   }
+  const remember = el('input');
+  remember.type = 'checkbox';
+  const rememberLabel = el('label');
+  rememberLabel.append(remember, ' 自分専用の端末に接続を保存する');
   const link = el('a', 'GitHubでトークンを作成');
   link.href = 'https://github.com/settings/personal-access-tokens/new';
   link.target = '_blank';
   link.rel = 'noopener';
   const connect = el('button', '接続して同期', 'primary');
   connect.type = 'submit';
-  form.append(el('p', 'review-test-app のみにアクセスできる fine-grained トークンで、Contents の Read and write を許可してください。', 'muted'), link, connect);
+  form.append(el('p', 'review-test-app のみにアクセスできる fine-grained トークンで、Contents の Read and write を許可してください。', 'muted'), rememberLabel,
+    el('small', 'このブラウザーのプロファイルを使える人は、保存した接続も使えます。共用端末では選ばないでください。', 'muted'), link, connect);
   form.hidden = Boolean(connection);
   const controls = el('div', null, 'stack');
   controls.hidden = !connection;
@@ -1064,8 +1084,11 @@ function syncSettingsPanel() {
     now.disabled = false;
   }, 'secondary');
   const disconnect = button('接続を解除', () => {
+    revokeSyncEpoch();
     saveSyncSettings(null);
-    showSyncStatus('GitHub接続を解除しました。');
+    void forgetSyncConnection().catch(() => {});
+    setRoundSyncPreference(false);
+    showSyncStatus('このブラウザーのGitHub接続を解除しました。');
     showStats(false);
   }, 'secondary');
   controls.append(now, disconnect);
@@ -1077,10 +1100,23 @@ function syncSettingsPanel() {
     }
     connect.disabled = true;
     try {
-      saveSyncSettings({ token: token.value.trim(), recoveryKey: key.value.trim() });
+      const settings = { token: token.value.trim(), recoveryKey: key.value.trim() };
+      const epoch = syncEpoch();
+      const keep = remember.checked;
+      saveSyncSettings(settings, { epoch, memoryOnly: keep });
       if (await requestSync()) {
+        if (epoch !== syncEpoch()) return;
+        if (keep) {
+          try {
+            await rememberSyncConnection(settings, epoch);
+          } catch {
+            if (epoch !== syncEpoch()) return;
+            saveSyncSettings(settings, { epoch });
+            showSyncStatus('同期しましたが、この端末に接続を保存できませんでした。現在のタブでは接続中です。');
+          }
+        }
         if (location.hash === '#stats') showStats(false);
-      } else {
+      } else if (epoch === syncEpoch()) {
         saveSyncSettings(null);
       }
     } catch {
@@ -1090,7 +1126,7 @@ function syncSettingsPanel() {
     }
   });
   return panel(el('h2', 'GitHub同期'),
-    el('p', '接続中は各回答を保存し、暗号化した成績を順次同期します。別端末や新しいタブを開いた場合は、同じ復号キーで接続してください。過去の演習結果の一覧はこの端末にのみ保存されます。', 'muted'),
+    el('p', '接続中は各回答を保存し、暗号化した成績を順次同期します。別端末では同じ復号キーで接続してください。端末への接続保存を選ばない場合、接続は現在のタブだけです。過去の演習結果は、成績の「過去の演習結果」で個別に同期をオンにできます。', 'muted'),
     form, controls, syncStatus());
 }
 
@@ -2447,20 +2483,88 @@ function archiveCompletedRound(status) {
     title:session.title, total:items.length, correct:session.correct, attempted:session.outcomes.size,
     duration:elapsedQuizSeconds()};
   status.textContent = '演習結果を保存中…';
-  saveRound(meta,items).then(() => { status.textContent = '成績に保存済み（この端末）'; },
+  saveRound(meta,items).then(() => {
+    status.textContent = '成績に保存済み（この端末）';
+    void requestRoundSync();
+  },
     () => { status.textContent = '演習結果を保存できませんでした。ブラウザーの空き容量と保存設定を確認してください。'; });
 }
 
 const roundDate = date => new Date(date).toLocaleString('ja-JP',{year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
 const roundSubject = id => subjectBanks.find(s => s.id === id)?.title ?? id;
 const roundLocation = (id, i) => { location.hash = 'round/' + id + (i === undefined ? '' : '/' + i); };
+const roundSyncPreference = 'review-test-app:sync-rounds-in-tab:v1';
+let roundSyncing;
+let roundSyncRequested = false;
+let roundSyncMessage = '';
+
+function isRoundSyncEnabled() {
+  try { return sessionStorage.getItem(roundSyncPreference) === 'yes'; }
+  catch { return false; }
+}
+function setRoundSyncPreference(value) {
+  try {
+    if (value) sessionStorage.setItem(roundSyncPreference, 'yes');
+    else sessionStorage.removeItem(roundSyncPreference);
+  } catch {}
+}
+function reportRoundSync(message, listChanged = false) {
+  roundSyncMessage = message;
+  document.dispatchEvent(new CustomEvent('practice-round-sync', { detail: { listChanged } }));
+}
+function requestRoundSync() {
+  if (!syncSettings() || !isRoundSyncEnabled()) return;
+  roundSyncRequested = true;
+  if (roundSyncing) return roundSyncing;
+  roundSyncing = (async () => {
+    try {
+      while (roundSyncRequested) {
+        roundSyncRequested = false;
+        const settings = syncSettings();
+        const active = () => {
+          const current = syncSettings();
+          return isRoundSyncEnabled() && current?.token === settings?.token &&
+            current?.recoveryKey === settings?.recoveryKey;
+        };
+        if (!settings || !active()) return;
+        reportRoundSync('演習結果を同期中…');
+        try {
+          const result = await syncRounds(settings, {listRounds, readRound, saveRoundIfMissing}, active);
+          if (active() && result) reportRoundSync('演習結果を同期しました。', result.downloads > 0);
+        } catch (error) {
+          if (active()) reportRoundSync(error.message + ' この端末の演習結果は保持されています。');
+        }
+      }
+    } finally { roundSyncing = null; }
+  })();
+  return roundSyncing;
+}
+
 function roundArchivePanel() {
   const details = el('details', null, 'panel score-section');
   details.append(el('summary', '過去の演習結果'));
   const list = el('div', null, 'stack');
-  details.append(el('p','この端末に保存した演習です。保存機能の追加より前の回は、各問題の成績からは復元できません。','muted'),list);
-  details.addEventListener('toggle', async () => {
-    if (!details.open) return;
+  const actions = el('div', null, 'stack');
+  const allow = el('input');
+  allow.type = 'checkbox';
+  allow.checked = isRoundSyncEnabled();
+  const label = el('label');
+  label.append(allow, document.createTextNode(' 過去の演習結果も同期する（解答・下書きを含む）'));
+  const status = el('p', roundSyncMessage, 'muted');
+  status.setAttribute('role', 'status');
+  allow.addEventListener('change', () => {
+    setRoundSyncPreference(allow.checked);
+    allow.checked = isRoundSyncEnabled();
+    if (allow.checked) void requestRoundSync();
+    else status.textContent = '演習結果の同期をオフにしました。保存済みの結果は消えません。';
+  });
+  const now = button('演習結果を今すぐ同期', () => { void requestRoundSync(); }, 'secondary');
+  actions.hidden = !syncSettings();
+  now.hidden = !allow.checked;
+  allow.addEventListener('change', () => { now.hidden = !allow.checked; });
+  actions.append(label, el('p','オンにすると、この端末に保存済みの回も含めて公開GitHubリポジトリに暗号化して保存します。オフにしても保存済みのデータは削除されません。設定はこのタブ内だけ有効です。別端末でも同じ復号キーで接続してオンにしてください。','muted'), now, status);
+  details.append(el('p','保存機能が追加される前の演習は、各問題の成績からは復元できません。','muted'),actions,list);
+  async function fillList() {
     try {
       const rows = await listRounds();
       list.replaceChildren();
@@ -2469,7 +2573,17 @@ function roundArchivePanel() {
         roundDate(row.endedAt) + '　' + roundSubject(row.subject) + '｜' + row.title + '　' + row.correct + ' / ' + row.total + '問正解 · ' + formatQuizDuration(row.duration),
         () => roundLocation(row.id),'secondary'));
     } catch { list.textContent = '演習結果を読み込めませんでした。'; }
-  });
+  }
+  details.addEventListener('toggle', () => { if (details.open) void fillList(); });
+  const listen = event => {
+    if (!details.isConnected) {
+      document.removeEventListener('practice-round-sync', listen);
+      return;
+    }
+    if (allow.checked) status.textContent = roundSyncMessage;
+    if (details.open && event.detail.listChanged) void fillList();
+  };
+  document.addEventListener('practice-round-sync', listen);
   if (location.hash === '#stats-rounds') details.open = true;
   return details;
 }
@@ -2580,7 +2694,7 @@ async function showArchivedRound(path,moveFocus) {
     }
   } catch {
     if (location.hash !== '#'+path) return;
-    body.replaceChildren(heading('演習結果を開けませんでした'),el('p','この端末に保存された結果か確認してください。'),toStats);
+    body.replaceChildren(heading('演習結果を開けませんでした'),el('p','成績の「過去の演習結果」にある結果か、別端末の結果なら同期が済んでいるか確認してください。'),toStats);
   }
   render(body,moveFocus);
 }
@@ -2817,6 +2931,9 @@ function withTextbookDisplayTitle(section, subjectId) {
 }
 
 async function initialize() {
+  const restoreConnection = syncSettings() ? Promise.resolve() : restoreSyncConnection()
+    .then(saved => { if (saved && !syncSettings()) saveSyncSettings(saved.settings, { epoch: saved.epoch, memoryOnly: true }); })
+    .catch(() => {});
   try {
     device = currentDevice();
     remoteHistory = cachedHistory();
@@ -2958,8 +3075,11 @@ async function initialize() {
     } catch {}
     banksStatus = 'ready';restoreSeikei();window.addEventListener('pagehide',saveSeikei);
     if (!isAnkiPage(location.hash)) route(false);
-    if (syncSettings()) void requestSync().then(success => {
-      if (success && location.hash !== '#quiz' && !isAnkiPage(location.hash)) route(false);
+    void restoreConnection.then(async () => {
+      if (syncSettings()) {
+        if (location.hash === '#stats') showStats(false);
+        if (await requestSync()) refreshSyncedView();
+      }
     });
     window.addEventListener('online', () => { void requestSync().then(success => { if (success) refreshSyncedView(); }); });
     document.addEventListener('visibilitychange', () => {
@@ -2972,6 +3092,13 @@ async function initialize() {
     window.addEventListener('blur', updateQuizTimer);
     window.addEventListener('focus', updateQuizTimer);
     window.addEventListener('storage', event => {
+      if (event.key === syncEpochKey) {
+        if (!syncSettings() && location.hash === '#stats') {
+          showSyncStatus('このブラウザーのGitHub接続を解除しました。');
+          showStats(false);
+        }
+        return;
+      }
       if (event.key !== storageKey || storageFailed) return;
       try {
         updateHistory(readHistory());
@@ -2989,6 +3116,7 @@ async function initialize() {
 
 window.addEventListener('hashchange', () => {
   route(true);
+  if (banksStatus === 'ready' && location.hash.startsWith('#stats')) pullVisibleHistory();
   window.scrollTo(0, 0);
 });
 if (isAnkiPage(location.hash)) route(false);

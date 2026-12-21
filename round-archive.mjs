@@ -1,4 +1,4 @@
-// Personal, device-local session snapshots, never part of the GitHub history payload.
+// Personal session snapshots; this IndexedDB is the local source for optional encrypted archive sync.
 let database;
 function open() {
   if (!database) database = new Promise((resolve, reject) => {
@@ -16,16 +16,27 @@ function open() {
   }).catch(e => { database = null; throw e; });
   return database;
 }
-export async function saveRound(meta, items) {
+async function storeRound(meta, items, onlyIfMissing) {
   const db = await open();
   return new Promise((resolve,reject) => {
     const tx = db.transaction(["index","details"],"readwrite");
     tx.oncomplete = resolve;
     tx.onabort = tx.onerror = () => reject(tx.error);
-    tx.objectStore("index").put(meta);
-    tx.objectStore("details").put({id:meta.id,items});
+    const index = tx.objectStore("index");
+    const put = () => {
+      index.put(meta);
+      tx.objectStore("details").put({id:meta.id,items});
+    };
+    if (!onlyIfMissing) put();
+    else {
+      const existing = index.get(meta.id);
+      existing.onsuccess = () => { if (!existing.result) put(); };
+    }
   });
 }
+export const saveRound = (meta, items) => storeRound(meta, items, false);
+export const saveRoundIfMissing = (meta, items) => storeRound(meta, items, true);
+
 export async function listRounds() {
   const db = await open();
   return new Promise((resolve,reject) => {

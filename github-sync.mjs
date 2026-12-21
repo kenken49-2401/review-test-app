@@ -1,3 +1,4 @@
+import { syncEpoch } from './sync-device-vault.mjs?v=1';
 import { mergeDays } from './daily.mjs?v=1';
 const api = 'https://api.github.com/repos/kenken49-2401/review-test-app/contents/history.json';
 const branch = 'study-history';
@@ -54,25 +55,45 @@ export function currentDevice() {
   return id;
 }
 
+let rememberedSession = null;
+
 export function syncSettings() {
   try {
-    return JSON.parse(sessionStorage.getItem(configKey) || 'null');
+    const active = rememberedSession ?? JSON.parse(sessionStorage.getItem(configKey) || 'null');
+    if (!active) return null;
+    if ((active.epoch ?? '') !== syncEpoch()) {
+      rememberedSession = null;
+      sessionStorage.removeItem(configKey);
+      return null;
+    }
+    return active;
   } catch {
     return null;
   }
 }
 
-export function saveSyncSettings(settings) {
-  if (settings) sessionStorage.setItem(configKey, JSON.stringify(settings));
-  else sessionStorage.removeItem(configKey);
+// Ordinary connections remain scoped to the current tab. An opt-in
+// connection restored from the device vault stays in memory only.
+export function saveSyncSettings(settings, { memoryOnly = false, epoch = syncEpoch() } = {}) {
+  if (settings && epoch !== syncEpoch()) return false;
+  rememberedSession = null;
+  if (settings && !memoryOnly) {
+    sessionStorage.setItem(configKey, JSON.stringify({ ...settings, epoch }));
+  } else {
+    sessionStorage.removeItem(configKey);
+    if (settings) rememberedSession = { ...settings, epoch };
+  }
+  return true;
 }
 
 export function cachedHistory() {
-  return JSON.parse(localStorage.getItem(cacheKey) || 'null');
+  try { const cached = JSON.parse(localStorage.getItem(cacheKey) || 'null'); return cached?.paper?.results && cached.devices ? cached : null; } catch { return null; }
 }
 
+export function dropOfflineCache() { localStorage.removeItem(cacheKey); }
+
 export function cacheHistory(snapshot) {
-  localStorage.setItem(cacheKey, JSON.stringify(snapshot));
+  try { localStorage.setItem(cacheKey, JSON.stringify(snapshot)); return true; } catch { return false; }
 }
 
 function paperIncluded(local, paper) {
@@ -85,11 +106,13 @@ export function deviceHistory(local, paper) {
   for (const [id, entry] of Object.entries(local)) {
     // Question IDs are opaque; new banks need not share a prefix. Ignore metadata,
     // but preserve every valid question-history record across local and remote views.
-    if (id.startsWith('__') || !Number.isInteger(entry?.attempts) || entry.attempts < 1
+    if (id.startsWith('__') || !Number.isInteger(entry?.attempts) || entry.attempts < 0
         || !Number.isInteger(entry?.correct) || entry.correct < 0 || entry.correct > entry.attempts) continue;
     const paperEntry = subtractPaper && paper.results[id];
     const attempts = entry.attempts - Number(Boolean(paperEntry));
-    if (attempts > 0) {
+    if (attempts === 0 && entry.review) {
+      results[id] = { attempts:0, correct:0, lastAt:0, review:entry.review };
+    } else if (attempts > 0) {
       results[id] = {
         attempts,
         correct: entry.correct - (paperEntry ? paperEntry.correct : 0),
@@ -127,7 +150,7 @@ export function combinedHistory(local, remote, id) {
   for (const contribution of contributions) {
     for (const [question, entry] of Object.entries(contribution)) {
       const previous = results[question];
-      const latest = !previous || (entry.lastAt ?? 0) >= (previous.lastAt ?? 0) ? entry : previous;
+      const latest = !previous || (entry.attempts > 0 && (entry.lastAt ?? 0) >= (previous.lastAt ?? 0)) ? entry : previous;
       const review = (entry.review?.at ?? 0) >= (previous?.review?.at ?? 0)
         ? entry.review
         : previous.review;
@@ -144,7 +167,18 @@ export function combinedHistory(local, remote, id) {
   return results;
 }
 
-export async function syncHistory(settings, id, getLocal) {
+// Recover this device's own cumulative base, never another device's answers.
+export function baselineForAnswer(local, remote, device, question) {
+  const localEntry = local[question], own = remote?.devices?.[device]?.[question];
+  if (!own) return localEntry;
+  const paper = paperIncluded(local,remote.paper) && remote.paper.results[question];
+  const attempts = own.attempts + Number(Boolean(paper));
+  if ((localEntry?.attempts ?? 0) >= attempts) return localEntry;
+  const review = (localEntry?.review?.at ?? -1) > (own.review?.at ?? -1) ? localEntry.review : own.review;
+  return {...own,attempts,correct:own.correct+(paper?.correct??0), ...(review && {review})};
+}
+
+export async function syncHistory(settings, id, getLocal, active = () => true) {
   const headers = {
     Authorization: 'Bearer ' + settings.token,
     Accept: 'application/vnd.github+json',
@@ -153,12 +187,22 @@ export async function syncHistory(settings, id, getLocal) {
     const response = await fetch(api + '?ref=' + branch, { headers, cache: 'no-store' });
     if (!response.ok) throw new Error('GitHubから成績を取得できません（' + response.status + '）。');
     const file = await response.json();
-    const raw = JSON.parse(decoder.decode(decode(file.content)));
+    // The Contents API omits inline bytes above 1 MiB. Read the exact
+    // blob named by the metadata; the subsequent write still uses its CAS SHA.
+    let content = file.content;
+    if (!content && file.sha) {
+      const blob = await fetch(api.replace('/contents/history.json','/git/blobs/') + encodeURIComponent(file.sha), {headers,cache:'no-store'});
+      if (!blob.ok) throw new Error('GitHubから成績の本文を取得できません（' + blob.status + '）。');
+      content = (await blob.json()).content;
+    }
+    if (!content) throw new Error('GitHubの成績ファイルを読み込めません。既存の成績は変更していません。');
+    const raw = JSON.parse(decoder.decode(decode(content)));
     const snapshot = await decryptHistory(raw, settings.recoveryKey);
     const mine = mergeDeviceContribution(snapshot.devices[id], deviceHistory(getLocal(), snapshot.paper));
     if (JSON.stringify(snapshot.devices[id] ?? {}) === JSON.stringify(mine)) return snapshot;
     snapshot.devices[id] = mine;
     const encrypted = await encryptHistory(snapshot, settings.recoveryKey);
+    if (!active()) throw new Error('同期接続が変更されたため送信を中止しました。');
     const written = await fetch(api, {
       method: 'PUT',
       headers: { ...headers, 'Content-Type': 'application/json' },

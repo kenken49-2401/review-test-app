@@ -23,7 +23,7 @@ GitHub Pages は `main` ブランチのルートを配信します。ローカ�
 
 この入口を公開する前に、連携する Anki Atlas のクイズ画面を公開してください。両サイトをローカルで確認する場合も、同じ HTTP サーバー上の兄弟ディレクトリ `/review-test-app/` と `/anki-synchronizer/` に配置します。
 
-問題データは教科別で、英語は `questions.json`、化学は `chemistry.json`、物理は `physics.json`、数学は `mathematics.json`、政治・経済は `politics-economics.json`、公共は `public-studies.json` にあります。教科を追加するには、同じ `sections` 形式の JSON を用意し、`app.js` の `subjectBanks` に教科 ID、表示名、URL を登録します。`answer` は選択肢の先頭を 0 とした番号です。問題 ID は教科間で重複しないようにし、GitHub 同期の対象 ID は `s` で始めてください。成績を引き継ぐには既存の問題 ID を維持してください。
+問題データは教科別で、英語は `questions.json`、化学は `chemistry.json`、物理は `physics.json`、数学は `mathematics.json`、政治・経済は `politics-economics.json`、公共は `public-studies.json` にあります。教科を追加するには、同じ `sections` 形式の JSON を用意し、`app.js` の `subjectBanks` に教科 ID、表示名、URL を登録します。`answer` は選択肢の先頭を 0 とした番号です。問題 ID は教科間で重複しないようにしてください。同期は特定の接頭辞を必要としません。成績を引き継ぐには既存の問題 ID を維持してください。
 
 東大英語の原題は、問題画面にある出典の埋め込み表示から読めます。「原題を開く」で別タブにも表示できます。PDFが画面内で開かない場合は「ブラウザ表示に切り替える」でGoogleの閲覧画面を使えます。ほかの問題は問題文と選択肢をアプリで表示します。写真から文字にした問題は、練習画面の「原文の写真を確認」から `question-pages/` の加工画像を開いて拡大できます。
 
@@ -31,7 +31,11 @@ GitHub Pages は `main` ブランチのルートを配信します。ローカ�
 
 学習状況のカードと進捗表示は、`anki-synchronizer` の Study Atlas と Anki Atlas を参考にしています。問題一覧の下部から両アプリを開けます。 [anki-synchronizer](https://github.com/kenken49-2401/anki-synchronizer)
 
-成績画面の「GitHub同期」で、このリポジトリの Contents に読み書き権限を持つ fine-grained トークンと成績の復号キーを入力すると、練習がセクションの末尾に達した時点で同期します。接続時に他の端末の成績を取り込みます。接続情報はブラウザのセッションに保存します。成績は `study-history` ブランチの `history.json` に AES-GCM で暗号化して保存します。
+成績画面の「GitHub同期」で、このリポジトリの Contents に読み書き権限を持つ fine-grained トークンと成績の復号キーを入力すると、回答を端末に保存した後に順次同期します。別端末でも同じ復号キーで接続してください。「今すぐ同期」でも読み書きできます。各問題の成績・要復習と、過去の演習結果の詳細は別設定です。
+
+接続は標準では現在のタブのみです。自分専用の端末で明示的に接続保存を選ぶと、次に開いたときも同期できます。同じブラウザープロファイルを使う人もこの接続を利用できるため、共有端末では選ばないでください。接続の解除は既存の成績を消しません。
+
+成績は公開リポジトリの `study-history` ブランチの `history.json` に AES-GCM で暗号化して保存します。「成績 → 過去の演習結果」の同期を有効にした端末間では、既存の演習結果（解答・下書きを含む）も別の暗号化ファイルで共有されます。各端末の使用中のタブでオンにしてください。未完了の演習や AnkiWeb の同期は対象外です。
 
 ## 旧版の自動解説で利用した資料
 

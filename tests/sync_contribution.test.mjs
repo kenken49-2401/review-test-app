@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {baselineForAnswer,deviceHistory,combinedHistory,mergeDeviceContribution,cacheHistory,cachedHistory} from '../github-sync.mjs';
+const paper={id:'p',results:{q:{attempts:1,correct:1,lastCorrect:true,lastAt:4}}};
+const snapshot={version:1,paper,devices:{a:{q:{attempts:5,correct:3,lastAt:25,lastCorrect:false}}}};
+const local={q:{attempts:0,correct:0,lastAt:0,review:{at:50,marked:true}}};
+const r=deviceHistory(local,paper);
+assert.equal(r.q.attempts,0);assert.equal(r.q.review.marked,true);
+assert.deepEqual(baselineForAnswer({},snapshot,'b','q'),undefined);
+assert.equal(baselineForAnswer({__paperImports:['p']},snapshot,'a','q').attempts,6);
+assert.equal(baselineForAnswer({__paperImports:['p']},snapshot,'a','q').correct,4);
+assert.equal(baselineForAnswer(local,snapshot,'a','q').review.marked,true);
+const combined=combinedHistory(local,snapshot,'b').q;
+assert.equal(combined.attempts,6);assert.equal(combined.correct,4);assert.equal(combined.lastCorrect,false);assert.equal(combined.review.marked,true);
+assert.equal(mergeDeviceContribution(r,{q:{attempts:0,correct:0,lastAt:0,review:{at:55,marked:false}}}).q.review.marked,false);
+globalThis.localStorage={getItem:()=>'{',setItem:()=>{throw Error('quota')}};
+assert.equal(cachedHistory(),null);assert.equal(cacheHistory(snapshot),false);
+console.log('PASS contributions, remote-only flags, own-device restored base, disposable cache');
