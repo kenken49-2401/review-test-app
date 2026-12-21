@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>一問一答クイズのページを移動しました</title>
+  <style>
+    :root { font: 1rem/1.7 system-ui, sans-serif; background: #f0faff; color: #17324a; }
+    body { margin: 0; padding: 20px; min-height: 90svh; display: grid; place-items: center; }
+    main { max-width: 26rem; background: #fff; padding: 26px; border: 1px solid #cfe5f1; border-radius: 20px; }
+    h1 { font-size: 1.4rem; margin-block-start: 0; }
+    a { display: block; background: #18628d; border-radius: 10px; color: white; padding: 12px; text-align: center; }
+    @media (prefers-color-scheme:dark) {
+      :root { background: #14191f; color: #ecf0f5; }
+      main { background: #1e252e; border-color: #405263; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>一問一答クイズを移動しました</h1>
+    <p>新しいページで Anki Atlas の閲覧パスワードを入力してください。ブックマークの更新をお願いします。</p>
+    <a href="https://kenken49-2401.github.io/anki-synchronizer/quiz.html">新しいページを開く</a>
+  </main>
+  <script>
+    const link = document.querySelector("a");
+    link.hash = location.hash;
+    location.replace(link.href);
+  </script>
+</body>
+</html>
