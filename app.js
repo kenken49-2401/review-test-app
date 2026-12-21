@@ -89,7 +89,7 @@ const subjectBanks = [
 const sectionsBySubject = new Map();
 // Archived collections keep their questions, IDs and history, but cannot
 // start a new round. Removing this entry restores the existing collection.
-const archivedCollections = { kanbun: new Set(['漢文・古典原文の短文練習']), english: new Set(['鉄壁 確認テスト']) };
+const archivedCollections = { kanbun: new Set(['漢文・古典原文の短文練習']), english: new Set(['鉄壁 確認テスト', '英語授業演習']) };
 const archivedSectionsBySubject = new Map();
 const archivedQuestionIds = new Set();
 const originalSeikeiChoiceById = new Map();
