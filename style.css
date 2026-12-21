@@ -528,3 +528,15 @@ button.mol-atom { width: 44px; height: 44px; background: var(--white); border: 1
 .match-option input{flex:0 0 auto;width:auto}
 .choice-review-refs{border-inline-start:.22rem solid currentColor;padding-inline-start:.7rem;margin-block:.8rem}
 .matching-feedback li{margin:.45rem 0}
+
+/* Kanbun only: right-to-left columns, a right-side rule, and distinct lower-left kaeriten. */
+.prompt.kanbun-prompt { display:flex; justify-content:center; max-width:100%; padding: .65rem .3rem; }
+.kanbun-columns { display:block; writing-mode:vertical-rl; text-orientation:upright; text-align:start;
+  font-family:'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP',serif; font-weight:400;
+  font-size:clamp(1.25rem,4.8vw,1.65rem); line-height:2; letter-spacing:normal;
+  inline-size:max-content; max-inline-size: min(15em,52vh); max-block-size:100%; overflow-x:auto; }
+.kanbun-columns .kanbun-cell { position:relative; display:inline-block; box-sizing:border-box;
+  inline-size:1.16em; block-size:1.95em; line-height:1.95; text-align:center; vertical-align:top; }
+.kanbun-columns strong.kanbun-cell { font-weight:800; }
+.kanbun-columns strong.kanbun-cell::after {content:'';position:absolute;right:.32em;top:0;bottom:0;border-right:.08em solid currentColor;}
+.kanbun-cell .kanbun-point { position:absolute; left:0; bottom:0; font:600 .48em/1 serif; }

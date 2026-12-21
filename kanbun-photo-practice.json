@@ -1,0 +1,4069 @@
+{
+  "sections": [
+    {
+      "id": "s-kan-photo-261212-p36-translation",
+      "title": "p.36 再読文字｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.36 再読文字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p36-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "魚竜将化。",
+          "sampleAnswer": "魚が竜に化けようとしている。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（琵琶記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "引酒且飲之。",
+          "sampleAnswer": "酒盃を引き寄せて飲もうとした。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "0": "レ",
+              "2": "レ",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（戦国策）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-3-translation",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "固当諫争。",
+          "sampleAnswer": "もちろん諫めなければならない。",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（後漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-4-translation",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "応有切磋。",
+          "sampleAnswer": "切磋琢磨があるにちがいない。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（後漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-5-translation",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "皆須用智。",
+          "sampleAnswer": "みな知恵を用いる必要がある。",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（宋名臣言行録）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-6-translation",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "宜枉駕顧之。",
+          "sampleAnswer": "駕（乗り物）を曲げて彼にお会いになるのがよろしいでしょう。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "二",
+              "1": "レ",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（三国志）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p36-kundoku",
+      "title": "p.36 再読文字｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.36 再読文字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p36-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "魚竜将化。",
+          "sampleAnswer": "魚竜将に化せんとす。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（琵琶記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "引酒且飲之。",
+          "sampleAnswer": "酒を引きて且に之を飲まんとす。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "0": "レ",
+              "2": "レ",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（戦国策）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-3-kundoku",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "固当諫争。",
+          "sampleAnswer": "固より当に諫争すべし。",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（後漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-4-kundoku",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "応有切磋。",
+          "sampleAnswer": "応に切磋有るべし。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（後漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-5-kundoku",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "皆須用智。",
+          "sampleAnswer": "皆須らく智を用ふべし。",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（宋名臣言行録）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p36-6-kundoku",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "宜枉駕顧之。",
+          "sampleAnswer": "宜しく駕を枉げて之を顧みるべし。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "二",
+              "1": "レ",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.36（三国志）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p37-translation",
+      "title": "p.37 再読文字｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.37 再読文字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p37-7-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "楚人未済。",
+          "sampleAnswer": "楚人はまだ（川を）渡っていない。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p37-8-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "過猶不及。",
+          "sampleAnswer": "（何事も）度が過ぎるのは足りないのと同じようなものだ。",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p37-9-translation",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "由反手也。",
+          "sampleAnswer": "まるで手のひらを返すようなものだ。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p37-10-translation",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "盍各言爾志。",
+          "sampleAnswer": "なぜ（あなた方は）それぞれあなたの志を語らないのか。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "三",
+              "2": "二",
+              "4": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p37-kundoku",
+      "title": "p.37 再読文字｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.37 再読文字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p37-7-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "楚人未済。",
+          "sampleAnswer": "楚人未だ済らず。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p37-8-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "過猶不及。",
+          "sampleAnswer": "過ぎたるは猶ほ及ばざるがごとし。",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p37-9-kundoku",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "由反手也。",
+          "sampleAnswer": "由ほ手を反すがごときなり。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p37-10-kundoku",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "盍各言爾志。",
+          "sampleAnswer": "盍ぞ各爾が志を言はざる。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "三",
+              "2": "二",
+              "4": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.37（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p41-translation",
+      "title": "p.41 基本漢字｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.41 基本漢字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p41-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "回也不愚",
+          "sampleAnswer": "顔回はバカじゃない",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "非礼無行也",
+          "sampleAnswer": "礼にかなっていなければ行わない",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-3-translation",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "莫良於眸子",
+          "sampleAnswer": "瞳よりも良いものはない",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "二",
+              "4": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-4-translation",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "佯北勿従",
+          "sampleAnswer": "逃げたフリをする敵軍を追撃してはいけない",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（孫子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-5a-translation",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "回一怪之",
+          "sampleAnswer": "私にはどうも不思議に思えます",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（荘子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-5b-translation",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "猶魚之有水也",
+          "sampleAnswer": "魚に水があるようなものだ",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "0": "二",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（三国志）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-6a-translation",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "回也其庶乎",
+          "sampleAnswer": "顔回は理想に近かろうな",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-6b-translation",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "明王務聞其過",
+          "sampleAnswer": "明主は自分の過ちを聞こうと努めるものだ",
+          "kanbunNotation": {
+            "targets": [
+              4
+            ],
+            "marks": {
+              "2": "レ",
+              "3": "二",
+              "5": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-7a-translation",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "有此武功",
+          "sampleAnswer": "この武功がある",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "0": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（詩経）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-7b-translation",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "此天下之弁士",
+          "sampleAnswer": "これこそ天下の弁士である",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-8-translation",
+          "number": 11,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "学不可以已",
+          "sampleAnswer": "学問は怠ってはいけない",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "二",
+              "4": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（荀子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p41-kundoku",
+      "title": "p.41 基本漢字｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.41 基本漢字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p41-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "回也不愚",
+          "sampleAnswer": "回や愚ならず",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "非礼無行也",
+          "sampleAnswer": "礼に非ざれば行ふ無きなり",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-3-kundoku",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "莫良於眸子",
+          "sampleAnswer": "眸子よりも良きは莫し",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "二",
+              "4": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-4-kundoku",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "佯北勿従",
+          "sampleAnswer": "佯北従ふ勿かれ",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（孫子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-5a-kundoku",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "回一怪之",
+          "sampleAnswer": "回一に之を怪しむ",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（荘子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-5b-kundoku",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "猶魚之有水也",
+          "sampleAnswer": "猶ほ魚の水有るがごときなり",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "0": "二",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（三国志）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-6a-kundoku",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "回也其庶乎",
+          "sampleAnswer": "回や其れ庶からんか",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-6b-kundoku",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "明王務聞其過",
+          "sampleAnswer": "明王其の過ちを聞くに務む",
+          "kanbunNotation": {
+            "targets": [
+              4
+            ],
+            "marks": {
+              "2": "レ",
+              "3": "二",
+              "5": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-7a-kundoku",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "有此武功",
+          "sampleAnswer": "此の武功有り",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "0": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（詩経）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-7b-kundoku",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "此天下之弁士",
+          "sampleAnswer": "此れ天下の弁士なり",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p41-8-kundoku",
+          "number": 11,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "学不可以已",
+          "sampleAnswer": "学は以て已むべからず",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "二",
+              "4": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.41（荀子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p42-translation",
+      "title": "p.42 基本漢字｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.42 基本漢字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p42-9a-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "柔能制剛",
+          "sampleAnswer": "柔こそ剛を制するのだ",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（三略）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-9b-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "雖十管仲弗能治也",
+          "sampleAnswer": "名宰相の管仲が十人いても治められない",
+          "kanbunNotation": {
+            "targets": [
+              5
+            ],
+            "marks": {
+              "0": "二",
+              "3": "一",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（淮南子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-11b-translation",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "其交也以道",
+          "sampleAnswer": "正しい道にのっとって交わる",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-11c-translation",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "是何楚人之多也",
+          "sampleAnswer": "これはなんと楚人の多いことか",
+          "kanbunNotation": {
+            "targets": [
+              6
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-12a-translation",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "不亦君子乎",
+          "sampleAnswer": "それこそ君子ではないか",
+          "kanbunNotation": {
+            "targets": [
+              4
+            ],
+            "marks": {
+              "0": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-12b-translation",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "可謂仁乎",
+          "sampleAnswer": "仁と言えるだろうか",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-13a-translation",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "燕雀安知鴻鵠之志哉",
+          "sampleAnswer": "燕雀のような小物に、どうして鴻鵠のような大物の志を理解できようか",
+          "kanbunNotation": {
+            "targets": [
+              8
+            ],
+            "marks": {
+              "3": "二",
+              "7": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-13b-translation",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "此何鳥哉",
+          "sampleAnswer": "これは何の鳥か",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（荘子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-14-translation",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "天将以夫子為木鐸",
+          "sampleAnswer": "天が先生を木鐸にしようとしている",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "1": "下",
+              "2": "二",
+              "4": "一",
+              "5": "中",
+              "7": "上"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-15-translation",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "事雖小、不為不成",
+          "sampleAnswer": "事が小さくともやらなきゃ終わらない",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "レ",
+              "4": "レ",
+              "6": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（荀子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p42-kundoku",
+      "title": "p.42 基本漢字｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.42 基本漢字",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p42-9a-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "柔能制剛",
+          "sampleAnswer": "柔能く剛を制す",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（三略）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-9b-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "雖十管仲弗能治也",
+          "sampleAnswer": "十の管仲ありと雖も治むる能はざるなり",
+          "kanbunNotation": {
+            "targets": [
+              5
+            ],
+            "marks": {
+              "0": "二",
+              "3": "一",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（淮南子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-10-kundoku",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "子曰、非礼勿視",
+          "sampleAnswer": "子曰はく、礼に非ずんば視ること勿かれと",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "3": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-11a-kundoku",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "古今一也",
+          "sampleAnswer": "古今一なり",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（呂氏春秋）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-11b-kundoku",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "其交也以道",
+          "sampleAnswer": "其の交はるや道を以てす",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-11c-kundoku",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "是何楚人之多也",
+          "sampleAnswer": "是れ何ぞ楚人の多きや",
+          "kanbunNotation": {
+            "targets": [
+              6
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-12a-kundoku",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "不亦君子乎",
+          "sampleAnswer": "亦た君子ならずや",
+          "kanbunNotation": {
+            "targets": [
+              4
+            ],
+            "marks": {
+              "0": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-12b-kundoku",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "可謂仁乎",
+          "sampleAnswer": "仁と謂ふべきか",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {
+              "0": "レ",
+              "1": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-13a-kundoku",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "燕雀安知鴻鵠之志哉",
+          "sampleAnswer": "燕雀安くんぞ鴻鵠の志を知らんや",
+          "kanbunNotation": {
+            "targets": [
+              8
+            ],
+            "marks": {
+              "3": "二",
+              "7": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-13b-kundoku",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "此何鳥哉",
+          "sampleAnswer": "此れ何の鳥か",
+          "kanbunNotation": {
+            "targets": [
+              3
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（荘子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-14-kundoku",
+          "number": 11,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "天将以夫子為木鐸",
+          "sampleAnswer": "天将に夫子を以て木鐸と為さんとす",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "1": "下",
+              "2": "二",
+              "4": "一",
+              "5": "中",
+              "7": "上"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p42-15-kundoku",
+          "number": 12,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "事雖小、不為不成",
+          "sampleAnswer": "事小なりと雖も、為さずんば成らず",
+          "kanbunNotation": {
+            "targets": [
+              1
+            ],
+            "marks": {
+              "1": "レ",
+              "4": "レ",
+              "6": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.42（荀子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p48-translation",
+      "title": "p.48 使役｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.48 使役",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p48-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "天帝使我長百獣",
+          "sampleAnswer": "天帝が私を百獣のリーダーにした。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "三",
+              "4": "二",
+              "6": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.48（戦国策）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p48-kundoku",
+      "title": "p.48 使役｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.48 使役",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p48-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "天帝使我長百獣",
+          "sampleAnswer": "天帝我をして百獣に長たらしむ",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "三",
+              "4": "二",
+              "6": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.48（戦国策）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p49-translation",
+      "title": "p.49 受身｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.49 受身",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p49-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "早晩必為吾所擒矣",
+          "sampleAnswer": "遅かれ早かれ（司馬懿は）きっと私に捕らえられるだろう。",
+          "kanbunNotation": {
+            "targets": [
+              3,
+              5
+            ],
+            "marks": {
+              "3": "二",
+              "5": "一レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.49（三国志演義）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p49-kundoku",
+      "title": "p.49 受身｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.49 受身",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p49-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "早晩必為吾所擒矣",
+          "sampleAnswer": "早晩必ず吾の擒にする所と為らん",
+          "kanbunNotation": {
+            "targets": [
+              3,
+              5
+            ],
+            "marks": {
+              "3": "二",
+              "5": "一レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.49（三国志演義）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p50-translation",
+      "title": "p.50 二重否定①｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.50 二重否定①",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p50-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "於物無不陥也",
+          "sampleAnswer": "物について貫通できないものはない → 物は全て貫通できる。",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "0": "レ",
+              "2": "レ",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.50（韓非子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p50-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "不為也、非不能也",
+          "sampleAnswer": "しないのだ、できないわけではない → 必ずできる。",
+          "kanbunNotation": {
+            "targets": [
+              4,
+              5
+            ],
+            "marks": {
+              "0": "レ",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.50（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p50-kundoku",
+      "title": "p.50 二重否定①｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.50 二重否定①",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p50-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "於物無不陥也",
+          "sampleAnswer": "物に於いて陥さざるは無きなり",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "0": "レ",
+              "2": "レ",
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.50（韓非子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p50-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "不為也、非不能也",
+          "sampleAnswer": "為さざるなり、能はざるに非ざるなり",
+          "kanbunNotation": {
+            "targets": [
+              4,
+              5
+            ],
+            "marks": {
+              "0": "レ",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.50（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p51-translation",
+      "title": "p.51 二重否定②｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.51 二重否定②",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p51-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "有功者不得不賞",
+          "sampleAnswer": "功績ある者には賞を与えないわけにはいかない → 賞を与えよ。",
+          "kanbunNotation": {
+            "targets": [
+              3,
+              4,
+              5
+            ],
+            "marks": {
+              "0": "レ",
+              "3": "レ",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.51（韓非子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p51-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "天之意不可不慎也",
+          "sampleAnswer": "天の意志であって、従わなければならない → 従うべきだ。",
+          "kanbunNotation": {
+            "targets": [
+              3,
+              4,
+              5
+            ],
+            "marks": {
+              "3": "レ",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.51（墨子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p51-kundoku",
+      "title": "p.51 二重否定②｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.51 二重否定②",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p51-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "有功者不得不賞",
+          "sampleAnswer": "功有る者は賞せざるを得ず",
+          "kanbunNotation": {
+            "targets": [
+              3,
+              4,
+              5
+            ],
+            "marks": {
+              "0": "レ",
+              "3": "レ",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.51（韓非子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p51-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "天之意不可不慎也",
+          "sampleAnswer": "天の意にして、慎はざるべからざるなり",
+          "kanbunNotation": {
+            "targets": [
+              3,
+              4,
+              5
+            ],
+            "marks": {
+              "3": "レ",
+              "4": "レ",
+              "5": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.51（墨子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p52-translation",
+      "title": "p.52 部分否定｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.52 部分否定",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p52-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "家貧不常得油",
+          "sampleAnswer": "家が貧しくていつも灯油を買えたわけではなかった。",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "2": "二",
+              "4": "一レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.52（蒙求）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p52-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "勇者不必有仁",
+          "sampleAnswer": "勇敢な者が必ずしも仁愛を備えているわけではない。",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "2": "二",
+              "4": "一レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.52（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p52-kundoku",
+      "title": "p.52 部分否定｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.52 部分否定",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p52-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "家貧不常得油",
+          "sampleAnswer": "家貧しくして常には油を得ず",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "2": "二",
+              "4": "一レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.52（蒙求）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p52-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "勇者不必有仁",
+          "sampleAnswer": "勇者は必ずしも仁有らず",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "2": "二",
+              "4": "一レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.52（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p53-translation",
+      "title": "p.53 比況・比較｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.53 比況・比較",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p53-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "其疾如風",
+          "sampleAnswer": "風のように迅速に行動する。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（孫子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p53-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "大巧若拙",
+          "sampleAnswer": "真に巧妙なものは拙劣に見える。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（老子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p53-3-translation",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "百聞不如一見",
+          "sampleAnswer": "人から何度も聞くよりも自分の目でいちど見たほうがよい。",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "2": "レ",
+              "3": "二",
+              "5": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p53-4-translation",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "衣莫若新人莫若故",
+          "sampleAnswer": "服は新品に及ぶものはなく、つきあいは古いに越したことはない。",
+          "kanbunNotation": {
+            "targets": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ",
+              "5": "レ",
+              "6": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（晏子春秋）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p53-kundoku",
+      "title": "p.53 比況・比較｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.53 比況・比較",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p53-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "其疾如風",
+          "sampleAnswer": "其の疾きこと風のごとし",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（孫子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p53-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "大巧若拙",
+          "sampleAnswer": "大巧は拙なるがごとし",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（老子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p53-3-kundoku",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "百聞不如一見",
+          "sampleAnswer": "百聞は一見に如かず",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              3
+            ],
+            "marks": {
+              "2": "レ",
+              "3": "二",
+              "5": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p53-4-kundoku",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "衣莫若新人莫若故",
+          "sampleAnswer": "衣は新しきに若くは莫く、人は故きに若くは莫し",
+          "kanbunNotation": {
+            "targets": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ",
+              "5": "レ",
+              "6": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.53（晏子春秋）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p54-translation",
+      "title": "p.54 疑問・反語（豈）｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.54 疑問・反語（豈）",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p54-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "豈無仁義之心哉",
+          "sampleAnswer": "どうして仁義の心がないことがあろうか＝ないわけがない。",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              6
+            ],
+            "marks": {
+              "1": "二",
+              "5": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.54（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p54-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "羽豈其苗裔邪",
+          "sampleAnswer": "項羽はその末裔ではなかろうか。",
+          "kanbunNotation": {
+            "targets": [
+              1,
+              5
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.54（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p54-kundoku",
+      "title": "p.54 疑問・反語（豈）｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.54 疑問・反語（豈）",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p54-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "豈無仁義之心哉",
+          "sampleAnswer": "豈に仁義の心無からんや",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              6
+            ],
+            "marks": {
+              "1": "二",
+              "5": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.54（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p54-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "羽豈其苗裔邪",
+          "sampleAnswer": "羽豈に其の苗裔なるか",
+          "kanbunNotation": {
+            "targets": [
+              1,
+              5
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.54（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p55-translation",
+      "title": "p.55 疑問・反語（何）｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.55 疑問・反語（何）",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p55-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "何伸雅懐",
+          "sampleAnswer": "どうして風雅な心を述べられようか＝述べられない。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "1": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.55（春夜宴桃李園序）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p55-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "何謂無知",
+          "sampleAnswer": "なぜ知るものがいないと言うのか。",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.55（後漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p55-kundoku",
+      "title": "p.55 疑問・反語（何）｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.55 疑問・反語（何）",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p55-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "何伸雅懐",
+          "sampleAnswer": "何ぞ雅懐を伸べんや",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "1": "二",
+              "3": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.55（春夜宴桃李園序）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p55-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "何謂無知",
+          "sampleAnswer": "何ぞ知るもの無しと謂ふや",
+          "kanbunNotation": {
+            "targets": [
+              0
+            ],
+            "marks": {
+              "1": "レ",
+              "2": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.55（後漢書）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p56-translation",
+      "title": "p.56 疑問・反語（安）｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.56 疑問・反語（安）",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p56-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "燕雀安知鴻鵠之志哉",
+          "sampleAnswer": "燕雀がどうして鴻鵠の志をわかろうか＝わかるわけがない。",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              8
+            ],
+            "marks": {
+              "3": "二",
+              "7": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.56（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p56-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "今蛇安在",
+          "sampleAnswer": "今（両頭の）蛇はどこにいるのか。",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.56（蒙求）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p56-kundoku",
+      "title": "p.56 疑問・反語（安）｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.56 疑問・反語（安）",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p56-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "燕雀安知鴻鵠之志哉",
+          "sampleAnswer": "燕雀安んぞ鴻鵠の志を知らんや",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              8
+            ],
+            "marks": {
+              "3": "二",
+              "7": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.56（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p56-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "今蛇安在",
+          "sampleAnswer": "今蛇安にか在る",
+          "kanbunNotation": {
+            "targets": [
+              2
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.56（蒙求）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p57-translation",
+      "title": "p.57 詠嘆｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.57 詠嘆",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p57-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "是何楚人之多也",
+          "sampleAnswer": "これはなんと楚人の多いことよ。",
+          "kanbunNotation": {
+            "targets": [
+              1,
+              6
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.57（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p57-2-translation",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "不亦楽乎",
+          "sampleAnswer": "なんと楽しいではないか。",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              1,
+              3
+            ],
+            "marks": {
+              "0": "二",
+              "2": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.57（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p57-3-translation",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "豈不難哉",
+          "sampleAnswer": "なんと難しいではないか。",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              1,
+              3
+            ],
+            "marks": {
+              "1": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.57（呂氏春秋）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p57-kundoku",
+      "title": "p.57 詠嘆｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.57 詠嘆",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p57-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "是何楚人之多也",
+          "sampleAnswer": "是れ何ぞ楚人の多きや",
+          "kanbunNotation": {
+            "targets": [
+              1,
+              6
+            ],
+            "marks": {}
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.57（史記）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p57-2-kundoku",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "不亦楽乎",
+          "sampleAnswer": "亦た楽しからずや",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              1,
+              3
+            ],
+            "marks": {
+              "0": "二",
+              "2": "一"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.57（論語）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        },
+        {
+          "id": "kan-photo-261212-p57-3-kundoku",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "豈不難哉",
+          "sampleAnswer": "豈に難からずや",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              1,
+              3
+            ],
+            "marks": {
+              "1": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.57（呂氏春秋）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p58-translation",
+      "title": "p.58 抑揚｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.58 抑揚",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p58-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "死馬且買之、況生者乎",
+          "sampleAnswer": "死んだ馬でさえ買う、まして生きた馬ならなおさらだ。",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              6,
+              9
+            ],
+            "marks": {
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.58（資治通鑑）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p58-kundoku",
+      "title": "p.58 抑揚｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.58 抑揚",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p58-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "死馬且買之、況生者乎",
+          "sampleAnswer": "死馬すら且つ之を買ふ、況んや生ける者をや",
+          "kanbunNotation": {
+            "targets": [
+              2,
+              6,
+              9
+            ],
+            "marks": {
+              "3": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.58（資治通鑑）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p59-translation",
+      "title": "p.59 累加｜現代語訳",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.59 累加",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p59-1-translation",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を現代語訳にしなさい。",
+          "prompt": "非徒無益、而又害之",
+          "sampleAnswer": "利益がないだけでなく、そのうえそれに損害を与える。",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              1
+            ],
+            "marks": {
+              "0": "二",
+              "2": "一レ",
+              "7": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.59（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kan-photo-261212-p59-kundoku",
+      "title": "p.59 累加｜書き下し文",
+      "collection": "漢文・写真の例文",
+      "scopeChapter": "p.59 累加",
+      "questions": [
+        {
+          "id": "kan-photo-261212-p59-1-kundoku",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "次の漢文を書き下し文にしなさい。",
+          "prompt": "非徒無益、而又害之",
+          "sampleAnswer": "徒だに益無きのみに非ず、而して又之を害す",
+          "kanbunNotation": {
+            "targets": [
+              0,
+              1
+            ],
+            "marks": {
+              "0": "二",
+              "2": "一レ",
+              "7": "レ"
+            }
+          },
+          "provenance": {
+            "originalSource": "12月12日の漢文教材 p.59（孟子）",
+            "creationNote": "提供された写真の原文・訓点と、紙面にある解答を収録。",
+            "verificationStatus": "資料写真を目視確認",
+            "references": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-reread",
+      "title": "再読文字の読みと意味",
+      "scopeChapter": "再読文字",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-reread-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字「将」は、動作が始まる直前をどう読み表す？",
+          "sampleAnswer": "まさに～んとす。今にも～しようとする。",
+          "explanation": "先に「まさに」、動作を読んでから「んとす」と二度に分ける。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.36",
+            "creationNote": "復習：資料 p.36。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字として使う「且」の読みと意味は？",
+          "sampleAnswer": "まさに～んとす。これから～しようとする。",
+          "explanation": "「かつ」と読んで二つの事柄を結ぶ用法と区別する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.36",
+            "creationNote": "復習：資料 p.36。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「当」が義務を表すときの二度の読みと意味は？",
+          "sampleAnswer": "まさに～べし。～するのが当然だ／～すべきだ。",
+          "explanation": "最初の「まさに」だけで訳を決めず、結びの「べし」を捉える。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.36",
+            "creationNote": "復習：資料 p.36。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q4",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字「応」が当然を表すときは、どう読む？",
+          "sampleAnswer": "まさに～べし。当然～すべきだ。",
+          "explanation": "再読の「当」と同型だが、差し迫った動作を示す「将」とは結びが違う。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.36",
+            "creationNote": "復習：資料 p.36。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q5",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字「須」の読みと意味は？",
+          "sampleAnswer": "すべからく～べし。～する必要がある。",
+          "explanation": "「すべからく」は「すべて」の意味ではなく、必要性を表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.36",
+            "creationNote": "復習：資料 p.36。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q6",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「宜」が勧めを表す場合、どう読み、どう訳す？",
+          "sampleAnswer": "よろしく～べし。～するとよい。",
+          "explanation": "状況に照らして行動を勧める。「必ずしなければならない」とは限らない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.36",
+            "creationNote": "復習：資料 p.36。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q7",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字「未」の読みと、否定する時点は？",
+          "sampleAnswer": "いまだ～ず。今のところはまだ～していない。",
+          "explanation": "将来もずっと起きないとは言っていない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.37",
+            "creationNote": "復習：資料 p.37。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q8",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字「猶」がたとえを作るときの読みと意味は？",
+          "sampleAnswer": "なほ～のごとし。まるで～のようだ。",
+          "explanation": "後ろにある比喩の対象を読んでから「ごとし」と結ぶ。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.37",
+            "creationNote": "復習：資料 p.37。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q9",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「由」を「猶」と同じ再読文字として使う場合、どう読む？",
+          "sampleAnswer": "なほ～のごとし。ちょうど～のようだ。",
+          "explanation": "原因・経路を示す通常の「よる」と混同しない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.37",
+            "creationNote": "復習：資料 p.37。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-reread-q10",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "再読文字「盍」は、どのような読みで相手に行動を勧める？",
+          "sampleAnswer": "なんぞ～ざる。～してはどうか。",
+          "explanation": "形は「なぜ～しないのか」だが、理由を尋ねず提案する場合がある。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.37",
+            "creationNote": "復習：資料 p.37。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-function",
+      "title": "基本字とその働き",
+      "scopeChapter": "漢字の意味・基本字",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-function-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "動詞の前の「不」は書き下しでどう読み、何を表す？",
+          "sampleAnswer": "～ず。動作を否定する。",
+          "explanation": "後ろの動作を先に読み、そのあとに否定を付ける。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "名詞を否定する「非」の読みと意味は？",
+          "sampleAnswer": "～にあらず。～ではない。",
+          "explanation": "行為を「しない」と言うのではなく、そのものに当てはまることを退ける。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「莫」を「なし」と読むと、何の存在を否定する？",
+          "sampleAnswer": "該当するもの・人がいないこと。",
+          "explanation": "前後から、何を満たすものが存在しないのかを補う。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q4",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "動詞の前に「勿」があると、相手に何を求める？",
+          "sampleAnswer": "～するな。読みは「～するなかれ」。",
+          "explanation": "単なる事実の否定ではなく、行動を止める禁止。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q5",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「之」を「これ」と読む場合と「の」と読む場合はどう違う？",
+          "sampleAnswer": "「これ」は指示語、「の」は前後をつなぐ助字。",
+          "explanation": "前者はそれ自体が対象を指す。後者は語と語の関係を示す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q6",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「其」が名詞の直前に付き、「その」と読めるときの働きは？",
+          "sampleAnswer": "すでに出た人や物を受けて、後ろの名詞を限定する。",
+          "explanation": "「其の過ち」なら、その人の過ち。文全体への推量ではない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q7",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「其れ～か」で、あることを推し量るとき、「其」は何を表す？",
+          "sampleAnswer": "おそらく～だろう、という推量。",
+          "explanation": "名詞につく「その」ではなく、話し手の判断を和らげる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41・43",
+            "creationNote": "復習：資料 p.41・43。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q8",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "指示語「此」の「この」と「これ」は、後ろの語とどう結びつく？",
+          "sampleAnswer": "「この」は名詞を修飾する。「これ」は単独で物事を指す。",
+          "explanation": "「此の＋名詞」と「此れは～」を区別する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q9",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "禁止を表す「不可」は、どう読み、どう訳す？",
+          "sampleAnswer": "～すべからず。～してはならない。",
+          "explanation": "「可」を打ち消した形。文脈によっては不可能も示すので、禁止か可能かを確かめる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.41",
+            "creationNote": "復習：資料 p.41。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q10",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「不能＋動作」の読みと意味は？",
+          "sampleAnswer": "～するあたはず。～できない。",
+          "explanation": "能否を示す「能」を「不」で打ち消す。「しない」という意思とは違う。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42・43",
+            "creationNote": "復習：資料 p.42・43。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q11",
+          "number": 11,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "人の発言を導く「曰」の読みと意味は？",
+          "sampleAnswer": "いはく。～が言うことには。",
+          "explanation": "後ろに発言の中身が続く。字形の似た「日」ではない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42",
+            "creationNote": "復習：資料 p.42。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q12",
+          "number": 12,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "断定を示す文末の「也」はどう読む？",
+          "sampleAnswer": "なり。～である。",
+          "explanation": "前の内容を言い切る。感嘆・疑問などの「や」とは文脈で区別する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42",
+            "creationNote": "復習：資料 p.42。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q13",
+          "number": 13,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "話題を提示する文中の「也」を「や」と読むとき、どんな働きがある？",
+          "sampleAnswer": "前の語を受けて「～は」「～については」と区切る。",
+          "explanation": "文末の「や」と違って、それだけで疑問にはならない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42",
+            "creationNote": "復習：資料 p.42。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q14",
+          "number": 14,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「乎」「哉」が問いの文末に来ると、何が読み取りの決め手になる？",
+          "sampleAnswer": "「か」「や」だけで正反対の結論を決めず、本当に答えを求めるかを考える。",
+          "explanation": "問いなら未確定の内容を尋ね、反語なら問いの形で判断を強く示す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42",
+            "creationNote": "復習：資料 p.42。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q15",
+          "number": 15,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「以 A 為 B」で「以」はどう読み、AとBはどう結びつく？",
+          "sampleAnswer": "AをもってBとなす。AをBとする。",
+          "explanation": "Aが扱われる対象、Bがその位置付けや役割。両者を逆にしない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42・43",
+            "creationNote": "復習：資料 p.42・43。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-function-q16",
+          "number": 16,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「雖」は、前半を認めて後半を述べるときどう読む？",
+          "sampleAnswer": "～といへども。～ではあるけれども。",
+          "explanation": "前半から予想されることに反する内容が後ろに続く。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.42・43",
+            "creationNote": "復習：資料 p.42・43。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-lexicon",
+      "title": "重要語の意味",
+      "scopeChapter": "漢字の意味・重要語",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-lexicon-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "話し相手に呼びかける「子（し）」は、「子ども」ではなく何のこと？",
+          "sampleAnswer": "あなた。相手を敬う場合は先生。",
+          "explanation": "誰の子なのかを探さず、話し手が対面している相手を考える。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "対話で「汝」と呼ばれたのは、話し手・聞き手のどちら？",
+          "sampleAnswer": "聞き手。なんぢ＝あなた。",
+          "explanation": "呼びかけの二人称なので、話し手自身ではない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「吾（われ）」が指すのは誰？",
+          "sampleAnswer": "話し手自身。私。",
+          "explanation": "会話文なら、その発言の主を特定する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q4",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "条件を受ける「則（すなはち）」は、現代語でどうつなぐ？",
+          "sampleAnswer": "そうであれば／その場合は。",
+          "explanation": "同じ「すなはち」でも、ここでは先に示された条件と結論をつなぐ。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q5",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "前の出来事を受ける「乃（すなはち）」は何を示す？",
+          "sampleAnswer": "そこで／そうして。",
+          "explanation": "前の事情を受けて、次の行動が起こる流れを表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q6",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "時間を表す「即（すなはち）」はどう訳す？",
+          "sampleAnswer": "ただちに／すぐに。",
+          "explanation": "言い換えの「すなわち」ではなく、間をおかないことを表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q7",
+          "number": 7,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "経過を受ける「遂（つひに）」はどこに注目する語？",
+          "sampleAnswer": "一連の経過の末に、その結果に至ったこと。",
+          "explanation": "前の出来事を受けた「そうしてとうとう」という流れ。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q8",
+          "number": 8,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「卒」を「つひに」と読むときの意味は？",
+          "sampleAnswer": "とうとう／結局。",
+          "explanation": "兵士を示す名詞ではなく、出来事の最後の成り行きを表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q9",
+          "number": 9,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「已」を「すでに」と読むとき、動作はどんな状態にある？",
+          "sampleAnswer": "その時点でもう行われている。",
+          "explanation": "まだ実現していないことを示す「未」と対になる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q10",
+          "number": 10,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "別の人・事柄についても同じだと示す「亦」の読みと訳は？",
+          "sampleAnswer": "また。～も／やはり。",
+          "explanation": "同じ動作の繰り返しに限らず、別の対象にも当てはまることを示す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q11",
+          "number": 11,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "議論の冒頭の「夫（それ）」は、どう訳せる？",
+          "sampleAnswer": "そもそも。",
+          "explanation": "夫婦の「夫」ではなく、これから話す論点を取り上げる語。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q12",
+          "number": 12,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "頻度を示す「数」の読みと訳は？",
+          "sampleAnswer": "しばしば。何度も。",
+          "explanation": "個数を数えているのではなく、動作の繰り返しを示す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q13",
+          "number": 13,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "理由を述べたあと、文頭に置く「故」の読みと訳は？",
+          "sampleAnswer": "ゆゑに。だから。",
+          "explanation": "前が理由、後ろがそこから導いた結論。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q14",
+          "number": 14,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "変化の仕方を表す「漸（やうやく）」の意味は？",
+          "sampleAnswer": "しだいに／少しずつ。",
+          "explanation": "現代語の「やっと達成した」とは限らず、変化の過程に注目する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q15",
+          "number": 15,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "対象が一つも漏れないことを示す「尽」の読みと意味は？",
+          "sampleAnswer": "ことごとく。残らず全部。",
+          "explanation": "「尽きる」という動詞ではなく、後に続く動作の及ぶ範囲を示す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q16",
+          "number": 16,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「猶」を一度だけ「なほ」と読むとき、状態の継続をどう訳す？",
+          "sampleAnswer": "それでもまだ／依然として。",
+          "explanation": "後ろに「ごとし」を補う再読の比喩とは別の用法。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q17",
+          "number": 17,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "人と行動を共にすることを示す「与」の意味は？",
+          "sampleAnswer": "～と／～とともに。",
+          "explanation": "何かを「あたえる」のではなく、行動を一緒にする相手を表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q18",
+          "number": 18,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "行動にかかる「妄（みだりに）」はどんな様子？",
+          "sampleAnswer": "根拠や考えもなく、むやみに。",
+          "explanation": "行動を控えるべき理由がある場面では「勝手に」とも訳せる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q19",
+          "number": 19,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「衆」を「おほし」と読むとき、何を述べている？",
+          "sampleAnswer": "数が多いこと。",
+          "explanation": "人々という名詞ではなく、数量の多さを述べる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q20",
+          "number": 20,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「寡」を「すくなし」と読むと、何を表す？",
+          "sampleAnswer": "人数や数量が少ないこと。",
+          "explanation": "数量で対比する「衆」と反対の方向を示す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q21",
+          "number": 21,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "出来事の起こり方を示す「忽（たちまち）」はどう訳す？",
+          "sampleAnswer": "急に／いきなり。",
+          "explanation": "前触れなく起きるところに重点がある。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q22",
+          "number": 22,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "話し手が推し量る「蓋（けだし）」をどう訳す？",
+          "sampleAnswer": "思うに／おそらく。",
+          "explanation": "話し手が事情を推し量って説明する目印。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q23",
+          "number": 23,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「具」を「つぶさに」と読むと、伝え方はどうなる？",
+          "sampleAnswer": "細かいところまで、詳しく。",
+          "explanation": "「道具」の意味に取らず、説明などの動作にかける。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q24",
+          "number": 24,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "程度を表す「甚（はなはだ）」はどう訳す？",
+          "sampleAnswer": "非常に／とても。",
+          "explanation": "否定的な意味とは限らず、後ろの性質を強める。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q25",
+          "number": 25,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "年齢を述べる「少」の読みと意味は？",
+          "sampleAnswer": "わかし。若い。",
+          "explanation": "数量なら「少なし」だが、人の年齢を述べるときは別の読み。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q26",
+          "number": 26,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "会話で「対（こた）ふ」とあると、何をしたことになる？",
+          "sampleAnswer": "問いや呼びかけに返答した。",
+          "explanation": "「向かい合う」だけでなく、発話を受けて答える動作を表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q27",
+          "number": 27,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "行動にかかる「敢（あ）へて」は、どう訳す？",
+          "sampleAnswer": "あえて／強いて。",
+          "explanation": "ためらう事情があっても、わざわざその行動を選ぶ含みがある。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q28",
+          "number": 28,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "人を目的語とする「事（つか）ふ」はどう訳す？",
+          "sampleAnswer": "その人に仕える。",
+          "explanation": "「こと」という名詞ではなく、相手との関係を表す動詞。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q29",
+          "number": 29,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "人に対して「見（まみ）ゆ」とあると、どういう動作？",
+          "sampleAnswer": "お目にかかる／お会いする。",
+          "explanation": "物を目で見ることではなく、人と会うことを表す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-lexicon-q30",
+          "number": 30,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "旅をする人物を指す「客（かく）」はどう訳す？",
+          "sampleAnswer": "旅人。",
+          "explanation": "店の客とは限らず、よその土地に来ている人を指す。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.60",
+            "creationNote": "復習：資料 p.60。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-voice",
+      "title": "使役・受身",
+      "scopeChapter": "句形・使役と受身",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-voice-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「使 A V」「令 A V」で、実際に動作Vをするのは誰？",
+          "sampleAnswer": "A。全体は「AにVさせる」。",
+          "explanation": "主語がAに働きかけ、Aが行動する。「Aが主語にさせる」ではない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.48",
+            "creationNote": "復習：資料 p.48。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-voice-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "受身の形「為 A 所 V」では、Aが動作を受けるのか、行うのか？",
+          "sampleAnswer": "Aが行う。主語はAにVされる。",
+          "explanation": "「AのVする所と為る」のAは動作主。日本語では受け手を主語にする。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.49",
+            "creationNote": "復習：資料 p.49。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-voice-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「所＋動詞」の「所」は必ず場所を意味する？",
+          "sampleAnswer": "いいえ。動作の対象や内容を「～するもの・こと」とまとめることがある。",
+          "explanation": "後ろの動詞と一まとまりにすると、場所と訳せない理由が分かる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.49",
+            "creationNote": "復習：資料 p.49。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-negative",
+      "title": "二重否定・部分否定",
+      "scopeChapter": "句形・否定",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-negative-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「無不V」「莫不V」は、Vしない例が一つでもあるという意味？",
+          "sampleAnswer": "ない。どれも／誰もがVする。",
+          "explanation": "「Vしないもの」の存在自体を否定するので、例外が残らない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.50",
+            "creationNote": "復習：資料 p.50。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-negative-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「非不V」は、何を否定している？",
+          "sampleAnswer": "「Vしない」という判断。Vしないわけではない。",
+          "explanation": "必ず全員がVするという数量の話とは限らない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.50",
+            "creationNote": "復習：資料 p.50。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-negative-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「不得不V」はどんな事情を示す？",
+          "sampleAnswer": "Vせざるを得ない。Vするほかない。",
+          "explanation": "「Vせずに済ませる」という選択肢がない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.51",
+            "creationNote": "復習：資料 p.51。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-negative-q4",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「不可不V」は、読み下すとどうなり、何を求める？",
+          "sampleAnswer": "Vせざるべからず。Vしなければならない。",
+          "explanation": "Vしないことが許されないため、肯定の義務になる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.51",
+            "creationNote": "復習：資料 p.51。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-negative-q5",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「不必V」と「必不V」で、例外を認めるのはどちら？",
+          "sampleAnswer": "「不必V」。必ずしもVするとは限らない。",
+          "explanation": "「必不V」では「必」が否定全体を強め、必ずVしないことになる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.52",
+            "creationNote": "復習：資料 p.52。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-negative-q6",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「不常V」から「一度もVしない」と言える？",
+          "sampleAnswer": "言えない。いつもVするわけではない。",
+          "explanation": "否定の対象は頻度の「いつも」。Vする場合は残る。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.52",
+            "creationNote": "復習：資料 p.52。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-compare",
+      "title": "比況・比較",
+      "scopeChapter": "句形・比況と比較",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-compare-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "比喩の「A如B」「A若B」は、どちらを何にたとえる？",
+          "sampleAnswer": "AをBにたとえる。AはBのようだ。",
+          "explanation": "この用法の「如・若」は「ごとし」。Bがたとえの基準になる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.53",
+            "creationNote": "復習：資料 p.53。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-compare-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "比較の「A不如B」では、AとBのどちらが上？",
+          "sampleAnswer": "B。AはBに及ばない。",
+          "explanation": "「如かず（しかず）」は劣ることを示す。Aを勧める表現と取り違えない。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.53",
+            "creationNote": "復習：資料 p.53。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-compare-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「莫若B」は、比較の結果をどう訳す？",
+          "sampleAnswer": "Bに及ぶものはない／Bがいちばんよい。",
+          "explanation": "Bに匹敵するものを「莫」で否定するので、Bが最上位に来る。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.53",
+            "creationNote": "復習：資料 p.53。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-rhetoric",
+      "title": "疑問・反語・詠嘆",
+      "scopeChapter": "句形・疑問と反語",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-rhetoric-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "反語「豈～んや」は、肯定形の動作について最終的に何を主張する？",
+          "sampleAnswer": "どうして～だろうか、いや～ない。",
+          "explanation": "疑問に答えてほしいのではなく、肯定できないことを強調する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.54",
+            "creationNote": "復習：資料 p.54。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-rhetoric-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「豈」に続く文が疑問の形で推量を表すときは、どう訳す？",
+          "sampleAnswer": "ひょっとすると～ではなかろうか。",
+          "explanation": "「豈」を見ただけで否定に固定せず、可能性を残しているか文脈を見る。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.54",
+            "creationNote": "復習：資料 p.54。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-rhetoric-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「何ぞVせんや」と、理由を尋ねる「何ぞVするや」の違いは？",
+          "sampleAnswer": "前者は普通「どうしてVしようか、いやしない」という反語。後者は「なぜVするのか」という疑問。",
+          "explanation": "行動を否定したいのか、それとも行動を前提に理由を求めているのかで判断する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.55",
+            "creationNote": "復習：資料 p.55。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-rhetoric-q4",
+          "number": 4,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "場所を尋ねる「安にか」と、反語の「安んぞ」はどう訳し分ける？",
+          "sampleAnswer": "「安にか」はどこに。「安んぞ～んや」はどうして～できようか、いやできない。",
+          "explanation": "場所という答えがありうる問いか、不可能を強く言う問いかを区別する。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.56",
+            "creationNote": "復習：資料 p.56。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-rhetoric-q5",
+          "number": 5,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "詠嘆の「何ぞ～や」は、理由を問わない場合どう訳す？",
+          "sampleAnswer": "なんと～なことか。",
+          "explanation": "話し手がすでに感じ取った性質や程度の大きさに驚いている。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.57",
+            "creationNote": "復習：資料 p.57。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-rhetoric-q6",
+          "number": 6,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "詠嘆として使われる「不亦～乎」は、～を否定する？",
+          "sampleAnswer": "否定しない。「なんと～ではないか」とその性質を強調する。",
+          "explanation": "形にある「不」をそのまま訳すと、感動の方向が反対になる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.57",
+            "creationNote": "復習：資料 p.57。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-kanbun-basics-add",
+      "title": "抑揚・累加",
+      "scopeChapter": "句形・抑揚と累加",
+      "collection": "漢文・漢字の意味と句形",
+      "questions": [
+        {
+          "id": "s-kanbun-basics-add-q1",
+          "number": 1,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「Aすら～。況んやBをや」で、省かれたBの結論をどう補う？",
+          "sampleAnswer": "Aでさえそうなのだから、Bならなおさらそうだ。",
+          "explanation": "最初のAを手がかりに、比較したBでも当然同じ結論になる方向に読む。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.58",
+            "creationNote": "復習：資料 p.58。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-add-q2",
+          "number": 2,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「不唯A」はA自体を否定する？",
+          "sampleAnswer": "しない。「ただAのみならず」＝Aだけではない。",
+          "explanation": "否定しているのは「それだけ」という限定。Aは成り立ったうえで他のことも加わる。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.59",
+            "creationNote": "復習：資料 p.59。写真の学習項目に基づく独自設問。"
+          }
+        },
+        {
+          "id": "s-kanbun-basics-add-q3",
+          "number": 3,
+          "kind": "exam-written",
+          "language": "ja",
+          "instruction": "答えを思い出してから確認しよう。",
+          "prompt": "「非徒A、而又B」はAとBのどちらを認める？",
+          "sampleAnswer": "両方。Aだけでなく、そのうえBでもある。",
+          "explanation": "「而又」の後ろはAを訂正するのではなく、事柄を付け加える。",
+          "provenance": {
+            "originalSource": "漢文学習資料 p.59",
+            "creationNote": "復習：資料 p.59。写真の学習項目に基づく独自設問。"
+          }
+        }
+      ]
+    }
+  ]
+}

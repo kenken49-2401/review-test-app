@@ -1,3 +1,4 @@
+import {renderKanbunPrompt} from './kanbun-prompt.mjs';
 import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,applyVerifiedBookletExplanations,isVerifiedObsoleteBooklet,upgradePendingEditorialPicks} from './seikei-verified-editorial.mjs?v=4';
 import {statementKey,principleFor,appendPrinciple} from './seikei-principles.mjs?v=4';
 import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=2';
@@ -83,12 +84,12 @@ const subjectBanks = [
     choicePracticeUrl: './politics-economics-choice-practice.json?v=1',
   },
   { id: 'public-studies', title: '公共', collection: 'センター試験 現代社会から選定', url: './public-studies.json?v=26' },
-  { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=2', optional: true },
+  { id: 'kanbun', title: '国語・漢文', collection: '漢文・古典原文の短文練習', url: './kanbun.json?v=2', supplementaryUrl: './kanbun-photo-practice.json?v=1', optional: true },
 ];
 const sectionsBySubject = new Map();
 // Archived collections keep their questions, IDs and history, but cannot
 // start a new round. Removing this entry restores the existing collection.
-const archivedCollections = { english: new Set(['鉄壁 確認テスト']) };
+const archivedCollections = { kanbun: new Set(['漢文・古典原文の短文練習']), english: new Set(['鉄壁 確認テスト']) };
 const archivedSectionsBySubject = new Map();
 const archivedQuestionIds = new Set();
 const originalSeikeiChoiceById = new Map();
@@ -2250,7 +2251,9 @@ function showQuiz(moveFocus) {
   if (!session.fromProgress && !session.reviewFromResults && !answers.has(position)) context.append(' ', skip);
   const prompt = el('h2', null, 'prompt');
   if (!imageOnly) prompt.lang = question.language ?? (question.kind === 'body' ? 'ja' : 'en');
-  if (question.kind === 'meaning') {
+  if (question.kanbunNotation && renderKanbunPrompt(prompt,question)) {
+    // Only the excerpt is vertical; instructions and grading remain unchanged.
+  } else if (question.kind === 'meaning') {
     const [before, target, after] = question.prompt.split(/\[([^\]]+)\]/);
     prompt.append(before, el('strong', target), after || '');
   } else {
@@ -2677,7 +2680,9 @@ async function showArchivedRound(path,moveFocus) {
       const displayed=historicalSeikeiDisplay(q);
       if(q.choicePractice)appendSeikeiDisplayedContext(review,q,displayed);
       for(const condition of q.conditions ?? []) review.append(el('p',condition));
-      review.append(el('h2',withSeikeiYear(displayed.statement,q),'prompt'));
+      const savedPrompt=el('h2',withSeikeiYear(displayed.statement,q),'prompt');
+      if(q.kanbunNotation)renderKanbunPrompt(savedPrompt,q);
+      review.append(savedPrompt);
       if(q.example) review.append(el('p',q.example));
       if(q.source) review.append(questionImage(q,q.kind==='source'));
       if(q.integral) review.append(formula(q,0,el));
