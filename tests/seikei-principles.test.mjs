@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {statementKey,principleFor} from '../seikei-principles.mjs';
-import {compile,activeCatalog} from '../tools/build-seikei-principles.mjs';
+import {compile,activeCatalog,preservePublished} from '../tools/build-seikei-principles.mjs';
 
 test('variants bind to the displayed proposition; no inherited or personal-answer hint',()=>{
  const q={id:'a',prompt:'test',answer:0,choices:['a','b']},other={...q,prompt:'reverse',answer:1};
@@ -27,4 +27,22 @@ test('wrong scope, edits in derived presentations, held/ambiguous/missing varian
  assert.equal(Object.keys(compile([row(good.q.id),{...row(good.q.id),base:'指摘あり'}],catalog).pack.items).length,0);
  assert.equal(Object.keys(compile([row(good.q.id,'verify')],catalog).pack.items).length,0);
  assert.equal(Object.keys(compile([{...row(revised.q.id),baseKey:statementKey(revised.q),altKey:statementKey(revised.alt)}],catalog).pack.items).length,1);
+});
+
+
+test('later review publishes new forms without dropping or replacing earlier notes',()=>{
+ const previous={version:1,items:{a:{key:'published'},b:{key:'old',other:'unchanged'}}};
+ const candidate={version:1,items:{a:{key:'attempted replacement',newKey:'new form'},c:{key:'new question'}}};
+ const {pack,preservation}=preservePublished(previous,candidate,[{id:'b',status:'verify'}]);
+ assert.deepEqual(pack.items,{a:{key:'published',newKey:'new form'},b:{key:'old',other:'unchanged'},c:{key:'new question'}});
+ assert.deepEqual(preservation.flaggedExisting,['b']);
+ assert.deepEqual(preservation.preservedTextConflicts,[{id:'a',key:'key'}]);
+ assert.equal(preservation.existingForms,3);
+ assert.equal(preservation.newForms,2);
+});
+test('invisible characters are removed; source/log fragments are held out',()=>{
+ const q={id:'a',prompt:'term'},catalog=new Map([['a',{q}]]);
+ const write=base=>compile([{id:'a',status:'add',base,alt:null}],catalog);
+ assert.equal(principleFor(write('UN\u200bCED').pack,q),'UNCED');
+ assert.deepEqual(write('理由。 https://example.org/a').pack.items,{});
 });
