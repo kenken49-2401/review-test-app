@@ -62,14 +62,39 @@ assert.equal(changedGuard.choiceVariant.prompt,alternateCorrections[changedGuard
 const priorBank=load('politics-economics.json').sections;
 const newBank=applyVerifiedWorkbookTranscription(priorBank);
 const flat=sections=>sections.flatMap(s=>s.questions);
-const freshWorkbook=flat(newBank);
-for (const [i,oldQ] of flat(priorBank).entries()){
+const oldWorkbook=flat(priorBank),freshWorkbook=flat(newBank);
+const previousIds=['s-workbook-261204-theme-20-q11','s-workbook-261204-theme-35-q6','s-workbook-261204-theme-47-q2'];
+const corrections={
+ 's-workbook-261204-theme-35-q3':['超過しが一致','価格が均衡価格まで上昇','この状態は超過供給'],
+ 's-workbook-261204-theme-36-q10':['飛んで部経済','収穫が増えるのは外部経済','第三者に便益'],
+ 's-workbook-261204-theme-39-q7':['「渡り」','「貸し渋り」','融資を控える'],
+ 's-workbook-261204-theme-40-q10':['件が変わらなければ','海外から受け取る利子や配当','第一次所得'],
+ 's-workbook-261204-theme-47-q11':['日本は194人口にめる','1994年に65歳以上','正しくは高齢社会'],
+};
+const nniId='s-photoquiz-261207-8279-q4',affected=[];
+assert.equal(freshWorkbook.length,oldWorkbook.length);
+for (const [i,oldQ] of oldWorkbook.entries()){
  const q=freshWorkbook[i];
  assert.equal(q.id,oldQ.id);
  assert.equal(q.answer,oldQ.answer);
  if(q===oldQ)continue;
- assert.ok(['s-workbook-261204-theme-20-q11','s-workbook-261204-theme-35-q6','s-workbook-261204-theme-47-q2'].includes(q.id));
+ affected.push(q.id);
+ if(q.id===nniId){
+  assert.equal(oldQ.sampleAnswer,'NNP（国民純生産）');
+  assert.equal(q.sampleAnswer,'NNI（国民純所得）');
+  assert.equal(q.prompt,oldQ.prompt);
+  assert.ok(q.explanation.startsWith(oldQ.explanation));
+  assert.deepEqual({...q,sampleAnswer:oldQ.sampleAnswer,explanation:oldQ.explanation},oldQ);
+  continue;
+ }
+ const edit=corrections[q.id];
+ if(!edit){assert.ok(previousIds.includes(q.id));continue;}
+ assert.ok(oldQ.prompt.includes(edit[0]),q.id+' old prompt untouched');
+ assert.ok(q.prompt.includes(edit[1]),q.id+' recovered prompt');
+ assert.ok(q.workbook.answerText.includes(edit[2]),q.id+' recovered reasoning');
+ assert.deepEqual({...q,prompt:oldQ.prompt,workbook:{...q.workbook,answerText:oldQ.workbook.answerText}},oldQ);
 }
+assert.deepEqual(affected.sort(),[...previousIds,...Object.keys(corrections),nniId].sort());
 const id='s-center-seikei-2010-main-q11-tf-3',before=alternateCorrections[id].before;
 const d={picks:[[id,before],[id,before]], pos:0, answers:[[0,1]],outcomes:[[0,true]]};
 const migrated=upgradePendingEditorialPicks(d,fresh);

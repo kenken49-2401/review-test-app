@@ -1,4 +1,4 @@
-import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,upgradePendingEditorialPicks} from './seikei-verified-editorial.mjs?v=1';
+import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,upgradePendingEditorialPicks} from './seikei-verified-editorial.mjs?v=2';
 import {statementKey,principleFor,appendPrinciple} from './seikei-principles.mjs?v=1';
 import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=2';
 import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=6';

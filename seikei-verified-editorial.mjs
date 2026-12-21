@@ -51,11 +51,38 @@ export function applyVerifiedEditorialAlternates(sections){
 }
 
 
+// Independent evidence from original prompt + answer image pairs; p.61 is a full-page scan.
+const laterTranscriptions={
+ 's-workbook-261204-theme-35-q3': [44,2,1,'超過しが一致',
+   '完全競争市場で、供給量が需要量を上回ると、価格が均衡価格まで上昇して需要と供給が一致する。正か誤か。',
+   '×\nこの状態は超過供給。売れ残りが出るため売り手は値下げし、需要量が増え供給量が減る。均衡に近づくときの価格は上昇ではなく下落。'],
+ 's-workbook-261204-theme-36-q10': [46,4,0,'飛んで部経済',
+   '近くの養蜂場から飛んできたミツバチが果樹を受粉させ、果樹園の収穫が増えるのは外部経済の例である。正か誤か。',
+   '○\n果樹園は受粉サービスを買わなくても、養蜂の結果として収穫の利益を得る。市場で対価を払うことなく第三者に便益が及ぶのが外部経済。'],
+ 's-workbook-261204-theme-39-q7': [50,8,0,'「渡り」',
+   'バブル崩壊後、大量の不良債権を抱えた銀行が企業への融資を抑えたことは、「貸し渋り」として批判された。正か誤か。',
+   '○\n貸し渋りは、借りる需要があっても銀行が新しい融資を控えること。既に貸した資金の早期返済を求める「貸し剝がし」とは違う。'],
+ 's-workbook-261204-theme-40-q10': [52,2,0,'件が変わらなければ',
+   '海外から受け取る利子や配当が増えた場合、他の条件が同じならGNIは増えるがGDPは変わらない。正か誤か。',
+   '○\n増えたのは居住者が海外から受け取った所得。国内で新たに生産した分ではないためGDPは変わらないが、GNIには海外との第一次所得の受け払いの差額が加わる。'],
+ 's-workbook-261204-theme-47-q11': [61,1,1,'日本は194人口にめる',
+   '日本では1994年に65歳以上の人口割合が14％を超え、「高齢化社会」に入った。正か誤か。',
+   '×\nこの教材の区分では、65歳以上が7％を超えた段階を「高齢化社会」、14％を超えた段階を「高齢社会」という。1994年は14.1％なので、正しくは高齢社会。日本は1970年に7.1％に達していた。'],
+};
 // Matched visually to the corresponding workbook-dec04 prompt and answer images.
 // Amend only our previously inaccurate transcription, never the source assets.
 export function applyVerifiedWorkbookTranscription(sections){
   return sections.map(section=>({...section,questions:section.questions.map(q=>{
     const w=q.workbook;
+    const edit=laterTranscriptions[q.id];
+    if(edit){
+      const [page,index,answer,before,prompt,answerText]=edit;
+      if(w?.page===page&&w.index===index&&q.answer===answer&&q.prompt.includes(before))return {...q,prompt,workbook:{...w,answerText}};
+    }
+    // 2008 SNA §2.144, as published in the Cabinet Office translation.
+    if(q.id==='s-photoquiz-261207-8279-q4'&&q.sampleAnswer==='NNP（国民純生産）'&&q.prompt==='GNIから固定資本減耗を差し引いた指標は？')
+      return {...q,sampleAnswer:'NNI（国民純所得）',explanation:q.explanation+' 国民総所得（GNI）は減耗を含むので、設備や建物などの価値が減った分を引くと国民純所得（NNI）になる。旧来の国民総生産（GNP）を基準に「純生産」を表す呼び方がNNPで、現行の所得ベースであるこの設問の答えはNNI。'};
+
     if(q.id==='s-workbook-261204-theme-20-q11'&&w?.page===25&&w.index===10&&q.answer===0&&
       q.prompt.includes('200人以上の有権者の暑名'))
       return {...q,prompt:q.prompt.replace('200人以上の有権者の暑名','2,000人以上の有権者の署名')};
