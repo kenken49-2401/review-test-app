@@ -1,3 +1,4 @@
+import {applyVerifiedEditorialAlternates,applyVerifiedWorkbookTranscription,upgradePendingEditorialPicks} from './seikei-verified-editorial.mjs?v=1';
 import {statementKey,principleFor,appendPrinciple} from './seikei-principles.mjs?v=1';
 import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=2';
 import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=6';
@@ -1234,7 +1235,7 @@ function migrateSeikeiQueue(d,ids){
  const remap=(a,dropReplaced=false)=>(a??[]).filter(([i])=>idx.has(i)&&(!dropReplaced||picks[idx.get(i)]?.[0]===d.picks[i]?.[0])).map(([i,x])=>[idx.get(i),x]);
  return {...d,picks,pos:idx.get(d.pos),answers:remap(d.answers),outcomes:remap(d.outcomes),principles:remap(d.principles,true),drafts:remap(d.drafts,true),times:remap(d.times)};
 }
-function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=currentCivicsChoices();d=migrateSeikeiQueue(d,ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id)??unmergedSeikeiChoiceById.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes),subject=chooseChoiceRoundSubject(d.subject,qs);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:subject,structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,principleSnapshots:new Map([...outcomes.keys()].map(i=>[i,{id:qs[i].id,key:statementKey(qs[i]),text:null}]).concat((d.principles??[]).filter(([i,v])=>outcomes.has(i)&&v&&typeof v.text==="string"))),drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject=subject;sections=sectionsBySubject.get(activeSubject)}}catch{}}
+function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=currentCivicsChoices();d=upgradePendingEditorialPicks(migrateSeikeiQueue(d,ids),ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id)??unmergedSeikeiChoiceById.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes),subject=chooseChoiceRoundSubject(d.subject,qs);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:subject,structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,principleSnapshots:new Map([...outcomes.keys()].map(i=>[i,{id:qs[i].id,key:statementKey(qs[i]),text:null}]).concat((d.principles??[]).filter(([i,v])=>outcomes.has(i)&&v&&typeof v.text==="string"))),drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject=subject;sections=sectionsBySubject.get(activeSubject)}}catch{}}
 function saveIntegralDraft() { saveSeikei();
   if (!session?.integralRun) return true;
   updateQuizTimer();
@@ -2975,7 +2976,8 @@ async function initialize() {
         throw new Error('No questions');
       }
       // Keep the bank and saved history intact, but retire this duplicate collection from practice.
-      const loaded = bankSections.filter(section => section.collection !== '12月4日 写真教材')
+      const sourceSections=bank.id==='politics-economics'?applyVerifiedWorkbookTranscription(bankSections):bankSections;
+      const loaded = sourceSections.filter(section => section.collection !== '12月4日 写真教材')
         .map(section => withTextbookDisplayTitle(section, bank.id));
       if (bank.id === 'mathematics') {
         try {
@@ -3022,7 +3024,7 @@ async function initialize() {
         }
       }
       if (bank.choicePracticeUrl) {
-        try { const r=await fetch('./seikei-principles.json?v=2');if(r.ok)seikeiPrinciples=await r.json(); } catch { /* Offline or old deploy: keep the original explanations. */ }
+        try { const r=await fetch('./seikei-principles.json?v=3');if(r.ok)seikeiPrinciples=await r.json(); } catch { /* Offline or old deploy: keep the original explanations. */ }
         try {
           const result = await fetch('./politics-economics-dec18-check.json?v=1');
           if (result.ok) {
@@ -3036,7 +3038,7 @@ async function initialize() {
             const { sections: practice } = await response.json();
             if (Array.isArray(practice)){
               const optional=async path=>{try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}};
-              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=4'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of [...original,...splitIndependentStatements(original)])for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);const sorted=refineSeikeiTopics(splitIndependentStatements(applyLawReview(original)));for(const s of sorted)for(const q of s.questions)unmergedSeikeiChoiceById.set(q.id,q); loaded.push(...mergePractice(sorted));}
+              const [pack,refs]=await Promise.all([optional('./politics-economics-choice-variants.json?v=4'),optional('./politics-economics-review-refs.json?v=1')]);const original=prepareChoiceSections(practice,pack,refs);for(const section of [...original,...splitIndependentStatements(original)])for(const q of section.questions)originalSeikeiChoiceById.set(q.id,q);const sorted=refineSeikeiTopics(splitIndependentStatements(applyVerifiedEditorialAlternates(applyLawReview(original))));for(const s of sorted)for(const q of s.questions)unmergedSeikeiChoiceById.set(q.id,q); loaded.push(...mergePractice(sorted));}
           }
         } catch {
           // A missing optional practice pack cannot disable the original bank.
