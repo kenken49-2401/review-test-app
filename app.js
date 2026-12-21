@@ -1,3 +1,4 @@
+import {statementKey,principleFor,appendPrinciple} from './seikei-principles.mjs?v=1';
 import {seikeiTextbookReview} from './seikei-textbook-pages.mjs?v=2';
 import {mergePractice,practiceCount,importanceSources,importanceLabel} from './seikei-importance.mjs?v=6';
 import {refineSeikeiTopics,rehomePublicPrinciples,publicPrinciplesCollection} from './seikei-topic-catalog.mjs?v=6';
@@ -29,6 +30,13 @@ import { forgetSyncConnection, rememberSyncConnection, restoreSyncConnection,
   revokeSyncEpoch, syncEpoch, syncEpochKey } from './sync-device-vault.mjs?v=1';
 
 import { englishExplanation } from './english-explanation.mjs?v=2';
+
+let seikeiPrinciples=null;
+function roundPrinciple(q,index){
+  const saved=session?.principleSnapshots?.get(index);
+  if(!saved)return principleFor(seikeiPrinciples,q);
+  return saved.id===q.id&&saved.key===statementKey(q)?saved.text:null;
+}
 
 const app = document.querySelector('#app');
 const quizTimer = document.querySelector('#quiz-timer');
@@ -1214,7 +1222,7 @@ function appendSeikeiDisplayedContext(target,q,displayed){
  }
  if(displayed.trueFalse||(!q.matching&&(material||displayed.context)))target.append(el('p',displayed.trueFalse?'今回判定する記述':'今回の設問','muted'));
 }
-function saveSeikei(){if(!session?.choiceRun)return;const s=session;try{sessionStorage.setItem(seikey,JSON.stringify({picks:s.questions.map(q=>[q.id,q.originalQuestion?.choiceVariant?q.prompt:null]),title:s.title,subject:s.roundSubject,pos:s.position,from:s.fromProgress,answers:[...s.answers],outcomes:[...s.outcomes],drafts:[...s.drafts],times:[...s.solveTime],elapsed:elapsedQuizSeconds()*1000,review:s.reviewFromResults,roundId:s.roundId,endedAt:s.endedAt}));}catch{}}
+function saveSeikei(){if(!session?.choiceRun)return;const s=session;try{sessionStorage.setItem(seikey,JSON.stringify({picks:s.questions.map(q=>[q.id,q.originalQuestion?.choiceVariant?q.prompt:null]),title:s.title,subject:s.roundSubject,pos:s.position,from:s.fromProgress,answers:[...s.answers],outcomes:[...s.outcomes],principles:[...(s.principleSnapshots??[])],drafts:[...s.drafts],times:[...s.solveTime],elapsed:elapsedQuizSeconds()*1000,review:s.reviewFromResults,roundId:s.roundId,endedAt:s.endedAt}));}catch{}}
 // Reconcile only unanswered work. Marked positions and completed rounds retain their actual old IDs and results.
 function migrateSeikeiQueue(d,ids){
  if(d.endedAt||d.review||d.pos>=d.picks.length)return d;
@@ -1224,9 +1232,9 @@ function migrateSeikeiQueue(d,ids){
  if(fresh?.length){changed=true;for(const q of fresh)picks.push([q.id,null]);}else picks.push(pick);}
  if(!changed)return d;idx.set(d.picks.length,picks.length);
  const remap=(a,dropReplaced=false)=>(a??[]).filter(([i])=>idx.has(i)&&(!dropReplaced||picks[idx.get(i)]?.[0]===d.picks[i]?.[0])).map(([i,x])=>[idx.get(i),x]);
- return {...d,picks,pos:idx.get(d.pos),answers:remap(d.answers),outcomes:remap(d.outcomes),drafts:remap(d.drafts,true),times:remap(d.times)};
+ return {...d,picks,pos:idx.get(d.pos),answers:remap(d.answers),outcomes:remap(d.outcomes),principles:remap(d.principles,true),drafts:remap(d.drafts,true),times:remap(d.times)};
 }
-function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=currentCivicsChoices();d=migrateSeikeiQueue(d,ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id)??unmergedSeikeiChoiceById.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes),subject=chooseChoiceRoundSubject(d.subject,qs);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:subject,structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject=subject;sections=sectionsBySubject.get(activeSubject)}}catch{}}
+function restoreSeikei(){try{let d=JSON.parse(sessionStorage.getItem(seikey));if(!d?.picks?.length||d.picks.length>5000)return;const ids=currentCivicsChoices();d=migrateSeikeiQueue(d,ids);const qs=d.picks.map(([id,p])=>{let q=ids.get(id)??unmergedSeikeiChoiceById.get(id);if(!q||(p!==null&&q.choiceVariant?.prompt!==p))q=originalSeikeiChoiceById.get(id);if(!q||!q.choicePractice||(p!==null&&q.choiceVariant?.prompt!==p))throw Error();return choosePractice(q,p!==null)});if(!Number.isInteger(d.pos)||d.pos<0||d.pos>qs.length)return;const outcomes=new Map(d.outcomes),subject=chooseChoiceRoundSubject(d.subject,qs);session={choiceRun:true,fromProgress:d.from??null,title:d.title,roundSubject:subject,structure:false,questions:qs,position:d.pos,answers:new Map(d.answers),outcomes,principleSnapshots:new Map([...outcomes.keys()].map(i=>[i,{id:qs[i].id,key:statementKey(qs[i]),text:null}]).concat((d.principles??[]).filter(([i,v])=>outcomes.has(i)&&v&&typeof v.text==="string"))),drafts:new Map(d.drafts),solveTime:new Map(d.times),correct:[...outcomes.values()].filter(Boolean).length,missed:[...outcomes].filter(x=>!x[1]).map(([i])=>qs[i]),revealed:new Set(),solving:null,reviewFromResults:d.review,elapsedMilliseconds:d.elapsed,activeSince:null,roundId:d.roundId,endedAt:d.endedAt};if(location.hash==='#quiz'){activeSubject=subject;sections=sectionsBySubject.get(activeSubject)}}catch{}}
 function saveIntegralDraft() { saveSeikei();
   if (!session?.integralRun) return true;
   updateQuizTimer();
@@ -1624,6 +1632,9 @@ function selfGradedAnswerForm(question, position, submit, unknown) {
     if (p.unresolvedReason) detail.append(el('p', p.unresolvedReason, 'muted'));
     example.append(detail);
   }
+  // This section stays hidden until the learner explicitly reveals the model answer.
+  const teaching=principleFor(seikeiPrinciples,question);
+  if(teaching){const part=el('div');appendPrinciple(part,teaching,el);example.append(part);}
   const grades = el('div', null, 'controls');
   grades.append(button('正解として記録', () => submit(true)),
     button('不正解として記録', () => submit(false), 'secondary'));
@@ -1982,7 +1993,9 @@ const diagrams = {
 };
 
 function recordQuizAnswer(question, position, response, correct) {
-  (session.answeredVersions ??= new Map()).set(position, question);
+  const principle=principleFor(seikeiPrinciples,question);
+  if(question.choicePractice)(session.principleSnapshots??=new Map()).set(position,{id:question.id,key:statementKey(question),text:principle});
+  (session.answeredVersions ??= new Map()).set(position,principle?{...question,seikeiPrinciple:principle}:question);
   session.answers.set(position, response);
   session.outcomes.set(position, correct);
   updateQuizTimer();
@@ -2057,6 +2070,7 @@ function showDiagramQuiz(question, moveFocus) {
       detail.append(el('summary', item.number + '　' + mark + ' · ' + symbols[item.answer] + '. ' + item.choices[item.answer]));
       const explanation = el('section', null, 'explanation stack');
       showQuestionExplanation(explanation, item, item.note ?? explanations[item.id], activeSubject === 'english');
+      appendPrinciple(explanation,principleFor(seikeiPrinciples,item),el);
       detail.append(explanation);
       const edit = answerEditButton(originals[index], item);
       if (edit) {edit.setAttribute('aria-label', '問題 ' + item.number + ' の解答を編集');detail.append(edit);}
@@ -2337,6 +2351,7 @@ function showQuiz(moveFocus) {
     if(textbook){explanation.append(textbook);explanation.hidden=false;}
     const reference=publicWorkbookReview(question,publicWorkbookRefIds,el);
     if(reference){explanation.append(reference);explanation.hidden=false;}
+    if(!selfGraded)appendPrinciple(explanation,roundPrinciple(question,position),el);
     actions.hidden = false;
     next.hidden = false;
     body.classList.add('has-quiz-actions');
@@ -2474,6 +2489,7 @@ function archiveCompletedRound(status) {
   session.endedAt ??= Date.now();saveSeikei();
   const items = session.questions.map((base, index) => {
     const { originalQuestion, practiceVariant, choiceVariant, ...question } = session.answeredVersions?.get(index) ?? effectiveQuestion(base);
+    if(!session.answeredVersions?.has(index)&&session.outcomes.has(index)){const text=roundPrinciple(question,index);if(text)question.seikeiPrinciple=text;}
     if(question.choicePractice)question.choiceDisplayAlternate=Boolean(originalQuestion?.choiceVariant);
     return { question, section:titlesByQuestion.get(base.id), response:session.answers.get(index), draft:session.drafts.get(index),
       outcome:session.outcomes.get(index) ?? null, review:Boolean(count(base).review?.marked),
@@ -2687,6 +2703,7 @@ async function showArchivedRound(path,moveFocus) {
       if(q.matching&&item.outcome!==null) review.append(el('h3','解説'));else if(!q.matching&&typeof reason==='string') review.append(el('h3','解説'),el('p',withSeikeiYear(reason,q)));if(q.choicePractice&&item.outcome!==null){review.append(seikeiFeedback(q,item.response,item.outcome,el));const textbook=seikeiTextbookReview(q,el);if(textbook)review.append(textbook);const refs=importanceSources(q,el);if(refs)review.append(refs)}
       if(!q.choicePractice&&item.outcome!==null){const textbook=seikeiTextbookReview(q,el);if(textbook)review.append(textbook);}
       if(item.outcome!==null){const reference=publicWorkbookReview(q,publicWorkbookRefIds,el);if(reference)review.append(reference);}
+      if(item.outcome!==null)appendPrinciple(review,q.seikeiPrinciple,el); // Read only the frozen snapshot, never the current bank.
       const next=wrong.find(n=>n>i);
       body.append(review,button('結果一覧に戻る',()=>roundLocation(id),'secondary'));
       if(next!==undefined) body.append(button('次の誤答へ',()=>roundLocation(id,next)));
@@ -3005,6 +3022,7 @@ async function initialize() {
         }
       }
       if (bank.choicePracticeUrl) {
+        try { const r=await fetch('./seikei-principles.json?v=1');if(r.ok)seikeiPrinciples=await r.json(); } catch { /* Offline or old deploy: keep the original explanations. */ }
         try {
           const result = await fetch('./politics-economics-dec18-check.json?v=1');
           if (result.ok) {

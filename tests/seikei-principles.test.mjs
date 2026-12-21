@@ -1,0 +1,30 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {statementKey,principleFor} from '../seikei-principles.mjs';
+import {compile,activeCatalog} from '../tools/build-seikei-principles.mjs';
+
+test('variants bind to the displayed proposition; no inherited or personal-answer hint',()=>{
+ const q={id:'a',prompt:'test',answer:0,choices:['a','b']},other={...q,prompt:'reverse',answer:1};
+ const pack={version:1,items:{a:{[statementKey(q)]:'base',[statementKey(other)]:'reverse'}}};
+ assert.equal(principleFor(pack,q),'base');assert.equal(principleFor(pack,other),'reverse');
+ for(const changed of [{...q,answer:1},{...q,choices:['c','a']},{...q,prompt:'replacement'}])assert.equal(principleFor(pack,changed),null);
+ for(const key of ['answerFields','choiceSet']){
+   const original={id:'a',prompt:'f',[key]:key==='answerFields'?[{label:'a',answer:'1'}]:{options:['1','2'],answers:['1']}};
+   const edited={...original,[key]:key==='answerFields'?[{label:'a',answer:'2'}]:{options:['1','2'],answers:['2']}};
+   assert.notEqual(statementKey(original),statementKey(edited));
+ }
+ assert.equal(principleFor(null,q),null);
+});
+test('wrong scope, edits in derived presentations, held/ambiguous/missing variants never leak into pack',()=>{
+ const catalog=activeCatalog(),rows=[],base='教科書に即したテスト用補足。',alt='反転の補足。';
+ const revised=[...catalog.values()].find(x=>x.changedBase&&x.alt);
+ const good=[...catalog.values()].find(x=>!x.derived&&!x.changedBase&&!x.changedAlt&&x.alt);
+ assert.ok(good&&revised);
+ const row=(id,status='add')=>({id,status,base,alt});
+ rows.push(row(good.q.id),row(revised.q.id),row('not-active'),{...row('inactiveVerify'),status:'verify'});
+ const {pack,report}=compile(rows,catalog);assert.deepEqual(Object.keys(pack.items),[good.q.id]);assert.equal(report.ignored.length,1);
+ assert.equal(Object.keys(compile([{...row(good.q.id),alt:null}],catalog).pack.items).length,0);
+ assert.equal(Object.keys(compile([row(good.q.id),{...row(good.q.id),base:'指摘あり'}],catalog).pack.items).length,0);
+ assert.equal(Object.keys(compile([row(good.q.id,'verify')],catalog).pack.items).length,0);
+ assert.equal(Object.keys(compile([{...row(revised.q.id),baseKey:statementKey(revised.q),altKey:statementKey(revised.alt)}],catalog).pack.items).length,1);
+});
