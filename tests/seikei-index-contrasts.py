@@ -23,6 +23,8 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=root)) as serve
     expect(page.locator('.feedback')).to_have_attribute('data-result','correct')
     expect(page.locator('.seikei-principle')).to_contain_text(term)
     expect(page.locator('.seikei-principle')).to_contain_text(comparison)
+    if qid.endswith('q14-tf-2'):
+     expect(page.locator('.seikei-principle')).to_contain_text('マイカーでの外出も身近になった1960年代後半の暮らし')
     assert page.evaluate('document.documentElement.scrollWidth<=375')
     page.get_by_role('button',name='結果を見る',exact=True).click()
     expect(page.get_by_text('成績に保存済み（この端末）')).to_be_visible()

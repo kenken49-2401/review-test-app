@@ -1,4 +1,4 @@
-import {indexContrast} from './seikei-index-contrasts.mjs?v=2';
+import {indexContrast} from './seikei-index-contrasts.mjs?v=3';
 // Optional, post-answer teaching text. These keys do not identify attempts or grade answers.
 export function statementKey(q) {
   const fields=[q.prompt??null,q.answer??null,q.choices??null,q.sampleAnswer??null,q.choicePractice?.context??q.context??''];

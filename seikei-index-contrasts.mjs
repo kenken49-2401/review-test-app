@@ -13,7 +13,7 @@ const gross='総と純を分けるのは固定資本減耗。国民総生産（G
 // Three public corporations: https://www5.cao.go.jp/keizai3/keizaiwp/wp-je88/wp-je88-00403.html
 // Special procurement: https://www.mof.go.jp/pri/publication/policy_history/series/s27-48/11_02.pdf#page=17
 // Oil crisis and stagflation: https://www5.cao.go.jp/j-j/wp/wp-je22/h01-02.html
-const homeGoods='カラーテレビ（Color television）・クーラー（Cooler）・自動車（Car）は3C（新・三種の神器）。1960年代に普及した耐久消費財で、1950年代に広がった白黒テレビ・洗濯機・冷蔵庫が「三種の神器」。テレビは白黒かカラーかが見分けどころ。';
+const homeGoods='カラーテレビ（Color television）・クーラー（Cooler）・自動車（Car）は3C（新・三種の神器）。所得の増加と大量生産を背景に、家庭にカラーテレビや冷房が広がり、マイカーでの外出も身近になった1960年代後半の暮らしを象徴する耐久消費財だ。先に1950年代から普及した白黒テレビ・洗濯機・冷蔵庫は「三種の神器」と区別する。';
 const growth='戦後の主な景気拡大を順に並べると、神武景気（1950年代半ば）→岩戸景気（1950年代末〜1960年代初め）→オリンピック景気（1960年代前半）→いざなぎ景気（1965〜70年）。高度成長の後半で、昭和の長い好況を指すのはいざなぎ景気。';
 const privatization='この「三公社」は、日本電信電話公社（電電公社）・日本専売公社・日本国有鉄道（国鉄）。電電・専売は1985年にNTT・JT、国鉄は1987年にJR各社などへ移行した。';
 const recovery='ドッジ・ラインは均衡予算などでインフレを抑える引締め。日本で米軍の物資調達が増え、復興を後押ししたのは、1950年に始まった朝鮮戦争を背景とする「朝鮮特需」で、国内の財政支出拡大とは別。';
